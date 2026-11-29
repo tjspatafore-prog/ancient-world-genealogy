@@ -347,9 +347,31 @@ def main():
         assert not (theo_kids2 & {"ger14_kniva_fritigern_goths", "ger14_radagaisus_stilicho"}), "Earlier Gothic foes in Theoderic offspring!"
         assert "mer8_fredegund" not in {k["id"] for k in rec_by_id["mon_fra_clovis1"]["offspring"]}, "Fredegund leaked into Clovis I offspring!"
 
+        # v33.2 Final Edge-Label Polish Regression Assertions
+        aug_kids = {k["id"] for k in rec_by_id["rom3_augustus"]["offspring"]}
+        aug_hist = {k["id"] for k in rec_by_id["rom3_augustus"]["historical_links"]}
+        assert not (aug_kids & {"ger14_arminius_cherusci", "ger14_maroboduus_marcomanni"}), "Germanic leaders leaked into Augustus offspring!"
+        assert {"ger14_arminius_cherusci", "ger14_maroboduus_marcomanni"} <= aug_hist, "Germanic leaders missing from Augustus historical_links!"
+
+        strutt_parents = {p["id"] for p in rec_by_id["bri_strutt_cassivellaunus_boadicea"]["parents"]}
+        strutt_hist = {h["id"] for h in rec_by_id["bri_strutt_cassivellaunus_boadicea"]["historical_links"]}
+        assert "grk_julius_augustus" not in strutt_parents and "grk_julius_augustus" in strutt_hist, "Julius Caesar/Augustus still parent_of Strutt British Kings!"
+
+        eth_kids = {k["id"] for k in rec_by_id["mon_eng_ethelred2"]["offspring"]}
+        eth_succs = {s["id"] for s in rec_by_id["mon_eng_ethelred2"]["successors"]}
+        assert "mon_eng_canute" not in eth_kids and "mon_eng_canute" in eth_succs, "King Canute still in Ethelred II offspring instead of successors!"
+
+        clovis_spouses = {s["id"] for s in rec_by_id["mon_fra_clovis1"]["spouses"]}
+        clovis_hist = {h["id"] for h in rec_by_id["mon_fra_clovis1"]["historical_links"]}
+        assert "got8_theodoric_great" not in clovis_spouses and "got8_theodoric_great" in clovis_hist, "Theoderic the Great still in Clovis I spouses!"
+
+        aedan_preds = {p["id"] for p in rec_by_id["gael9_aedan_mac_gabrain"]["predecessors"]}
+        aedan_hist = {h["id"] for h in rec_by_id["gael9_aedan_mac_gabrain"]["historical_links"]}
+        assert "gael9_st_columba" not in aedan_preds and "gael9_st_columba" in aedan_hist, "St. Columba still in King Aedan predecessors!"
+
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
-            f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}) + V33.1 REGRESSION SUITE OK"
+            f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}) + V33.2 REGRESSION SUITE OK"
         )
 
 

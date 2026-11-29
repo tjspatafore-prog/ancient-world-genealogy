@@ -162,7 +162,7 @@ def classify_node_type(n: dict) -> str:
 EXPLICIT_EDGE_RELATIONS = {
     ("mon_fra_clovis1", "mer8_clotilde_burgundy"): "spouse_of",
     ("mon_fra_clovis1", "ger14_gundobad_burgundy"): "contemporary_of",
-    ("got8_theodoric_great", "mon_fra_clovis1"): "spouse_of",
+    ("got8_theodoric_great", "mon_fra_clovis1"): "contemporary_of",
     ("got8_theodoric_great", "got8_alaric2"): "contemporary_of",
     ("got8_theodoric_great", "ger14_odoacer_italy"): "foe_or_ally_of",
     ("rom3_julius_caesar", "ger14_vercingetorix_arverni"): "foe_or_ally_of",
@@ -199,6 +199,11 @@ EXPLICIT_EDGE_RELATIONS = {
     ("got8_theodoric_great", "ger14_kniva_fritigern_goths"): "contemporary_of",
     ("got8_theodoric_great", "ger14_radagaisus_stilicho"): "contemporary_of",
     ("mon_fra_clovis1", "mer8_fredegund"): "contemporary_of",
+    ("rom3_augustus", "ger14_arminius_cherusci"): "foe_or_ally_of",
+    ("rom3_augustus", "ger14_maroboduus_marcomanni"): "foe_or_ally_of",
+    ("grk_julius_augustus", "bri_strutt_cassivellaunus_boadicea"): "foe_or_ally_of",
+    ("mon_eng_ethelred2", "mon_eng_canute"): "successor_of",
+    ("gael9_st_columba", "gael9_aedan_mac_gabrain"): "contemporary_of",
 }
 
 
@@ -1629,8 +1634,8 @@ def main():
 
     compiled = {
         "metadata": {
-            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.1)",
-            "version": "33.1.0",
+            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.2)",
+            "version": "33.2.0",
             "counts": {
                 "total": len(all_nodes),
                 "biblicalConnected": bib_count,

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.1)",
-    "version": "33.1.0",
+    "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.2)",
+    "version": "33.2.0",
     "counts": {
       "total": 4474,
       "biblicalConnected": 4347,
@@ -96314,7 +96314,7 @@
       "to": "bri_strutt_cassivellaunus_boadicea",
       "type": "cognate",
       "label": "Julius Caesar's 55-54 BCE British expeditions against Cassivellaunus (Caesar Commentaries; Strutt p. 3)",
-      "relation_type": "parent_of"
+      "relation_type": "foe_or_ally_of"
     },
     {
       "from": "eur_wessex_alfred_norman",
@@ -97539,7 +97539,7 @@
       "to": "mon_eng_canute",
       "type": "direct",
       "label": "William Howell 1685, Strutt 1779: succession",
-      "relation_type": "parent_of"
+      "relation_type": "successor_of"
     },
     {
       "from": "mon_eng_canute",
@@ -110937,7 +110937,7 @@
       "to": "mon_fra_clovis1",
       "type": "expansion",
       "label": "493 CE Royal Marriage: Theoderic the Great wed Audofleda, sister of King Clovis I",
-      "relation_type": "spouse_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "got8_totila",
@@ -111833,7 +111833,7 @@
       "to": "gael9_aedan_mac_gabrain",
       "type": "expansion",
       "label": "574 CE Royal Ordination of King Áedán by St. Columba on Iona",
-      "relation_type": "successor_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "gael9_aedan_mac_gabrain",
@@ -116558,7 +116558,7 @@
       "to": "ger14_arminius_cherusci",
       "type": "expansion",
       "label": "Rhine-Weser Frontier (Teutoburg 9 CE)",
-      "relation_type": "parent_of"
+      "relation_type": "foe_or_ally_of"
     },
     {
       "from": "ger14_arminius_cherusci",
@@ -116572,7 +116572,7 @@
       "to": "ger14_maroboduus_marcomanni",
       "type": "expansion",
       "label": "Bohemian Marcomanni Diplomatic Frontier",
-      "relation_type": "parent_of"
+      "relation_type": "foe_or_ally_of"
     },
     {
       "from": "mon_rom_vespasian",
