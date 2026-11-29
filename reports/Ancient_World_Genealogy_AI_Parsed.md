@@ -1,16 +1,16 @@
-# Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.2) — Exhaustive Biblical Lineage Compendium (AI-Parsed Edition)
+# Ancient World Genealogy Atlas — Canonical Directed Graph & Five-Surname Research Compendium (v34.0) — Exhaustive Biblical Lineage Compendium (AI-Parsed Edition)
 
-- **Version:** 33.2.0
-- **Generated:** 2026-11-28
+- **Version:** 34.0.0
+- **Generated:** 2026-11-29
 - **Scope:** Every deduplicated individual, dynasty cluster, and source reference connected to `bib_adam` (Adam & Eve)
-- **Total Biblically Connected Records:** 4,347 (`person`: 3,792, `dynasty_cluster`: 518, `source_meta`: 37)
-- **Major Landmarks:** 830
-- **Total Verified Edges:** 5,484 (parent_of: 4,387, successor_of: 505, spouse_of: 250, contemporary_of: 209, foe_or_ally_of: 114, motif_parallel: 19)
+- **Total Biblically Connected Records:** 4,382 (`person`: 3,816, `dynasty_cluster`: 529, `source_meta`: 37)
+- **Major Landmarks:** 841
+- **Total Verified Edges:** 5,537 (parent_of: 4,406, successor_of: 524, spouse_of: 257, contemporary_of: 216, foe_or_ally_of: 115, motif_parallel: 19)
 - **Pending Bridge Appendix (Excluded from Main Chapters):** 110 non-DNA pre-Columbian Americas/Polynesia & unbridged global records (americas_pacific: 80, african: 30)
 
 ## Tradition Directory
 
-1. **Celtic, Norse, Slavic & European** (`europe_norse`, Northern, Eastern & Western Europe) — 665 records
+1. **Celtic, Norse, Slavic & European** (`europe_norse`, Northern, Eastern & Western Europe) — 700 records
 2. **African, Berber, Sudan & Ethiopian** (`african`, North Africa / Nubia / Ethiopia) — 170 records
 3. **Egyptian & Canaanite-Phoenician** (`levant_egypt`, Nile / Eastern Mediterranean) — 237 records
 4. **Greek & Mediterranean** (`greek`, Aegean / Anatolia / Italy) — 473 records
@@ -26,7 +26,7 @@
 
 ---
 
-## 1. Celtic, Norse, Slavic & European (`europe_norse` | Northern, Eastern & Western Europe | 665 records)
+## 1. Celtic, Norse, Slavic & European (`europe_norse` | Northern, Eastern & Western Europe | 700 records)
 
 ### [eur_ymir_borr] Ymir & Auðumbla → Búri → Borr & Bestla
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -114,7 +114,7 @@
 - **Alt / Cognate Names:** Slavs (Norici); Lot of Japheth; Saqalibah
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth
 - **Parents (2):** Japheth (Yefet) & Adataneses [bib_japheth] (syncretic/parent_of: Russian Primary Chronicle pp. 51-53: After the Flood, Japheth's portion includes Rus', Varangians, Slavs (Norici on the Danube), Moravians, Czechs, White Croats, Serbs & Poles (Lyakhs)) | Abulghazi's 8 Sons of Japheth: Turk, Chars (Khazars), Sacklap (Slavs), Russ (Russians), Maninach, Zwin (China), Camari (Gomer) & Tarich (Tiras) [abg_japheth_8sons] (syncretic/parent_of: Abulghazi p. 62 names Russ (Russians) and Sacklap (Slavs) among Japheth's sons alongside Russian Primary Chronicle)
-- **Offspring (3):** Kiy, Shchek, Khoriv & Sister Lybed' (Founders of Kiev) [rus_kiev_founders] (expansion/parent_of: Russian Primary Chronicle p. 55: Polyanian Slavic founders of Kiev; plus Radim (Radimichians) & Vyatko (Vyatichians)) | Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) [rus_rurik_dynasty] (expansion/parent_of: Russian Primary Chronicle pp. 52 & 60: Varangian Russes of the race of Japheth invited to Novgorod & Kiev) | Premysl & Princess Libuse → St. Wenceslas I (d. 935) → King Ottokar II of Bohemia (+ Cunigunda of Kiev/Hungary!) [eur42_premysl_wenceslas] (expansion/parent_of: Russian Primary Chronicle pp. 51-53: Japheth -> Slavs (Czechs & Moravians) -> Premyslid Bohemia)
+- **Offspring (4):** Kiy, Shchek, Khoriv & Sister Lybed' (Founders of Kiev) [rus_kiev_founders] (expansion/parent_of: Russian Primary Chronicle p. 55: Polyanian Slavic founders of Kiev; plus Radim (Radimichians) & Vyatko (Vyatichians)) | Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) [rus_rurik_dynasty] (expansion/parent_of: Russian Primary Chronicle pp. 52 & 60: Varangian Russes of the race of Japheth invited to Novgorod & Kiev) | House of Vojislavljević of Duklja (Stefan Vojislav 1042 → King Mihailo I 1077) [mn57_vojislavljevic_duklja] (expansion/parent_of: South Slavic / Balkan Settlement -> Duklja / Zeta Princes (1042–1186)) | Premysl & Princess Libuse → St. Wenceslas I (d. 935) → King Ottokar II of Bohemia (+ Cunigunda of Kiev/Hungary!) [eur42_premysl_wenceslas] (expansion/parent_of: Russian Primary Chronicle pp. 51-53: Japheth -> Slavs (Czechs & Moravians) -> Premyslid Bohemia)
 - **Archetypal / Motif Parallels (1):** Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') [eur_slavic_brothers] (cognate/motif_parallel: Parallel Slavic ethnonym tradition linking Japheth's Slavic lot with Lech, Czech & Rus)
 - **Primary Sources:** Russian Primary Chronicle (Laurentian Text pp. 51-53); Al-Tabari Vol. 2; Al-Mas'udi
 - **Notes:** Opening genealogy of the Rus' Primary Chronicle: after the Flood, Japheth received the northern/western rivers (Danube, Dnieper, Volga, Baltic/Varangian Sea), explicitly numbering Rus', Varangians, Slavs (Norici), Moravians, Czechs, White Croats, Serbs, Polyanians, Derevlians & Poles (Lyakhs) in the race of Japheth.
@@ -1500,6 +1500,18 @@
 - **Primary Sources:** Russian Primary Chronicle (Laurentian Text pp. 52, 60-64); Anderson 1732 Royal Genealogies
 - **Notes:** Varangian prince Rurik (expressly placed under the race of Japheth in the Primary Chronicle p. 52) settled Novgorod with brothers Sineus & Truvor (862 CE); regent Oleg united Novgorod & Kiev for Rurik's son Igor' and St. Olga of Pskov.
 
+### [mn57_vojislavljevic_duklja] House of Vojislavljević of Duklja (Stefan Vojislav 1042 → King Mihailo I 1077)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1018–1186 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 12
+- **Role / Title:** First Medieval Sovereign Dynasty of Duklja (Early Montenegro)
+- **Alt / Cognate Names:** Stefan Vojislav; King Mihailo I of Duklja
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> House of Vojislavljević of Duklja (Stefan Vojislav 1042 → King Mihailo I 1077)
+- **Parents (1):** Slavs (Norici) & Rus' — Lot of Japheth [rus_japheth_slavs] (expansion/parent_of: South Slavic / Balkan Settlement -> Duklja / Zeta Princes (1042–1186))
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) [mn57_balsic_zeta] (expansion/successor_of: Medieval Duklja to Zeta Dynastic Continuity -> House of Balšić)
+- **Primary Sources:** Historia Montenegro / Royal House of Petrović-Njegoš Chronicles; Chronicle of the Priest of Duklja & Serbian Nemanjić / Balšić Annals
+- **Notes:** Founded medieval Montenegrin statehood in Duklja after Stefan Vojislav's 1042 victory over Byzantium; King Mihailo I received papal royal regalia in 1077 before absorption into Nemanjić Zeta.
+
 ### [eur5_cerdic_wessex] King Cerdic of Wessex (r. 519–534 CE; Direct Male Ancestor of English Kings)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** d. 534 CE (Anglo-Saxon Chronicle) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 12
@@ -1760,7 +1772,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Offspring of Charlemagne: Louis the Pious, Pepin of Italy, Charles the Younger, Rotrude & Bertha (→ Nithard)
 - **Parents (1):** Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) [eur_merovingian_carolingian] (direct/parent_of: Charlemagne (+ Hildegard) -> Louis the Pious, Pepin & Bertha)
-- **Offspring (0):** None / Terminal Leaf
+- **Offspring (1):** House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great) [sp57_vermand_herbertines] (direct/parent_of: Pepin of Italy -> Bernard -> Herbert I–IV -> Adelaide of Vermandois)
 - **Primary Sources:** Einhard; Annales Regni Francorum
 - **Notes:** Louis the Pious (Emperor -> Lothair I, Louis the German, Charles the Bald + Judith/Gisela -> Alfred the Great's stepmother Judith of Flanders!).
 
@@ -3007,6 +3019,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V
 - **Parents (1):** House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) [eur_wessex_alfred_norman] (direct/parent_of: Howell 1685: Wessex-Norman inheritance via Empress Matilda -> Henry II Plantagenet)
 - **Offspring (2):** House of Tudor (Welsh-English Royal Union): Owen Tudor → Henry VII (1485) → Henry VIII → Edward VI → Queen Elizabeth I [eng_tudor_monarchs] (direct/parent_of: Howell 1685: Plantagenet descent through Margaret Beaufort & Elizabeth of York -> Henry VII) | King Henry II Plantagenet (1154–1189) [mon_eng_henry2] (direct/parent_of: William Howell 1685: succession)
+- **Dynastic / Office Successors (1):** Medieval English Habitational Hardwick Houses (Derbyshire, Gloucestershire & Yorkshire) [hw57_english_hardwick_roots] (expansion/successor_of: Medieval English Regional Hardwick / Hardidge Lineages (Derbyshire, Glos., Yorks.))
 - **Spouses / Consorts (1):** Capetian Kings of France: Hugh Capet (987 CE) → Henry I (+ Anne of Kiev!) → Philip II Augustus → St. Louis IX [fra_capet_stlouis] (cognate/spouse_of: Anglo-French Capetian marriage alliances across the Plantagenet dynasty)
 - **Primary Sources:** William Howell Lives and Reigns of the Monarchs of England (1685)
 - **Notes:** Ascending from the Anglo-Norman & Wessex heritage via Empress Matilda, Henry II inaugurated the Plantagenet line leading through Richard I, King John, Edward I, Edward III, and Henry V.
@@ -3127,6 +3140,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon
 - **Parents (1):** Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) [esp_visigoths_reccared_roderick] (expansion/parent_of: Mariana 1699: Visigothic noble Don Pelayo rallies Asturias (718 CE) -> Kings of Leon, Castile & Aragon)
 - **Offspring (2):** Foundation of Portugal: Alfonso VI of Castile + Teresa & Count Henry of Burgundy → King Afonso I Henriques (1139, Battle of Ourique) [por_afonso_henriques] (direct/parent_of: Sandford 1662 p. 3 & Mariana: King Alfonso VI of Castile gives daughter Teresa & County of Portugal to Henry of Burgundy) | King Don Pelayo of Asturias (718–737 CE) [mon_esp_pelayo] (direct/parent_of: Mariana 1699: succession)
+- **Dynastic / Office Successors (3):** Casa de Montenegro of Galicia & Asturias (Sanjurjo-Montenegro & Verdes-Montenegro) [mn57_galicia_montenegro] (expansion/successor_of: Northwestern Iberian Reconquista -> Casa de Montenegro of Galicia & Asturias) | Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia) [rm57_medieval_spanish_romero] (expansion/successor_of: Castilian, Andalusian & Galician Reconquista -> Medieval Spanish Romero Hidalgos) | Iván / Juan de Vargas of Madrid (c. 1083–1130; Traditional Visigothic Stem) [vg57_ivan_de_vargas_madrid] (expansion/successor_of: Alfonso VI's Reconquest of Madrid (1083) -> Iván / Juan de Vargas)
 - **Spouses / Consorts (1):** Unified Catholic & Habsburg Spain (Mariana 1699): Ferdinand of Aragon & Isabella of Castile (1492) → Emperor Charles V → King Philip II [esp_ferdinand_isabella_habsburg] (direct/spouse_of: Mariana 1699: Direct Castile-Aragon marriage union (1469) -> Charles V -> Philip II)
 - **Primary Sources:** Juan de Mariana The General History of Spain (1699)
 - **Notes:** Follows the Christian continuity from Don Pelayo at Covadonga (718 CE) through Alfonso VI of Castile and Leon (father-in-law of Count Henry of Burgundy/Portugal), St. Ferdinand III, and James I the Conqueror of Aragon.
@@ -3230,7 +3244,7 @@
 - **Alt / Cognate Names:** Yaroslav I Vladimirovich; Anne of Kiev
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary
 - **Parents (1):** St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) [rus_vladimir_great] (direct/parent_of: Russian Primary Chronicle; Anderson 1732: Father of Anne of Kiev (Queen of France), Anastasia (Hungary) & Elisiv (Norway))
-- **Offspring (6):** Capetian Kings of France: Hugh Capet (987 CE) → Henry I (+ Anne of Kiev!) → Philip II Augustus → St. Louis IX [fra_capet_stlouis] (direct/parent_of: Anne of Kiev (daughter of Yaroslav the Wise) marries King Henry I of France -> ancestor of Philip II & St. Louis IX) | Grand Princes & Tsars of Muscovy: St. Alexander Nevsky → Ivan III the Great (1480) → Tsar Ivan IV the Terrible [rus_nevsky_ivan_tsars] (direct/parent_of: Mod. Univ. Hist. Vol. 13: Rurikid patriline Yaroslav -> Vsevolod -> Vladimir Monomakh -> Alexander Nevsky -> Ivan III & IV) | Queen Anne Yaroslavna of Kiev (Daughter of Yaroslav; Wife of King Henry I of France) [eur5_anne_of_kiev] (direct/parent_of: Yaroslav the Wise -> daughter Anne of Kiev) | Queen Anastasia Yaroslavna of Hungary (Daughter of Yaroslav; Wife of Andrew I) [eur5_anastasia_kiev] (direct/parent_of: Yaroslav -> daughter Anastasia of Hungary) | Queen Elizabeth Yaroslavna of Norway (Daughter of Yaroslav; Wife of Harald Hardrada) [eur5_elizabeth_kiev] (direct/parent_of: Yaroslav -> daughter Elizabeth of Norway) | Grand Prince Vsevolod I of Kiev (Son of Yaroslav the Wise; + Byzantine Princess Anastasia Monomachina) [eur5_vsevolod1_kiev] (direct/parent_of: Yaroslav -> son Vsevolod I of Kiev)
+- **Offspring (7):** Capetian Kings of France: Hugh Capet (987 CE) → Henry I (+ Anne of Kiev!) → Philip II Augustus → St. Louis IX [fra_capet_stlouis] (direct/parent_of: Anne of Kiev (daughter of Yaroslav the Wise) marries King Henry I of France -> ancestor of Philip II & St. Louis IX) | Grand Princes & Tsars of Muscovy: St. Alexander Nevsky → Ivan III the Great (1480) → Tsar Ivan IV the Terrible [rus_nevsky_ivan_tsars] (direct/parent_of: Mod. Univ. Hist. Vol. 13: Rurikid patriline Yaroslav -> Vsevolod -> Vladimir Monomakh -> Alexander Nevsky -> Ivan III & IV) | Queen Anne Yaroslavna of Kiev (Daughter of Yaroslav; Wife of King Henry I of France) [eur5_anne_of_kiev] (direct/parent_of: Yaroslav the Wise -> daughter Anne of Kiev) | Queen Anastasia Yaroslavna of Hungary (Daughter of Yaroslav; Wife of Andrew I) [eur5_anastasia_kiev] (direct/parent_of: Yaroslav -> daughter Anastasia of Hungary) | Queen Elizabeth Yaroslavna of Norway (Daughter of Yaroslav; Wife of Harald Hardrada) [eur5_elizabeth_kiev] (direct/parent_of: Yaroslav -> daughter Elizabeth of Norway) | Grand Prince Vsevolod I of Kiev (Son of Yaroslav the Wise; + Byzantine Princess Anastasia Monomachina) [eur5_vsevolod1_kiev] (direct/parent_of: Yaroslav -> son Vsevolod I of Kiev) | House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great) [sp57_vermand_herbertines] (expansion/parent_of: Anne of Kiev + King Henry I of France -> Hugh of Vermandois (+ Adelaide))
 - **Spouses / Consorts (4):** Eric the Victorious → Olof Skotkonung → Princess Ingegerd (+ Yaroslav of Kiev!) & Birger Jarl [eur42_eric_olof_sweden] (cognate/spouse_of: Ingegerd (dau. of Olof Skotkonung) marries Yaroslav the Wise of Kiev (1019)) | Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid [eur_poland_mieszko] (cognate/spouse_of: Yaroslav's sister Maria Dobroniega marries Casimir I (Piast) & Boleslaw I marries into Kiev) | Almos → Grand Prince Arpad (895) → St. Stephen I (1000) & Andrew I (+ Anastasia of Kiev!) [eur42_almos_arpad_stephen] (cognate/spouse_of: Yaroslav's daughter Anastasia of Kiev marries King Andrew I of Hungary!) | Princess Ingegerd Olofsdotter (St. Anna of Novgorod; Wife of Yaroslav the Wise) [eur6_ingegerd_sweden] (direct/spouse_of: Marriage of Ingegerd of Sweden & Yaroslav the Wise)
 - **Primary Sources:** Russian Primary Chronicle (Laurentian Text p. 59); Anderson 1732 Royal Genealogies
 - **Notes:** Son of St. Vladimir; linked the Rurikid line into Western & Northern European monarchies through his daughters Anne of Kiev (Queen of France), Anastasia (Hungary) & Elisiv (Norway).
@@ -3489,6 +3503,17 @@
 - **Primary Sources:** Russian Primary Chronicle
 - **Notes:** Married Byzantine imperial princess of the Monomachos house.
 
+### [sp57_vermand_herbertines] House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 815–1120 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Carolingian & Capetian Cadet Line Bridging Charlemagne & Yaroslav to Italy
+- **Alt / Cognate Names:** Herbertines; Adelaide of Vermandois; Hugh of Vermandois
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great)
+- **Parents (2):** Offspring of Charlemagne: Louis the Pious, Pepin of Italy, Charles the Younger, Rotrude & Bertha (→ Nithard) [pc_charlemagne_kids] (direct/parent_of: Pepin of Italy -> Bernard -> Herbert I–IV -> Adelaide of Vermandois) | Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary [rus_yaroslav_wise] (expansion/parent_of: Anne of Kiev + King Henry I of France -> Hugh of Vermandois (+ Adelaide))
+- **Offspring (1):** Boniface del Vasto & Agnes of Vermandois (Aleramici) [sp57_boniface_agnes_vasto] (direct/parent_of: Agnes of Vermandois (dau. of Hugh & Adelaide) + Boniface del Vasto)
+- **Primary Sources:** Europäische Stammtafeln (Herbertines of Vermandois); Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)
+- **Notes:** Documented royal bridge: Charlemagne's grandson Bernard of Italy -> Pepin -> Herbert I–IV -> Countess Adelaide of Vermandois, who wed Hugh the Great (son of King Henry I of France & Queen Anne of Kiev).
+
 ### [eur42_hunyadi_corvinus] John Hunyadi (Defender of Belgrade, 1456) → King Matthias Corvinus of Hungary (1458–1490)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1406–1490 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -3702,8 +3727,8 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Emperor Frederick I Barbarossa (1155–1190 CE) [mon_hre_barbarossa] (expansion/successor_of: Modern Universal History Vols. 10-11, Mascou 1737: succession)
 - **Dynastic / Office Successors (1):** King Rudolf I of Habsburg (1273–1291 CE) [mon_hre_rudolf1] (expansion/successor_of: Modern Universal History Vols. 10-11, Mascou 1737: succession)
-- **Spouses / Consorts (1):** Queens Sibylla & Isabella I → Yolanda / Isabella II (+ Emperor Frederick II Hohenstaufen) [eur9_sibylla_isabella_jerusalem] (expansion/spouse_of: 1225 CE Marriage: Isabella II of Jerusalem wed HRE Emperor Frederick II)
-- **Allies, Rivals & Contemporaries (1):** Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) [isl10_al_kamil] (expansion/foe_or_ally_of: 1229 Treaty of Jaffa between Sultan al-Kamil & Emperor Frederick II)
+- **Spouses / Consorts (2):** Queens Sibylla & Isabella I → Yolanda / Isabella II (+ Emperor Frederick II Hohenstaufen) [eur9_sibylla_isabella_jerusalem] (expansion/spouse_of: 1225 CE Marriage: Isabella II of Jerusalem wed HRE Emperor Frederick II) | Federico Lancia (Count of Squillace) & Bianca Lancia (+ Emperor Frederick II) [sp57_bianca_federico_lancia] (direct/spouse_of: Imperial Marriage Alliance: Bianca Lancia & Emperor Frederick II (Mother of King Manfred))
+- **Allies, Rivals & Contemporaries (3):** Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) [isl10_al_kamil] (expansion/foe_or_ally_of: 1229 Treaty of Jaffa between Sultan al-Kamil & Emperor Frederick II) | Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II) [sp57_giovanni_spatafora_1230] (expansion/contemporary_of: Royal Court Service: Giovanni Spatafora, Secretary to Emperor Frederick II (c. 1230)) | Riccardo da Montenegro (Grand Justiciar 1248) & Genoese-Neapolitan Patricians [mn57_riccardo_montenegro_1248] (expansion/contemporary_of: 1248 Imperial Office: Gran Giustiziere under Emperor Frederick II)
 - **Primary Sources:** Modern Universal History Vols. 10-11; Mascou 1737
 - **Notes:** Emperor Frederick II Hohenstaufen (1220–1250 CE) (Modern Universal History Vols. 10-11, Mascou 1737).
 
@@ -4011,7 +4036,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189) -> King Richard I the Lionheart (1189–1199) -> King John of England (Magna Carta, 1199–1216) -> King Henry III (1216–1272) -> King Edward I Longshanks (1272–1307) -> King Edward II (1307–1327) -> King Edward III (1327–1377)
 - **Parents (1):** King Edward II (1307–1327) [mon_eng_edward2] (direct/parent_of: William Howell 1685: succession)
-- **Offspring (5):** King Richard II (1377–1399) [mon_eng_richard2] (direct/parent_of: William Howell 1685: succession) | American Founders With Documented Royal/Plantagenet Descents: President George Washington (via King Edward III / Wessex!) & President Thomas Jefferson (via King David I of Scotland / Edward III!) [fam_washington_jefferson] (direct/parent_of: Verified Plantagenet-Wessex colonial gateway descents to George Washington & Thomas Jefferson!) | Sir Winston Churchill (Spencer-Churchill Dukes of Marlborough) & President Abraham Lincoln (1809–1865 → Robert Todd Lincoln) [fam_churchill_lincoln] (direct/parent_of: Spencer-Churchill Dukes of Marlborough -> Sir Winston Churchill) | President George Washington (1732–1799 CE; 1st U.S. President; Gateway Descent from King Edward III) [fam6_george_washington] (direct/parent_of: Colonial Virginia gateway from King Edward III -> George Washington) | Presidents John Adams & John Quincy Adams (New England Plantagenet-Puritan Gateway) [liv10_john_adams_jqa] (expansion/parent_of: New England Colonial Gateway Descent from Edward III)
+- **Offspring (6):** King Richard II (1377–1399) [mon_eng_richard2] (direct/parent_of: William Howell 1685: succession) | American Founders With Documented Royal/Plantagenet Descents: President George Washington (via King Edward III / Wessex!) & President Thomas Jefferson (via King David I of Scotland / Edward III!) [fam_washington_jefferson] (direct/parent_of: Verified Plantagenet-Wessex colonial gateway descents to George Washington & Thomas Jefferson!) | Sir Winston Churchill (Spencer-Churchill Dukes of Marlborough) & President Abraham Lincoln (1809–1865 → Robert Todd Lincoln) [fam_churchill_lincoln] (direct/parent_of: Spencer-Churchill Dukes of Marlborough -> Sir Winston Churchill) | President George Washington (1732–1799 CE; 1st U.S. President; Gateway Descent from King Edward III) [fam6_george_washington] (direct/parent_of: Colonial Virginia gateway from King Edward III -> George Washington) | Presidents John Adams & John Quincy Adams (New England Plantagenet-Puritan Gateway) [liv10_john_adams_jqa] (expansion/parent_of: New England Colonial Gateway Descent from Edward III) | John Hardwick Esq. (+ Elizabeth Leake) & Elizabeth Pinchbeck (Edward III Gateway) [hw57_john_hardwick_pinchbeck] (expansion/parent_of: Plantagenet Gateway via Greene & Pinchbeck -> John Hardwick Esq. (Hardwick Hall))
 - **Primary Sources:** William Howell 1685
 - **Notes:** King Edward III (1327–1377) (William Howell 1685).
 
@@ -4996,7 +5021,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (1):** Muhammad al-Idrisi (Andalusi Geographer; Tabula Rogeriana for Roger II, 1100–1165 CE) [isl10_al_idrisi] (expansion/parent_of: 1154 CE Royal Cartography Commission: King Roger II & Al-Idrisi)
 - **Dynastic / Office Predecessors (1):** Count Roger I Bosso of Sicily (Brother of Robert Guiscard, 1071–1101 CE) [eur9_roger1_sicily] (expansion/successor_of: Modern Universal History Vol. 10, Hauteville Chronicles: succession)
-- **Dynastic / Office Successors (1):** Queen Constance of Sicily (+ HRE Emperor Henry VI; Mother of Frederick II, 1154–1198 CE) [eur9_constance_sicily] (expansion/successor_of: Modern Universal History Vol. 10, Hauteville Chronicles: succession)
+- **Dynastic / Office Successors (2):** Queen Constance of Sicily (+ HRE Emperor Henry VI; Mother of Frederick II, 1154–1198 CE) [eur9_constance_sicily] (expansion/successor_of: Modern Universal History Vol. 10, Hauteville Chronicles: succession) | Riccardo da Montenegro (Grand Justiciar 1248) & Genoese-Neapolitan Patricians [mn57_riccardo_montenegro_1248] (expansion/successor_of: Kingdom of Sicily Patrician Administration -> Riccardo da Montenegro (1248))
 - **Primary Sources:** Modern Universal History Vol. 10; Hauteville Chronicles
 - **Notes:** patronized al-Idrisi's Tabula Rogeriana and united Sicily & Southern Italy.
 
@@ -5034,7 +5059,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE) [roy11_stefan_nemanja] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession)
-- **Dynastic / Office Successors (1):** Prince St. Lazar Hrebeljanović (Kosovo 1389) & Despot Stefan Lazarević (d. 1427 CE) [roy11_prince_lazar_kosovo] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession)
+- **Dynastic / Office Successors (2):** Prince St. Lazar Hrebeljanović (Kosovo 1389) & Despot Stefan Lazarević (d. 1427 CE) [roy11_prince_lazar_kosovo] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession) | House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) [mn57_balsic_zeta] (expansion/successor_of: Post-Nemanjić Imperial Fragmentation -> Balšić Lords of Zeta (1356–1421))
 - **Primary Sources:** Serbian Royal Chronicles; Echard Roman History
 - **Notes:** Promulgated Dušan's Code and raised the Serbian Archbishopric to a Patriarchate.
 
@@ -5047,6 +5072,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Emperor Stefan Uroš IV Dušan ('Dušan the Mighty', Serbian Empire, 1331–1355 CE) [roy11_stefan_dusan] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession)
+- **Spouses / Consorts (1):** House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) [mn57_balsic_zeta] (direct/spouse_of: Royal Marriage: Jelena Lazarević (dau. of Prince Lazar) + Đurađ II Balšić)
 - **Primary Sources:** Serbian Royal Chronicles; Echard Roman History
 - **Notes:** Chronicle succession in Serbian Royal Chronicles, Echard Roman History.
 
@@ -5140,6 +5166,19 @@
 - **Primary Sources:** William Howell Lives and Reigns of the Monarchs of England (1685)
 - **Notes:** Owen Tudor's grandson Henry VII (uniting Lancaster and York at Bosworth Field, 1485) brought Welsh royal pedigree onto the English throne through Henry VIII, Edward VI, and Elizabeth I.
 
+### [hw57_english_hardwick_roots] Medieval English Habitational Hardwick Houses (Derbyshire, Gloucestershire & Yorkshire)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 12th–16th c. CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 12
+- **Role / Title:** Independent Regional Farmstead ('Heorde-wīc') Gentry & Yeoman Clusters
+- **Alt / Cognate Names:** Hardwicke; Hardidge
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> Medieval English Habitational Hardwick Houses (Derbyshire, Gloucestershire & Yorkshire)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V [eng_plantagenet_kings] (expansion/successor_of: Medieval English Regional Hardwick / Hardidge Lineages (Derbyshire, Glos., Yorks.))
+- **Dynastic / Office Successors (1):** William Hardwick / Hardidge of Westmoreland County, Virginia (c. 1618–1668) [hw57_william_hardwick_virginia] (expansion/successor_of: Bristol/Gloucestershire Merchant Branch -> William Hardwick of Westmoreland Co., VA (1618–1668))
+- **Primary Sources:** Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland); Westmoreland County, Virginia Colonial Land Patents (William Hardwick/Hardidge)
+- **Notes:** Because 'Hardwick' derives from Old English heorde-wīc ('herd-farm'), independent English families arose across Derbyshire, Gloucestershire/Bristol, Yorkshire, and Cambridgeshire.
+
 ### [eng_stuart_great_britain] House of Stuart (Union of Scotland & England): King James VI & I (1603) → Charles I → Charles II → James II
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1603–1688 CE (William Howell 1685; Raleigh 1736 Preface p. ix) | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 13
@@ -5151,6 +5190,20 @@
 - **Allies, Rivals & Contemporaries (1):** William Shakespeare (→ Susanna, Hamnet & Judith) & St. Joan of Arc (1412–1431) [fam_shakespeare_joan] (expansion/contemporary_of: Tudor-Stuart patron of Shakespeare; Valois Charles VII -> Joan of Arc)
 - **Primary Sources:** William Howell Lives and Reigns of the Monarchs of England (1685); Sir Walter Raleigh History of the World (1736 Preface p. ix)
 - **Notes:** Descended both from Scottish Dal Riada (Fergus Mor & Kenneth MacAlpin) and from Henry VII's daughter Margaret Tudor, King James VI of Scotland became James I of Great Britain in 1603 (celebrated in Raleigh's 1736 Preface p. ix), continuing through Charles I, Charles II, and James II.
+
+### [mn57_balsic_zeta] House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1356–1421 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 13
+- **Role / Title:** Post-Nemanjić Autonomous Lords of Zeta / Montenegro
+- **Alt / Cognate Names:** Balša I; Đurađ II Balšić; Balša III
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> House of Vojislavljević of Duklja (Stefan Vojislav 1042 → King Mihailo I 1077) -> House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (2):** House of Vojislavljević of Duklja (Stefan Vojislav 1042 → King Mihailo I 1077) [mn57_vojislavljevic_duklja] (expansion/successor_of: Medieval Duklja to Zeta Dynastic Continuity -> House of Balšić) | Emperor Stefan Uroš IV Dušan ('Dušan the Mighty', Serbian Empire, 1331–1355 CE) [roy11_stefan_dusan] (expansion/successor_of: Post-Nemanjić Imperial Fragmentation -> Balšić Lords of Zeta (1356–1421))
+- **Dynastic / Office Successors (1):** House of Crnojević of Crna Gora (Ivan Crnojević → Đurađ IV, 1426–1496) [mn57_crnojevic_montenegro] (expansion/successor_of: Succession in Upper Zeta -> House of Crnojević of Crna Gora (1426–1496))
+- **Spouses / Consorts (1):** Prince St. Lazar Hrebeljanović (Kosovo 1389) & Despot Stefan Lazarević (d. 1427 CE) [roy11_prince_lazar_kosovo] (direct/spouse_of: Royal Marriage: Jelena Lazarević (dau. of Prince Lazar) + Đurađ II Balšić)
+- **Primary Sources:** Historia Montenegro / Royal House of Petrović-Njegoš Chronicles; Chronicle of the Priest of Duklja & Serbian Nemanjić / Balšić Annals
+- **Notes:** Rose after Emperor Stefan Dušan's death to rule Zeta (Montenegro); Đurađ II Balšić wed Jelena Lazarević (daughter of Prince St. Lazar Hrebeljanović), tying Balšić Zeta into the Serbian imperial web.
 
 ### [mon_eng_henry7] King Henry VII Tudor (1485–1509)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5221,6 +5274,18 @@
 - **Primary Sources:** Parish & Valois Trial Records; Modern Universal History
 - **Notes:** Joan of Arc crowned Valois Dauphin Charles VII; William Shakespeare wed Anne Hathaway and fathered Susanna (-> Elizabeth Barnard), Hamnet, and Judith (Quiney).
 
+### [mn57_galicia_montenegro] Casa de Montenegro of Galicia & Asturias (Sanjurjo-Montenegro & Verdes-Montenegro)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 15th–19th c. CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 15
+- **Role / Title:** Northwestern Spanish Hidalgo Lineages (Lugo, Cospeito & Mondoñedo)
+- **Alt / Cognate Names:** Verdes-Montenegro; Sanjurjo-Montenegro
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Casa de Montenegro of Galicia & Asturias (Sanjurjo-Montenegro & Verdes-Montenegro)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon [esp_pelayo_castile_aragon] (expansion/successor_of: Northwestern Iberian Reconquista -> Casa de Montenegro of Galicia & Asturias)
+- **Primary Sources:** Galician & Asturian Hidalgos (Casa de Montenegro / Verdes-Montenegro)
+- **Notes:** Distinct Iberian toponymic hidalgo house centered in Galicia (Lugo/Cospeito) and Asturias, bearing silver-and-black arms and bridging into colonial Latin America.
+
 ### [roy11_victor_emmanuel2] King Victor Emmanuel II of Italy (Savoy Unifier of Italy, 1861–1878 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1820–1878 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 15
@@ -5243,6 +5308,20 @@
 - **Primary Sources:** Primary Biographical & Chronicle Archives
 - **Notes:** Leonardo da Vinci (1452–1519 CE; Painter, Engineer & Polymath of Florence).
 
+### [rm57_medieval_spanish_romero] Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 13th–16th c. CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 15
+- **Role / Title:** Toponymic 'Pilgrim to Rome' Military & Hidalgo Lineages of Reconquista Spain
+- **Alt / Cognate Names:** Romero de Castilla; Romero de Andalucía
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon [esp_pelayo_castile_aragon] (expansion/successor_of: Castilian, Andalusian & Galician Reconquista -> Medieval Spanish Romero Hidalgos)
+- **Dynastic / Office Successors (1):** Mediterranean Colonna Romano & Sicilian-Aragonese Allied Houses [rm57_mediterranean_romero_romano] (expansion/successor_of: Parallel Mediterranean Romano / Aragonese Allied Houses)
+- **Allies, Rivals & Contemporaries (1):** Capt. Bartolomé Romero (b. 1563, Corral de Almaguer, Toledo → 1598 Oñate Expedition) [rm57_bartolome_romero_1598] (expansion/foe_or_ally_of: Corral de Almaguer (Toledo) Line -> Capt. Bartolomé Romero (1598 Oñate Expedition))
+- **Primary Sources:** Fray Angélico Chávez, Origins of New Mexico Families; Real Chancillería de Valladolid & Granada (Hidalguía Archives)
+- **Notes:** Derived from medieval Spanish 'romero' (pilgrim to Rome/Holy Land); multiple independent Castilian, Andalusian, and Galician families proved hidalguía before the Chancillerías of Valladolid and Granada.
+
 ### [fam6_isaac_newton] Sir Isaac Newton (1642–1727 CE; Principia & Author of Chronology of Ancient Kingdoms Amended 1728!)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1642–1727 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 15
@@ -5263,6 +5342,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (3):** Queen Isabella I of Castile & King Ferdinand II of Aragon [mon_esp_isabella_ferdinand] (direct/parent_of: Mariana 1699: succession) | Offspring of Ferdinand & Isabella: Juana the Mad (+ Philip the Handsome), Queen Catherine of Aragon (+ Henry VIII → Mary I) & Maria (+ Manuel I of Portugal) [pc_ferdinand_isabella_kids] (direct/parent_of: Juana the Mad, Catherine of Aragon & Maria of Portugal) | Age of Discovery Navigators: Marco Polo, Vasco da Gama (→ Estêvão da Gama) & Christopher Columbus (→ Diego Columbus, Dukes of Veragua!) [fam_columbus_vasco_polo] (direct/parent_of: Ferdinand & Isabella -> Columbus -> Dukes of Veragua (Spanish nobility))
 - **Spouses / Consorts (1):** Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon [esp_pelayo_castile_aragon] (direct/spouse_of: Mariana 1699: Direct Castile-Aragon marriage union (1469) -> Charles V -> Philip II)
+- **Allies, Rivals & Contemporaries (1):** Girolamo Montenegro — 1st Marquess of Marigliano (1578, Naples / Kingdom of Two Sicilies) [mn57_girolamo_marigliano_1578] (expansion/contemporary_of: 1578 Spanish-Neapolitan Feudal Grant by King Philip II of Spain)
 - **Primary Sources:** Juan de Mariana The General History of Spain (1699)
 - **Notes:** Unites Castile and Aragon under Ferdinand II and Isabella I (1492), continuing through Joanna the Mad and Philip the Handsome to Emperor Charles V (Charles I of Spain) and King Philip II.
 
@@ -5332,6 +5412,18 @@
 - **Allies, Rivals & Contemporaries (1):** Renaissance & Scientific Revolution: Leonardo da Vinci, Michelangelo, Galileo Galilei (→ Vincenzo & Virginia) & Sir Isaac Newton [fam_renaissance_science] (expansion/contemporary_of: Medici patronage of Leonardo, Michelangelo & Galileo)
 - **Primary Sources:** Florentine Chronicles; Betham (1795)
 - **Notes:** Catherine de' Medici (+ King Henry II -> Francis II, Charles IX, Henry III, Margot) and Marie de' Medici (+ King Henry IV -> Louis XIII & Queen Henrietta Maria of England!).
+
+### [vg57_ivan_de_vargas_madrid] Iván / Juan de Vargas of Madrid (c. 1083–1130; Traditional Visigothic Stem)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1083–1130 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Early Castilian Hidalgo Knight of Madrid & Patron of St. Isidore Labrador
+- **Alt / Cognate Names:** Iván de Vargas; Juan de Vargas
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Iván / Juan de Vargas of Madrid (c. 1083–1130; Traditional Visigothic Stem)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Garci Pérez de Vargas & Diego Pérez de Vargas 'El Machuca' (Seville, 1248) [vg57_garci_diego_perez_vargas] (direct/parent_of: Madrid Casa de Vargas -> Knights Garci Pérez & Diego Pérez de Vargas (1236–1248))
+- **Dynastic / Office Predecessors (1):** Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon [esp_pelayo_castile_aragon] (expansion/successor_of: Alfonso VI's Reconquest of Madrid (1083) -> Iván / Juan de Vargas)
+- **Primary Sources:** Crónica de Fernando III / Estoria de España (Garci Pérez de Vargas); Miguel de Cervantes, Don Quixote (Diego Pérez de Vargas 'El Machuca')
+- **Notes:** Earliest prominent bearer of the Casa de Vargas following Alfonso VI's 1083 capture of Madrid; Spanish nobiliaries connect the Madrid Vargas house to pre-Islamic Visigothic traditions and early Reconquista service.
 
 ### [mon_eng_charles1] King Charles I (1625–1649)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5495,6 +5587,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Kingdom of Burgundy: King Gonderic → King Gundobad (Burgundian Law) → King Sigismund -> House of Savoy & Sardinia: Duke Witichind of Saxony (Contemp. of Charlemagne) → Bertold → Hubert of the White Hands → Amadeo → King Victor Amadeus I & II -> King Victor Emmanuel II of Italy (Savoy Unifier of Italy, 1861–1878 CE) -> Kings Umberto I, Victor Emmanuel III & Umberto II of Italy (1878–1946 CE)
 - **Parents (1):** King Victor Emmanuel II of Italy (Savoy Unifier of Italy, 1861–1878 CE) [roy11_victor_emmanuel2] (direct/parent_of: Almanach de Gotha, Savoy Royal Archives: succession)
 - **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** Queen Elena of Italy & Princesses Militza, Anastasia & Zorka of Montenegro [mn57_queen_elena_montenegro] (direct/spouse_of: 1896 Royal Marriage: Queen Elena of Montenegro + King Victor Emmanuel III of Italy)
 - **Primary Sources:** Almanach de Gotha; Savoy Royal Archives
 - **Notes:** Chronicle succession in Almanach de Gotha, Savoy Royal Archives.
 
@@ -5587,6 +5680,17 @@
 - **Allies, Rivals & Contemporaries (1):** Dukes Francesco I & Ludovico 'il Moro' Sforza of Milan (1450–1500 CE; Patrons of Leonardo) [eur9_francesco_ludovico_sforza] (expansion/foe_or_ally_of: 15th c. Florence–Milan Renaissance alliance)
 - **Primary Sources:** Modern Universal History Vol. 9–11; Anderson 1732
 - **Notes:** Architect of Italian Renaissance diplomacy & art.
+
+### [sp57_boniface_agnes_vasto] Boniface del Vasto & Agnes of Vermandois (Aleramici)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1055–1125 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Margrave of Savona & Western Liguria (+ Capetian-Carolingian Heiress)
+- **Alt / Cognate Names:** Bonifacio del Vasto; Agnes of Vermandois
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great) -> Boniface del Vasto & Agnes of Vermandois (Aleramici)
+- **Parents (1):** House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great) [sp57_vermand_herbertines] (direct/parent_of: Agnes of Vermandois (dau. of Hugh & Adelaide) + Boniface del Vasto)
+- **Offspring (1):** Guglielmo of Busca → Manfredo I & II Lancia (Piedmont → Sicily) [sp57_manfredo_lancia] (direct/parent_of: Guglielmo del Vasto (Marquis of Busca) -> Manfredo I & II Lancia)
+- **Primary Sources:** Aleramici / Del Vasto Cartularies; Europäische Stammtafeln
+- **Notes:** Boniface del Vasto married Agnes of Vermandois (daughter of Hugh & Adelaide), uniting Aleramici marches in Piedmont/Liguria with Carolingian and Kievan royal descent.
 
 ### [fam6_christopher_columbus] Christopher Columbus (1451–1506 CE; Admiral of the Ocean Sea)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5892,6 +5996,17 @@
 - **Primary Sources:** History of Portugal & Brazil Chronicles
 - **Notes:** Direct Portuguese Braganza & Austrian Habsburg line (Dom Pedro I wed Archduchess Leopoldina, sister of Marie Louise).
 
+### [hw57_john_hardwick_pinchbeck] John Hardwick Esq. (+ Elizabeth Leake) & Elizabeth Pinchbeck (Edward III Gateway)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1470–1528 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** Armigerous Gentry of Hardwick Hall, Derbyshire (+ Plantagenet Gateway)
+- **Alt / Cognate Names:** John Hardwick; Elizabeth Pinchbeck; Elizabeth Leake
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189) -> King Richard I the Lionheart (1189–1199) -> King John of England (Magna Carta, 1199–1216) -> King Henry III (1216–1272) -> King Edward I Longshanks (1272–1307) -> King Edward II (1307–1327) -> King Edward III (1327–1377) -> John Hardwick Esq. (+ Elizabeth Leake) & Elizabeth Pinchbeck (Edward III Gateway)
+- **Parents (1):** King Edward III (1327–1377) [mon_eng_edward3] (expansion/parent_of: Plantagenet Gateway via Greene & Pinchbeck -> John Hardwick Esq. (Hardwick Hall))
+- **Offspring (1):** Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608) [hw57_bess_of_hardwick] (direct/parent_of: Daughter of John Hardwick Esq. & Elizabeth Leake -> Bess of Hardwick)
+- **Primary Sources:** Douglas Richardson, Plantagenet Ancestry & Magna Carta Ancestry; Mary S. Lovell, Bess of Hardwick: Empire Builder
+- **Notes:** Douglas Richardson's Plantagenet Ancestry traces John Hardwick of Hardwick Hall (c. 1495–1528) via his mother Elizabeth Pinchbeck (dau. of Sir Thomas Pinchbeck & Anne Greene) back to Kings Edward I and Edward III.
+
 ### [mon_fra_charles7_joan] King Charles VII & St. Joan of Arc (1422–1461)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1422–1461 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 19
@@ -6029,6 +6144,20 @@
 - **Spouses / Consorts (1):** Queen Juana of Castile & Aragon ('Juana la Loca', Daughter of Ferdinand & Isabella, 1479–1555) [roy6_juana_mad] (direct/spouse_of: Marriage of Philip the Handsome & Juana)
 - **Primary Sources:** Betham Tables
 - **Notes:** Son of Maximilian I & Mary of Burgundy.
+
+### [sp57_basilio_spadafora_byz] Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1058 CE trad. | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 20
+- **Role / Title:** Traditional Byzantine Captain of the Guard Under Isaac I Komnenos
+- **Alt / Cognate Names:** Basilio Spatafora; Spathēphoros
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI [rom_constantine_byzantium] (syncretic/successor_of: Traditional Byzantine Spathēphoros Chronicle under Emperor Isaac I Komnenos (c. 1058))
+- **Dynastic / Office Successors (1):** Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II) [sp57_giovanni_spatafora_1230] (expansion/successor_of: Traditional Byzantine-to-Sicilian Spatafora Chronicle Continuity (1058–1230))
+- **Allies, Rivals & Contemporaries (1):** Emperor Alexios I Komnenos (1081–1118 CE) [mon_rom_alexios1] (syncretic/contemporary_of: Traditional Komnenian Imperial Guard Chronicle (Isaac I / Alexios I Komnenos Circle))
+- **Primary Sources:** Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670); Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912); Marchese di Villabianca, Della Sicilia Nobile (1754–1759)
+- **Notes:** Traditional Sicilian nobiliary origin account (Mugnos, Inveges, Mango): derives 'Spatafora/Spadafora' from Greek spathēphoros ('sword-bearer') carrying the unsheathed sword before Byzantine Emperor Isaac I Komnenos.
 
 ### [ind9_francisco_almeida] Dom Francisco de Almeida (1st Viceroy of Portuguese India, 1505–1509 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -6495,7 +6624,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Magog -> Baath (King of Scythia) → Fenius Farsa (Inventor of Letters at Shinar/Babel) -> Niul (+ Scota, Dau. of Pharaoh; Friend of Moses!) → Gaodhal Glas (Gael) → Asruth → Sruth → Heber Scot -> Breoghan (Brigus of Spain) → Bile → Milesius of Spain (Galamh) -> Heber, Heremon, Ir & Uncle Ith (Milesian Monarchs of Ireland) -> Fergus Mor mac Erc (King of Dal Riada, 498 CE) → Kenneth MacAlpin (1st King of Scots & Picts, 843 CE) -> King Fergus Mór mac Eirc (Founder of Scottish Dál Riata, 498 CE) -> King Kenneth I MacAlpin (Cináed mac Ailpín, 843–858 CE; 1st King of Alba/Scotland) -> King Malcolm III Canmore (+ St. Margaret of Scotland, r. 1058–1093 CE) -> King Robert I the Bruce of Scotland (r. 1306–1329 CE; Bannockburn 1314) -> Princess Marjorie Bruce (+ Walter Stewart; Mother of Robert II) -> King Robert II of Scotland (1st Stewart Monarch, 1371–1390 CE) -> King James I → James II → James III of Scotland (1406–1488 CE) -> King James IV (+ Queen Margaret Tudor, Daughter of Henry VII, 1488–1513)
 - **Parents (1):** King James I → James II → James III of Scotland (1406–1488 CE) [gael9_james1_scotland] (direct/parent_of: William Howell 1685, Anderson 1732: succession)
-- **Offspring (1):** King James V of Scotland (+ Mary of Guise, 1513–1542 CE) [gael9_james5_scotland] (direct/parent_of: William Howell 1685, Anderson 1732: succession)
+- **Offspring (2):** King James V of Scotland (+ Mary of Guise, 1513–1542 CE) [gael9_james5_scotland] (direct/parent_of: William Howell 1685, Anderson 1732: succession) | Elizabeth Cavendish (+ Charles Stuart, Lennox) → Lady Arbella Stuart (1575–1615) [hw57_arbella_stuart] (direct/parent_of: Tudor-Lennox Descent via Margaret Douglas -> Charles Stuart (+ Elizabeth Cavendish))
 - **Spouses / Consorts (1):** King Henry VII Tudor (1485–1509) [mon_eng_henry7] (direct/spouse_of: 1503 CE Marriage of Thistle & Rose: Margaret Tudor (dau. of Henry VII) & James IV)
 - **Primary Sources:** William Howell 1685; Anderson 1732
 - **Notes:** Chronicle succession in William Howell 1685, Anderson 1732.
@@ -6648,6 +6777,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Magog -> Baath (King of Scythia) → Fenius Farsa (Inventor of Letters at Shinar/Babel) -> Niul (+ Scota, Dau. of Pharaoh; Friend of Moses!) → Gaodhal Glas (Gael) → Asruth → Sruth → Heber Scot -> Breoghan (Brigus of Spain) → Bile → Milesius of Spain (Galamh) -> Heber, Heremon, Ir & Uncle Ith (Milesian Monarchs of Ireland) -> Fergus Mor mac Erc (King of Dal Riada, 498 CE) → Kenneth MacAlpin (1st King of Scots & Picts, 843 CE) -> King Fergus Mór mac Eirc (Founder of Scottish Dál Riata, 498 CE) -> King Kenneth I MacAlpin (Cináed mac Ailpín, 843–858 CE; 1st King of Alba/Scotland) -> King Malcolm III Canmore (+ St. Margaret of Scotland, r. 1058–1093 CE) -> King Robert I the Bruce of Scotland (r. 1306–1329 CE; Bannockburn 1314) -> Princess Marjorie Bruce (+ Walter Stewart; Mother of Robert II) -> King Robert II of Scotland (1st Stewart Monarch, 1371–1390 CE) -> King James I → James II → James III of Scotland (1406–1488 CE) -> King James IV (+ Queen Margaret Tudor, Daughter of Henry VII, 1488–1513) -> King James V of Scotland (+ Mary of Guise, 1513–1542 CE) -> Mary, Queen of Scots (+ Henry Stuart, Lord Darnley; 1542–1587)
 - **Parents (1):** King James V of Scotland (+ Mary of Guise, 1513–1542 CE) [gael9_james5_scotland] (direct/parent_of: William Howell 1685, Anderson 1732: succession)
 - **Offspring (1):** King James VI & I (1603–1625, KJV Bible) [mon_eng_james1] (direct/parent_of: Mother of King James VI & I of Great Britain)
+- **Allies, Rivals & Contemporaries (1):** Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608) [hw57_bess_of_hardwick] (expansion/contemporary_of: 1569–1584 English Custody under Earl of Shrewsbury & Bess of Hardwick)
 - **Primary Sources:** William Howell 1685; Anderson 1732
 - **Notes:** Granddaughter of Henry VII & Margaret Tudor; mother of King James VI & I uniting Scotland and England.
 
@@ -6745,6 +6875,20 @@
 - **Allies, Rivals & Contemporaries (2):** Doña Beatriz Clara Coya + Don Martín García Óñez de Loyola (Marquesses of Santiago de Oropesa) [esp7_beatriz_clara_coya_loyola] (expansion/contemporary_of: Post-Columbian Spanish Habsburg royal patent / court service (unconnected to pre-Columbian Pending Bridge graphs)) | Inca Garcilaso de la Vega (1539–1616; Author of Comentarios Reales) [esp7_inca_garcilaso] (expansion/contemporary_of: Post-Columbian Spanish Habsburg royal patent / court service (unconnected to pre-Columbian Pending Bridge graphs))
 - **Primary Sources:** Mariana 1699
 - **Notes:** King Philip II of Spain & Portugal (1556–1598) (Mariana 1699).
+
+### [mn57_riccardo_montenegro_1248] Riccardo da Montenegro (Grand Justiciar 1248) & Genoese-Neapolitan Patricians
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 12th–15th c. CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 26
+- **Role / Title:** Ancient Ligurian & Kingdom of Sicily/Naples Noble Branch
+- **Alt / Cognate Names:** Riccardo Montenegro; Pietro Montenegro
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> King Egbert of Wessex (802–839 CE) -> King Ethelwulf of Wessex (839–858 CE) -> King Alfred the Great (871–899 CE) -> King Edward the Elder (899–924 CE) -> King Athelstan (1st King of All England, 924–939) -> King Edgar the Peaceful (959–975 CE) -> King Ethelred II the Unready (978–1016 CE) -> King Canute / Cnut the Great (1016–1035 CE) -> King St. Edward the Confessor (1042–1066) -> King Harold II Godwinson (1066) -> King William I the Conqueror (1066–1087) -> Tancred of Hauteville (Norman Nobleman of Cotentin; Ancestor of Kings of Sicily) -> Robert Guiscard (Duke of Apulia & Calabria, 1059–1085 CE) -> Count Roger I Bosso of Sicily (Brother of Robert Guiscard, 1071–1101 CE) -> King Roger II of Sicily (Multicultural Norman-Arab-Byzantine Court at Palermo, 1130–1154) -> Riccardo da Montenegro (Grand Justiciar 1248) & Genoese-Neapolitan Patricians
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** King Roger II of Sicily (Multicultural Norman-Arab-Byzantine Court at Palermo, 1130–1154) [eur9_roger2_sicily] (expansion/successor_of: Kingdom of Sicily Patrician Administration -> Riccardo da Montenegro (1248))
+- **Dynastic / Office Successors (1):** Girolamo Montenegro — 1st Marquess of Marigliano (1578, Naples / Kingdom of Two Sicilies) [mn57_girolamo_marigliano_1578] (expansion/successor_of: Genoese-Neapolitan House -> Girolamo Montenegro, Marquess of Marigliano (1578))
+- **Allies, Rivals & Contemporaries (1):** Emperor Frederick II Hohenstaufen (1220–1250 CE) [mon_hre_frederick2] (expansion/contemporary_of: 1248 Imperial Office: Gran Giustiziere under Emperor Frederick II)
+- **Primary Sources:** G. di Crollalanza, Dizionario storico-blasonico (Montenegro of Genoa/Naples)
+- **Notes:** Italian noble surname branch rooted in Genoa (Liguria) before moving south to the Kingdom of Sicily/Naples; Riccardo da Montenegro served as Gran Giustiziere (Grand Justiciar) under Emperor Frederick II in 1248.
 
 ### [liv10_harald5_haakon_2026] LIVING (2026): King Harald V & Crown Prince Haakon of Norway
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -7124,6 +7268,19 @@
 - **Primary Sources:** Bulgarian Chronicles; De Administrando Imperio
 - **Notes:** Chronicle succession in Bulgarian Chronicles, De Administrando Imperio.
 
+### [mn57_crnojevic_montenegro] House of Crnojević of Crna Gora (Ivan Crnojević → Đurađ IV, 1426–1496)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1426–1496 CE | **Generation Tier:** 22 | **Major Landmark:** Yes | **Steps From Adam:** 14
+- **Role / Title:** Lords of Upper Zeta Who Gave Montenegro Its Permanent Name
+- **Alt / Cognate Names:** Ivan Crnojević; Đurađ IV Crnojević; Crna Gora
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> House of Vojislavljević of Duklja (Stefan Vojislav 1042 → King Mihailo I 1077) -> House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) -> House of Crnojević of Crna Gora (Ivan Crnojević → Đurađ IV, 1426–1496)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) [mn57_balsic_zeta] (expansion/successor_of: Succession in Upper Zeta -> House of Crnojević of Crna Gora (1426–1496))
+- **Dynastic / Office Successors (1):** Royal House of Petrović-Njegoš of Montenegro (Vladika Danilo I → King Nikola I) [mn57_petrovic_njegos] (expansion/successor_of: Montenegrin Sovereign Continuity -> House of Petrović-Njegoš (1697–1918))
+- **Primary Sources:** Historia Montenegro / Royal House of Petrović-Njegoš Chronicles; Chronicle of the Priest of Duklja & Serbian Nemanjić / Balšić Annals
+- **Notes:** Succeeded the Balšići in Zeta, named the realm Crna Gora ('Black Mountain' / Montenegro), founded Cetinje Monastery (1484), and established the first South Slavic printing press.
+
 ### [pc_hanover_windsor_victoria] House of Hanover & Windsor (Living 2026!): Electress Sophia (Stewart) → George I → George III → Queen Victoria ('Grandmother of Europe'!) → Edward VII → George V → George VI → Queen Elizabeth II → King Charles III → Prince William
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1714–2026 CE (Stuart → Windsor) | **Generation Tier:** 22 | **Major Landmark:** Yes | **Steps From Adam:** 14
@@ -7143,8 +7300,32 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> House of Tudor (Welsh-English Royal Union): Owen Tudor → Henry VII (1485) → Henry VIII → Edward VI → Queen Elizabeth I -> House of Stuart (Union of Scotland & England): King James VI & I (1603) → Charles I → Charles II → James II -> House of Hanover & Windsor (Living 2026!): Electress Sophia (Stewart) → George I → George III → Queen Victoria ('Grandmother of Europe'!) → Edward VII → George V → George VI → Queen Elizabeth II → King Charles III → Prince William -> Late Russian Empire (Romanovs): Empress Catherine the Great → Paul I → Alexander I & Nicholas I → Alexander II → Tsar Nicholas II (+ Alix of Hesse, Granddau. of Queen Victoria) → Anastasia & Alexei
 - **Parents (2):** House of Romanov (Russian Empire): Tsar Michael I Romanov (1613) → Alexis I → Emperor Peter the Great (1682–1725) [rus_romanov_peter_great] (direct/parent_of: Peter the Great -> Catherine the Great -> Alexander I -> Nicholas II) | House of Hanover & Windsor (Living 2026!): Electress Sophia (Stewart) → George I → George III → Queen Victoria ('Grandmother of Europe'!) → Edward VII → George V → George VI → Queen Elizabeth II → King Charles III → Prince William [pc_hanover_windsor_victoria] (direct/parent_of: Queen Victoria's granddaughter Alix of Hesse marries Tsar Nicholas II)
 - **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** Queen Elena of Italy & Princesses Militza, Anastasia & Zorka of Montenegro [mn57_queen_elena_montenegro] (direct/spouse_of: Romanov Marriages: Princesses Militza & Anastasia + Russian Grand Dukes)
 - **Primary Sources:** Modern Universal History Vol. 13; European Royal Genealogies
 - **Notes:** Peter the Great -> Anna & Peter III (+ Catherine the Great) -> Alexander I (defeated Napoleon) -> Tsar Nicholas II & Romanov children.
+
+### [rm57_bartolome_romero_1598] Capt. Bartolomé Romero (b. 1563, Corral de Almaguer, Toledo → 1598 Oñate Expedition)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1563–17th c. CE | **Generation Tier:** 22 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Castilian Alférez & Founding Patriarch of the New Mexico Romero Line
+- **Alt / Cognate Names:** Alférez Bartolomé Romero; Lucía López Robledo
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia) -> Capt. Bartolomé Romero (b. 1563, Corral de Almaguer, Toledo → 1598 Oñate Expedition)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Matías Romero (+ Doña Isabel de Pedraza) → Romero de Pedraza (New Mexico 1693+) [rm57_romero_de_pedraza] (direct/parent_of: Son Matías Romero (+ Doña Isabel de Pedraza) -> New Mexico Romero Branches)
+- **Allies, Rivals & Contemporaries (1):** Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia) [rm57_medieval_spanish_romero] (expansion/foe_or_ally_of: Corral de Almaguer (Toledo) Line -> Capt. Bartolomé Romero (1598 Oñate Expedition))
+- **Primary Sources:** Fray Angélico Chávez, Origins of New Mexico Families; Real Chancillería de Valladolid & Granada (Hidalguía Archives); Don Juan de Oñate 1598 New Mexico Expedition Muster Rolls (Corral de Almaguer)
+- **Notes:** Born April 6, 1563 in Corral de Almaguer (Toledo, Castile); sailed and marched north with Juan de Oñate's 1598 colonization expedition with his wife Lucía López Robledo, founding the Santa Fe & Santa Cruz Romero lines.
+
+### [vg57_garci_diego_perez_vargas] Garci Pérez de Vargas & Diego Pérez de Vargas 'El Machuca' (Seville, 1248)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1200–1270 CE | **Generation Tier:** 22 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Celebrated Castilian Knights Under King Ferdinand III of Castile & León
+- **Alt / Cognate Names:** Garci Pérez de Vargas; Diego Pérez de Vargas El Machuca
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Iván / Juan de Vargas of Madrid (c. 1083–1130; Traditional Visigothic Stem) -> Garci Pérez de Vargas & Diego Pérez de Vargas 'El Machuca' (Seville, 1248)
+- **Parents (1):** Iván / Juan de Vargas of Madrid (c. 1083–1130; Traditional Visigothic Stem) [vg57_ivan_de_vargas_madrid] (direct/parent_of: Madrid Casa de Vargas -> Knights Garci Pérez & Diego Pérez de Vargas (1236–1248))
+- **Offspring (1):** Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León) [vg57_vargas_castile_extremadura] (direct/parent_of: Casa de Vargas Noble Houses of Madrid, Toledo, Extremadura & Andalusia)
+- **Primary Sources:** Crónica de Fernando III / Estoria de España (Garci Pérez de Vargas); Miguel de Cervantes, Don Quixote (Diego Pérez de Vargas 'El Machuca')
+- **Notes:** Brothers who fought with King Ferdinand III ('the Saint') at Córdoba (1236) and Seville (1248); Garci's name was carved on Seville's gate and Diego ('El Machuca') was immortalized by Cervantes in Don Quixote.
 
 ### [roy6_kaiser_wilhelm1] German Emperor Kaiser Wilhelm I of Prussia (1797–1888)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -7156,6 +7337,19 @@
 - **Offspring (1):** German Emperor Frederick III (Son of Wilhelm I; Husband of Victoria, r. 1888) [roy6_frederick3_prussia] (direct/parent_of: Wilhelm I -> Frederick III)
 - **Primary Sources:** German Imperial Registers
 - **Notes:** Descendant of Frederick William & Hohenzollern electors.
+
+### [rm57_mediterranean_romero_romano] Mediterranean Colonna Romano & Sicilian-Aragonese Allied Houses
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 14th–18th c. CE | **Generation Tier:** 22 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Parallel Southern Italian / Aragonese House Intermarrying with Spadafora & Ventimiglia
+- **Alt / Cognate Names:** Colonna Romano; Romano-Ventimiglia
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia) -> Mediterranean Colonna Romano & Sicilian-Aragonese Allied Houses
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia) [rm57_medieval_spanish_romero] (expansion/successor_of: Parallel Mediterranean Romano / Aragonese Allied Houses)
+- **Spouses / Consorts (1):** Spadafora Princes of Maletto (1619) & Venetico (1629) (+ Ventimiglia & Moncada) [sp57_princes_maletto_venetico] (expansion/spouse_of: 1768 Marriage: Eleonora Colonna Romano e Ventimiglia + 7th Prince Federico Spadafora)
+- **Primary Sources:** Real Chancillería de Valladolid & Granada (Hidalguía Archives); Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670); Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)
+- **Notes:** Tracks the distinct Mediterranean Colonna Romano lineage (e.g., Eleonora Colonna Romano e Ventimiglia marrying 7th Prince Federico Spadafora in 1768) alongside Spanish Romero origins so researchers do not conflate Iberian and Sicilian houses.
 
 ### [fam_washington_jefferson] American Founders With Documented Royal/Plantagenet Descents: President George Washington (via King Edward III / Wessex!) & President Thomas Jefferson (via King David I of Scotland / Edward III!)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -7188,6 +7382,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Magog -> Baath (King of Scythia) → Fenius Farsa (Inventor of Letters at Shinar/Babel) -> Niul (+ Scota, Dau. of Pharaoh; Friend of Moses!) → Gaodhal Glas (Gael) → Asruth → Sruth → Heber Scot -> Breoghan (Brigus of Spain) → Bile → Milesius of Spain (Galamh) -> Heber, Heremon, Ir & Uncle Ith (Milesian Monarchs of Ireland) -> Fergus Mor mac Erc (King of Dal Riada, 498 CE) → Kenneth MacAlpin (1st King of Scots & Picts, 843 CE) -> American Founders With Documented Royal/Plantagenet Descents: President George Washington (via King Edward III / Wessex!) & President Thomas Jefferson (via King David I of Scotland / Edward III!) -> President George Washington (1732–1799 CE; 1st U.S. President; Gateway Descent from King Edward III)
 - **Parents (2):** American Founders With Documented Royal/Plantagenet Descents: President George Washington (via King Edward III / Wessex!) & President Thomas Jefferson (via King David I of Scotland / Edward III!) [fam_washington_jefferson] (direct/parent_of: Founders -> George Washington) | King Edward III (1327–1377) [mon_eng_edward3] (direct/parent_of: Colonial Virginia gateway from King Edward III -> George Washington)
 - **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** William Hardwick / Hardidge of Westmoreland County, Virginia (c. 1618–1668) [hw57_william_hardwick_virginia] (expansion/contemporary_of: Westmoreland Co., VA Neighbor & Executor for Nathaniel Pope (Washington Ancestor))
 - **Primary Sources:** Primary Biographical & Chronicle Archives
 - **Notes:** President George Washington (1732–1799 CE; 1st U.S. President; Gateway Descent from King Edward III).
 
@@ -7201,6 +7396,17 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Burke's Royal Genealogies
 - **Notes:** First cousin of King George V and Tsaritsa Alexandra.
+
+### [sp57_manfredo_lancia] Guglielmo of Busca → Manfredo I & II Lancia (Piedmont → Sicily)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1140–1240 CE | **Generation Tier:** 22 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Marquises of Busca & Progenitors of the House of Lancia
+- **Alt / Cognate Names:** Manfredo I Lancia; Manfredo II Lancia; Lanza
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great) -> Boniface del Vasto & Agnes of Vermandois (Aleramici) -> Guglielmo of Busca → Manfredo I & II Lancia (Piedmont → Sicily)
+- **Parents (1):** Boniface del Vasto & Agnes of Vermandois (Aleramici) [sp57_boniface_agnes_vasto] (direct/parent_of: Guglielmo del Vasto (Marquis of Busca) -> Manfredo I & II Lancia)
+- **Offspring (1):** Federico Lancia (Count of Squillace) & Bianca Lancia (+ Emperor Frederick II) [sp57_bianca_federico_lancia] (direct/parent_of: Son/Grandson Federico Lancia (Count of Squillace) & kinswoman Bianca Lancia)
+- **Primary Sources:** Treccani Dizionario Biografico (Lancia); Aleramici Genealogies
+- **Notes:** Through Guglielmo of Busca (son of Boniface del Vasto & Agnes), Manfredo I Lancia served Emperor Barbarossa and founded the Lancia / Lanza house that rose to high office in Swabian Sicily.
 
 ### [eur42_christian4_denmark] King Christian IV of Denmark & Norway (1588–1648) → House of Glucksburg (King Frederik X 2026)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -7246,6 +7452,18 @@
 - **Primary Sources:** Burke's Peerage; Lincoln Family Papers
 - **Notes:** Winston Churchill descended directly from John Churchill, 1st Duke of Marlborough (and via both Churchill and Jerome lines traces to medieval English barons/Edward I!), alongside Abraham Lincoln -> Robert Todd Lincoln.
 
+### [hw57_bess_of_hardwick] Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1527–1608 CE | **Generation Tier:** 22 | **Major Landmark:** Yes | **Steps From Adam:** 20
+- **Role / Title:** Builder of Hardwick Hall & Chatsworth; Matriarch of Cavendish-Devonshire & Royal Ties
+- **Alt / Cognate Names:** Elizabeth Hardwick; Countess of Shrewsbury
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189) -> King Richard I the Lionheart (1189–1199) -> King John of England (Magna Carta, 1199–1216) -> King Henry III (1216–1272) -> King Edward I Longshanks (1272–1307) -> King Edward II (1307–1327) -> King Edward III (1327–1377) -> John Hardwick Esq. (+ Elizabeth Leake) & Elizabeth Pinchbeck (Edward III Gateway) -> Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608)
+- **Parents (1):** John Hardwick Esq. (+ Elizabeth Leake) & Elizabeth Pinchbeck (Edward III Gateway) [hw57_john_hardwick_pinchbeck] (direct/parent_of: Daughter of John Hardwick Esq. & Elizabeth Leake -> Bess of Hardwick)
+- **Offspring (2):** Cavendish Dukes of Devonshire & Cavendish-Bentinck (Dukes of Portland) [hw57_cavendish_devonshire] (direct/parent_of: Bess of Hardwick + Sir William Cavendish -> Earls & Dukes of Devonshire) | Elizabeth Cavendish (+ Charles Stuart, Lennox) → Lady Arbella Stuart (1575–1615) [hw57_arbella_stuart] (direct/parent_of: Elizabeth Cavendish + Charles Stuart, Earl of Lennox -> Lady Arbella Stuart)
+- **Allies, Rivals & Contemporaries (1):** Mary, Queen of Scots (+ Henry Stuart, Lord Darnley; 1542–1587) [gael9_mary_queen_scots] (expansion/contemporary_of: 1569–1584 English Custody under Earl of Shrewsbury & Bess of Hardwick)
+- **Primary Sources:** Douglas Richardson, Plantagenet Ancestry & Magna Carta Ancestry; Mary S. Lovell, Bess of Hardwick: Empire Builder; Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)
+- **Notes:** Daughter of John Hardwick & Elizabeth Leake; amassed immense Elizabethan estates, guarded Mary, Queen of Scots for ~15 years with her 4th husband George Talbot (6th Earl of Shrewsbury), and allied her children into the British throne.
+
 ### [fam6_abraham_lincoln] President Abraham Lincoln (1809–1865 CE; 16th U.S. President)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1809–1865 CE | **Generation Tier:** 22 | **Major Landmark:** No | **Steps From Adam:** 20
@@ -7268,6 +7486,20 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Primary Biographical & Chronicle Archives
 - **Notes:** Sir Winston Churchill (1874–1965 CE; Spencer-Churchill Descendant of Duke of Marlborough & Edward I).
+
+### [sp57_giovanni_spatafora_1230] Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** fl. 1230 CE | **Generation Tier:** 22 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Earliest Documented Archival Bearer of the Spatafora Name in Sicily
+- **Alt / Cognate Names:** Giovanni Spadafora; Giovanni Spatafora
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) -> Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) [sp57_basilio_spadafora_byz] (expansion/successor_of: Traditional Byzantine-to-Sicilian Spatafora Chronicle Continuity (1058–1230))
+- **Dynastic / Office Successors (1):** Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella [sp57_pier_damiano_spadafora] (expansion/successor_of: 13th-Century Sicilian Spatafora Continuity -> Pier Damiano Spadafora (1282))
+- **Allies, Rivals & Contemporaries (1):** Emperor Frederick II Hohenstaufen (1220–1250 CE) [mon_hre_frederick2] (expansion/contemporary_of: Royal Court Service: Giovanni Spatafora, Secretary to Emperor Frederick II (c. 1230))
+- **Primary Sources:** Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670); Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912); Marchese di Villabianca, Della Sicilia Nobile (1754–1759); Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)
+- **Notes:** First firmly archived Sicilian record of the house: Giovanni Spatafora served as secretary/royal official in the Sicilian court of Holy Roman Emperor Frederick II Hohenstaufen around 1230.
 
 ### [eur6_carl16_gustaf] LIVING (2026): King Carl XVI Gustaf of Sweden (b. 1946; Great-Grandson of Queen Victoria via Princess Margaret!)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -7493,6 +7725,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> House of Tudor (Welsh-English Royal Union): Owen Tudor → Henry VII (1485) → Henry VIII → Edward VI → Queen Elizabeth I -> House of Stuart (Union of Scotland & England): King James VI & I (1603) → Charles I → Charles II → James II -> King James VI & I (1603–1625, KJV Bible) -> King Charles I (1625–1649) -> King Charles II (Restoration, 1660–1685) -> King James II & VII (1685–1688) -> King William III & Queen Mary II (1689–1702) -> Queen Anne (Act of Union, 1702–1714) -> King George I of Hanover (1714–1727) -> King George II (1727–1760) -> King George III (1760–1820) -> Queen Victoria (1837–1901) -> King Edward VII (Son of Queen Victoria & Prince Albert, r. 1901–1910) -> King George V (Son of Edward VII; Renamed House of Windsor 1917, r. 1910–1936) -> King George VI (Son of George V, r. 1936–1952)
 - **Parents (1):** King George V (Son of Edward VII; Renamed House of Windsor 1917, r. 1910–1936) [roy6_george5] (direct/parent_of: Hanover & Windsor Succession to 2026)
 - **Offspring (1):** Queen Elizabeth II (r. 1952–2022; Longest-Reigning British Monarch) [roy6_elizabeth2] (direct/parent_of: Hanover & Windsor Succession to 2026)
+- **Spouses / Consorts (1):** Cecilia Cavendish-Bentinck → Queen Elizabeth Bowes-Lyon (+ King George VI → Windsors) [hw57_bowes_lyon_queen_mother] (direct/spouse_of: 1923 Royal Marriage: Lady Elizabeth Bowes-Lyon + King George VI (Parents of Elizabeth II))
 - **Primary Sources:** Burke's Royal Genealogies; Howell (1685)
 - **Notes:** Father of Queen Elizabeth II.
 
@@ -7506,6 +7739,19 @@
 - **Offspring (1):** LIVING (2026): King Charles III of the United Kingdom (b. 1948, r. 2022–present) [roy6_king_charles3] (direct/parent_of: Hanover & Windsor Succession to 2026)
 - **Primary Sources:** Burke's Royal Genealogies; Howell (1685)
 - **Notes:** Daughter of George VI; wed Prince Philip of Greece & Denmark.
+
+### [mn57_girolamo_marigliano_1578] Girolamo Montenegro — 1st Marquess of Marigliano (1578, Naples / Kingdom of Two Sicilies)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1578–19th c. CE | **Generation Tier:** 22 | **Major Landmark:** No | **Steps From Adam:** 27
+- **Role / Title:** Titled Neapolitan Marquessate Created by King Philip II
+- **Alt / Cognate Names:** Gerónimo Montenegro; Marchese di Marigliano
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> King Egbert of Wessex (802–839 CE) -> King Ethelwulf of Wessex (839–858 CE) -> King Alfred the Great (871–899 CE) -> King Edward the Elder (899–924 CE) -> King Athelstan (1st King of All England, 924–939) -> King Edgar the Peaceful (959–975 CE) -> King Ethelred II the Unready (978–1016 CE) -> King Canute / Cnut the Great (1016–1035 CE) -> King St. Edward the Confessor (1042–1066) -> King Harold II Godwinson (1066) -> King William I the Conqueror (1066–1087) -> Tancred of Hauteville (Norman Nobleman of Cotentin; Ancestor of Kings of Sicily) -> Robert Guiscard (Duke of Apulia & Calabria, 1059–1085 CE) -> Count Roger I Bosso of Sicily (Brother of Robert Guiscard, 1071–1101 CE) -> King Roger II of Sicily (Multicultural Norman-Arab-Byzantine Court at Palermo, 1130–1154) -> Riccardo da Montenegro (Grand Justiciar 1248) & Genoese-Neapolitan Patricians -> Girolamo Montenegro — 1st Marquess of Marigliano (1578, Naples / Kingdom of Two Sicilies)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Riccardo da Montenegro (Grand Justiciar 1248) & Genoese-Neapolitan Patricians [mn57_riccardo_montenegro_1248] (expansion/successor_of: Genoese-Neapolitan House -> Girolamo Montenegro, Marquess of Marigliano (1578))
+- **Allies, Rivals & Contemporaries (1):** Unified Catholic & Habsburg Spain (Mariana 1699): Ferdinand of Aragon & Isabella of Castile (1492) → Emperor Charles V → King Philip II [esp_ferdinand_isabella_habsburg] (expansion/contemporary_of: 1578 Spanish-Neapolitan Feudal Grant by King Philip II of Spain)
+- **Primary Sources:** G. di Crollalanza, Dizionario storico-blasonico (Montenegro of Genoa/Naples)
+- **Notes:** Genoese-Neapolitan financier and royal treasurer Girolamo Montenegro received the Marquisate of Marigliano near Naples in 1578; descendants entered the Libro d'Oro della Nobiltà Italiana.
 
 ### [roy11_constantine2_greece] King Constantine II of Greece & Crown Prince Pavlos (1940–Present CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -7562,6 +7808,200 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Modern European History
 - **Notes:** United Bonaparte and Habsburg bloodlines.
+
+### [hw57_william_hardwick_virginia] William Hardwick / Hardidge of Westmoreland County, Virginia (c. 1618–1668)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1618–1668 CE | **Generation Tier:** 23 | **Major Landmark:** Yes | **Steps From Adam:** 13
+- **Role / Title:** Early Maryland/Virginia Planter, Merchant & Associate of Pope/Washington Estates
+- **Alt / Cognate Names:** William Hardidge; William Hardich
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> Medieval English Habitational Hardwick Houses (Derbyshire, Gloucestershire & Yorkshire) -> William Hardwick / Hardidge of Westmoreland County, Virginia (c. 1618–1668)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Medieval English Habitational Hardwick Houses (Derbyshire, Gloucestershire & Yorkshire) [hw57_english_hardwick_roots] (expansion/successor_of: Bristol/Gloucestershire Merchant Branch -> William Hardwick of Westmoreland Co., VA (1618–1668))
+- **Allies, Rivals & Contemporaries (1):** President George Washington (1732–1799 CE; 1st U.S. President; Gateway Descent from King Edward III) [fam6_george_washington] (expansion/contemporary_of: Westmoreland Co., VA Neighbor & Executor for Nathaniel Pope (Washington Ancestor))
+- **Primary Sources:** Westmoreland County, Virginia Colonial Land Patents (William Hardwick/Hardidge)
+- **Notes:** English merchant-tailor (will proved Bristol 1668) who settled in Maryland & Westmoreland County, Virginia; executor for Nathaniel Pope (ancestor of President George Washington). Genealogists note his Bristol/Gloucestershire branch is distinct from Bess of Hardwick's Derbyshire gentry line.
+
+### [mn57_petrovic_njegos] Royal House of Petrović-Njegoš of Montenegro (Vladika Danilo I → King Nikola I)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1697–1918 CE | **Generation Tier:** 23 | **Major Landmark:** Yes | **Steps From Adam:** 15
+- **Role / Title:** Prince-Bishops, Princes & King of Montenegro ('Father-in-Law of Europe')
+- **Alt / Cognate Names:** King Nikola I of Montenegro; Petar II Petrović-Njegoš
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> House of Vojislavljević of Duklja (Stefan Vojislav 1042 → King Mihailo I 1077) -> House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) -> House of Crnojević of Crna Gora (Ivan Crnojević → Đurađ IV, 1426–1496) -> Royal House of Petrović-Njegoš of Montenegro (Vladika Danilo I → King Nikola I)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Queen Elena of Italy & Princesses Militza, Anastasia & Zorka of Montenegro [mn57_queen_elena_montenegro] (direct/parent_of: Daughters of King Nikola I of Montenegro: Elena, Militza, Anastasia & Zorka)
+- **Dynastic / Office Predecessors (1):** House of Crnojević of Crna Gora (Ivan Crnojević → Đurađ IV, 1426–1496) [mn57_crnojevic_montenegro] (expansion/successor_of: Montenegrin Sovereign Continuity -> House of Petrović-Njegoš (1697–1918))
+- **Primary Sources:** Historia Montenegro / Royal House of Petrović-Njegoš Chronicles
+- **Notes:** Ruled Montenegro for over two centuries from Cetinje, first as hereditary Prince-Bishops (Danilo I, Petar I, Petar II Petrović-Njegoš), then Princes (Danilo II) and King Nicholas I (Nikola I).
+
+### [vg57_vargas_castile_extremadura] Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 14th–17th c. CE | **Generation Tier:** 23 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Toledo, Madrid, Jerez & Trujillo Noble Branches of Spain
+- **Alt / Cognate Names:** Vargas Machuca; Vargas Zapata; Vargas y Zúñiga
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Iván / Juan de Vargas of Madrid (c. 1083–1130; Traditional Visigothic Stem) -> Garci Pérez de Vargas & Diego Pérez de Vargas 'El Machuca' (Seville, 1248) -> Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León)
+- **Parents (1):** Garci Pérez de Vargas & Diego Pérez de Vargas 'El Machuca' (Seville, 1248) [vg57_garci_diego_perez_vargas] (direct/parent_of: Casa de Vargas Noble Houses of Madrid, Toledo, Extremadura & Andalusia)
+- **Offspring (1):** Don Diego de Vargas Zapata y Luján (1643–1704) — Marqués de la Nava de Barcinas [vg57_diego_de_vargas_nm] (direct/parent_of: Madrid Aristocratic Descent -> Don Diego de Vargas (Reconqueror of New Mexico, 1692))
+- **Dynastic / Office Successors (1):** Colonial New Spain, New Mexico & Latin American Vargas Branches [vg57_americas_vargas_branches] (expansion/successor_of: Transatlantic Vargas Families across New Spain, New Mexico & South America)
+- **Primary Sources:** Crónica de Fernando III / Estoria de España (Garci Pérez de Vargas); Miguel de Cervantes, Don Quixote (Diego Pérez de Vargas 'El Machuca'); J.L. Kessell et al., The Vargas Project (Journals of Don Diego de Vargas, 1692–1704)
+- **Notes:** Medieval & Golden Age Castilian noble branches uniting Madrid/Toledo Vargas estates with Ponce de León, Zapata, Luján, and Zúñiga houses.
+
+### [rm57_romero_de_pedraza] Matías Romero (+ Doña Isabel de Pedraza) → Romero de Pedraza (New Mexico 1693+)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 17th–20th c. CE | **Generation Tier:** 23 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Colonial New Mexico Compound-Surname Branch & Frontier Intermarriages
+- **Alt / Cognate Names:** Matías Romero; Romero de Pedraza
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia) -> Capt. Bartolomé Romero (b. 1563, Corral de Almaguer, Toledo → 1598 Oñate Expedition) -> Matías Romero (+ Doña Isabel de Pedraza) → Romero de Pedraza (New Mexico 1693+)
+- **Parents (1):** Capt. Bartolomé Romero (b. 1563, Corral de Almaguer, Toledo → 1598 Oñate Expedition) [rm57_bartolome_romero_1598] (direct/parent_of: Son Matías Romero (+ Doña Isabel de Pedraza) -> New Mexico Romero Branches)
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Don Diego de Vargas Zapata y Luján (1643–1704) — Marqués de la Nava de Barcinas [vg57_diego_de_vargas_nm] (expansion/contemporary_of: 1693 Santa Fe Reconquest & Alliance with Returning New Mexico Romero Families)
+- **Primary Sources:** Fray Angélico Chávez, Origins of New Mexico Families; Real Chancillería de Valladolid & Granada (Hidalguía Archives)
+- **Notes:** Through Matías Romero & Isabel de Pedraza, descendants carried the compound surname Romero de Pedraza, returned with Vargas in 1693, and intermarried with Baca, Chávez, and Sandoval colonial families.
+
+### [sp57_bianca_federico_lancia] Federico Lancia (Count of Squillace) & Bianca Lancia (+ Emperor Frederick II)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1210–1299 CE | **Generation Tier:** 23 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** Viceroy of Apulia, Captain of Sicily & Royal Hohenstaufen In-Laws
+- **Alt / Cognate Names:** Federico Lancia; Bianca Lancia
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great) -> Boniface del Vasto & Agnes of Vermandois (Aleramici) -> Guglielmo of Busca → Manfredo I & II Lancia (Piedmont → Sicily) -> Federico Lancia (Count of Squillace) & Bianca Lancia (+ Emperor Frederick II)
+- **Parents (1):** Guglielmo of Busca → Manfredo I & II Lancia (Piedmont → Sicily) [sp57_manfredo_lancia] (direct/parent_of: Son/Grandson Federico Lancia (Count of Squillace) & kinswoman Bianca Lancia)
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (2):** Emperor Frederick II Hohenstaufen (1220–1250 CE) [mon_hre_frederick2] (direct/spouse_of: Imperial Marriage Alliance: Bianca Lancia & Emperor Frederick II (Mother of King Manfred)) | Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella [sp57_pier_damiano_spadafora] (direct/spouse_of: Costanza Lancia (dau. of Federico Lancia) married Pier Damiano Spadafora)
+- **Primary Sources:** Treccani (Federico Lancia); Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670); Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912); Marchese di Villabianca, Della Sicilia Nobile (1754–1759); Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)
+- **Notes:** Federico Lancia (Count of Squillace, Viceroy of Apulia) and his kinswoman Bianca Lancia (partner/wife of Emperor Frederick II and mother of King Manfred of Sicily) carried Aleramici-Carolingian ancestry into the Sicilian barony.
+
+### [hw57_cavendish_devonshire] Cavendish Dukes of Devonshire & Cavendish-Bentinck (Dukes of Portland)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1552–1865 CE | **Generation Tier:** 23 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Direct Descendants of Bess of Hardwick & Sir William Cavendish
+- **Alt / Cognate Names:** William Cavendish; Dukes of Devonshire; Cavendish-Bentinck
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189) -> King Richard I the Lionheart (1189–1199) -> King John of England (Magna Carta, 1199–1216) -> King Henry III (1216–1272) -> King Edward I Longshanks (1272–1307) -> King Edward II (1307–1327) -> King Edward III (1327–1377) -> John Hardwick Esq. (+ Elizabeth Leake) & Elizabeth Pinchbeck (Edward III Gateway) -> Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608) -> Cavendish Dukes of Devonshire & Cavendish-Bentinck (Dukes of Portland)
+- **Parents (1):** Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608) [hw57_bess_of_hardwick] (direct/parent_of: Bess of Hardwick + Sir William Cavendish -> Earls & Dukes of Devonshire)
+- **Offspring (1):** Cecilia Cavendish-Bentinck → Queen Elizabeth Bowes-Lyon (+ King George VI → Windsors) [hw57_bowes_lyon_queen_mother] (direct/parent_of: Cecilia Cavendish-Bentinck -> Lady Elizabeth Bowes-Lyon (Queen Mother))
+- **Primary Sources:** Mary S. Lovell, Bess of Hardwick: Empire Builder; Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)
+- **Notes:** Through Sir William Cavendish -> 1st–4th Dukes of Devonshire (PM William Cavendish) -> Lady Dorothy Cavendish (+ 3rd Duke of Portland, PM), passing Hardwick descent into the Cavendish-Bentinck line.
+
+### [hw57_arbella_stuart] Elizabeth Cavendish (+ Charles Stuart, Lennox) → Lady Arbella Stuart (1575–1615)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1555–1615 CE | **Generation Tier:** 23 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Tudor-Stuart Throne Claimant & Niece of Mary, Queen of Scots' Husband
+- **Alt / Cognate Names:** Arbella Stuart; Elizabeth Cavendish
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189) -> King Richard I the Lionheart (1189–1199) -> King John of England (Magna Carta, 1199–1216) -> King Henry III (1216–1272) -> King Edward I Longshanks (1272–1307) -> King Edward II (1307–1327) -> King Edward III (1327–1377) -> John Hardwick Esq. (+ Elizabeth Leake) & Elizabeth Pinchbeck (Edward III Gateway) -> Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608) -> Elizabeth Cavendish (+ Charles Stuart, Lennox) → Lady Arbella Stuart (1575–1615)
+- **Parents (2):** Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608) [hw57_bess_of_hardwick] (direct/parent_of: Elizabeth Cavendish + Charles Stuart, Earl of Lennox -> Lady Arbella Stuart) | King James IV (+ Queen Margaret Tudor, Daughter of Henry VII, 1488–1513) [gael9_james4_margaret_tudor] (direct/parent_of: Tudor-Lennox Descent via Margaret Douglas -> Charles Stuart (+ Elizabeth Cavendish))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Mary S. Lovell, Bess of Hardwick: Empire Builder; Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)
+- **Notes:** Bess's daughter Elizabeth Cavendish married Charles Stuart, Earl of Lennox (grandson of Margaret Tudor & brother of Lord Darnley); their daughter Lady Arbella Stuart stood near the English & Scottish succession alongside King James VI & I.
+
+### [mn57_queen_elena_montenegro] Queen Elena of Italy & Princesses Militza, Anastasia & Zorka of Montenegro
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1864–1952 CE | **Generation Tier:** 24 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Petrović-Njegoš Royal Marriages into Savoy Italy, Romanov Russia & Serbia
+- **Alt / Cognate Names:** Elena of Montenegro; Militza of Montenegro; Anastasia of Montenegro
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> House of Vojislavljević of Duklja (Stefan Vojislav 1042 → King Mihailo I 1077) -> House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) -> House of Crnojević of Crna Gora (Ivan Crnojević → Đurađ IV, 1426–1496) -> Royal House of Petrović-Njegoš of Montenegro (Vladika Danilo I → King Nikola I) -> Queen Elena of Italy & Princesses Militza, Anastasia & Zorka of Montenegro
+- **Parents (1):** Royal House of Petrović-Njegoš of Montenegro (Vladika Danilo I → King Nikola I) [mn57_petrovic_njegos] (direct/parent_of: Daughters of King Nikola I of Montenegro: Elena, Militza, Anastasia & Zorka)
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (2):** Kings Umberto I, Victor Emmanuel III & Umberto II of Italy (1878–1946 CE) [roy11_umberto1_victor3] (direct/spouse_of: 1896 Royal Marriage: Queen Elena of Montenegro + King Victor Emmanuel III of Italy) | Late Russian Empire (Romanovs): Empress Catherine the Great → Paul I → Alexander I & Nicholas I → Alexander II → Tsar Nicholas II (+ Alix of Hesse, Granddau. of Queen Victoria) → Anastasia & Alexei [pc_romanovs_late] (direct/spouse_of: Romanov Marriages: Princesses Militza & Anastasia + Russian Grand Dukes)
+- **Primary Sources:** Historia Montenegro / Royal House of Petrović-Njegoš Chronicles
+- **Notes:** Daughters of King Nikola I who linked Montenegro directly into major atlas crowns: Elena wed King Victor Emmanuel III of Italy (mother of Umberto II), Militza & Anastasia wed Romanov Grand Dukes, Zorka wed King Peter I of Serbia, Anna wed Franz Joseph of Battenberg.
+
+### [vg57_diego_de_vargas_nm] Don Diego de Vargas Zapata y Luján (1643–1704) — Marqués de la Nava de Barcinas
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1643–1704 CE | **Generation Tier:** 24 | **Major Landmark:** Yes | **Steps From Adam:** 18
+- **Role / Title:** Madrid-Born Aristocrat, Governor & Reconqueror of New Mexico (1692–1693)
+- **Alt / Cognate Names:** Don Diego de Vargas; Marqués de la Nava de Barcinas
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Iván / Juan de Vargas of Madrid (c. 1083–1130; Traditional Visigothic Stem) -> Garci Pérez de Vargas & Diego Pérez de Vargas 'El Machuca' (Seville, 1248) -> Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León) -> Don Diego de Vargas Zapata y Luján (1643–1704) — Marqués de la Nava de Barcinas
+- **Parents (1):** Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León) [vg57_vargas_castile_extremadura] (direct/parent_of: Madrid Aristocratic Descent -> Don Diego de Vargas (Reconqueror of New Mexico, 1692))
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Matías Romero (+ Doña Isabel de Pedraza) → Romero de Pedraza (New Mexico 1693+) [rm57_romero_de_pedraza] (expansion/contemporary_of: 1693 Santa Fe Reconquest & Alliance with Returning New Mexico Romero Families)
+- **Primary Sources:** Crónica de Fernando III / Estoria de España (Garci Pérez de Vargas); Miguel de Cervantes, Don Quixote (Diego Pérez de Vargas 'El Machuca'); J.L. Kessell et al., The Vargas Project (Journals of Don Diego de Vargas, 1692–1704)
+- **Notes:** Direct Madrid Casa de Vargas descendant who led the 1692–1693 restoration of Santa Fe & New Mexico alongside colonial families including the Romero de Pedraza line.
+
+### [sp57_pier_damiano_spadafora] Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** fl. 1282–1306 CE | **Generation Tier:** 24 | **Major Landmark:** Yes | **Steps From Adam:** 22
+- **Role / Title:** Senator of Randazzo, Aragonese Captain & Archival Sicilian Patriarch
+- **Alt / Cognate Names:** Pietro Damiano Spadafora; Costanza Lancia
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) -> Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II) -> Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Ruggiero → Guglielmo → Federico Spadafora (Barons of Roccella) [sp57_ruggiero_federico_spadafora] (direct/parent_of: Ruggiero -> Guglielmo -> Federico Spadafora (Barons of Roccella))
+- **Dynastic / Office Predecessors (1):** Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II) [sp57_giovanni_spatafora_1230] (expansion/successor_of: 13th-Century Sicilian Spatafora Continuity -> Pier Damiano Spadafora (1282))
+- **Spouses / Consorts (1):** Federico Lancia (Count of Squillace) & Bianca Lancia (+ Emperor Frederick II) [sp57_bianca_federico_lancia] (direct/spouse_of: Costanza Lancia (dau. of Federico Lancia) married Pier Damiano Spadafora)
+- **Primary Sources:** Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670); Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912); Marchese di Villabianca, Della Sicilia Nobile (1754–1759); Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)
+- **Notes:** Pietro Damiano Spadafora held the baronies of Jaci/Aci (1282), Troina (1304), and Roccella (1306), fought for Aragon in the Sicilian Vespers (captured at Augusta 1291), and wed Costanza Lancia (dau. of Federico Lancia).
+
+### [hw57_bowes_lyon_queen_mother] Cecilia Cavendish-Bentinck → Queen Elizabeth Bowes-Lyon (+ King George VI → Windsors)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1862–2002 CE | **Generation Tier:** 24 | **Major Landmark:** No | **Steps From Adam:** 22
+- **Role / Title:** Direct Hardwick–Cavendish Descent to Queen Elizabeth II & King Charles III
+- **Alt / Cognate Names:** Elizabeth Bowes-Lyon; Cecilia Cavendish-Bentinck
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189) -> King Richard I the Lionheart (1189–1199) -> King John of England (Magna Carta, 1199–1216) -> King Henry III (1216–1272) -> King Edward I Longshanks (1272–1307) -> King Edward II (1307–1327) -> King Edward III (1327–1377) -> John Hardwick Esq. (+ Elizabeth Leake) & Elizabeth Pinchbeck (Edward III Gateway) -> Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608) -> Cavendish Dukes of Devonshire & Cavendish-Bentinck (Dukes of Portland) -> Cecilia Cavendish-Bentinck → Queen Elizabeth Bowes-Lyon (+ King George VI → Windsors)
+- **Parents (1):** Cavendish Dukes of Devonshire & Cavendish-Bentinck (Dukes of Portland) [hw57_cavendish_devonshire] (direct/parent_of: Cecilia Cavendish-Bentinck -> Lady Elizabeth Bowes-Lyon (Queen Mother))
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** King George VI (Son of George V, r. 1936–1952) [roy6_george6] (direct/spouse_of: 1923 Royal Marriage: Lady Elizabeth Bowes-Lyon + King George VI (Parents of Elizabeth II))
+- **Primary Sources:** Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)
+- **Notes:** Cecilia Nina Cavendish-Bentinck married the 14th Earl of Strathmore; their daughter Lady Elizabeth Bowes-Lyon ('The Queen Mother') married King George VI, carrying Bess of Hardwick's descent directly into Queen Elizabeth II, King Charles III, and Prince William.
+
+### [vg57_americas_vargas_branches] Colonial New Spain, New Mexico & Latin American Vargas Branches
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 17th–20th c. CE | **Generation Tier:** 25 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Transatlantic Castilian-American Vargas Family Branches
+- **Alt / Cognate Names:** Vargas of New Spain; Vargas of New Mexico
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Iván / Juan de Vargas of Madrid (c. 1083–1130; Traditional Visigothic Stem) -> Garci Pérez de Vargas & Diego Pérez de Vargas 'El Machuca' (Seville, 1248) -> Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León) -> Colonial New Spain, New Mexico & Latin American Vargas Branches
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León) [vg57_vargas_castile_extremadura] (expansion/successor_of: Transatlantic Vargas Families across New Spain, New Mexico & South America)
+- **Primary Sources:** J.L. Kessell et al., The Vargas Project (Journals of Don Diego de Vargas, 1692–1704)
+- **Notes:** Tracks transatlantic Vargas families across New Mexico, Mexico, Colombia (Vargas Machuca), and Peru/Bolivia descending from multiple Castilian and Extremaduran branches.
+
+### [sp57_ruggiero_federico_spadafora] Ruggiero → Guglielmo → Federico Spadafora (Barons of Roccella)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1320–1395 CE | **Generation Tier:** 25 | **Major Landmark:** No | **Steps From Adam:** 23
+- **Role / Title:** Master Justiciars of Val Demone & Castellan of Messina (1391)
+- **Alt / Cognate Names:** Ruggiero Spadafora; Guglielmo Spadafora; Federico Spadafora
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) -> Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II) -> Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella -> Ruggiero → Guglielmo → Federico Spadafora (Barons of Roccella)
+- **Parents (1):** Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella [sp57_pier_damiano_spadafora] (direct/parent_of: Ruggiero -> Guglielmo -> Federico Spadafora (Barons of Roccella))
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (2):** Corrado Spadafora (+ Marianna Maniaci) — Strategote of Messina (1395) [sp57_corrado_marianna_maniaci] (expansion/successor_of: Sicilian Messina-Randazzo House Continuity -> Strategote Corrado Spadafora (1395)) | Spadafora Princes of Maletto (1619) & Venetico (1629) (+ Ventimiglia & Moncada) [sp57_princes_maletto_venetico] (expansion/successor_of: Baronial Roccella-Randazzo Continuity to Spadafora Principalities)
+- **Primary Sources:** Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670); Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912); Marchese di Villabianca, Della Sicilia Nobile (1754–1759); Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)
+- **Notes:** Direct archival Sicilian succession from Pier Damiano Spadafora & Costanza Lancia through Ruggiero (Master Justiciar 1343), Guglielmo, and Federico Spadafora (Perpetual Castellan of Messina, 1391).
+
+### [sp57_corrado_marianna_maniaci] Corrado Spadafora (+ Marianna Maniaci) — Strategote of Messina (1395)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** fl. 1357–1395 CE | **Generation Tier:** 25 | **Major Landmark:** No | **Steps From Adam:** 24
+- **Role / Title:** Castellan & Chief Magistrate of Messina; Byzantine Maniakes Alliance
+- **Alt / Cognate Names:** Corrado Spadafora; Marianna Maniaci
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) -> Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II) -> Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella -> Ruggiero → Guglielmo → Federico Spadafora (Barons of Roccella) -> Corrado Spadafora (+ Marianna Maniaci) — Strategote of Messina (1395)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Spadafora Princes of Maletto (1619) & Venetico (1629) (+ Ventimiglia & Moncada) [sp57_princes_maletto_venetico] (direct/parent_of: Princes of Maletto (1619) & Venetico (1629) from Messina Strategote Line)
+- **Dynastic / Office Predecessors (1):** Ruggiero → Guglielmo → Federico Spadafora (Barons of Roccella) [sp57_ruggiero_federico_spadafora] (expansion/successor_of: Sicilian Messina-Randazzo House Continuity -> Strategote Corrado Spadafora (1395))
+- **Primary Sources:** Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670); Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912); Marchese di Villabianca, Della Sicilia Nobile (1754–1759); Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)
+- **Notes:** Corrado Spadafora served as Castellan and Strategote (chief governor) of Messina in 1395 and married Marianna Maniaci, descendant of the 11th-c. Byzantine general and Catepan George Maniakes.
+
+### [sp57_princes_maletto_venetico] Spadafora Princes of Maletto (1619) & Venetico (1629) (+ Ventimiglia & Moncada)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1447–1800 CE | **Generation Tier:** 26 | **Major Landmark:** Yes | **Steps From Adam:** 24
+- **Role / Title:** Premier Sicilian Princely House (5 Principalities, Duchy of San Pietro, 25 Baronies)
+- **Alt / Cognate Names:** Princes of Maletto; Princes of Venetico; Princes of Mazzarà
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) -> Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II) -> Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella -> Ruggiero → Guglielmo → Federico Spadafora (Barons of Roccella) -> Spadafora Princes of Maletto (1619) & Venetico (1629) (+ Ventimiglia & Moncada)
+- **Parents (1):** Corrado Spadafora (+ Marianna Maniaci) — Strategote of Messina (1395) [sp57_corrado_marianna_maniaci] (direct/parent_of: Princes of Maletto (1619) & Venetico (1629) from Messina Strategote Line)
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Ruggiero → Guglielmo → Federico Spadafora (Barons of Roccella) [sp57_ruggiero_federico_spadafora] (expansion/successor_of: Baronial Roccella-Randazzo Continuity to Spadafora Principalities)
+- **Dynastic / Office Successors (1):** Regional Sicilian & Calabrian Spadafora / Spatafora / Spatafore Branches [sp57_calabria_sicily_spatafore] (expansion/successor_of: Sicilian & Calabrian Regional Spadafora / Spatafora / Spatafore Branches)
+- **Spouses / Consorts (1):** Mediterranean Colonna Romano & Sicilian-Aragonese Allied Houses [rm57_mediterranean_romero_romano] (expansion/spouse_of: 1768 Marriage: Eleonora Colonna Romano e Ventimiglia + 7th Prince Federico Spadafora)
+- **Primary Sources:** Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670); Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912); Marchese di Villabianca, Della Sicilia Nobile (1754–1759); Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)
+- **Notes:** Elevated into five Sicilian principalities including Maletto (1619) and Venetico (1629); forged intermarriages with the Moncada, Ventimiglia d'Aragona (Marquesses of Geraci), and Colonna Romano houses.
+
+### [sp57_calabria_sicily_spatafore] Regional Sicilian & Calabrian Spadafora / Spatafora / Spatafore Branches
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1600–20th c. CE | **Generation Tier:** 27 | **Major Landmark:** No | **Steps From Adam:** 25
+- **Role / Title:** Messina, Palermo, Randazzo & Cosenza/Calabria Cadet & Civil Lines
+- **Alt / Cognate Names:** Spatafore; Spatafora; Spadafora di Calabria
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) -> Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II) -> Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella -> Ruggiero → Guglielmo → Federico Spadafora (Barons of Roccella) -> Spadafora Princes of Maletto (1619) & Venetico (1629) (+ Ventimiglia & Moncada) -> Regional Sicilian & Calabrian Spadafora / Spatafora / Spatafore Branches
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Spadafora Princes of Maletto (1619) & Venetico (1629) (+ Ventimiglia & Moncada) [sp57_princes_maletto_venetico] (expansion/successor_of: Sicilian & Calabrian Regional Spadafora / Spatafora / Spatafore Branches)
+- **Primary Sources:** Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670); Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912); Marchese di Villabianca, Della Sicilia Nobile (1754–1759); Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)
+- **Notes:** Documents regional diffusion of the surname across northern Sicily (Spadafora town fief, 1459; Messina/Palermo) and Calabria (Cosenza / San Giovanni in Fiore), distinguishing titled princely trees from regional civil lines requiring Stato Civile verification.
 
 ### [chr13_isidore_etymologies_ix] St. Isidore of Seville (Etymologies Book IX: Nations & Tongues)
 - **Record Type:** `source_meta` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -16686,7 +17126,7 @@
 - **Parents (3):** Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties [rom_flavians_antonines_severans] (expansion/parent_of: Constantine the Great -> Christian Roman & Byzantine Emperors) | Classical Roman Imperial Spine (Livy, Tacitus, Echard 5 Vols., Ammianus & Mexía): Vespasian & Titus (70 CE) → Trajan → Marcus Aurelius → Diocletian → Romulus Augustulus (476 CE) [rom_echard_imperial_bridge] (expansion/parent_of: Echard Vols. 4-5 & Ammianus: Diocletian -> Constantine the Great -> Byzantine Emperors) | Esau / Edom = Rome & Byzantium Cross-Tradition Bridge (Josephus, Talmud, Jasher 60–61 Zepho/Janus & Al-Tabari Banu al-Asfar) [jos_esau_edom_rome_bridge] (syncretic/parent_of: Al-Tabari & Talmudic Edom/al-Rum identification with Eastern Rome (Byzantium))
 - **Offspring (3):** Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) [eur_merovingian_carolingian] (expansion/parent_of: Charlemagne crowned Western Roman Emperor (800 CE)) | Byzantine Dynasties: Basil I → Basil II ('Bulgar-Slayer') → Alexios I Komnenos (+ Anna Komnene) → Michael VIII Palaiologos → Zoe/Sophia Palaiologina (+ Ivan III of Moscow!) [pc_byzantine_palaiologoi_moscow] (direct/parent_of: Basil I -> Alexios I Komnenos -> Palaiologoi -> Sophia Palaiologina) | Emperor Constantius I Chlorus (Tetrarch, 293–306 CE; Father of Constantine I) [rom3_constantius_chlorus] (direct/parent_of: Constantinian Dynasty founder)
 - **Dynastic / Office Predecessors (1):** Byzas (Byzantium) → Byzantia (+ Romulus Armelaus) → Armelaus (Rome), Urbanus (Byzantium) & Claudius (Alexandria) [pm_byzas_romulus_sons] (syncretic/successor_of: Pseudo-Methodius Ch. 9: Byzantine Christian imperial succession)
-- **Dynastic / Office Successors (1):** Emperor Constantine I the Great (306–337 CE) [mon_rom_constantine1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
+- **Dynastic / Office Successors (2):** Emperor Constantine I the Great (306–337 CE) [mon_rom_constantine1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession) | Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) [sp57_basilio_spadafora_byz] (syncretic/successor_of: Traditional Byzantine Spathēphoros Chronicle under Emperor Isaac I Komnenos (c. 1058))
 - **Spouses / Consorts (1):** Viking & Slavic Founders: Ragnar Lodbrok, Harald Fairhair (Norway) & Prince Rurik → Vladimir the Great (Kievan Rus') [eur_rurik_harald_viking] (direct/spouse_of: Byzantine Princess Anna Porphyrogenita marries Vladimir the Great (988 CE))
 - **Allies, Rivals & Contemporaries (1):** Imperial Ottomans: Mehmed II the Conqueror (1453) → Bayezid II → Selim I → Suleiman the Magnificent (1520–1566) [ott_mehmed2_suleiman] (cognate/foe_or_ally_of: Knolles Vol. 1: 1453 Siege of Constantinople ends Byzantine Palaiologos rule under Constantine XI)
 - **Primary Sources:** Betham 1795 Tab. CXXXI-CXLI; Anderson 1732 Tables 114, 133-135
@@ -17459,6 +17899,7 @@
 - **Offspring (2):** Princess Anna Komnene (1083–1153; Historian Author of The Alexiad) [roy6_anna_komnene] (direct/parent_of: Alexios I Komnenos -> daughter Anna Komnene) | Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) [byz8_john2_komnenos] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
 - **Dynastic / Office Predecessors (1):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
 - **Dynastic / Office Successors (1):** Emperor Michael VIII Palaiologos (1259–1282 CE) [mon_rom_michael8] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
+- **Allies, Rivals & Contemporaries (1):** Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) [sp57_basilio_spadafora_byz] (syncretic/contemporary_of: Traditional Komnenian Imperial Guard Chronicle (Isaac I / Alexios I Komnenos Circle))
 - **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
 - **Notes:** Emperor Alexios I Komnenos (1081–1118 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
 

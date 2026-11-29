@@ -1,0 +1,980 @@
+{
+  "module": "57_spatafore_montenegro_five_surnames",
+  "title": "Five-Surname Deep Lineages (Spadafora, Montenegro, Hardwick, Romero & Vargas) + Multi-Option Noahic Paths",
+  "nodes": [
+    {
+      "id": "sp57_vermand_herbertines",
+      "name": "House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great)",
+      "altNames": [
+        "Herbertines",
+        "Adelaide of Vermandois",
+        "Hugh of Vermandois"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "815–1120 CE",
+      "role": "Carolingian & Capetian Cadet Line Bridging Charlemagne & Yaroslav to Italy",
+      "sources": [
+        "Europäische Stammtafeln (Herbertines of Vermandois)",
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)"
+      ],
+      "notes": "Documented royal bridge: Charlemagne's grandson Bernard of Italy -> Pepin -> Herbert I–IV -> Countess Adelaide of Vermandois, who wed Hugh the Great (son of King Henry I of France & Queen Anne of Kiev).",
+      "major": false
+    },
+    {
+      "id": "sp57_boniface_agnes_vasto",
+      "name": "Boniface del Vasto & Agnes of Vermandois (Aleramici)",
+      "altNames": [
+        "Bonifacio del Vasto",
+        "Agnes of Vermandois"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "c. 1055–1125 CE",
+      "role": "Margrave of Savona & Western Liguria (+ Capetian-Carolingian Heiress)",
+      "sources": [
+        "Aleramici / Del Vasto Cartularies",
+        "Europäische Stammtafeln"
+      ],
+      "notes": "Boniface del Vasto married Agnes of Vermandois (daughter of Hugh & Adelaide), uniting Aleramici marches in Piedmont/Liguria with Carolingian and Kievan royal descent.",
+      "major": false
+    },
+    {
+      "id": "sp57_manfredo_lancia",
+      "name": "Guglielmo of Busca → Manfredo I & II Lancia (Piedmont → Sicily)",
+      "altNames": [
+        "Manfredo I Lancia",
+        "Manfredo II Lancia",
+        "Lanza"
+      ],
+      "tradition": "europe_norse",
+      "tier": 22,
+      "era": "c. 1140–1240 CE",
+      "role": "Marquises of Busca & Progenitors of the House of Lancia",
+      "sources": [
+        "Treccani Dizionario Biografico (Lancia)",
+        "Aleramici Genealogies"
+      ],
+      "notes": "Through Guglielmo of Busca (son of Boniface del Vasto & Agnes), Manfredo I Lancia served Emperor Barbarossa and founded the Lancia / Lanza house that rose to high office in Swabian Sicily.",
+      "major": false
+    },
+    {
+      "id": "sp57_bianca_federico_lancia",
+      "name": "Federico Lancia (Count of Squillace) & Bianca Lancia (+ Emperor Frederick II)",
+      "altNames": [
+        "Federico Lancia",
+        "Bianca Lancia"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "c. 1210–1299 CE",
+      "role": "Viceroy of Apulia, Captain of Sicily & Royal Hohenstaufen In-Laws",
+      "sources": [
+        "Treccani (Federico Lancia)",
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)",
+        "Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)",
+        "Marchese di Villabianca, Della Sicilia Nobile (1754–1759)",
+        "Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)"
+      ],
+      "notes": "Federico Lancia (Count of Squillace, Viceroy of Apulia) and his kinswoman Bianca Lancia (partner/wife of Emperor Frederick II and mother of King Manfred of Sicily) carried Aleramici-Carolingian ancestry into the Sicilian barony.",
+      "major": false
+    },
+    {
+      "id": "sp57_pier_damiano_spadafora",
+      "name": "Pier Damiano Spadafora (+ Costanza Lancia) — Baron of Aci, Troina & Roccella",
+      "altNames": [
+        "Pietro Damiano Spadafora",
+        "Costanza Lancia"
+      ],
+      "tradition": "europe_norse",
+      "tier": 24,
+      "era": "fl. 1282–1306 CE",
+      "role": "Senator of Randazzo, Aragonese Captain & Archival Sicilian Patriarch",
+      "sources": [
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)",
+        "Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)",
+        "Marchese di Villabianca, Della Sicilia Nobile (1754–1759)",
+        "Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)"
+      ],
+      "notes": "Pietro Damiano Spadafora held the baronies of Jaci/Aci (1282), Troina (1304), and Roccella (1306), fought for Aragon in the Sicilian Vespers (captured at Augusta 1291), and wed Costanza Lancia (dau. of Federico Lancia).",
+      "major": true
+    },
+    {
+      "id": "sp57_ruggiero_federico_spadafora",
+      "name": "Ruggiero → Guglielmo → Federico Spadafora (Barons of Roccella)",
+      "altNames": [
+        "Ruggiero Spadafora",
+        "Guglielmo Spadafora",
+        "Federico Spadafora"
+      ],
+      "tradition": "europe_norse",
+      "tier": 25,
+      "era": "1320–1395 CE",
+      "role": "Master Justiciars of Val Demone & Castellan of Messina (1391)",
+      "sources": [
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)",
+        "Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)",
+        "Marchese di Villabianca, Della Sicilia Nobile (1754–1759)",
+        "Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)"
+      ],
+      "notes": "Direct archival Sicilian succession from Pier Damiano Spadafora & Costanza Lancia through Ruggiero (Master Justiciar 1343), Guglielmo, and Federico Spadafora (Perpetual Castellan of Messina, 1391).",
+      "major": false
+    },
+    {
+      "id": "sp57_corrado_marianna_maniaci",
+      "name": "Corrado Spadafora (+ Marianna Maniaci) — Strategote of Messina (1395)",
+      "altNames": [
+        "Corrado Spadafora",
+        "Marianna Maniaci"
+      ],
+      "tradition": "europe_norse",
+      "tier": 25,
+      "era": "fl. 1357–1395 CE",
+      "role": "Castellan & Chief Magistrate of Messina; Byzantine Maniakes Alliance",
+      "sources": [
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)",
+        "Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)",
+        "Marchese di Villabianca, Della Sicilia Nobile (1754–1759)",
+        "Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)"
+      ],
+      "notes": "Corrado Spadafora served as Castellan and Strategote (chief governor) of Messina in 1395 and married Marianna Maniaci, descendant of the 11th-c. Byzantine general and Catepan George Maniakes.",
+      "major": false
+    },
+    {
+      "id": "sp57_princes_maletto_venetico",
+      "name": "Spadafora Princes of Maletto (1619) & Venetico (1629) (+ Ventimiglia & Moncada)",
+      "altNames": [
+        "Princes of Maletto",
+        "Princes of Venetico",
+        "Princes of Mazzarà"
+      ],
+      "tradition": "europe_norse",
+      "tier": 26,
+      "era": "1447–1800 CE",
+      "role": "Premier Sicilian Princely House (5 Principalities, Duchy of San Pietro, 25 Baronies)",
+      "sources": [
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)",
+        "Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)",
+        "Marchese di Villabianca, Della Sicilia Nobile (1754–1759)",
+        "Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)"
+      ],
+      "notes": "Elevated into five Sicilian principalities including Maletto (1619) and Venetico (1629); forged intermarriages with the Moncada, Ventimiglia d'Aragona (Marquesses of Geraci), and Colonna Romano houses.",
+      "major": true
+    },
+    {
+      "id": "sp57_basilio_spadafora_byz",
+      "name": "Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058)",
+      "altNames": [
+        "Basilio Spatafora",
+        "Spathēphoros"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "c. 1058 CE trad.",
+      "role": "Traditional Byzantine Captain of the Guard Under Isaac I Komnenos",
+      "sources": [
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)",
+        "Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)",
+        "Marchese di Villabianca, Della Sicilia Nobile (1754–1759)"
+      ],
+      "notes": "Traditional Sicilian nobiliary origin account (Mugnos, Inveges, Mango): derives 'Spatafora/Spadafora' from Greek spathēphoros ('sword-bearer') carrying the unsheathed sword before Byzantine Emperor Isaac I Komnenos.",
+      "major": false
+    },
+    {
+      "id": "sp57_giovanni_spatafora_1230",
+      "name": "Giovanni Spatafora (c. 1230 — Royal Secretary to Emperor Frederick II)",
+      "altNames": [
+        "Giovanni Spadafora",
+        "Giovanni Spatafora"
+      ],
+      "tradition": "europe_norse",
+      "tier": 22,
+      "era": "fl. 1230 CE",
+      "role": "Earliest Documented Archival Bearer of the Spatafora Name in Sicily",
+      "sources": [
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)",
+        "Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)",
+        "Marchese di Villabianca, Della Sicilia Nobile (1754–1759)",
+        "Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)"
+      ],
+      "notes": "First firmly archived Sicilian record of the house: Giovanni Spatafora served as secretary/royal official in the Sicilian court of Holy Roman Emperor Frederick II Hohenstaufen around 1230.",
+      "major": false
+    },
+    {
+      "id": "sp57_calabria_sicily_spatafore",
+      "name": "Regional Sicilian & Calabrian Spadafora / Spatafora / Spatafore Branches",
+      "altNames": [
+        "Spatafore",
+        "Spatafora",
+        "Spadafora di Calabria"
+      ],
+      "tradition": "europe_norse",
+      "tier": 27,
+      "era": "1600–20th c. CE",
+      "role": "Messina, Palermo, Randazzo & Cosenza/Calabria Cadet & Civil Lines",
+      "sources": [
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)",
+        "Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)",
+        "Marchese di Villabianca, Della Sicilia Nobile (1754–1759)",
+        "Archivio di Stato di Palermo / Messina (Spadafora & Lancia Baronies)"
+      ],
+      "notes": "Documents regional diffusion of the surname across northern Sicily (Spadafora town fief, 1459; Messina/Palermo) and Calabria (Cosenza / San Giovanni in Fiore), distinguishing titled princely trees from regional civil lines requiring Stato Civile verification.",
+      "major": false
+    },
+    {
+      "id": "mn57_vojislavljevic_duklja",
+      "name": "House of Vojislavljević of Duklja (Stefan Vojislav 1042 → King Mihailo I 1077)",
+      "altNames": [
+        "Stefan Vojislav",
+        "King Mihailo I of Duklja"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "c. 1018–1186 CE",
+      "role": "First Medieval Sovereign Dynasty of Duklja (Early Montenegro)",
+      "sources": [
+        "Historia Montenegro / Royal House of Petrović-Njegoš Chronicles",
+        "Chronicle of the Priest of Duklja & Serbian Nemanjić / Balšić Annals"
+      ],
+      "notes": "Founded medieval Montenegrin statehood in Duklja after Stefan Vojislav's 1042 victory over Byzantium; King Mihailo I received papal royal regalia in 1077 before absorption into Nemanjić Zeta.",
+      "major": false
+    },
+    {
+      "id": "mn57_balsic_zeta",
+      "name": "House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III)",
+      "altNames": [
+        "Balša I",
+        "Đurađ II Balšić",
+        "Balša III"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "1356–1421 CE",
+      "role": "Post-Nemanjić Autonomous Lords of Zeta / Montenegro",
+      "sources": [
+        "Historia Montenegro / Royal House of Petrović-Njegoš Chronicles",
+        "Chronicle of the Priest of Duklja & Serbian Nemanjić / Balšić Annals"
+      ],
+      "notes": "Rose after Emperor Stefan Dušan's death to rule Zeta (Montenegro); Đurađ II Balšić wed Jelena Lazarević (daughter of Prince St. Lazar Hrebeljanović), tying Balšić Zeta into the Serbian imperial web.",
+      "major": false
+    },
+    {
+      "id": "mn57_crnojevic_montenegro",
+      "name": "House of Crnojević of Crna Gora (Ivan Crnojević → Đurađ IV, 1426–1496)",
+      "altNames": [
+        "Ivan Crnojević",
+        "Đurađ IV Crnojević",
+        "Crna Gora"
+      ],
+      "tradition": "europe_norse",
+      "tier": 22,
+      "era": "1426–1496 CE",
+      "role": "Lords of Upper Zeta Who Gave Montenegro Its Permanent Name",
+      "sources": [
+        "Historia Montenegro / Royal House of Petrović-Njegoš Chronicles",
+        "Chronicle of the Priest of Duklja & Serbian Nemanjić / Balšić Annals"
+      ],
+      "notes": "Succeeded the Balšići in Zeta, named the realm Crna Gora ('Black Mountain' / Montenegro), founded Cetinje Monastery (1484), and established the first South Slavic printing press.",
+      "major": true
+    },
+    {
+      "id": "mn57_petrovic_njegos",
+      "name": "Royal House of Petrović-Njegoš of Montenegro (Vladika Danilo I → King Nikola I)",
+      "altNames": [
+        "King Nikola I of Montenegro",
+        "Petar II Petrović-Njegoš"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "1697–1918 CE",
+      "role": "Prince-Bishops, Princes & King of Montenegro ('Father-in-Law of Europe')",
+      "sources": [
+        "Historia Montenegro / Royal House of Petrović-Njegoš Chronicles"
+      ],
+      "notes": "Ruled Montenegro for over two centuries from Cetinje, first as hereditary Prince-Bishops (Danilo I, Petar I, Petar II Petrović-Njegoš), then Princes (Danilo II) and King Nicholas I (Nikola I).",
+      "major": true
+    },
+    {
+      "id": "mn57_queen_elena_montenegro",
+      "name": "Queen Elena of Italy & Princesses Militza, Anastasia & Zorka of Montenegro",
+      "altNames": [
+        "Elena of Montenegro",
+        "Militza of Montenegro",
+        "Anastasia of Montenegro"
+      ],
+      "tradition": "europe_norse",
+      "tier": 24,
+      "era": "1864–1952 CE",
+      "role": "Petrović-Njegoš Royal Marriages into Savoy Italy, Romanov Russia & Serbia",
+      "sources": [
+        "Historia Montenegro / Royal House of Petrović-Njegoš Chronicles"
+      ],
+      "notes": "Daughters of King Nikola I who linked Montenegro directly into major atlas crowns: Elena wed King Victor Emmanuel III of Italy (mother of Umberto II), Militza & Anastasia wed Romanov Grand Dukes, Zorka wed King Peter I of Serbia, Anna wed Franz Joseph of Battenberg.",
+      "major": false
+    },
+    {
+      "id": "mn57_riccardo_montenegro_1248",
+      "name": "Riccardo da Montenegro (Grand Justiciar 1248) & Genoese-Neapolitan Patricians",
+      "altNames": [
+        "Riccardo Montenegro",
+        "Pietro Montenegro"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "12th–15th c. CE",
+      "role": "Ancient Ligurian & Kingdom of Sicily/Naples Noble Branch",
+      "sources": [
+        "G. di Crollalanza, Dizionario storico-blasonico (Montenegro of Genoa/Naples)"
+      ],
+      "notes": "Italian noble surname branch rooted in Genoa (Liguria) before moving south to the Kingdom of Sicily/Naples; Riccardo da Montenegro served as Gran Giustiziere (Grand Justiciar) under Emperor Frederick II in 1248.",
+      "major": false
+    },
+    {
+      "id": "mn57_girolamo_marigliano_1578",
+      "name": "Girolamo Montenegro — 1st Marquess of Marigliano (1578, Naples / Kingdom of Two Sicilies)",
+      "altNames": [
+        "Gerónimo Montenegro",
+        "Marchese di Marigliano"
+      ],
+      "tradition": "europe_norse",
+      "tier": 22,
+      "era": "1578–19th c. CE",
+      "role": "Titled Neapolitan Marquessate Created by King Philip II",
+      "sources": [
+        "G. di Crollalanza, Dizionario storico-blasonico (Montenegro of Genoa/Naples)"
+      ],
+      "notes": "Genoese-Neapolitan financier and royal treasurer Girolamo Montenegro received the Marquisate of Marigliano near Naples in 1578; descendants entered the Libro d'Oro della Nobiltà Italiana.",
+      "major": false
+    },
+    {
+      "id": "mn57_galicia_montenegro",
+      "name": "Casa de Montenegro of Galicia & Asturias (Sanjurjo-Montenegro & Verdes-Montenegro)",
+      "altNames": [
+        "Verdes-Montenegro",
+        "Sanjurjo-Montenegro"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "15th–19th c. CE",
+      "role": "Northwestern Spanish Hidalgo Lineages (Lugo, Cospeito & Mondoñedo)",
+      "sources": [
+        "Galician & Asturian Hidalgos (Casa de Montenegro / Verdes-Montenegro)"
+      ],
+      "notes": "Distinct Iberian toponymic hidalgo house centered in Galicia (Lugo/Cospeito) and Asturias, bearing silver-and-black arms and bridging into colonial Latin America.",
+      "major": true
+    },
+    {
+      "id": "hw57_english_hardwick_roots",
+      "name": "Medieval English Habitational Hardwick Houses (Derbyshire, Gloucestershire & Yorkshire)",
+      "altNames": [
+        "Hardwicke",
+        "Hardidge"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "12th–16th c. CE",
+      "role": "Independent Regional Farmstead ('Heorde-wīc') Gentry & Yeoman Clusters",
+      "sources": [
+        "Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)",
+        "Westmoreland County, Virginia Colonial Land Patents (William Hardwick/Hardidge)"
+      ],
+      "notes": "Because 'Hardwick' derives from Old English heorde-wīc ('herd-farm'), independent English families arose across Derbyshire, Gloucestershire/Bristol, Yorkshire, and Cambridgeshire.",
+      "major": false
+    },
+    {
+      "id": "hw57_john_hardwick_pinchbeck",
+      "name": "John Hardwick Esq. (+ Elizabeth Leake) & Elizabeth Pinchbeck (Edward III Gateway)",
+      "altNames": [
+        "John Hardwick",
+        "Elizabeth Pinchbeck",
+        "Elizabeth Leake"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "c. 1470–1528 CE",
+      "role": "Armigerous Gentry of Hardwick Hall, Derbyshire (+ Plantagenet Gateway)",
+      "sources": [
+        "Douglas Richardson, Plantagenet Ancestry & Magna Carta Ancestry",
+        "Mary S. Lovell, Bess of Hardwick: Empire Builder"
+      ],
+      "notes": "Douglas Richardson's Plantagenet Ancestry traces John Hardwick of Hardwick Hall (c. 1495–1528) via his mother Elizabeth Pinchbeck (dau. of Sir Thomas Pinchbeck & Anne Greene) back to Kings Edward I and Edward III.",
+      "major": false
+    },
+    {
+      "id": "hw57_bess_of_hardwick",
+      "name": "Elizabeth 'Bess' of Hardwick (Countess of Shrewsbury, c. 1527–1608)",
+      "altNames": [
+        "Elizabeth Hardwick",
+        "Countess of Shrewsbury"
+      ],
+      "tradition": "europe_norse",
+      "tier": 22,
+      "era": "c. 1527–1608 CE",
+      "role": "Builder of Hardwick Hall & Chatsworth; Matriarch of Cavendish-Devonshire & Royal Ties",
+      "sources": [
+        "Douglas Richardson, Plantagenet Ancestry & Magna Carta Ancestry",
+        "Mary S. Lovell, Bess of Hardwick: Empire Builder",
+        "Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)"
+      ],
+      "notes": "Daughter of John Hardwick & Elizabeth Leake; amassed immense Elizabethan estates, guarded Mary, Queen of Scots for ~15 years with her 4th husband George Talbot (6th Earl of Shrewsbury), and allied her children into the British throne.",
+      "major": true
+    },
+    {
+      "id": "hw57_cavendish_devonshire",
+      "name": "Cavendish Dukes of Devonshire & Cavendish-Bentinck (Dukes of Portland)",
+      "altNames": [
+        "William Cavendish",
+        "Dukes of Devonshire",
+        "Cavendish-Bentinck"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "1552–1865 CE",
+      "role": "Direct Descendants of Bess of Hardwick & Sir William Cavendish",
+      "sources": [
+        "Mary S. Lovell, Bess of Hardwick: Empire Builder",
+        "Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)"
+      ],
+      "notes": "Through Sir William Cavendish -> 1st–4th Dukes of Devonshire (PM William Cavendish) -> Lady Dorothy Cavendish (+ 3rd Duke of Portland, PM), passing Hardwick descent into the Cavendish-Bentinck line.",
+      "major": false
+    },
+    {
+      "id": "hw57_arbella_stuart",
+      "name": "Elizabeth Cavendish (+ Charles Stuart, Lennox) → Lady Arbella Stuart (1575–1615)",
+      "altNames": [
+        "Arbella Stuart",
+        "Elizabeth Cavendish"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "1555–1615 CE",
+      "role": "Tudor-Stuart Throne Claimant & Niece of Mary, Queen of Scots' Husband",
+      "sources": [
+        "Mary S. Lovell, Bess of Hardwick: Empire Builder",
+        "Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)"
+      ],
+      "notes": "Bess's daughter Elizabeth Cavendish married Charles Stuart, Earl of Lennox (grandson of Margaret Tudor & brother of Lord Darnley); their daughter Lady Arbella Stuart stood near the English & Scottish succession alongside King James VI & I.",
+      "major": false
+    },
+    {
+      "id": "hw57_bowes_lyon_queen_mother",
+      "name": "Cecilia Cavendish-Bentinck → Queen Elizabeth Bowes-Lyon (+ King George VI → Windsors)",
+      "altNames": [
+        "Elizabeth Bowes-Lyon",
+        "Cecilia Cavendish-Bentinck"
+      ],
+      "tradition": "europe_norse",
+      "tier": 24,
+      "era": "1862–2002 CE",
+      "role": "Direct Hardwick–Cavendish Descent to Queen Elizabeth II & King Charles III",
+      "sources": [
+        "Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)"
+      ],
+      "notes": "Cecilia Nina Cavendish-Bentinck married the 14th Earl of Strathmore; their daughter Lady Elizabeth Bowes-Lyon ('The Queen Mother') married King George VI, carrying Bess of Hardwick's descent directly into Queen Elizabeth II, King Charles III, and Prince William.",
+      "major": false
+    },
+    {
+      "id": "hw57_william_hardwick_virginia",
+      "name": "William Hardwick / Hardidge of Westmoreland County, Virginia (c. 1618–1668)",
+      "altNames": [
+        "William Hardidge",
+        "William Hardich"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "c. 1618–1668 CE",
+      "role": "Early Maryland/Virginia Planter, Merchant & Associate of Pope/Washington Estates",
+      "sources": [
+        "Westmoreland County, Virginia Colonial Land Patents (William Hardwick/Hardidge)"
+      ],
+      "notes": "English merchant-tailor (will proved Bristol 1668) who settled in Maryland & Westmoreland County, Virginia; executor for Nathaniel Pope (ancestor of President George Washington). Genealogists note his Bristol/Gloucestershire branch is distinct from Bess of Hardwick's Derbyshire gentry line.",
+      "major": true
+    },
+    {
+      "id": "rm57_medieval_spanish_romero",
+      "name": "Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia)",
+      "altNames": [
+        "Romero de Castilla",
+        "Romero de Andalucía"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "13th–16th c. CE",
+      "role": "Toponymic 'Pilgrim to Rome' Military & Hidalgo Lineages of Reconquista Spain",
+      "sources": [
+        "Fray Angélico Chávez, Origins of New Mexico Families",
+        "Real Chancillería de Valladolid & Granada (Hidalguía Archives)"
+      ],
+      "notes": "Derived from medieval Spanish 'romero' (pilgrim to Rome/Holy Land); multiple independent Castilian, Andalusian, and Galician families proved hidalguía before the Chancillerías of Valladolid and Granada.",
+      "major": true
+    },
+    {
+      "id": "rm57_bartolome_romero_1598",
+      "name": "Capt. Bartolomé Romero (b. 1563, Corral de Almaguer, Toledo → 1598 Oñate Expedition)",
+      "altNames": [
+        "Alférez Bartolomé Romero",
+        "Lucía López Robledo"
+      ],
+      "tradition": "europe_norse",
+      "tier": 22,
+      "era": "1563–17th c. CE",
+      "role": "Castilian Alférez & Founding Patriarch of the New Mexico Romero Line",
+      "sources": [
+        "Fray Angélico Chávez, Origins of New Mexico Families",
+        "Real Chancillería de Valladolid & Granada (Hidalguía Archives)",
+        "Don Juan de Oñate 1598 New Mexico Expedition Muster Rolls (Corral de Almaguer)"
+      ],
+      "notes": "Born April 6, 1563 in Corral de Almaguer (Toledo, Castile); sailed and marched north with Juan de Oñate's 1598 colonization expedition with his wife Lucía López Robledo, founding the Santa Fe & Santa Cruz Romero lines.",
+      "major": true
+    },
+    {
+      "id": "rm57_romero_de_pedraza",
+      "name": "Matías Romero (+ Doña Isabel de Pedraza) → Romero de Pedraza (New Mexico 1693+)",
+      "altNames": [
+        "Matías Romero",
+        "Romero de Pedraza"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "17th–20th c. CE",
+      "role": "Colonial New Mexico Compound-Surname Branch & Frontier Intermarriages",
+      "sources": [
+        "Fray Angélico Chávez, Origins of New Mexico Families",
+        "Real Chancillería de Valladolid & Granada (Hidalguía Archives)"
+      ],
+      "notes": "Through Matías Romero & Isabel de Pedraza, descendants carried the compound surname Romero de Pedraza, returned with Vargas in 1693, and intermarried with Baca, Chávez, and Sandoval colonial families.",
+      "major": false
+    },
+    {
+      "id": "rm57_mediterranean_romero_romano",
+      "name": "Mediterranean Colonna Romano & Sicilian-Aragonese Allied Houses",
+      "altNames": [
+        "Colonna Romano",
+        "Romano-Ventimiglia"
+      ],
+      "tradition": "europe_norse",
+      "tier": 22,
+      "era": "14th–18th c. CE",
+      "role": "Parallel Southern Italian / Aragonese House Intermarrying with Spadafora & Ventimiglia",
+      "sources": [
+        "Real Chancillería de Valladolid & Granada (Hidalguía Archives)",
+        "Filadelfo Mugnos, Teatro Genologico delle Famiglie Nobili di Sicilia (1647–1670)",
+        "Antonino Mango di Casalgerardo, Nobiliario di Sicilia (1912)"
+      ],
+      "notes": "Tracks the distinct Mediterranean Colonna Romano lineage (e.g., Eleonora Colonna Romano e Ventimiglia marrying 7th Prince Federico Spadafora in 1768) alongside Spanish Romero origins so researchers do not conflate Iberian and Sicilian houses.",
+      "major": false
+    },
+    {
+      "id": "vg57_ivan_de_vargas_madrid",
+      "name": "Iván / Juan de Vargas of Madrid (c. 1083–1130; Traditional Visigothic Stem)",
+      "altNames": [
+        "Iván de Vargas",
+        "Juan de Vargas"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "c. 1083–1130 CE",
+      "role": "Early Castilian Hidalgo Knight of Madrid & Patron of St. Isidore Labrador",
+      "sources": [
+        "Crónica de Fernando III / Estoria de España (Garci Pérez de Vargas)",
+        "Miguel de Cervantes, Don Quixote (Diego Pérez de Vargas 'El Machuca')"
+      ],
+      "notes": "Earliest prominent bearer of the Casa de Vargas following Alfonso VI's 1083 capture of Madrid; Spanish nobiliaries connect the Madrid Vargas house to pre-Islamic Visigothic traditions and early Reconquista service.",
+      "major": false
+    },
+    {
+      "id": "vg57_garci_diego_perez_vargas",
+      "name": "Garci Pérez de Vargas & Diego Pérez de Vargas 'El Machuca' (Seville, 1248)",
+      "altNames": [
+        "Garci Pérez de Vargas",
+        "Diego Pérez de Vargas El Machuca"
+      ],
+      "tradition": "europe_norse",
+      "tier": 22,
+      "era": "c. 1200–1270 CE",
+      "role": "Celebrated Castilian Knights Under King Ferdinand III of Castile & León",
+      "sources": [
+        "Crónica de Fernando III / Estoria de España (Garci Pérez de Vargas)",
+        "Miguel de Cervantes, Don Quixote (Diego Pérez de Vargas 'El Machuca')"
+      ],
+      "notes": "Brothers who fought with King Ferdinand III ('the Saint') at Córdoba (1236) and Seville (1248); Garci's name was carved on Seville's gate and Diego ('El Machuca') was immortalized by Cervantes in Don Quixote.",
+      "major": true
+    },
+    {
+      "id": "vg57_vargas_castile_extremadura",
+      "name": "Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León)",
+      "altNames": [
+        "Vargas Machuca",
+        "Vargas Zapata",
+        "Vargas y Zúñiga"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "14th–17th c. CE",
+      "role": "Toledo, Madrid, Jerez & Trujillo Noble Branches of Spain",
+      "sources": [
+        "Crónica de Fernando III / Estoria de España (Garci Pérez de Vargas)",
+        "Miguel de Cervantes, Don Quixote (Diego Pérez de Vargas 'El Machuca')",
+        "J.L. Kessell et al., The Vargas Project (Journals of Don Diego de Vargas, 1692–1704)"
+      ],
+      "notes": "Medieval & Golden Age Castilian noble branches uniting Madrid/Toledo Vargas estates with Ponce de León, Zapata, Luján, and Zúñiga houses.",
+      "major": false
+    },
+    {
+      "id": "vg57_diego_de_vargas_nm",
+      "name": "Don Diego de Vargas Zapata y Luján (1643–1704) — Marqués de la Nava de Barcinas",
+      "altNames": [
+        "Don Diego de Vargas",
+        "Marqués de la Nava de Barcinas"
+      ],
+      "tradition": "europe_norse",
+      "tier": 24,
+      "era": "1643–1704 CE",
+      "role": "Madrid-Born Aristocrat, Governor & Reconqueror of New Mexico (1692–1693)",
+      "sources": [
+        "Crónica de Fernando III / Estoria de España (Garci Pérez de Vargas)",
+        "Miguel de Cervantes, Don Quixote (Diego Pérez de Vargas 'El Machuca')",
+        "J.L. Kessell et al., The Vargas Project (Journals of Don Diego de Vargas, 1692–1704)"
+      ],
+      "notes": "Direct Madrid Casa de Vargas descendant who led the 1692–1693 restoration of Santa Fe & New Mexico alongside colonial families including the Romero de Pedraza line.",
+      "major": true
+    },
+    {
+      "id": "vg57_americas_vargas_branches",
+      "name": "Colonial New Spain, New Mexico & Latin American Vargas Branches",
+      "altNames": [
+        "Vargas of New Spain",
+        "Vargas of New Mexico"
+      ],
+      "tradition": "europe_norse",
+      "tier": 25,
+      "era": "17th–20th c. CE",
+      "role": "Transatlantic Castilian-American Vargas Family Branches",
+      "sources": [
+        "J.L. Kessell et al., The Vargas Project (Journals of Don Diego de Vargas, 1692–1704)"
+      ],
+      "notes": "Tracks transatlantic Vargas families across New Mexico, Mexico, Colombia (Vargas Machuca), and Peru/Bolivia descending from multiple Castilian and Extremaduran branches.",
+      "major": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "pc_charlemagne_kids",
+      "to": "sp57_vermand_herbertines",
+      "type": "direct",
+      "label": "Pepin of Italy -> Bernard -> Herbert I–IV -> Adelaide of Vermandois"
+    },
+    {
+      "from": "rus_yaroslav_wise",
+      "to": "sp57_vermand_herbertines",
+      "type": "expansion",
+      "label": "Anne of Kiev + King Henry I of France -> Hugh of Vermandois (+ Adelaide)"
+    },
+    {
+      "from": "sp57_vermand_herbertines",
+      "to": "sp57_boniface_agnes_vasto",
+      "type": "direct",
+      "label": "Agnes of Vermandois (dau. of Hugh & Adelaide) + Boniface del Vasto"
+    },
+    {
+      "from": "sp57_boniface_agnes_vasto",
+      "to": "sp57_manfredo_lancia",
+      "type": "direct",
+      "label": "Guglielmo del Vasto (Marquis of Busca) -> Manfredo I & II Lancia"
+    },
+    {
+      "from": "sp57_manfredo_lancia",
+      "to": "sp57_bianca_federico_lancia",
+      "type": "direct",
+      "label": "Son/Grandson Federico Lancia (Count of Squillace) & kinswoman Bianca Lancia"
+    },
+    {
+      "from": "sp57_bianca_federico_lancia",
+      "to": "mon_hre_frederick2",
+      "type": "direct",
+      "label": "Imperial Marriage Alliance: Bianca Lancia & Emperor Frederick II (Mother of King Manfred)"
+    },
+    {
+      "from": "sp57_bianca_federico_lancia",
+      "to": "sp57_pier_damiano_spadafora",
+      "type": "direct",
+      "label": "Costanza Lancia (dau. of Federico Lancia) married Pier Damiano Spadafora"
+    },
+    {
+      "from": "sp57_pier_damiano_spadafora",
+      "to": "sp57_ruggiero_federico_spadafora",
+      "type": "direct",
+      "label": "Ruggiero -> Guglielmo -> Federico Spadafora (Barons of Roccella)"
+    },
+    {
+      "from": "sp57_ruggiero_federico_spadafora",
+      "to": "sp57_corrado_marianna_maniaci",
+      "type": "expansion",
+      "label": "Sicilian Messina-Randazzo House Continuity -> Strategote Corrado Spadafora (1395)"
+    },
+    {
+      "from": "sp57_corrado_marianna_maniaci",
+      "to": "sp57_princes_maletto_venetico",
+      "type": "direct",
+      "label": "Princes of Maletto (1619) & Venetico (1629) from Messina Strategote Line"
+    },
+    {
+      "from": "sp57_ruggiero_federico_spadafora",
+      "to": "sp57_princes_maletto_venetico",
+      "type": "expansion",
+      "label": "Baronial Roccella-Randazzo Continuity to Spadafora Principalities"
+    },
+    {
+      "from": "rom_constantine_byzantium",
+      "to": "sp57_basilio_spadafora_byz",
+      "type": "syncretic",
+      "label": "Traditional Byzantine Spathēphoros Chronicle under Emperor Isaac I Komnenos (c. 1058)"
+    },
+    {
+      "from": "mon_rom_alexios1",
+      "to": "sp57_basilio_spadafora_byz",
+      "type": "syncretic",
+      "label": "Traditional Komnenian Imperial Guard Chronicle (Isaac I / Alexios I Komnenos Circle)"
+    },
+    {
+      "from": "sp57_basilio_spadafora_byz",
+      "to": "sp57_giovanni_spatafora_1230",
+      "type": "expansion",
+      "label": "Traditional Byzantine-to-Sicilian Spatafora Chronicle Continuity (1058–1230)"
+    },
+    {
+      "from": "mon_hre_frederick2",
+      "to": "sp57_giovanni_spatafora_1230",
+      "type": "expansion",
+      "label": "Royal Court Service: Giovanni Spatafora, Secretary to Emperor Frederick II (c. 1230)"
+    },
+    {
+      "from": "sp57_giovanni_spatafora_1230",
+      "to": "sp57_pier_damiano_spadafora",
+      "type": "expansion",
+      "label": "13th-Century Sicilian Spatafora Continuity -> Pier Damiano Spadafora (1282)"
+    },
+    {
+      "from": "sp57_princes_maletto_venetico",
+      "to": "sp57_calabria_sicily_spatafore",
+      "type": "expansion",
+      "label": "Sicilian & Calabrian Regional Spadafora / Spatafora / Spatafore Branches"
+    },
+    {
+      "from": "rus_japheth_slavs",
+      "to": "mn57_vojislavljevic_duklja",
+      "type": "expansion",
+      "label": "South Slavic / Balkan Settlement -> Duklja / Zeta Princes (1042–1186)"
+    },
+    {
+      "from": "mn57_vojislavljevic_duklja",
+      "to": "mn57_balsic_zeta",
+      "type": "expansion",
+      "label": "Medieval Duklja to Zeta Dynastic Continuity -> House of Balšić"
+    },
+    {
+      "from": "roy11_stefan_dusan",
+      "to": "mn57_balsic_zeta",
+      "type": "expansion",
+      "label": "Post-Nemanjić Imperial Fragmentation -> Balšić Lords of Zeta (1356–1421)"
+    },
+    {
+      "from": "roy11_prince_lazar_kosovo",
+      "to": "mn57_balsic_zeta",
+      "type": "direct",
+      "label": "Royal Marriage: Jelena Lazarević (dau. of Prince Lazar) + Đurađ II Balšić"
+    },
+    {
+      "from": "mn57_balsic_zeta",
+      "to": "mn57_crnojevic_montenegro",
+      "type": "expansion",
+      "label": "Succession in Upper Zeta -> House of Crnojević of Crna Gora (1426–1496)"
+    },
+    {
+      "from": "mn57_crnojevic_montenegro",
+      "to": "mn57_petrovic_njegos",
+      "type": "expansion",
+      "label": "Montenegrin Sovereign Continuity -> House of Petrović-Njegoš (1697–1918)"
+    },
+    {
+      "from": "mn57_petrovic_njegos",
+      "to": "mn57_queen_elena_montenegro",
+      "type": "direct",
+      "label": "Daughters of King Nikola I of Montenegro: Elena, Militza, Anastasia & Zorka"
+    },
+    {
+      "from": "mn57_queen_elena_montenegro",
+      "to": "roy11_umberto1_victor3",
+      "type": "direct",
+      "label": "1896 Royal Marriage: Queen Elena of Montenegro + King Victor Emmanuel III of Italy"
+    },
+    {
+      "from": "mn57_queen_elena_montenegro",
+      "to": "pc_romanovs_late",
+      "type": "direct",
+      "label": "Romanov Marriages: Princesses Militza & Anastasia + Russian Grand Dukes"
+    },
+    {
+      "from": "eur9_roger2_sicily",
+      "to": "mn57_riccardo_montenegro_1248",
+      "type": "expansion",
+      "label": "Kingdom of Sicily Patrician Administration -> Riccardo da Montenegro (1248)"
+    },
+    {
+      "from": "mon_hre_frederick2",
+      "to": "mn57_riccardo_montenegro_1248",
+      "type": "expansion",
+      "label": "1248 Imperial Office: Gran Giustiziere under Emperor Frederick II"
+    },
+    {
+      "from": "mn57_riccardo_montenegro_1248",
+      "to": "mn57_girolamo_marigliano_1578",
+      "type": "expansion",
+      "label": "Genoese-Neapolitan House -> Girolamo Montenegro, Marquess of Marigliano (1578)"
+    },
+    {
+      "from": "esp_ferdinand_isabella_habsburg",
+      "to": "mn57_girolamo_marigliano_1578",
+      "type": "expansion",
+      "label": "1578 Spanish-Neapolitan Feudal Grant by King Philip II of Spain"
+    },
+    {
+      "from": "esp_pelayo_castile_aragon",
+      "to": "mn57_galicia_montenegro",
+      "type": "expansion",
+      "label": "Northwestern Iberian Reconquista -> Casa de Montenegro of Galicia & Asturias"
+    },
+    {
+      "from": "eng_plantagenet_kings",
+      "to": "hw57_english_hardwick_roots",
+      "type": "expansion",
+      "label": "Medieval English Regional Hardwick / Hardidge Lineages (Derbyshire, Glos., Yorks.)"
+    },
+    {
+      "from": "mon_eng_edward3",
+      "to": "hw57_john_hardwick_pinchbeck",
+      "type": "expansion",
+      "label": "Plantagenet Gateway via Greene & Pinchbeck -> John Hardwick Esq. (Hardwick Hall)"
+    },
+    {
+      "from": "hw57_john_hardwick_pinchbeck",
+      "to": "hw57_bess_of_hardwick",
+      "type": "direct",
+      "label": "Daughter of John Hardwick Esq. & Elizabeth Leake -> Bess of Hardwick"
+    },
+    {
+      "from": "gael9_mary_queen_scots",
+      "to": "hw57_bess_of_hardwick",
+      "type": "expansion",
+      "label": "1569–1584 English Custody under Earl of Shrewsbury & Bess of Hardwick"
+    },
+    {
+      "from": "hw57_bess_of_hardwick",
+      "to": "hw57_cavendish_devonshire",
+      "type": "direct",
+      "label": "Bess of Hardwick + Sir William Cavendish -> Earls & Dukes of Devonshire"
+    },
+    {
+      "from": "hw57_bess_of_hardwick",
+      "to": "hw57_arbella_stuart",
+      "type": "direct",
+      "label": "Elizabeth Cavendish + Charles Stuart, Earl of Lennox -> Lady Arbella Stuart"
+    },
+    {
+      "from": "gael9_james4_margaret_tudor",
+      "to": "hw57_arbella_stuart",
+      "type": "direct",
+      "label": "Tudor-Lennox Descent via Margaret Douglas -> Charles Stuart (+ Elizabeth Cavendish)"
+    },
+    {
+      "from": "hw57_cavendish_devonshire",
+      "to": "hw57_bowes_lyon_queen_mother",
+      "type": "direct",
+      "label": "Cecilia Cavendish-Bentinck -> Lady Elizabeth Bowes-Lyon (Queen Mother)"
+    },
+    {
+      "from": "hw57_bowes_lyon_queen_mother",
+      "to": "roy6_george6",
+      "type": "direct",
+      "label": "1923 Royal Marriage: Lady Elizabeth Bowes-Lyon + King George VI (Parents of Elizabeth II)"
+    },
+    {
+      "from": "hw57_english_hardwick_roots",
+      "to": "hw57_william_hardwick_virginia",
+      "type": "expansion",
+      "label": "Bristol/Gloucestershire Merchant Branch -> William Hardwick of Westmoreland Co., VA (1618–1668)"
+    },
+    {
+      "from": "hw57_william_hardwick_virginia",
+      "to": "fam6_george_washington",
+      "type": "expansion",
+      "label": "Westmoreland Co., VA Neighbor & Executor for Nathaniel Pope (Washington Ancestor)"
+    },
+    {
+      "from": "esp_pelayo_castile_aragon",
+      "to": "rm57_medieval_spanish_romero",
+      "type": "expansion",
+      "label": "Castilian, Andalusian & Galician Reconquista -> Medieval Spanish Romero Hidalgos"
+    },
+    {
+      "from": "rm57_medieval_spanish_romero",
+      "to": "rm57_bartolome_romero_1598",
+      "type": "expansion",
+      "label": "Corral de Almaguer (Toledo) Line -> Capt. Bartolomé Romero (1598 Oñate Expedition)"
+    },
+    {
+      "from": "rm57_bartolome_romero_1598",
+      "to": "rm57_romero_de_pedraza",
+      "type": "direct",
+      "label": "Son Matías Romero (+ Doña Isabel de Pedraza) -> New Mexico Romero Branches"
+    },
+    {
+      "from": "rm57_medieval_spanish_romero",
+      "to": "rm57_mediterranean_romero_romano",
+      "type": "expansion",
+      "label": "Parallel Mediterranean Romano / Aragonese Allied Houses"
+    },
+    {
+      "from": "rm57_mediterranean_romero_romano",
+      "to": "sp57_princes_maletto_venetico",
+      "type": "expansion",
+      "label": "1768 Marriage: Eleonora Colonna Romano e Ventimiglia + 7th Prince Federico Spadafora"
+    },
+    {
+      "from": "esp_pelayo_castile_aragon",
+      "to": "vg57_ivan_de_vargas_madrid",
+      "type": "expansion",
+      "label": "Alfonso VI's Reconquest of Madrid (1083) -> Iván / Juan de Vargas"
+    },
+    {
+      "from": "vg57_ivan_de_vargas_madrid",
+      "to": "vg57_garci_diego_perez_vargas",
+      "type": "direct",
+      "label": "Madrid Casa de Vargas -> Knights Garci Pérez & Diego Pérez de Vargas (1236–1248)"
+    },
+    {
+      "from": "vg57_garci_diego_perez_vargas",
+      "to": "vg57_vargas_castile_extremadura",
+      "type": "direct",
+      "label": "Casa de Vargas Noble Houses of Madrid, Toledo, Extremadura & Andalusia"
+    },
+    {
+      "from": "vg57_vargas_castile_extremadura",
+      "to": "vg57_diego_de_vargas_nm",
+      "type": "direct",
+      "label": "Madrid Aristocratic Descent -> Don Diego de Vargas (Reconqueror of New Mexico, 1692)"
+    },
+    {
+      "from": "vg57_diego_de_vargas_nm",
+      "to": "rm57_romero_de_pedraza",
+      "type": "expansion",
+      "label": "1693 Santa Fe Reconquest & Alliance with Returning New Mexico Romero Families"
+    },
+    {
+      "from": "vg57_vargas_castile_extremadura",
+      "to": "vg57_americas_vargas_branches",
+      "type": "expansion",
+      "label": "Transatlantic Vargas Families across New Spain, New Mexico & South America"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ancient World Genealogy Atlas — Universal Biblical &amp; Noahic Lineages</title>
-  <meta name="description" content="Universal World Genealogy Atlas (v33.2 Canonical Directed Graph &amp; Semantic Compendium): Deduplicated Entities, Split Predecessor/Successor Links, Chronological Guard &amp; Downloadable PDF/Markdown/CSV/JSONL Reports." />
+  <meta name="description" content="Universal World Genealogy Atlas (v34.0 Canonical Directed Graph &amp; Five-Surname Research Compendium): Automated 100-Doc Research Harvester, Spatafore-Montenegro Five-Surname Lineages &amp; Downloadable PDF/Markdown/CSV/JSONL Reports." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -69,7 +69,7 @@
           <h1 class="text-xs sm:text-sm font-semibold leading-tight truncate">Ancient World Genealogy Atlas</h1>
           <span id="versionBadge" class="text-[10px] sm:text-[11px] px-1.5 py-0.5 rounded bg-[var(--accent)] text-[var(--muted-foreground)] font-mono shrink-0">Loading…</span>
         </div>
-        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Canonical Directed Compendium (v33.2) &bull; Clean Predecessor/Successor Links &amp; Reports</p>
+        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Five-Surname Research &amp; Directed Compendium (v34.0) &bull; Automated 100-Doc Harvester &amp; Reports</p>
       </div>
     </div>
 
@@ -84,11 +84,13 @@
         <button onclick="setScope('all')" id="scope-all" class="text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap" title="Show ALL world kings &amp; dynasties (connected + pending bridge)">All</button>
       </div>
 
-      <!-- 5-Way Primary View Switcher -->
+      <!-- 7-Way Primary View Switcher -->
       <div class="flex items-center gap-0.5 border border-[var(--border)] rounded-md p-0.5 bg-[var(--background)] overflow-x-auto">
         <button onclick="setMainView('tree')" id="view-tree" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)] whitespace-nowrap">Tree</button>
         <button onclick="setMainView('map')" id="view-map" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">Map</button>
         <button onclick="setMainView('royalty')" id="view-royalty" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">👑 Royalty &amp; Monarchs</button>
+        <button onclick="setMainView('spatafore')" id="view-spatafore" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">🛡️ Spatafore-Montenegro</button>
+        <button onclick="setMainView('research')" id="view-research" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">🔎 Research</button>
         <button onclick="setMainView('timeline')" id="view-timeline" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">Timeline</button>
         <button onclick="setMainView('directory')" id="view-directory" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">List</button>
       </div>
@@ -346,6 +348,64 @@
           </div>
         </div>
         <div id="royaltyBody" class="flex-1 overflow-y-auto thin-scroll p-4"></div>
+      </div>
+
+      <!-- 2C. SPATAFORE-MONTENEGRO FIVE-SURNAME LINEAGES VIEW -->
+      <div id="spataforeContainer" class="hidden w-full h-full flex flex-col overflow-hidden">
+        <div class="shrink-0 px-4 py-2.5 border-b border-[var(--border)] bg-[var(--card)] space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div>
+              <span class="font-bold text-sm">🛡️ Spatafore–Montenegro Five-Surname Noahic Lineages</span>
+              <span id="spataforeSummary" class="ml-2 text-[11px] font-mono text-[var(--muted-foreground)]">Spadafora • Montenegro • Hardwick • Romero • Vargas</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <input id="spataforeSearch" type="text" placeholder="Filter surname branches, places, ancestors..."
+                class="text-xs px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] w-56" />
+              <button onclick="setMainView('research')" class="text-xs px-2.5 py-1 rounded border border-[var(--primary)]/60 text-[var(--primary)] hover:bg-[var(--accent)] font-medium">🔎 Open Harvested Research</button>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-1 text-[11px]" id="spataforeSurnamePills">
+            <button onclick="setSpataforeFilter('all')" data-sf="all" class="sf-btn px-2.5 py-0.5 rounded border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">All 5 Surnames</button>
+            <button onclick="setSpataforeFilter('spadafora')" data-sf="spadafora" class="sf-btn px-2.5 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Spadafora / Spatafore</button>
+            <button onclick="setSpataforeFilter('montenegro')" data-sf="montenegro" class="sf-btn px-2.5 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Montenegro</button>
+            <button onclick="setSpataforeFilter('hardwick')" data-sf="hardwick" class="sf-btn px-2.5 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Hardwick / Hardidge</button>
+            <button onclick="setSpataforeFilter('romero')" data-sf="romero" class="sf-btn px-2.5 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Romero / Romano</button>
+            <button onclick="setSpataforeFilter('vargas')" data-sf="vargas" class="sf-btn px-2.5 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Vargas</button>
+          </div>
+        </div>
+        <div id="spataforeBody" class="flex-1 overflow-y-auto thin-scroll p-4 space-y-5"></div>
+      </div>
+
+      <!-- 2D. AUTOMATED RESEARCH HARVESTER TAB (MAX 100 DOCS IN SOURCES/) -->
+      <div id="researchContainer" class="hidden w-full h-full flex flex-col overflow-hidden">
+        <div class="shrink-0 px-4 py-2.5 border-b border-[var(--border)] bg-[var(--card)] space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-sm">🔎 Automated Genealogy Research Harvester</span>
+              <span id="researchCapBadge" class="text-[11px] font-mono px-2 py-0.5 rounded bg-[var(--primary)]/15 text-[var(--primary)] border border-[var(--primary)]/40 font-semibold">0 / 100 Max Docs</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <input id="researchSearch" type="text" placeholder="Search harvested titles, authors &amp; excerpts..."
+                class="text-xs px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] w-56" />
+              <button onclick="setMainView('spatafore')" class="text-xs px-2.5 py-1 rounded border border-[var(--border)] hover:bg-[var(--accent)] text-[var(--link)] font-medium">🛡️ View Lineage Branches</button>
+            </div>
+          </div>
+          <div class="w-full h-2 rounded-full bg-[var(--background)] border border-[var(--border)] overflow-hidden">
+            <div id="researchCapBar" class="h-full bg-[var(--primary)] transition-all duration-300" style="width:0%"></div>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+            <div class="flex flex-wrap items-center gap-1" id="researchSurnamePills">
+              <button onclick="setResearchFilter('all')" data-rf="all" class="rf-btn px-2 py-0.5 rounded border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">All Harvested</button>
+              <button onclick="setResearchFilter('spadafora')" data-rf="spadafora" class="rf-btn px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Spadafora (<span id="rcnt-spadafora">0</span>)</button>
+              <button onclick="setResearchFilter('montenegro')" data-rf="montenegro" class="rf-btn px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Montenegro (<span id="rcnt-montenegro">0</span>)</button>
+              <button onclick="setResearchFilter('hardwick')" data-rf="hardwick" class="rf-btn px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Hardwick (<span id="rcnt-hardwick">0</span>)</button>
+              <button onclick="setResearchFilter('romero')" data-rf="romero" class="rf-btn px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Romero (<span id="rcnt-romero">0</span>)</button>
+              <button onclick="setResearchFilter('vargas')" data-rf="vargas" class="rf-btn px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Vargas (<span id="rcnt-vargas">0</span>)</button>
+            </div>
+            <span id="researchServerBadge" class="font-mono text-[10px] text-[var(--muted-foreground)]">Checking local harvester server…</span>
+          </div>
+        </div>
+        <div id="researchBody" class="flex-1 overflow-y-auto thin-scroll p-4 space-y-4"></div>
       </div>
 
       <!-- 3. DEEP-TIME CHRONOLOGICAL TIMELINE VIEW -->
@@ -685,6 +745,12 @@ let activePathNodes = new Set();
 let activePathEdges = new Set();
 let pathOnlyMode = false;
 let sortedPathNodes = [];
+let RESEARCH_CATALOG = { max_docs: 100, total_docs: 0, by_surname: {}, documents: [] };
+let researchServerOnline = false;
+let researchFilter = "all";
+let spataforeFilter = "all";
+let liveIaResults = [];
+let researchActionMsg = "";
 
 let layoutPos = {};
 let panX = 40, panY = 30, scale = 0.65;
@@ -782,6 +848,7 @@ async function boot() {
     initUI();
     updateScopeUI();
     loadReportManifest();
+    loadResearchCatalog();
   } catch (err) {
     document.getElementById("inspector").innerHTML = `<div class="text-xs text-red-400">Failed to load data/world_genealogy.json: ${err.message}</div>`;
   }
@@ -869,6 +936,16 @@ function initUI() {
     clearTimeout(rSearchTimer);
     rSearchTimer = setTimeout(() => renderRoyalty(), 100);
   });
+  let sfSearchTimer = null;
+  document.getElementById("spataforeSearch")?.addEventListener("input", () => {
+    clearTimeout(sfSearchTimer);
+    sfSearchTimer = setTimeout(() => renderSpataforeMontenegro(), 100);
+  });
+  let rsSearchTimer = null;
+  document.getElementById("researchSearch")?.addEventListener("input", () => {
+    clearTimeout(rsSearchTimer);
+    rsSearchTimer = setTimeout(() => renderResearchTab(), 100);
+  });
 
   let searchTimer = null;
   document.getElementById("searchInput").addEventListener("input", (e) => {
@@ -879,6 +956,8 @@ function initUI() {
       render();
       if (mainView === "directory") renderDirectory();
       if (mainView === "royalty") renderRoyalty();
+      if (mainView === "spatafore") renderSpataforeMontenegro();
+      if (mainView === "research") renderResearchTab();
       if (mainView === "timeline") renderTimeline();
     }, 120);
   });
@@ -1139,6 +1218,8 @@ function setScope(scope) {
   updateScopeUI();
   if (mainView === "directory") renderDirectory();
   else if (mainView === "royalty") renderRoyalty();
+  else if (mainView === "spatafore") renderSpataforeMontenegro();
+  else if (mainView === "research") renderResearchTab();
   else if (mainView === "map") renderWorldMap();
   else if (mainView === "timeline") renderTimeline();
   else { render(); fitView(); }
@@ -1198,13 +1279,15 @@ function showBridgesSpotlight() {
 
 function setMainView(v) {
   mainView = v;
-  ["tree", "map", "royalty", "timeline", "directory"].forEach(k => {
+  ["tree", "map", "royalty", "spatafore", "research", "timeline", "directory"].forEach(k => {
     document.getElementById(`${k}Container`).classList.toggle("hidden", v !== k);
     const btn = document.getElementById(`view-${k}`);
     if (btn) btn.className = `view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium whitespace-nowrap ${v === k ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)] hover:bg-[var(--accent)]"}`;
   });
   if (v === "directory") renderDirectory();
   else if (v === "royalty") renderRoyalty();
+  else if (v === "spatafore") renderSpataforeMontenegro();
+  else if (v === "research") { checkResearchServer(); renderResearchTab(); }
   else if (v === "map") renderWorldMap();
   else if (v === "timeline") renderTimeline();
   else { resizeTreeCanvas(); render(); setTimeout(fitView, 30); }
@@ -1492,6 +1575,8 @@ function toggleAllTraditions() {
   if (mainView === "timeline") renderTimeline();
   if (mainView === "directory") renderDirectory();
   if (mainView === "royalty") renderRoyalty();
+  if (mainView === "spatafore") renderSpataforeMontenegro();
+  if (mainView === "research") renderResearchTab();
   if (mainView === "map") renderWorldMap();
 }
 
@@ -2083,6 +2168,488 @@ function renderRoyalty(keepLimit) {
     </div>`;
   }
   body.innerHTML = html;
+}
+
+// ---------------- SPATAFORE-MONTENEGRO FIVE-SURNAME LINEAGES RENDERER ----------------
+const FIVE_SURNAME_SECTIONS = [
+  {
+    key: "spadafora",
+    title: "1. Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+    subtitle: "Sicilian baronial & princely house ('spathēphoros' / sword-bearer), linking into Carolingian Vermandois -> Lancia (Aleramici), Emperor Frederick II & Byzantine Komnenian chronicles.",
+    accent: "#f59e0b",
+    branches: [
+      {
+        label: "Option A — Documented Royal Bloodline via Charlemagne, Yaroslav the Wise & Lancia (1282–1800)",
+        badge: "Documented Medieval Descent",
+        badgeClass: "bg-emerald-500/15 text-emerald-400 border-emerald-500/40",
+        nodeId: "sp57_princes_maletto_venetico",
+        altRoot: "sp57_pier_damiano_spadafora",
+        desc: "Noah -> Japheth -> Gomer -> Charlemagne -> Pepin of Italy -> Herbert I–IV -> Adelaide & Hugh of Vermandois (Yaroslav/Capet) -> Agnes + Boniface del Vasto -> Guglielmo of Busca -> Manfredo I & II Lancia -> Federico Lancia -> Costanza Lancia + Pier Damiano Spadafora (1282) -> Ruggiero -> Guglielmo -> Federico -> Corrado -> Princes of Maletto (1619) & Venetico (1629)."
+      },
+      {
+        label: "Option B — Traditional Byzantine Spathēphoros ('Sword-Bearer') & Imperial Service (1058–1230)",
+        badge: "Byzantine Chronicle & Court Service",
+        badgeClass: "bg-sky-500/15 text-sky-400 border-sky-500/40",
+        nodeId: "sp57_giovanni_spatafora_1230",
+        desc: "Traditional Sicilian nobiliaries (Mugnos, Inveges, Mango di Casalgerardo) derive the house from Basilio Spadafora, captain of the guard / sword-bearer under Emperor Isaac I Komnenos (c. 1058), leading to Giovanni Spatafora, documented secretary to Emperor Frederick II in Sicily (c. 1230)."
+      },
+      {
+        label: "Option C — Regional Sicilian & Calabrian Branches (Messina, Palermo & Cosenza Spatafore)",
+        badge: "Regional Civil & Cadet Option",
+        badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
+        nodeId: "sp57_calabria_sicily_spatafore",
+        desc: "Covers regional Sicilian (Spadafora town 1459, Messina, Palermo, Randazzo) and Calabrian (Cosenza / San Giovanni in Fiore) cadet and civil branches requiring 18th–19th c. Stato Civile parish proof to determine exact connection to the Maletto/Venetico stem."
+      }
+    ]
+  },
+  {
+    key: "montenegro",
+    title: "2. Montenegro (Balkan Crna Gora Royalty + Italian & Spanish Noble Lines)",
+    subtitle: "Encompasses three distinct historical tracks: the Balkan royal dynasties of Montenegro, the Genoese–Neapolitan patrician house, and the Galician–Asturian Casa de Montenegro.",
+    accent: "#38bdf8",
+    branches: [
+      {
+        label: "Option A — Royal Dynasties of Crna Gora / Montenegro (Vojislavljević -> Balšić -> Crnojević -> Petrović-Njegoš)",
+        badge: "Balkan Sovereign Line",
+        badgeClass: "bg-emerald-500/15 text-emerald-400 border-emerald-500/40",
+        nodeId: "mn57_queen_elena_montenegro",
+        desc: "Noah -> Japheth -> Slavs/Duklja (Stefan Vojislav 1042) & Serbia/Byzantium (Nemanjić -> Prince Lazar) -> House of Balšić (1356) -> House of Crnojević (1426) -> House of Petrović-Njegoš (King Nikola I) -> Queen Elena of Italy (Savoy) & Romanov Grand Duchesses Militza & Anastasia."
+      },
+      {
+        label: "Option B — Genoese-Neapolitan House (Riccardo da Montenegro 1248 -> Marquesses of Marigliano 1578)",
+        badge: "Italian Patrician Line",
+        badgeClass: "bg-sky-500/15 text-sky-400 border-sky-500/40",
+        nodeId: "mn57_girolamo_marigliano_1578",
+        desc: "Ligurian-Genoese noble house entering Southern Italy/Sicily in the Swabian court (Riccardo da Montenegro, Gran Giustiziere under Emperor Frederick II in 1248), later elevated by King Philip II to Marquess of Marigliano in Naples (1578)."
+      },
+      {
+        label: "Option C — Spanish Hidalgo Casa de Montenegro (Galicia & Asturias -> Americas)",
+        badge: "Galician Hidalgo Option",
+        badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
+        nodeId: "mn57_galicia_montenegro",
+        desc: "Noah -> Japheth -> Tubal (Mariana 1699) -> Visigoths & Don Pelayo -> Northwestern Iberian Casa de Montenegro (Sanjurjo-Montenegro & Verdes-Montenegro of Lugo, Cospeito & Mondoñedo)."
+      }
+    ]
+  },
+  {
+    key: "hardwick",
+    title: "3. Hardwick / Hardidge (Derbyshire Plantagenet Peerage & Colonial Virginia)",
+    subtitle: "Separates Bess of Hardwick's documented Plantagenet-to-Windsor royal line in Derbyshire from independent regional English & colonial Virginia Hardwick branches.",
+    accent: "#10b981",
+    branches: [
+      {
+        label: "Option A — Bess of Hardwick via Pinchbeck/Greene (Edward III -> Cavendish -> Queen Mother -> King Charles III)",
+        badge: "Documented Royal Gateway",
+        badgeClass: "bg-emerald-500/15 text-emerald-400 border-emerald-500/40",
+        nodeId: "hw57_bowes_lyon_queen_mother",
+        desc: "Noah -> Wessex -> Plantagenets (King Edward III) -> Greene & Elizabeth Pinchbeck -> John Hardwick Esq. -> Elizabeth 'Bess' of Hardwick (c. 1527–1608) + Sir William Cavendish -> 1st–4th Dukes of Devonshire -> Cavendish-Bentinck -> Cecilia -> Lady Elizabeth Bowes-Lyon (Queen Mother) -> Queen Elizabeth II & King Charles III."
+      },
+      {
+        label: "Option B — Tudor–Stuart Claimants via Elizabeth Cavendish & Charles Stuart (Lady Arbella Stuart)",
+        badge: "Tudor–Stuart Royal Tie",
+        badgeClass: "bg-sky-500/15 text-sky-400 border-sky-500/40",
+        nodeId: "hw57_arbella_stuart",
+        desc: "Bess's daughter Elizabeth Cavendish wed Charles Stuart, Earl of Lennox (grandson of Margaret Tudor & Henry VII), making Lady Arbella Stuart a direct royal claimant alongside King James VI & I."
+      },
+      {
+        label: "Option C — Colonial Virginia Immigrant Line (William Hardwick / Hardidge of Westmoreland Co., c. 1618–1668)",
+        badge: "Colonial American Option",
+        badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
+        nodeId: "hw57_william_hardwick_virginia",
+        desc: "Bristol/Gloucestershire merchant-planter settled in Maryland & Westmoreland County, Virginia (associate & executor for Nathaniel Pope, ancestor of George Washington); independent English farmstead stock distinct from Derbyshire's Hardwick Hall."
+      }
+    ]
+  },
+  {
+    key: "romero",
+    title: "4. Romero / Colonna Romano (Castile, Andalusia, New Mexico & Mediterranean)",
+    subtitle: "Traces Castilian hidalgo roots and the documented 1598 New Mexico founding line alongside parallel Italian Colonna Romano connections.",
+    accent: "#ec4899",
+    branches: [
+      {
+        label: "Option A — Castilian Hidalgo Roots -> Capt. Bartolomé Romero (1598 Oñate) -> Romero de Pedraza (New Mexico)",
+        badge: "Archival Colonial Pedigree",
+        badgeClass: "bg-emerald-500/15 text-emerald-400 border-emerald-500/40",
+        nodeId: "rm57_romero_de_pedraza",
+        desc: "Noah -> Japheth -> Tubal -> Reconquista Castile -> Capt. Bartolomé Romero (b. 1563 Corral de Almaguer, Toledo; 1598 Oñate expedition + Lucía López Robledo) -> Matías Romero + Doña Isabel de Pedraza -> 1693 Santa Fe Reconquest families."
+      },
+      {
+        label: "Option B — Independent Medieval Spanish Romero Hidalgos (Castile, Andalusia, Galicia & Aragon)",
+        badge: "Iberian Regional Option",
+        badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
+        nodeId: "rm57_medieval_spanish_romero",
+        desc: "Independent medieval Spanish lineages named for pilgrims ('romeros') to Rome or Jerusalem, proving hidalguía in Seville, Córdoba, Toledo, and Galicia."
+      },
+      {
+        label: "Option C — Mediterranean Colonna Romano House (1768 Spadafora–Ventimiglia Alliance)",
+        badge: "Mediterranean Allied Line",
+        badgeClass: "bg-sky-500/15 text-sky-400 border-sky-500/40",
+        nodeId: "rm57_mediterranean_romero_romano",
+        desc: "Tracks Eleonora Colonna Romano e Ventimiglia (marrying 7th Prince Federico Spadafora in 1768) separately from Spanish Romero branches."
+      }
+    ]
+  },
+  {
+    key: "vargas",
+    title: "5. Vargas (Casa de Vargas of Madrid, Seville 1248 & New Mexico 1692)",
+    subtitle: "One of Castile's most storied medieval knightly houses (Iván de Vargas, Garci & Diego Pérez de Vargas), culminating in Don Diego de Vargas of New Mexico.",
+    accent: "#a855f7",
+    branches: [
+      {
+        label: "Option A — Iván de Vargas (1083) -> Garci Pérez & Diego 'El Machuca' (1248) -> Don Diego de Vargas (New Mexico 1692)",
+        badge: "Documented Casa de Vargas",
+        badgeClass: "bg-emerald-500/15 text-emerald-400 border-emerald-500/40",
+        nodeId: "vg57_diego_de_vargas_nm",
+        desc: "Noah -> Japheth -> Tubal -> Alfonso VI / Castile (Iván de Vargas of Madrid, c. 1083) -> Ferdinand III's knights Garci Pérez de Vargas & Diego 'El Machuca' (Córdoba 1236 & Seville 1248) -> Casa de Vargas -> Don Diego de Vargas, Marqués de la Nava de Barcinas (1643–1704)."
+      },
+      {
+        label: "Option B — Broad Transatlantic Vargas Branches (Vargas Machuca, Extremadura & Latin America)",
+        badge: "Transatlantic Option",
+        badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
+        nodeId: "vg57_americas_vargas_branches",
+        desc: "Separate colonial Castilian, Extremaduran, and Andalusian Vargas branches spreading across New Spain, Colombia, Peru, Bolivia, and the American Southwest."
+      }
+    ]
+  }
+];
+
+function findDirectedNoahPathForUI(targetId) {
+  if (!nodesById[targetId] || !nodesById["bib_noah"]) return [];
+  const adj = {};
+  EDGES.forEach(e => {
+    const rt = e.relation_type || "parent_of";
+    const isLineage = rt === "parent_of" || rt === "successor_of";
+    if (!isLineage) return;
+    if (e.type !== "direct" && e.type !== "expansion" && e.type !== "cognate" && e.type !== "syncretic") return;
+    if (!adj[e.from]) adj[e.from] = [];
+    adj[e.from].push({ next: e.to, edge: e });
+  });
+  const q = [["bib_noah", [{ id: "bib_noah", edge: null }]]];
+  const vis = new Set(["bib_noah"]);
+  while (q.length) {
+    const [u, chain] = q.shift();
+    if (u === targetId) return chain;
+    for (const step of (adj[u] || [])) {
+      if (!vis.has(step.next)) {
+        vis.add(step.next);
+        q.push([step.next, [...chain, { id: step.next, edge: step.edge }]]);
+      }
+    }
+  }
+  return [];
+}
+
+function setSpataforeFilter(key) {
+  spataforeFilter = key;
+  document.querySelectorAll(".sf-btn").forEach(btn => {
+    const on = btn.dataset.sf === key;
+    btn.className = on
+      ? "sf-btn px-2.5 py-0.5 rounded border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold"
+      : "sf-btn px-2.5 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]";
+  });
+  renderSpataforeMontenegro();
+}
+
+function jumpToResearchSurname(key) {
+  researchFilter = key;
+  setMainView("research");
+  setResearchFilter(key);
+}
+
+function renderSpataforeMontenegro() {
+  const body = document.getElementById("spataforeBody");
+  if (!body) return;
+  const localQ = (document.getElementById("spataforeSearch")?.value || "").trim().toLowerCase();
+  const q = localQ || searchQuery;
+
+  const docsBySurname = RESEARCH_CATALOG?.by_surname || {};
+  const visibleSections = FIVE_SURNAME_SECTIONS.filter(sec => {
+    if (spataforeFilter !== "all" && sec.key !== spataforeFilter) return false;
+    if (!q) return true;
+    const blob = `${sec.title} ${sec.subtitle} ${sec.branches.map(b => `${b.label} ${b.desc}`).join(" ")}`.toLowerCase();
+    return blob.includes(q);
+  });
+
+  if (!visibleSections.length) {
+    body.innerHTML = `<div class="text-xs text-[var(--muted-foreground)] p-4">No surname lineage options match your filter.</div>`;
+    return;
+  }
+
+  body.innerHTML = visibleSections.map(sec => {
+    const docCnt = docsBySurname[sec.key] || 0;
+    const branchHtml = sec.branches.map(br => {
+      const node = nodesById[br.nodeId];
+      const chain = findDirectedNoahPathForUI(br.nodeId);
+      const chainPills = chain.length
+        ? `<div class="mt-2.5 p-2.5 rounded-md bg-[var(--background)] border border-[var(--card-border)] space-y-1.5">
+            <div class="text-[10px] font-semibold uppercase tracking-wide text-emerald-400">Directed Atlas Path from Noah (${chain.length - 1} steps)</div>
+            <div class="flex flex-wrap items-center gap-1 text-[11px]">
+              ${chain.map((step, i) => {
+                const sn = nodesById[step.id];
+                const nm = sn ? truncate(sn.name, 34) : step.id;
+                const arrow = i > 0 ? `<span class="text-[var(--muted-foreground)]">→</span>` : "";
+                return `${arrow}<button onclick="event.stopPropagation(); selectNode('${step.id}')" title="${escapeHtml(step.edge ? step.edge.label : nm)}" class="px-1.5 py-0.5 rounded border ${i === chain.length - 1 ? "border-[var(--primary)] text-[var(--primary)] font-semibold" : "border-[var(--border)] hover:border-[var(--link)]"} bg-[var(--card)]">${escapeHtml(nm)}</button>`;
+              }).join("")}
+            </div>
+          </div>`
+        : `<div class="mt-2 text-[11px] text-amber-400">Rebuilding / path pending — open node in Tree View.</div>`;
+
+      return `
+        <div class="p-3.5 rounded-lg border border-[var(--border)] bg-[var(--background)]/60 space-y-1.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="text-xs font-bold text-[var(--foreground)]">${escapeHtml(br.label)}</div>
+            <span class="text-[10px] px-2 py-0.5 rounded-full border font-semibold ${br.badgeClass}">${escapeHtml(br.badge)}</span>
+          </div>
+          <p class="text-[11px] leading-relaxed text-[var(--muted-foreground)]">${escapeHtml(br.desc)}</p>
+          ${chainPills}
+          ${node ? `
+            <div class="flex flex-wrap items-center gap-2 pt-1.5 text-[11px]">
+              <button onclick="selectNode('${br.nodeId}')" class="px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]">Inspect Node</button>
+              <button onclick="focusSubtree('${br.nodeId}')" class="px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90">Focus Family Tree</button>
+              <button onclick="traceFeaturedPath('bib_noah','${br.nodeId}')" class="px-2 py-0.5 rounded border border-emerald-500/40 text-emerald-400 hover:bg-[var(--accent)]">Highlight Noah Path</button>
+              <button onclick="jumpToNode('${br.nodeId}')" class="px-2 py-0.5 rounded border border-[var(--border)] text-[var(--link)] hover:bg-[var(--accent)] ml-auto">Locate on Atlas</button>
+            </div>` : ""}
+        </div>`;
+    }).join("");
+
+    return `
+      <section class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-3">
+        <div class="flex flex-wrap items-start justify-between gap-2 pb-2.5 border-b border-[var(--card-border)]">
+          <div>
+            <h2 class="text-sm font-bold flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:${sec.accent}"></span>
+              ${escapeHtml(sec.title)}
+            </h2>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">${escapeHtml(sec.subtitle)}</p>
+          </div>
+          <button onclick="jumpToResearchSurname('${sec.key}')" class="text-xs px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] shrink-0">
+            📚 ${docCnt} Harvested Docs →
+          </button>
+        </div>
+        <div class="space-y-3">${branchHtml}</div>
+      </section>`;
+  }).join("");
+}
+
+// ---------------- AUTOMATED RESEARCH HARVESTER RENDERER ----------------
+async function loadResearchCatalog() {
+  try {
+    const res = await fetch("./data/research_catalog.json?t=" + Date.now());
+    if (!res.ok) return;
+    RESEARCH_CATALOG = await res.json();
+    updateResearchCountsUI();
+    if (mainView === "research") renderResearchTab();
+    if (mainView === "spatafore") renderSpataforeMontenegro();
+  } catch (_) {}
+}
+
+function updateResearchCountsUI() {
+  const total = RESEARCH_CATALOG?.total_docs || (RESEARCH_CATALOG?.documents || []).length || 0;
+  const maxD = RESEARCH_CATALOG?.max_docs || 100;
+  const badge = document.getElementById("researchCapBadge");
+  const bar = document.getElementById("researchCapBar");
+  if (badge) badge.textContent = `${total} / ${maxD} Max Docs`;
+  if (bar) bar.style.width = `${Math.min(100, Math.round((total / maxD) * 100))}%`;
+  const byS = RESEARCH_CATALOG?.by_surname || {};
+  ["spadafora", "montenegro", "hardwick", "romero", "vargas"].forEach(k => {
+    const el = document.getElementById(`rcnt-${k}`);
+    if (el) el.textContent = byS[k] ?? 0;
+  });
+}
+
+async function checkResearchServer() {
+  const statusUrls = ["/api/research/status", "http://127.0.0.1:8765/api/research/status"];
+  const badge = document.getElementById("researchServerBadge");
+  researchServerOnline = false;
+  for (const url of statusUrls) {
+    try {
+      const res = await fetch(url, { method: "GET" });
+      if (res.ok) {
+        const j = await res.json();
+        if (j && j.ok) {
+          researchServerOnline = url.replace("/api/research/status", "");
+          if (badge) badge.innerHTML = `<span class="text-emerald-400">● Local Harvester Server Active (${j.total_docs}/${j.max_docs} docs in sources/)</span>`;
+          renderResearchTab();
+          return;
+        }
+      }
+    } catch (_) {}
+  }
+  if (badge) badge.innerHTML = `<span class="text-[var(--muted-foreground)]">Static Archive Catalog Mode • Start local harvester server to download new docs directly to sources/</span>`;
+  renderResearchTab();
+}
+
+function setResearchFilter(key) {
+  researchFilter = key;
+  document.querySelectorAll(".rf-btn").forEach(btn => {
+    const on = btn.dataset.rf === key;
+    btn.className = on
+      ? "rf-btn px-2 py-0.5 rounded border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold"
+      : "rf-btn px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]";
+  });
+  renderResearchTab();
+}
+
+async function triggerLocalHarvest() {
+  const surname = document.getElementById("harvestSurnameSel")?.value || "all";
+  const maxNew = Number(document.getElementById("harvestBatchCount")?.value || 10);
+  const customQuery = document.getElementById("harvestCustomQuery")?.value || "";
+  if (researchServerOnline === false) {
+    researchActionMsg = "Local harvester server is not running in this browser session. Run python scripts/research_server.py locally to download directly into sources/.";
+    renderResearchTab();
+    return;
+  }
+  researchActionMsg = "Harvesting Internet Archive genealogy documents into sources/research_harvest/ (capped at 100 total)…";
+  renderResearchTab();
+  try {
+    const res = await fetch(`${researchServerOnline}/api/research/harvest`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ surname, max_new: maxNew, custom_query: customQuery }),
+    });
+    const j = await res.json();
+    researchActionMsg = j.ok
+      ? `Harvest complete: added ${j.added} document(s). Total in sources/research_harvest/: ${j.total_docs} / ${j.max_docs}.`
+      : (j.error || "Harvest stopped at cap.");
+    await loadResearchCatalog();
+  } catch (err) {
+    researchActionMsg = `Harvest request error: ${err.message}`;
+  }
+  renderResearchTab();
+}
+
+async function runLiveArchiveSearch() {
+  const surname = document.getElementById("harvestSurnameSel")?.value || "all";
+  const qCustom = (document.getElementById("harvestCustomQuery")?.value || "").trim();
+  const baseMap = {
+    all: '("Spadafora" OR "Montenegro" OR "Hardwick" OR "Romero" OR "Vargas") AND (genealogy OR genealogia OR nobiliario OR pedigree)',
+    spadafora: '("Spadafora" OR "Spatafora" OR "Nobiliario di Sicilia") AND mediatype:texts',
+    montenegro: '("Montenegro") AND (genealogia OR Petrovic OR Crnojevic OR Galicia OR Marigliano) AND mediatype:texts',
+    hardwick: '("Bess of Hardwick" OR "Hardwick" genealogy OR Virginia) AND mediatype:texts',
+    romero: '("Romero") AND (genealogia OR "New Mexico" OR hidalguia) AND mediatype:texts',
+    vargas: '("Casa de Vargas" OR "Garci Perez de Vargas" OR "Diego de Vargas") AND mediatype:texts',
+  };
+  const q = qCustom ? `(${qCustom}) AND mediatype:texts` : (baseMap[surname] || baseMap.all);
+  researchActionMsg = "Querying live Internet Archive public-domain catalog…";
+  renderResearchTab();
+  try {
+    const url = `https://archive.org/advancedsearch.php?q=${encodeURIComponent(q)}&fl[]=identifier,title,creator,year,downloads&sort[]=downloads+desc&rows=12&output=json`;
+    const res = await fetch(url);
+    const data = await res.json();
+    liveIaResults = data?.response?.docs || [];
+    researchActionMsg = `Live Internet Archive preview returned ${liveIaResults.length} candidate texts.`;
+  } catch (err) {
+    researchActionMsg = `Live browser query failed (${err.message}).`;
+  }
+  renderResearchTab();
+}
+
+function copyHarvesterCmd() {
+  const surname = document.getElementById("harvestSurnameSel")?.value || "all";
+  const maxNew = Number(document.getElementById("harvestBatchCount")?.value || 10);
+  const total = RESEARCH_CATALOG?.total_docs || 0;
+  const cmd = `python scripts/research_harvester.py --surname ${surname} --max-total ${Math.min(100, total + maxNew)}`;
+  navigator.clipboard?.writeText(cmd);
+  researchActionMsg = `Copied CLI command: ${cmd}`;
+  renderResearchTab();
+}
+
+function renderResearchTab() {
+  const body = document.getElementById("researchBody");
+  if (!body) return;
+  updateResearchCountsUI();
+
+  const docs = RESEARCH_CATALOG?.documents || [];
+  const total = docs.length;
+  const maxD = RESEARCH_CATALOG?.max_docs || 100;
+  const remaining = Math.max(0, maxD - total);
+  const localQ = (document.getElementById("researchSearch")?.value || "").trim().toLowerCase();
+  const q = localQ || searchQuery;
+
+  const filtered = docs.filter(d => {
+    if (researchFilter !== "all" && d.surname !== researchFilter) return false;
+    if (!q) return true;
+    const blob = `${d.title} ${d.creator} ${d.surname} ${(d.excerpts || []).join(" ")} ${d.local_file}`.toLowerCase();
+    return blob.includes(q);
+  });
+
+  const controlsHtml = `
+    <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-bold">Automated 5-Surname Research Pipeline (Hard Cap: ${total} / ${maxD} Documents in <code class="text-[var(--primary)]">sources/research_harvest/</code>)</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Searches Internet Archive public-domain genealogies for <strong>Spadafora, Montenegro, Hardwick, Romero &amp; Vargas</strong>, downloads OCR text/PDFs to <code>sources/</code>, and indexes surname excerpts into the atlas.</p>
+        </div>
+        <span class="text-[11px] font-mono px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)]">${remaining} slots remaining</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-2 text-xs">
+        <select id="harvestSurnameSel" class="px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]">
+          <option value="all">All 5 Surnames (Balanced)</option>
+          <option value="spadafora">Spadafora / Spatafora</option>
+          <option value="montenegro">Montenegro</option>
+          <option value="hardwick">Hardwick / Hardidge</option>
+          <option value="romero">Romero / Romano</option>
+          <option value="vargas">Vargas</option>
+        </select>
+        <input id="harvestBatchCount" type="number" min="1" max="${Math.max(1, remaining)}" value="${Math.min(10, Math.max(1, remaining))}"
+          class="px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]" title="Max new documents to fetch (strict 100 total ceiling)" />
+        <input id="harvestCustomQuery" type="text" placeholder="Optional custom query (e.g. 'Bianca Lancia' OR 'Diego de Vargas')..."
+          class="md:col-span-2 px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder:text-[var(--placeholder)]" />
+      </div>
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <button onclick="triggerLocalHarvest()" ${remaining === 0 ? "disabled" : ""}
+          class="px-3 py-1.5 rounded font-semibold ${remaining === 0 ? "bg-[var(--accent)] text-[var(--muted-foreground)] cursor-not-allowed" : "bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90"}">
+          ${remaining === 0 ? "100 / 100 Harvest Cap Reached" : "⬇ Run Automated Harvest (Save to sources/)"}
+        </button>
+        <button onclick="runLiveArchiveSearch()" class="px-3 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--accent)] font-medium">
+          🌐 Preview Live Internet Archive Search
+        </button>
+        <button onclick="copyHarvesterCmd()" class="px-3 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--accent)] text-[var(--muted-foreground)]">
+          📋 Copy CLI Harvester Command
+        </button>
+      </div>
+      ${researchActionMsg ? `<div class="text-xs px-3 py-2 rounded bg-[var(--background)] border border-[var(--border)] text-[var(--link)]">${escapeHtml(researchActionMsg)}</div>` : ""}
+      ${liveIaResults.length ? `
+        <div class="pt-2 border-t border-[var(--card-border)] space-y-1.5">
+          <div class="text-[11px] font-semibold uppercase tracking-wide text-[var(--primary)]">Live Internet Archive Search Candidates (${liveIaResults.length})</div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+            ${liveIaResults.map(r => `
+              <a href="https://archive.org/details/${encodeURIComponent(r.identifier)}" target="_blank" rel="noopener"
+                class="p-2 rounded border border-[var(--card-border)] bg-[var(--background)] hover:border-[var(--primary)] text-xs block">
+                <div class="font-semibold text-[var(--link)] truncate">${escapeHtml(r.title || r.identifier)}</div>
+                <div class="text-[11px] text-[var(--muted-foreground)] truncate">${escapeHtml((Array.isArray(r.creator) ? r.creator.join(", ") : r.creator) || "Unknown Author")} • ${escapeHtml(r.year || "n.d.")}</div>
+              </a>`).join("")}
+          </div>
+        </div>` : ""}
+    </div>`;
+
+  const docsHtml = filtered.length
+    ? `<div class="grid grid-cols-1 lg:grid-cols-2 gap-3">` + filtered.map(d => {
+        const sizeKb = Math.max(1, Math.round((d.bytes || 0) / 1024));
+        const excerpts = (d.excerpts || []).slice(0, 2).map(ex =>
+          `<blockquote class="text-[11px] leading-relaxed text-[var(--muted-foreground)] pl-2.5 border-l-2 border-[var(--primary)]/50 italic">"…${escapeHtml(ex)}…"</blockquote>`
+        ).join("");
+        const crossKeys = Object.entries(d.cross_surname_hits || {}).map(([k, v]) => `${k}: ${v}`).join(" • ");
+        return `
+          <div class="p-3.5 rounded-xl border border-[var(--border)] bg-[var(--card)] space-y-2 flex flex-col justify-between">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                <span class="px-2 py-0.5 rounded-full bg-[var(--primary)]/15 text-[var(--primary)] border border-[var(--primary)]/40 font-semibold uppercase">${escapeHtml(d.surname)}</span>
+                <span class="font-mono text-[var(--muted-foreground)]">${escapeHtml((d.file_type || "txt").toUpperCase())} • ${sizeKb.toLocaleString()} KB • ${d.mention_count || 0} hits</span>
+              </div>
+              <div class="text-xs font-bold leading-snug">${escapeHtml(d.title)}</div>
+              <div class="text-[11px] text-[var(--muted-foreground)]">${escapeHtml(d.creator || "Archive Author")} ${d.year ? `(${escapeHtml(d.year)})` : ""} ${crossKeys ? `• Matches: <span class="text-[var(--foreground)]">${escapeHtml(crossKeys)}</span>` : ""}</div>
+              ${excerpts}
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[var(--card-border)] text-[11px]">
+              <span class="font-mono text-[10px] text-[var(--muted-foreground)] truncate max-w-[270px]" title="${escapeHtml(d.local_file || "")}">📁 ${escapeHtml(d.local_file || "")}</span>
+              <a href="${escapeHtml(d.source_url || "#")}" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline font-medium shrink-0">View Source Text →</a>
+            </div>
+          </div>`;
+      }).join("") + `</div>`
+    : `<div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-4 text-xs text-[var(--muted-foreground)]">No harvested documents match the active filter yet. Run the harvester or adjust your search filter.</div>`;
+
+  body.innerHTML = controlsHtml + docsHtml;
 }
 
 // ---------------- 60FPS CANVAS TREE RENDERER ----------------

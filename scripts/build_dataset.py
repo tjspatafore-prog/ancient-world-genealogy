@@ -53,6 +53,7 @@ from modules import (
     mod54_wave12_remaining_sources_deep_mine,
     mod55_wave13_wales_china_seasia_iceland_samaritan_chronicles,
     mod56_wave14_prophets_bochart_thucydides_polybius_caesar_mascou_francke,
+    mod57_spatafore_montenegro_five_surnames,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -204,6 +205,38 @@ EXPLICIT_EDGE_RELATIONS = {
     ("grk_julius_augustus", "bri_strutt_cassivellaunus_boadicea"): "foe_or_ally_of",
     ("mon_eng_ethelred2", "mon_eng_canute"): "successor_of",
     ("gael9_st_columba", "gael9_aedan_mac_gabrain"): "contemporary_of",
+    # mod57 Five-Surname exact non-parent_of relations
+    ("sp57_bianca_federico_lancia", "mon_hre_frederick2"): "spouse_of",
+    ("sp57_ruggiero_federico_spadafora", "sp57_corrado_marianna_maniaci"): "successor_of",
+    ("rom_constantine_byzantium", "sp57_basilio_spadafora_byz"): "successor_of",
+    ("mon_rom_alexios1", "sp57_basilio_spadafora_byz"): "contemporary_of",
+    ("sp57_basilio_spadafora_byz", "sp57_giovanni_spatafora_1230"): "successor_of",
+    ("mon_hre_frederick2", "sp57_giovanni_spatafora_1230"): "contemporary_of",
+    ("sp57_giovanni_spatafora_1230", "sp57_pier_damiano_spadafora"): "successor_of",
+    ("sp57_princes_maletto_venetico", "sp57_calabria_sicily_spatafore"): "successor_of",
+    ("mn57_vojislavljevic_duklja", "mn57_balsic_zeta"): "successor_of",
+    ("roy11_stefan_dusan", "mn57_balsic_zeta"): "successor_of",
+    ("roy11_prince_lazar_kosovo", "mn57_balsic_zeta"): "spouse_of",
+    ("mn57_balsic_zeta", "mn57_crnojevic_montenegro"): "successor_of",
+    ("mn57_crnojevic_montenegro", "mn57_petrovic_njegos"): "successor_of",
+    ("mn57_queen_elena_montenegro", "roy11_umberto1_victor3"): "spouse_of",
+    ("mn57_queen_elena_montenegro", "pc_romanovs_late"): "spouse_of",
+    ("eur9_roger2_sicily", "mn57_riccardo_montenegro_1248"): "successor_of",
+    ("mon_hre_frederick2", "mn57_riccardo_montenegro_1248"): "contemporary_of",
+    ("mn57_riccardo_montenegro_1248", "mn57_girolamo_marigliano_1578"): "successor_of",
+    ("esp_ferdinand_isabella_habsburg", "mn57_girolamo_marigliano_1578"): "contemporary_of",
+    ("esp_pelayo_castile_aragon", "mn57_galicia_montenegro"): "successor_of",
+    ("eng_plantagenet_kings", "hw57_english_hardwick_roots"): "successor_of",
+    ("gael9_mary_queen_scots", "hw57_bess_of_hardwick"): "contemporary_of",
+    ("hw57_bowes_lyon_queen_mother", "roy6_george6"): "spouse_of",
+    ("hw57_english_hardwick_roots", "hw57_william_hardwick_virginia"): "successor_of",
+    ("hw57_william_hardwick_virginia", "fam6_george_washington"): "contemporary_of",
+    ("esp_pelayo_castile_aragon", "rm57_medieval_spanish_romero"): "successor_of",
+    ("rm57_medieval_spanish_romero", "rm57_mediterranean_romero_romano"): "successor_of",
+    ("rm57_mediterranean_romero_romano", "sp57_princes_maletto_venetico"): "spouse_of",
+    ("esp_pelayo_castile_aragon", "vg57_ivan_de_vargas_madrid"): "successor_of",
+    ("vg57_diego_de_vargas_nm", "rm57_romero_de_pedraza"): "contemporary_of",
+    ("vg57_vargas_castile_extremadura", "vg57_americas_vargas_branches"): "successor_of",
 }
 
 
@@ -1507,6 +1540,7 @@ def main():
         mod54_wave12_remaining_sources_deep_mine.build_module(),
         mod55_wave13_wales_china_seasia_iceland_samaritan_chronicles.build_module(),
         mod56_wave14_prophets_bochart_thucydides_polybius_caesar_mascou_francke.build_module(),
+        mod57_spatafore_montenegro_five_surnames.build_module(),
     ]
 
     for mod in modules:
@@ -1634,8 +1668,8 @@ def main():
 
     compiled = {
         "metadata": {
-            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.2)",
-            "version": "33.2.0",
+            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Five-Surname Research Compendium (v34.0)",
+            "version": "34.0.0",
             "counts": {
                 "total": len(all_nodes),
                 "biblicalConnected": bib_count,

@@ -95,7 +95,9 @@ def main():
         arc_refs = re.findall(r'from:"(pin_[^"]+)",\s*to:"(pin_[^"]+)"', js)
         bad_arcs = [(a, b) for a, b in arc_refs if a not in pin_ids or b not in pin_ids]
         assert not bad_arcs, f"Broken World Map arc pin IDs: {bad_arcs}"
-        print(f"\nUI VERIFIED OK: JS syntax valid + all {len(pins)} World Map pins & {len(arc_refs)} arcs resolve cleanly")
+        for req_id in ("view-spatafore", "spataforeContainer", "view-research", "researchContainer"):
+            assert req_id in html, f"Missing v34 UI container/tab id in index.html: {req_id}"
+        print(f"\nUI VERIFIED OK: JS syntax valid + all {len(pins)} World Map pins & {len(arc_refs)} arcs + Spatafore-Montenegro & Research tabs resolve cleanly")
 
     # Enforce Adam & Noahic connectivity across all core/Noahic modules while tracking Pending Bridge items
     non_dna_ids = {n["id"] for n in nodes if n["tradition"] != "dna"}
@@ -243,8 +245,15 @@ def main():
         ("bib_noah", "bch14_bochart_gades_tartessus", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Canaan/Tarshish -> Phoenician Gades & Tartessus (Bochart)"),
         ("bib_japheth", "thu14_pericles_aspasia", {"direct", "expansion", "cognate", "syncretic"}, "Japheth -> Themistocles -> Pericles & Aspasia (Thucydides)"),
         ("bib_japheth", "ger14_arminius_cherusci", {"direct", "expansion", "cognate", "syncretic"}, "Japheth -> Augustus -> Arminius of the Cherusci (Mascou 1737)"),
-        ("bib_noah", "tib14_yeshe_o_guge", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Manu -> Nyima-Gon -> King Yeshe-O of Guge (Francke)"),
+        ("bib_japheth", "tib14_yeshe_o_guge", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Manu -> Nyima-Gon -> King Yeshe-O of Guge (Francke)"),
         ("bib_japheth", "eur14_charles7_joan_of_arc", {"direct", "expansion", "cognate", "syncretic"}, "Japheth -> Charlemagne -> King Charles VII & Joan of Arc (Mezeray)"),
+        ("bib_noah", "sp57_princes_maletto_venetico", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Charlemagne -> Vermandois -> Lancia -> Pier Damiano Spadafora -> Princes of Maletto & Venetico"),
+        ("bib_noah", "mn57_petrovic_njegos", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Duklja/Serbia -> Balsic -> Crnojevic -> Royal House of Petrovic-Njegos (Montenegro)"),
+        ("bib_noah", "mn57_galicia_montenegro", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Tubal -> Spain -> Casa de Montenegro of Galicia & Asturias"),
+        ("bib_noah", "hw57_bess_of_hardwick", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Edward III -> Pinchbeck -> Bess of Hardwick (Derbyshire)"),
+        ("bib_noah", "hw57_william_hardwick_virginia", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Plantagenet/English Roots -> William Hardwick of Westmoreland Co., Virginia"),
+        ("bib_noah", "rm57_romero_de_pedraza", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Spain -> Capt. Bartolome Romero (1598 Onate) -> Romero de Pedraza (New Mexico)"),
+        ("bib_noah", "vg57_diego_de_vargas_nm", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Spain -> Casa de Vargas (Seville 1248) -> Don Diego de Vargas (New Mexico 1692)"),
     ]
 
     print("\nSample Cross-Tradition Ancestry Paths:")
@@ -369,9 +378,26 @@ def main():
         aedan_hist = {h["id"] for h in rec_by_id["gael9_aedan_mac_gabrain"]["historical_links"]}
         assert "gael9_st_columba" not in aedan_preds and "gael9_st_columba" in aedan_hist, "St. Columba still in King Aedan predecessors!"
 
+        # v34.0 Five-Surname & Research Harvester Catalog Regression Assertions
+        cat_path = Path(__file__).resolve().parent.parent / "data" / "research_catalog.json"
+        assert cat_path.exists(), "Missing data/research_catalog.json"
+        cat = json.loads(cat_path.read_text(encoding="utf-8"))
+        assert cat.get("max_docs") == 100, f"Expected max_docs == 100, got {cat.get('max_docs')}"
+        cat_docs = cat.get("documents", [])
+        assert 1 <= len(cat_docs) <= 100, f"Harvested doc count out of bounds: {len(cat_docs)}"
+        for sk in ("spadafora", "montenegro", "hardwick", "romero", "vargas"):
+            assert cat.get("by_surname", {}).get(sk, 0) > 0, f"Missing harvested docs for surname {sk}"
+
+        assert "mon_hre_frederick2" not in {k["id"] for k in rec_by_id["sp57_bianca_federico_lancia"]["offspring"]}, "Frederick II leaked into Lancia offspring!"
+        assert "mon_hre_frederick2" in {s["id"] for s in rec_by_id["sp57_bianca_federico_lancia"]["spouses"]}, "Frederick II missing from Bianca Lancia spouses!"
+        assert "roy11_umberto1_victor3" not in {k["id"] for k in rec_by_id["mn57_queen_elena_montenegro"]["offspring"]}, "Savoy kings leaked into Queen Elena offspring!"
+        assert "fam6_george_washington" not in {k["id"] for k in rec_by_id["hw57_william_hardwick_virginia"]["offspring"]}, "George Washington leaked into William Hardwick offspring!"
+        assert "rm57_romero_de_pedraza" not in {k["id"] for k in rec_by_id["vg57_diego_de_vargas_nm"]["offspring"]}, "Romero de Pedraza leaked into Diego de Vargas offspring!"
+
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
-            f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}) + V33.2 REGRESSION SUITE OK"
+            f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}), "
+            f"Research Catalog ({len(cat_docs)}/100 docs) + V34.0 REGRESSION SUITE OK"
         )
 
 
