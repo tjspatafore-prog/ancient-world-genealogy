@@ -298,6 +298,7 @@ def main():
             "unb_kor_wang_geon", "unb_kor_yi_seonggye", "sam13_norden_ramesses3_medinet",
             "jos_labashi_marduk", "lka8_devanampiya_tissa", "tib8_trisong_detsen",
             "chr13_ussher_annals_4004", "bch14_bochart_phaleg_table",
+            "eur14_fredegund_brunhilda_franks", "eur14_dagobert1_charles_martel",
         }
         assert not (deprecated_ids & set(nodes_by_id)), f"Deprecated dup IDs still present: {deprecated_ids & set(nodes_by_id)}"
         assert sum(1 for r in jsonl_rows if r["tradition"] == "americas_pacific") == 0, "Expected 0 americas_pacific biblically connected records"
@@ -322,9 +323,33 @@ def main():
         meth_kids = {k["id"] for k in rec_by_id["bib_methuselah"]["offspring"]}
         assert "chn_chu_zhurong" not in meth_kids, "Pengzu motif parallel leaked into Methuselah offspring!"
 
+        # v33.1 Audit Regression Assertions (5 Gemini Findings)
+        odin_path = rec_by_id["eur_odin_ask_embla"]["lineage_path_from_adam"]
+        for bad in ("Eliakim", "Burna-Buriash", "Twosret", "Akhenaten"):
+            assert bad not in odin_path, f"Odin still routed via synchronism {bad}: {odin_path}"
+        aeneas_path = rec_by_id["grk_aeneas"]["lineage_path_from_adam"]
+        assert "Dido" not in aeneas_path and "Javan" in aeneas_path and "Dardanus" in aeneas_path, f"Aeneas path broken: {aeneas_path}"
+        assert len(rec_by_id["nt_jesus"]["offspring"]) == 0, f"Jesus should have 0 parent_of offspring, got {rec_by_id['nt_jesus']['offspring']}"
+        assert rec_by_id["nt_cradock_apostolic_missions"]["node_type"] == "source_meta", "Cradock should be source_meta"
+
+        oengus_preds = {p["id"] for p in rec_by_id["cel13_oengus1_picts"]["predecessors"]}
+        oengus_succs = {s["id"] for s in rec_by_id["cel13_oengus1_picts"]["successors"]}
+        assert "cel13_bridei_mac_maelchon" in oengus_preds and "cel13_bridei_mac_maelchon" not in oengus_succs, "Predecessors/Successors split failed on Oengus I"
+
+        wenc_path = rec_by_id["eur6_st_wenceslas1"]["lineage_path_from_adam"]
+        for bad in ("Henry II", "Eleanor", "Bela III"):
+            assert bad not in wenc_path, f"St. Wenceslas routed via later monarch {bad}: {wenc_path}"
+        merovech_ids = [s["id"] for s in rec_by_id["mer8_merovech"]["shortest_path_from_adam"]]
+        assert "mon_fra_clovis1" not in merovech_ids and "eur_greg_merovingians" not in merovech_ids, f"Merovech routed backward via Clovis I: {rec_by_id['mer8_merovech']['lineage_path_from_adam']}"
+
+        assert "ger14_widukind_saxony" not in {k["id"] for k in rec_by_id["mon_fra_charlemagne"]["offspring"]}, "Widukind in Charlemagne offspring!"
+        theo_kids2 = {k["id"] for k in rec_by_id["got8_theodoric_great"]["offspring"]}
+        assert not (theo_kids2 & {"ger14_kniva_fritigern_goths", "ger14_radagaisus_stilicho"}), "Earlier Gothic foes in Theoderic offspring!"
+        assert "mer8_fredegund" not in {k["id"] for k in rec_by_id["mon_fra_clovis1"]["offspring"]}, "Fredegund leaked into Clovis I offspring!"
+
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
-            f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}) + V33 REGRESSION SUITE OK"
+            f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}) + V33.1 REGRESSION SUITE OK"
         )
 
 

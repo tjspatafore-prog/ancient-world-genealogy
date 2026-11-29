@@ -82,6 +82,26 @@ def sanitize_pdf_text(text: str) -> str:
     return out
 
 
+def parse_start_year(era_str: str):
+    import re
+    if not era_str:
+        return None
+    s = str(era_str)
+    m = re.search(r"(-?\d{1,5})\s*(?:[-–—]\s*\d{1,5}\s*)?\s*BCE\b", s, re.I)
+    if m:
+        return -abs(int(m.group(1)))
+    m = re.search(r"(\d{1,4})(?:\s*[-–—]\s*\d{1,4})?\s*CE\b", s, re.I)
+    if m:
+        return int(m.group(1))
+    m = re.search(r"(\d{1,2})(?:st|nd|rd|th)\s+c(?:entury|\.)\s*BCE\b", s, re.I)
+    if m:
+        return -int(m.group(1)) * 100
+    m = re.search(r"(\d{1,2})(?:st|nd|rd|th)\s+c(?:entury|\.)\s*CE\b", s, re.I)
+    if m:
+        return (int(m.group(1)) - 1) * 100
+    return None
+
+
 def compute_directed_paths(nodes_by_id: dict, edges: list, start_id: str = "bib_adam"):
     """3-pass strictly directed chronological lineage & historical path solver.
 
@@ -123,6 +143,16 @@ def compute_directed_paths(nodes_by_id: dict, edges: list, start_id: str = "bib_
         if d > dist.get(u, float("inf")):
             continue
         for v, edge, w in fwd_lineage.get(u, []):
+            y_u = parse_start_year(nodes_by_id[u].get("era", ""))
+            y_v = parse_start_year(nodes_by_id[v].get("era", ""))
+            if (
+                nodes_by_id[u].get("node_type") == "person"
+                and nodes_by_id[v].get("node_type") == "dynasty_cluster"
+                and y_u is not None
+                and y_v is not None
+                and y_u > y_v + 50
+            ):
+                continue
             nd = d + w
             nh = h + 1
             if nd < dist.get(v, float("inf")) or (nd == dist.get(v, float("inf")) and nh < hops.get(v, 9999)):
@@ -245,6 +275,7 @@ def load_biblical_graph():
 
     parents_of = defaultdict(list)
     offspring_of = defaultdict(list)
+    predecessors_of = defaultdict(list)
     successors_of = defaultdict(list)
     spouses_of = defaultdict(list)
     historical_of = defaultdict(list)
@@ -261,7 +292,7 @@ def load_biblical_graph():
             parents_of[e["to"]].append(in_item)
             offspring_of[e["from"]].append(out_item)
         elif rt == "successor_of":
-            successors_of[e["to"]].append({**in_item, "direction": "predecessor"})
+            predecessors_of[e["to"]].append({**in_item, "direction": "predecessor"})
             successors_of[e["from"]].append({**out_item, "direction": "successor"})
         elif rt == "spouse_of":
             spouses_of[e["from"]].append(out_item)
@@ -302,11 +333,12 @@ def load_biblical_graph():
             pinfo = paths[nid]
             pars = parents_of[nid]
             kids = offspring_of[nid]
+            preds = predecessors_of[nid]
             succs = successors_of[nid]
             sps = spouses_of[nid]
             hists = historical_of[nid]
             plls = parallels_of[nid]
-            total_conn = len(pars) + len(kids) + len(succs) + len(sps) + len(hists) + len(plls)
+            total_conn = len(pars) + len(kids) + len(preds) + len(succs) + len(sps) + len(hists) + len(plls)
             rec = {
                 "id": nid,
                 "name": str(n["name"]),
@@ -328,6 +360,8 @@ def load_biblical_graph():
                 "parents": pars,
                 "offspring_count": len(kids),
                 "offspring": kids,
+                "predecessor_count": len(preds),
+                "predecessors": preds,
                 "successor_count": len(succs),
                 "successors": succs,
                 "spouse_count": len(sps),
@@ -400,6 +434,8 @@ def write_markdown_report(data, pending_nodes, bib_edges, records, grouped_recor
                 f"- **Parents ({r['parent_count']}):** {fmt_link_list(r['parents'], 'None / Root or Preceding Anchor')}",
                 f"- **Offspring ({r['offspring_count']}):** {fmt_link_list(r['offspring'], 'None / Terminal Leaf')}",
             ])
+            if r["predecessors"]:
+                lines.append(f"- **Dynastic / Office Predecessors ({r['predecessor_count']}):** {fmt_link_list(r['predecessors'], 'None')}")
             if r["successors"]:
                 lines.append(f"- **Dynastic / Office Successors ({r['successor_count']}):** {fmt_link_list(r['successors'], 'None')}")
             if r["spouses"]:
@@ -437,6 +473,8 @@ def write_csv_report(records):
         "parents",
         "offspring_count",
         "offspring",
+        "predecessor_count",
+        "predecessors",
         "successor_count",
         "successors",
         "spouse_count",
@@ -472,8 +510,10 @@ def write_csv_report(records):
                 "parents": "; ".join(f"{p['name']} [{p['id']}]" for p in r["parents"]),
                 "offspring_count": r["offspring_count"],
                 "offspring": "; ".join(f"{k['name']} [{k['id']}]" for k in r["offspring"]),
+                "predecessor_count": r["predecessor_count"],
+                "predecessors": "; ".join(f"{p['name']} [{p['id']}]" for p in r["predecessors"]),
                 "successor_count": r["successor_count"],
-                "successors": "; ".join(f"{s['name']} [{s['id']}] ({s['direction']})" for s in r["successors"]),
+                "successors": "; ".join(f"{s['name']} [{s['id']}]" for s in r["successors"]),
                 "spouse_count": r["spouse_count"],
                 "spouses": "; ".join(f"{s['name']} [{s['id']}]" for s in r["spouses"]),
                 "historical_count": r["historical_count"],
@@ -711,11 +751,12 @@ def build_cover_html(data, pending_nodes, bib_edges, records, grouped_records) -
     for sid in stem_ids:
         r = by_id.get(sid)
         if r:
+            desc_col = '; '.join(k['name'] for k in r['offspring'][:4]) if r['offspring'] else 'None (Spiritual / Apostolic Succession)'
             stem_rows.append(
                 f"<tr><td><b>{esc(sanitize_pdf_text(r['name']))}</b></td>"
                 f"<td>{esc(sanitize_pdf_text(r['era_years']))}</td>"
                 f"<td style='text-align:right'>{r['offspring_count']}</td>"
-                f"<td>{esc(sanitize_pdf_text('; '.join(k['name'] for k in r['offspring'][:4])))}</td></tr>"
+                f"<td>{esc(sanitize_pdf_text(desc_col))}</td></tr>"
             )
 
     pending_summary = ", ".join(
@@ -793,6 +834,8 @@ def format_pdf_record(r: dict) -> str:
         parts.append(f'<div class="rec-line"><span class="lbl-par">Parents ({r["parent_count"]}):</span> {esc(sanitize_pdf_text(par_txt))}</div>')
     if r["offspring"]:
         parts.append(f'<div class="rec-line"><span class="lbl-kid">Offspring ({r["offspring_count"]}):</span> {esc(sanitize_pdf_text(join_items(r["offspring"], 8)))}</div>')
+    if r["predecessors"]:
+        parts.append(f'<div class="rec-line"><span class="lbl-par">Predecessors ({r["predecessor_count"]}):</span> {esc(sanitize_pdf_text(join_items(r["predecessors"], 6)))}</div>')
     if r["successors"]:
         parts.append(f'<div class="rec-line"><span class="lbl-suc">Successors ({r["successor_count"]}):</span> {esc(sanitize_pdf_text(join_items(r["successors"], 6)))}</div>')
     if r["spouses"]:

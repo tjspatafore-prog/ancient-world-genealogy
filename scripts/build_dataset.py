@@ -97,6 +97,8 @@ CANONICAL_MERGES = {
     "tib8_trisong_detsen": "ind5_trisong_detsen",
     "chr13_ussher_annals_4004": "ush_ussher_annals_4004",
     "bch14_bochart_phaleg_table": "chr_bochart_phaleg_canaan",
+    "eur14_fredegund_brunhilda_franks": "mer8_fredegund",
+    "eur14_dagobert1_charles_martel": "mon_fra_charles_martel",
 }
 
 SOURCE_META_IDS = {
@@ -136,6 +138,7 @@ SOURCE_META_IDS = {
     "bch14_bochart_dodanim_rhodes",
     "bch14_bochart_ophir_arabia_india",
     "bch14_bochart_put_libya_mauretania",
+    "nt_cradock_apostolic_missions",
 }
 
 
@@ -174,6 +177,28 @@ EXPLICIT_EDGE_RELATIONS = {
     ("rus_yaroslav_wise", "eur42_almos_arpad_stephen"): "spouse_of",
     ("eur5_king_arthur", "ger14_cassivellaunus_britain"): "contemporary_of",
     ("eur_wessex_alfred_norman", "ger14_boudica_caratacus"): "contemporary_of",
+    ("jas_eliakim", "bib_shem"): "spouse_of",
+    ("babr_3_10_burna_buriash_ii_amarna_lett", "eg_akhenaten"): "contemporary_of",
+    ("egr_nk_16_queen_twosret_thuoris_dyn_xi", "grk_priam_hector"): "contemporary_of",
+    ("eg_dyn19_complete", "grk_priam_hector"): "contemporary_of",
+    ("grk_dido_carthage", "grk_aeneas"): "contemporary_of",
+    ("nt_jesus", "nt_remaining_apostles"): "successor_of",
+    ("nt_jesus", "bib16_apo_18_lazarus_martha_mary_of_betha"): "contemporary_of",
+    ("nt_jesus", "nt2_simon_cyrene"): "contemporary_of",
+    ("nt_jesus", "nt2_philip_evangelist"): "successor_of",
+    ("nt_jesus", "apo12_king_xerxes_persia"): "foe_or_ally_of",
+    ("nt_jesus", "apo12_julius_africanus"): "contemporary_of",
+    ("syr_magi_kings", "nt_jesus"): "contemporary_of",
+    ("dut_herodian_nt_priests", "nt_jesus"): "contemporary_of",
+    ("eur42_bela3_louis_great", "eur42_premysl_wenceslas"): "spouse_of",
+    ("mon_fra_clovis1", "eur_greg_merovingians"): "contemporary_of",
+    ("eur_greg_merovingians", "mer8_merovech"): "contemporary_of",
+    ("eur_lom_alboin_authari", "eur_lom_rothari_liutprand"): "successor_of",
+    ("irl_breoghan_milesius", "irl_milesian_sons"): "parent_of",
+    ("mon_fra_charlemagne", "ger14_widukind_saxony"): "foe_or_ally_of",
+    ("got8_theodoric_great", "ger14_kniva_fritigern_goths"): "contemporary_of",
+    ("got8_theodoric_great", "ger14_radagaisus_stilicho"): "contemporary_of",
+    ("mon_fra_clovis1", "mer8_fredegund"): "contemporary_of",
 }
 
 
@@ -187,6 +212,8 @@ def classify_relation_type(e: dict, nodes_by_id: dict) -> str:
     src_n = nodes_by_id.get(e["from"])
     dst_n = nodes_by_id.get(e["to"])
     if (src_n and src_n.get("node_type") == "source_meta") or (dst_n and dst_n.get("node_type") == "source_meta"):
+        return "contemporary_of"
+    if lbl.startswith("Earlier ") or lbl.startswith("Preceding "):
         return "contemporary_of"
     if t == "parallel" or re.search(r"\b(parallel|motif|longevity|archetyp|analog)\b", lbl, re.I):
         return "motif_parallel"
@@ -1536,6 +1563,9 @@ def main():
         ("bib_noah", "kor_hwanin_hwanung", "syncretic", "Post-Flood eastern foundation horizon -> Hwanin & Hwanung"),
         ("jas_tog_ongal", "eur6_almos", "syncretic", "Hungarian Chronicle (Kézai / Book of Jasher): Onogurs (Ongal) -> Grand Prince Álmos of Hungary"),
         ("eur5_beli_mawr", "ger14_cassivellaunus_britain", "expansion", "Catuvellauni Royal Stem (Beli Mawr Horizon -> Cassivellaunus, 54 BCE)"),
+        ("bib_javan", "grk_dardanus_tros", "syncretic", "Josephus Ant. I.6 & Eusebius: Japheth -> Javan -> Aegean & Dardanian Trojan Stem"),
+        ("rus_japheth_slavs", "eur42_premysl_wenceslas", "expansion", "Russian Primary Chronicle pp. 51-53: Japheth -> Slavs (Czechs & Moravians) -> Premyslid Bohemia"),
+        ("eur_merovingian_carolingian", "mer8_merovech", "direct", "Merovingian Royal Stem -> King Merovech (fl. 448 CE)"),
     ]
     raw_edges = list(all_edges) + [E(s, t, lt, lbl) for s, t, lt, lbl in extra_chron_edges]
 
@@ -1599,8 +1629,8 @@ def main():
 
     compiled = {
         "metadata": {
-            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.0)",
-            "version": "33.0.0",
+            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.1)",
+            "version": "33.1.0",
             "counts": {
                 "total": len(all_nodes),
                 "biblicalConnected": bib_count,

@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.0)",
-    "version": "33.0.0",
+    "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Semantic Compendium (v33.1)",
+    "version": "33.1.0",
     "counts": {
-      "total": 4476,
-      "biblicalConnected": 4349,
+      "total": 4474,
+      "biblicalConnected": 4347,
       "pendingBridge": 110,
       "dna": 17
     },
@@ -38314,7 +38314,7 @@
       ],
       "notes": "Cradock maps all five missionary journeys of Apostle Paul (Syria, Cyprus, Galatia, Macedonia, Greece, Ephesus & Rome), alongside the churches founded by Peter, James, John, and the Twelve Apostles.",
       "major": true,
-      "node_type": "person",
+      "node_type": "source_meta",
       "biblicalConnected": true
     },
     {
@@ -41322,9 +41322,10 @@
       "role": "Sovereign / Monarch",
       "sources": [
         "Mézeray 1683",
-        "Modern Universal History Vol. 9"
+        "Modern Universal History Vol. 9",
+        "Francois Eudes de Mezeray, General Chronological History of France (1683)"
       ],
-      "notes": "Charles Martel (Tours, 732 CE) (Mézeray 1683, Modern Universal History Vol. 9).",
+      "notes": "Charles Martel (Tours, 732 CE) (Mézeray 1683, Modern Universal History Vol. 9). | Pepin of Herstal unified Austrasia-Neustria after Merovingian ascendancy; his son Charles Martel won Tours/Poitiers (732 CE).",
       "major": false,
       "node_type": "person",
       "biblicalConnected": true
@@ -66528,10 +66529,11 @@
       "era": "d. 597 CE",
       "role": "Frankish Queen Regent",
       "sources": [
-        "Gregory of Tours"
+        "Gregory of Tours",
+        "Francois Eudes de Mezeray, General Chronological History of France (1683)"
       ],
-      "notes": "Arch-rival of Brunhilda; secured the Frankish throne for her son Chlothar II.",
-      "major": false,
+      "notes": "Arch-rival of Brunhilda; secured the Frankish throne for her son Chlothar II. | Governing Queen of Neustria and fierce rival of Brunhilda across Mezeray's First Race (561-597 CE); mother of Chlothar II.",
+      "major": true,
       "node_type": "person",
       "biblicalConnected": true
     },
@@ -77397,38 +77399,6 @@
       "biblicalConnected": true
     },
     {
-      "id": "eur14_fredegund_brunhilda_franks",
-      "name": "Queen Fredegund of Neustria (Consort of Chilperic I & Mother of Chlothar II)",
-      "altNames": [],
-      "tradition": "europe_norse",
-      "tier": 19,
-      "era": "c. 543 - 597 CE",
-      "role": "Merovingian Regent Queen of Neustria (Mezeray 1683)",
-      "sources": [
-        "Francois Eudes de Mezeray, General Chronological History of France (1683)"
-      ],
-      "notes": "Governing Queen of Neustria and fierce rival of Brunhilda across Mezeray's First Race (561-597 CE); mother of Chlothar II.",
-      "major": true,
-      "node_type": "person",
-      "biblicalConnected": true
-    },
-    {
-      "id": "eur14_dagobert1_charles_martel",
-      "name": "Pepin of Herstal & Mayor Charles Martel (Victor of Tours, 732 CE)",
-      "altNames": [],
-      "tradition": "europe_norse",
-      "tier": 19,
-      "era": "c. 635 - 741 CE",
-      "role": "Carolingian Mayors of the Palace & Grandfather of Charlemagne",
-      "sources": [
-        "Francois Eudes de Mezeray, General Chronological History of France (1683)"
-      ],
-      "notes": "Pepin of Herstal unified Austrasia-Neustria after Merovingian ascendancy; his son Charles Martel won Tours/Poitiers (732 CE).",
-      "major": false,
-      "node_type": "person",
-      "biblicalConnected": true
-    },
-    {
       "id": "eur14_louis6_louis7_suger",
       "name": "Kings Louis VI ('the Fat') & Louis VII (+ Abbot Suger)",
       "altNames": [],
@@ -77850,7 +77820,7 @@
       "to": "bib_shem",
       "type": "expansion",
       "label": "Jasher 5:35: Noah's sons marry 3 daughters of Eliakim",
-      "relation_type": "parent_of"
+      "relation_type": "spouse_of"
     },
     {
       "from": "bib_japheth",
@@ -82624,7 +82594,7 @@
       "to": "grk_aeneas",
       "type": "expansion",
       "label": "Virgil's Aeneid links Carthaginian Queen Dido and Trojan prince Aeneas",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "bib_lud",
@@ -84129,7 +84099,7 @@
       "to": "nt_jesus",
       "type": "cognate",
       "label": "High Priests Annas (#72) & Joseph Caiaphas (#74) preside at Trial of Jesus",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "dut_herodian_nt_priests",
@@ -84213,7 +84183,7 @@
       "to": "nt_jesus",
       "type": "direct",
       "label": "Adoration of the Magi (Matt 2; Cave of Treasures pp. 208-209)",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "jud_perez",
@@ -85648,7 +85618,7 @@
       "to": "nt_remaining_apostles",
       "type": "direct",
       "label": "Calling of the Twelve Apostles (Mark 3:13-19)",
-      "relation_type": "parent_of"
+      "relation_type": "successor_of"
     },
     {
       "from": "nt_jesus",
@@ -85676,7 +85646,7 @@
       "to": "bib16_apo_18_lazarus_martha_mary_of_betha",
       "type": "expansion",
       "label": "John 11: Lazarus of Bethany",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "bib16_apo_18_lazarus_martha_mary_of_betha",
@@ -87888,7 +87858,7 @@
       "to": "eg_akhenaten",
       "type": "cognate",
       "label": "Amarna Letters EA 6-11 between Burna-Buriash II & Akhenaten",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "bab_dyn10_chaldean",
@@ -88133,7 +88103,7 @@
       "to": "grk_priam_hector",
       "type": "cognate",
       "label": "Manetho Fr. 55–57: Queen Twosret (Thuoris) synchronized with Fall of Troy",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "eg_dyn21_tanite_theban",
@@ -88805,7 +88775,7 @@
       "to": "grk_priam_hector",
       "type": "cognate",
       "label": "Manetho Fr. 56: Fall of Troy synchronized with Twosret/Thuoris",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "egr_nk_25_ramesses_xi_dyn_xx",
@@ -94986,7 +94956,7 @@
       "to": "irl_milesian_sons",
       "type": "direct",
       "label": "Milesius of Spain -> Heber, Heremon & Ir (+ Uncle Ith)",
-      "relation_type": "contemporary_of"
+      "relation_type": "parent_of"
     },
     {
       "from": "irl_milesian_sons",
@@ -96589,21 +96559,21 @@
       "to": "nt_cradock_apostolic_missions",
       "type": "expansion",
       "label": "Cradock Apostolical History (1672): Post-Resurrection commissions of the Apostles",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "nt_paul",
       "to": "nt_cradock_apostolic_missions",
       "type": "expansion",
       "label": "Cradock 1672 Preface maps Paul's five apostolic journeys from Antioch to Rome (63 CE)",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "nt_remaining_apostles",
       "to": "nt_cradock_apostolic_missions",
       "type": "expansion",
       "label": "Cradock 1672 summarizes acts and epistles of Peter, James, John & the Twelve",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "amp_aztec_tenochtitlan",
@@ -100705,7 +100675,7 @@
       "to": "eur_greg_merovingians",
       "type": "direct",
       "label": "Gregory of Tours: Clovis I -> Chlothar I -> Sigibert I (+ Brunhild) & Chilperic I (+ Fredegund)",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "eur_ynglings_skjoldungs",
@@ -100733,7 +100703,7 @@
       "to": "eur_lom_rothari_liutprand",
       "type": "direct",
       "label": "Rothari -> Liutprand -> Desiderius (Charlemagne marriage)",
-      "relation_type": "spouse_of"
+      "relation_type": "successor_of"
     },
     {
       "from": "eur_ynglings_skjoldungs",
@@ -101811,7 +101781,7 @@
       "to": "eur42_premysl_wenceslas",
       "type": "cognate",
       "label": "Ottokar II marries Kunigunda (granddaughter of Bela IV of Hungary & Kiev)",
-      "relation_type": "parent_of"
+      "relation_type": "spouse_of"
     },
     {
       "from": "eur42_premysl_wenceslas",
@@ -104016,7 +103986,7 @@
       "to": "nt2_simon_cyrene",
       "type": "expansion",
       "label": "Mark 15:21: Carried the cross of Jesus",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "nt2_simon_cyrene",
@@ -104037,7 +104007,7 @@
       "to": "nt2_philip_evangelist",
       "type": "expansion",
       "label": "Acts 6:5 & 21:8: Early Jerusalem deacon/evangelist",
-      "relation_type": "parent_of"
+      "relation_type": "successor_of"
     },
     {
       "from": "nt2_philip_evangelist",
@@ -111058,7 +111028,7 @@
       "to": "mer8_merovech",
       "type": "direct",
       "label": "Gregory of Tours History of the Franks: succession",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "mer8_merovech",
@@ -115118,7 +115088,7 @@
       "to": "apo12_king_xerxes_persia",
       "type": "expansion",
       "label": "Simon & Jude in Babylon/Persia",
-      "relation_type": "parent_of"
+      "relation_type": "foe_or_ally_of"
     },
     {
       "from": "nt_jesus",
@@ -115132,7 +115102,7 @@
       "to": "apo12_julius_africanus",
       "type": "expansion",
       "label": "Chronographer of the Desposyni (ANF VI)",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "apo12_julius_africanus",
@@ -115251,7 +115221,7 @@
       "to": "arc12_adad_nirari3_rimah",
       "type": "direct",
       "label": "Earlier Neo-Assyrian Line",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "aklr_neo_12_sennacherib_705_681_bce",
@@ -116203,7 +116173,7 @@
       "to": "prp14_nathan_ahijah_azariah",
       "type": "expansion",
       "label": "Earlier Monarchic Prophets (Lives Ch. 17-20)",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "pro_jeremiah_ezekiel",
@@ -116616,14 +116586,14 @@
       "to": "ger14_kniva_fritigern_goths",
       "type": "expansion",
       "label": "Earlier Danubian Gothic Leadership",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "got8_theodoric_great",
       "to": "ger14_radagaisus_stilicho",
       "type": "expansion",
       "label": "Late Imperial Gothic-Vandal Wars",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
       "from": "got8_theodoric_great",
@@ -116644,7 +116614,7 @@
       "to": "ger14_widukind_saxony",
       "type": "expansion",
       "label": "Saxon Settlement & Baptism (785 CE)",
-      "relation_type": "parent_of"
+      "relation_type": "foe_or_ally_of"
     },
     {
       "from": "mon_fra_charlemagne",
@@ -116837,20 +116807,20 @@
     },
     {
       "from": "mon_fra_clovis1",
-      "to": "eur14_fredegund_brunhilda_franks",
+      "to": "mer8_fredegund",
       "type": "direct",
       "label": "Daughters-in-Law of Chlothar I",
-      "relation_type": "parent_of"
+      "relation_type": "contemporary_of"
     },
     {
-      "from": "eur14_fredegund_brunhilda_franks",
-      "to": "eur14_dagobert1_charles_martel",
+      "from": "mer8_fredegund",
+      "to": "mon_fra_charles_martel",
       "type": "direct",
       "label": "Merovingian -> Carolingian Bridge",
       "relation_type": "contemporary_of"
     },
     {
-      "from": "eur14_dagobert1_charles_martel",
+      "from": "mon_fra_charles_martel",
       "to": "mon_fra_charlemagne",
       "type": "direct",
       "label": "Grandfather Charles Martel",
@@ -116952,6 +116922,27 @@
       "to": "ger14_cassivellaunus_britain",
       "type": "expansion",
       "label": "Catuvellauni Royal Stem (Beli Mawr Horizon -> Cassivellaunus, 54 BCE)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib_javan",
+      "to": "grk_dardanus_tros",
+      "type": "syncretic",
+      "label": "Josephus Ant. I.6 & Eusebius: Japheth -> Javan -> Aegean & Dardanian Trojan Stem",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "rus_japheth_slavs",
+      "to": "eur42_premysl_wenceslas",
+      "type": "expansion",
+      "label": "Russian Primary Chronicle pp. 51-53: Japheth -> Slavs (Czechs & Moravians) -> Premyslid Bohemia",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "eur_merovingian_carolingian",
+      "to": "mer8_merovech",
+      "type": "direct",
+      "label": "Merovingian Royal Stem -> King Merovech (fl. 448 CE)",
       "relation_type": "parent_of"
     }
   ]
