@@ -26,51 +26,59 @@ SOURCES_HARVEST_DIR = ROOT / "sources" / "research_harvest"
 HARVEST_MANIFEST_PATH = SOURCES_HARVEST_DIR / "manifest.json"
 WEB_CATALOG_PATH = ROOT / "data" / "research_catalog.json"
 
-MAX_TOTAL_DOCS = 100
-DEFAULT_PER_SURNAME = 20
+MAX_TOTAL_DOCS = 125
+DEFAULT_PER_SURNAME = 25
 USER_AGENT = "AncientWorldGenealogyResearchHarvester/1.0 (https://ancient-world-genealogy.vercel.app)"
 
 SURNAME_CONFIG = {
     "spadafora": {
-        "label": "Spadafora / Spatafora / Spatafore",
-        "patterns": [r"\bspadafor[aei]?\b", r"\bspatafor[aei]?\b", r"\bmaletto\b", r"\bvenetico\b", r"\bbianca lancia\b", r"\bfederico lancia\b"],
+        "label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+        "patterns": [r"\bspadafor[aei]?\b", r"\bspatafor[aei]?\b", r"\bmaletto\b", r"\bvenetico\b", r"\bbianca lancia\b", r"\bfederico lancia\b", r"\bsellaro\b", r"\bsan giovanni in fiore\b", r"\bnicastro\b", r"\bcalabria\b"],
         "queries": [
+            '("Spadafora" OR "Spatafora" OR "Spatafore" OR "San Giovanni in Fiore" OR "Nicastro" OR "Sellaro") AND Calabria AND mediatype:texts',
+            '("Calabria" AND ("Cosenza" OR "Catanzaro")) AND (storia OR nobili OR famiglie OR genealogia) AND mediatype:texts',
             '("Spadafora" OR "Spatafora") AND (Sicilia OR nobiliario OR genealogia OR Messina OR Palermo OR Maletto) AND mediatype:texts',
             '("Nobiliario di Sicilia" OR "Della Sicilia nobile" OR "Teatro genologico") AND Sicilia AND mediatype:texts',
             '("Bianca Lancia" OR "Lancia" OR "Ventimiglia") AND (Sicilia OR Svevia OR Manfredi) AND mediatype:texts',
         ],
     },
     "montenegro": {
-        "label": "Montenegro (Balkan Royal & Spanish/Italian Noble)",
-        "patterns": [r"\bmontenegro\b", r"\bpetrovi[cć]\b", r"\bnjego[sš]\b", r"\bcrnojevi[cć]\b", r"\bbal[sš]i[cć]\b", r"\bmarigliano\b"],
+        "label": "Montenegro (Balkan Royal, Spanish & Nicaraguan)",
+        "patterns": [r"\bmontenegro\b", r"\bpetrovi[cć]\b", r"\bnjego[sš]\b", r"\bcrnojevi[cć]\b", r"\bbal[sš]i[cć]\b", r"\bmarigliano\b", r"\bnicaragua\b", r"\bmatagalpa\b", r"\bgranada\b"],
         "queries": [
+            '("Montenegro") AND (Nicaragua OR Centroamerica OR Guatemala OR Matagalpa OR Granada) AND mediatype:texts',
+            '("familias" OR "genealogia" OR "historia") AND Nicaragua AND (Montenegro OR Granada OR Matagalpa) AND mediatype:texts',
             '("Montenegro") AND (genealogia OR nobiliario OR hidalguia OR Galicia OR Marigliano OR Napoli) AND mediatype:texts',
             '("Montenegro") AND (Petrovic OR Njegos OR Crnojevic OR Balsic OR Zeta OR Cetinje) AND mediatype:texts',
             '("Casa de Montenegro" OR "Verdes Montenegro" OR "Sanjurjo") AND mediatype:texts',
         ],
     },
     "hardwick": {
-        "label": "Hardwick / Hardidge (Derbyshire & Virginia)",
-        "patterns": [r"\bhardwicke?\b", r"\bhardidge\b", r"\bbess of hardwick\b", r"\bcavendish\b", r"\barbela stuart\b", r"\barbella stuart\b"],
+        "label": "Hardwick / Hardidge (Derbyshire, Virginia & Midwest)",
+        "patterns": [r"\bhardwicke?\b", r"\bhardidge\b", r"\bbess of hardwick\b", r"\bcavendish\b", r"\barbela stuart\b", r"\barbella stuart\b", r"\bmorgan county\b", r"\bmattoon\b"],
         "queries": [
+            '("Hardwick") AND ("Morgan County" OR "Hendricks" OR "Indiana" OR "Pulaski" OR "Kentucky" OR "Virginia") AND mediatype:texts',
             '("Bess of Hardwick" OR "Hardwick Hall") AND (Cavendish OR Shrewsbury OR Derbyshire) AND mediatype:texts',
             '("Hardwick" OR "Hardidge") AND (genealogy OR pedigree OR Virginia OR Westmoreland OR Derbyshire) AND mediatype:texts',
             '("Devonshire" AND "Cavendish" AND "Hardwick") AND (peerage OR genealogy OR Chatsworth) AND mediatype:texts',
         ],
     },
     "romero": {
-        "label": "Romero (Castile, Andalusia & New Mexico)",
-        "patterns": [r"\bromero\b", r"\bromero de pedraza\b", r"\bcorral de almaguer\b", r"\bbartolom[eé] romero\b"],
+        "label": "Romero (Castile, Andalusia, Nicaragua & New Mexico)",
+        "patterns": [r"\bromero\b", r"\bromero de pedraza\b", r"\bcorral de almaguer\b", r"\bbartolom[eé] romero\b", r"\bnicaragua\b", r"\bgranada\b"],
         "queries": [
+            '("Romero") AND (Nicaragua OR Centroamerica OR Managua OR Granada OR Leon) AND mediatype:texts',
             '("Romero") AND (genealogia OR nobiliario OR hidalguia OR linaje OR blason) AND mediatype:texts',
             '("Romero") AND ("New Mexico" OR "Nuevo Mexico" OR "Santa Fe" OR Onate) AND mediatype:texts',
             '("Romero") AND (Castilla OR Toledo OR Andalucia OR Galicia) AND (familia OR historia) AND mediatype:texts',
         ],
     },
     "vargas": {
-        "label": "Vargas (Castile, Madrid & New Mexico)",
-        "patterns": [r"\bvargas\b", r"\bgarci p[eé]rez de vargas\b", r"\bdiego de vargas\b", r"\bvargas machuca\b"],
+        "label": "Vargas (Castile, German-Nicaraguan & Americas)",
+        "patterns": [r"\bvargas\b", r"\bgarci p[eé]rez de vargas\b", r"\bdiego de vargas\b", r"\bvargas machuca\b", r"\bnicaragua\b", r"\bmatagalpa\b", r"\bjinotega\b", r"\balemanes\b"],
         "queries": [
+            '("alemanes" OR "German") AND Nicaragua AND (Matagalpa OR Jinotega OR coffee OR historia OR familias) AND mediatype:texts',
+            '("Vargas") AND (Nicaragua OR Centroamerica OR Matagalpa OR Granada OR Managua) AND mediatype:texts',
             '("Casa de Vargas" OR "Garci Perez de Vargas" OR "Ivan de Vargas" OR "Vargas Machuca") AND mediatype:texts',
             '("Vargas") AND (genealogia OR nobiliario OR hidalguia OR Toledo OR Madrid OR Sevilla) AND mediatype:texts',
             '("Diego de Vargas") AND ("New Mexico" OR "Santa Fe" OR reconquest OR journal) AND mediatype:texts',
@@ -351,9 +359,8 @@ def run_harvest(
             try:
                 rec = download_and_parse_item(item, sk)
                 if rec:
-                    # Prefer items that actually mention the surname if OCR text, or keep direct query hits
-                    if rec["file_type"] == "txt" and rec["mention_count"] == 0 and not custom_query.strip():
-                        # Remove unmentioned noise file from disk so cap stays high-signal
+                    # Keep high-signal docs that actually mention the surname/region
+                    if rec["mention_count"] == 0 and not custom_query.strip():
                         p = ROOT / rec["local_file"]
                         if p.exists():
                             p.unlink()

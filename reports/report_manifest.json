@@ -1,35 +1,35 @@
 {
-  "version": "34.0.0",
+  "version": "34.1.0",
   "generated_date": "2026-11-29",
-  "total_biblical_nodes": 4382,
-  "total_biblical_edges": 5537,
-  "total_major_landmarks": 841,
-  "pdf_pages": 966,
+  "total_biblical_nodes": 4386,
+  "total_biblical_edges": 5543,
+  "total_major_landmarks": 844,
+  "pdf_pages": 967,
   "files": {
     "pdf": {
       "filename": "Ancient_World_Genealogy_Complete_Report.pdf",
       "path": "reports/Ancient_World_Genealogy_Complete_Report.pdf",
-      "bytes": 4390603,
+      "bytes": 4398140,
       "human_size": "4.19 MB",
-      "pages": 966
+      "pages": 967
     },
     "markdown": {
       "filename": "Ancient_World_Genealogy_AI_Parsed.md",
       "path": "reports/Ancient_World_Genealogy_AI_Parsed.md",
-      "bytes": 8078623,
-      "human_size": "7.70 MB"
+      "bytes": 8089875,
+      "human_size": "7.72 MB"
     },
     "csv": {
       "filename": "Ancient_World_Genealogy_Data_Points.csv",
       "path": "reports/Ancient_World_Genealogy_Data_Points.csv",
-      "bytes": 5949000,
-      "human_size": "5.67 MB"
+      "bytes": 5957320,
+      "human_size": "5.68 MB"
     },
     "jsonl": {
       "filename": "Ancient_World_Genealogy_AI_Records.jsonl",
       "path": "reports/Ancient_World_Genealogy_AI_Records.jsonl",
-      "bytes": 24577150,
-      "human_size": "23.44 MB"
+      "bytes": 24603157,
+      "human_size": "23.46 MB"
     }
   }
 }

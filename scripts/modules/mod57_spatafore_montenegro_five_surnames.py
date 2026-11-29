@@ -443,6 +443,55 @@ def build_module():
             "Tracks transatlantic Vargas families across New Mexico, Mexico, Colombia (Vargas Machuca), and Peru/Bolivia descending from multiple Castilian and Extremaduran branches.",
             altNames=["Vargas of New Spain", "Vargas of New Mexico"],
         ),
+
+        # ── F. TARGETED REGIONAL & LATE-1800s/1900s MIGRATION BRANCHES (4 nodes) ──
+        N(
+            "mn57_nicaragua_montenegro",
+            "Nicaraguan Montenegro Lineages (León, Granada, Matagalpa, Jinotega & Estelí)",
+            "europe_norse",
+            23,
+            "16th–20th c. CE",
+            "Colonial & Northern Highland Nicaraguan Montenegro Families (e.g. Úbeda-Montenegro)",
+            [src_mn[3], "Academia Nicaragüense de Ciencias Genealógicas (ANCG)"],
+            "Traces the Nicaraguan Montenegro surname across colonial León and Granada and the north-central coffee highlands (Matagalpa, Jinotega, Estelí / San Rafael del Norte), bridging Spanish colonial & Galician Montenegro stems into modern Nicaraguan archives.",
+            altNames=["Montenegro de Nicaragua", "Úbeda-Montenegro"],
+            major=True,
+        ),
+        N(
+            "hw57_va_ky_in_hardwick",
+            "Virginia → Pulaski Co., KY → Morgan/Hendricks Co., IN Pioneer Hardwicks (1750–1918)",
+            "europe_norse",
+            24,
+            "c. 1750–1918 CE",
+            "John E. Hardwick (Halifax VA) & Thomas Hardwick Sr. → Mooresville IN / Mattoon IL Corridor",
+            [src_hw[3], "Hendricks & Morgan County, IN / Coles County, IL Pioneer & Vital Records"],
+            "Tracks the documented Virginia -> Kentucky (Pulaski/Rockcastle) -> Central Indiana (Thomas Hardwick Sr., Hendricks/Morgan Co. & Mooresville) -> Mattoon, Coles Co., Illinois frontier migration corridor aligning directly with William Thomas Hardwick (b. 1858 Mooresville, IN; d. 1918 Mattoon, IL).",
+            altNames=["Thomas Hardwick Sr.", "Mooresville–Mattoon Hardwicks"],
+        ),
+        N(
+            "rm57_spain_nicaragua_romero",
+            "Late-1800s / Early-1900s Direct Spain → Nicaragua Romero Line",
+            "europe_norse",
+            23,
+            "c. 1870–20th c. CE",
+            "Peninsular Spanish Migrant Stem to Nicaragua (Spanish Registro Civil 1871+ Era)",
+            [src_rm[1], "Archivo General de Indias & Nicaragua Registros Civiles / Parroquiales"],
+            "Documents the direct late-19th to early-20th century Peninsular Spanish migration of Romero families to Nicaragua (separate from the 1598 New Mexico Oñate expedition line), traceable through Spain's 1871+ national Registro Civil and diocesan baptisms.",
+            altNames=["Romero España-Nicaragua"],
+            major=True,
+        ),
+        N(
+            "vg57_germany_nicaragua_vargas",
+            "Nicaraguan Vargas & German–Nicaraguan Highland Settlers (Late 1800s–Early 1900s)",
+            "europe_norse",
+            25,
+            "c. 1850–20th c. CE",
+            "Imperial Germany → Matagalpa/Jinotega Immigration & Nicaraguan Vargas Intermarriages",
+            ["Götz Freiherr von Houwald, Los alemanes en Nicaragua", "Eddy Kühl Aráuz, Matagalpa Archives"],
+            "Connects late-19th/early-20th century German migration into Nicaragua's northern highlands (Matagalpa & Jinotega coffee estates, Houwald's Los alemanes en Nicaragua) with established Nicaraguan Vargas families via intermarriage, adapted spelling (Wargas/Varges), or German-born Latin American merchants.",
+            altNames=["Vargas Alemania-Nicaragua", "Wargas / Matagalpa German Settlers"],
+            major=True,
+        ),
     ]
 
     edges = [
@@ -508,6 +557,14 @@ def build_module():
         E("vg57_vargas_castile_extremadura", "vg57_diego_de_vargas_nm", "direct", "Madrid Aristocratic Descent -> Don Diego de Vargas (Reconqueror of New Mexico, 1692)"),
         E("vg57_diego_de_vargas_nm", "rm57_romero_de_pedraza", "expansion", "1693 Santa Fe Reconquest & Alliance with Returning New Mexico Romero Families"),
         E("vg57_vargas_castile_extremadura", "vg57_americas_vargas_branches", "expansion", "Transatlantic Vargas Families across New Spain, New Mexico & South America"),
+
+        # ── F. TARGETED REGIONAL & LATE-1800s/1900s EDGES ──
+        E("mn57_galicia_montenegro", "mn57_nicaragua_montenegro", "expansion", "Colonial & Post-Colonial Migration -> Nicaraguan Montenegro Lines (León, Granada & Matagalpa)"),
+        E("hw57_english_hardwick_roots", "hw57_va_ky_in_hardwick", "expansion", "Halifax VA -> Pulaski KY -> Morgan/Hendricks Co. IN Hardwick Pioneer Trail"),
+        E("hw57_william_hardwick_virginia", "hw57_va_ky_in_hardwick", "expansion", "Westmoreland VA Hardwick/Hardidge Frontier Diffusion -> KY & Central IN"),
+        E("rm57_medieval_spanish_romero", "rm57_spain_nicaragua_romero", "expansion", "Late-19th / Early-20th c. Peninsular Spanish Migration -> Nicaragua Romero Line"),
+        E("vg57_americas_vargas_branches", "vg57_germany_nicaragua_vargas", "expansion", "Nicaraguan Vargas Families (Matagalpa, Jinotega, Granada) & European Intermarriages"),
+        E("pc_hohenzollern_prussia", "vg57_germany_nicaragua_vargas", "expansion", "Late-1800s / Early-1900s German Emigration to Nicaragua's Coffee Highlands (Houwald)"),
     ]
 
     return {

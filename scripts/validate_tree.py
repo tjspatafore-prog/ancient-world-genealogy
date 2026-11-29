@@ -254,6 +254,10 @@ def main():
         ("bib_noah", "hw57_william_hardwick_virginia", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Plantagenet/English Roots -> William Hardwick of Westmoreland Co., Virginia"),
         ("bib_noah", "rm57_romero_de_pedraza", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Spain -> Capt. Bartolome Romero (1598 Onate) -> Romero de Pedraza (New Mexico)"),
         ("bib_noah", "vg57_diego_de_vargas_nm", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Spain -> Casa de Vargas (Seville 1248) -> Don Diego de Vargas (New Mexico 1692)"),
+        ("bib_noah", "mn57_nicaragua_montenegro", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Tubal -> Spain -> Galicia Casa de Montenegro -> Nicaragua Montenegro Lines"),
+        ("bib_noah", "rm57_spain_nicaragua_romero", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Spain -> Late-1800s Spanish Romero -> Nicaragua"),
+        ("bib_noah", "vg57_germany_nicaragua_vargas", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Germany/Spain -> Late-1800s German-Nicaraguan & Vargas Highland Settlers"),
+        ("bib_noah", "hw57_va_ky_in_hardwick", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> England -> VA -> Pulaski KY -> Morgan Co. IN -> Mattoon IL Hardwicks"),
     ]
 
     print("\nSample Cross-Tradition Ancestry Paths:")
@@ -378,13 +382,13 @@ def main():
         aedan_hist = {h["id"] for h in rec_by_id["gael9_aedan_mac_gabrain"]["historical_links"]}
         assert "gael9_st_columba" not in aedan_preds and "gael9_st_columba" in aedan_hist, "St. Columba still in King Aedan predecessors!"
 
-        # v34.0 Five-Surname & Research Harvester Catalog Regression Assertions
+        # v34.1 Five-Surname Regional Expansion & 125-Doc Research Catalog Assertions
         cat_path = Path(__file__).resolve().parent.parent / "data" / "research_catalog.json"
         assert cat_path.exists(), "Missing data/research_catalog.json"
         cat = json.loads(cat_path.read_text(encoding="utf-8"))
-        assert cat.get("max_docs") == 100, f"Expected max_docs == 100, got {cat.get('max_docs')}"
+        assert cat.get("max_docs") == 125, f"Expected max_docs == 125, got {cat.get('max_docs')}"
         cat_docs = cat.get("documents", [])
-        assert 1 <= len(cat_docs) <= 100, f"Harvested doc count out of bounds: {len(cat_docs)}"
+        assert 1 <= len(cat_docs) <= 125, f"Harvested doc count out of bounds: {len(cat_docs)}"
         for sk in ("spadafora", "montenegro", "hardwick", "romero", "vargas"):
             assert cat.get("by_surname", {}).get(sk, 0) > 0, f"Missing harvested docs for surname {sk}"
 
@@ -397,7 +401,7 @@ def main():
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
             f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}), "
-            f"Research Catalog ({len(cat_docs)}/100 docs) + V34.0 REGRESSION SUITE OK"
+            f"Research Catalog ({len(cat_docs)}/125 docs) + V34.1 REGRESSION SUITE OK"
         )
 
 

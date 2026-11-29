@@ -655,6 +655,77 @@
       ],
       "notes": "Tracks transatlantic Vargas families across New Mexico, Mexico, Colombia (Vargas Machuca), and Peru/Bolivia descending from multiple Castilian and Extremaduran branches.",
       "major": false
+    },
+    {
+      "id": "mn57_nicaragua_montenegro",
+      "name": "Nicaraguan Montenegro Lineages (León, Granada, Matagalpa, Jinotega & Estelí)",
+      "altNames": [
+        "Montenegro de Nicaragua",
+        "Úbeda-Montenegro"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "16th–20th c. CE",
+      "role": "Colonial & Northern Highland Nicaraguan Montenegro Families (e.g. Úbeda-Montenegro)",
+      "sources": [
+        "Galician & Asturian Hidalgos (Casa de Montenegro / Verdes-Montenegro)",
+        "Academia Nicaragüense de Ciencias Genealógicas (ANCG)"
+      ],
+      "notes": "Traces the Nicaraguan Montenegro surname across colonial León and Granada and the north-central coffee highlands (Matagalpa, Jinotega, Estelí / San Rafael del Norte), bridging Spanish colonial & Galician Montenegro stems into modern Nicaraguan archives.",
+      "major": true
+    },
+    {
+      "id": "hw57_va_ky_in_hardwick",
+      "name": "Virginia → Pulaski Co., KY → Morgan/Hendricks Co., IN Pioneer Hardwicks (1750–1918)",
+      "altNames": [
+        "Thomas Hardwick Sr.",
+        "Mooresville–Mattoon Hardwicks"
+      ],
+      "tradition": "europe_norse",
+      "tier": 24,
+      "era": "c. 1750–1918 CE",
+      "role": "John E. Hardwick (Halifax VA) & Thomas Hardwick Sr. → Mooresville IN / Mattoon IL Corridor",
+      "sources": [
+        "Westmoreland County, Virginia Colonial Land Patents (William Hardwick/Hardidge)",
+        "Hendricks & Morgan County, IN / Coles County, IL Pioneer & Vital Records"
+      ],
+      "notes": "Tracks the documented Virginia -> Kentucky (Pulaski/Rockcastle) -> Central Indiana (Thomas Hardwick Sr., Hendricks/Morgan Co. & Mooresville) -> Mattoon, Coles Co., Illinois frontier migration corridor aligning directly with William Thomas Hardwick (b. 1858 Mooresville, IN; d. 1918 Mattoon, IL).",
+      "major": false
+    },
+    {
+      "id": "rm57_spain_nicaragua_romero",
+      "name": "Late-1800s / Early-1900s Direct Spain → Nicaragua Romero Line",
+      "altNames": [
+        "Romero España-Nicaragua"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "c. 1870–20th c. CE",
+      "role": "Peninsular Spanish Migrant Stem to Nicaragua (Spanish Registro Civil 1871+ Era)",
+      "sources": [
+        "Real Chancillería de Valladolid & Granada (Hidalguía Archives)",
+        "Archivo General de Indias & Nicaragua Registros Civiles / Parroquiales"
+      ],
+      "notes": "Documents the direct late-19th to early-20th century Peninsular Spanish migration of Romero families to Nicaragua (separate from the 1598 New Mexico Oñate expedition line), traceable through Spain's 1871+ national Registro Civil and diocesan baptisms.",
+      "major": true
+    },
+    {
+      "id": "vg57_germany_nicaragua_vargas",
+      "name": "Nicaraguan Vargas & German–Nicaraguan Highland Settlers (Late 1800s–Early 1900s)",
+      "altNames": [
+        "Vargas Alemania-Nicaragua",
+        "Wargas / Matagalpa German Settlers"
+      ],
+      "tradition": "europe_norse",
+      "tier": 25,
+      "era": "c. 1850–20th c. CE",
+      "role": "Imperial Germany → Matagalpa/Jinotega Immigration & Nicaraguan Vargas Intermarriages",
+      "sources": [
+        "Götz Freiherr von Houwald, Los alemanes en Nicaragua",
+        "Eddy Kühl Aráuz, Matagalpa Archives"
+      ],
+      "notes": "Connects late-19th/early-20th century German migration into Nicaragua's northern highlands (Matagalpa & Jinotega coffee estates, Houwald's Los alemanes en Nicaragua) with established Nicaraguan Vargas families via intermarriage, adapted spelling (Wargas/Varges), or German-born Latin American merchants.",
+      "major": true
     }
   ],
   "edges": [
@@ -975,6 +1046,42 @@
       "to": "vg57_americas_vargas_branches",
       "type": "expansion",
       "label": "Transatlantic Vargas Families across New Spain, New Mexico & South America"
+    },
+    {
+      "from": "mn57_galicia_montenegro",
+      "to": "mn57_nicaragua_montenegro",
+      "type": "expansion",
+      "label": "Colonial & Post-Colonial Migration -> Nicaraguan Montenegro Lines (León, Granada & Matagalpa)"
+    },
+    {
+      "from": "hw57_english_hardwick_roots",
+      "to": "hw57_va_ky_in_hardwick",
+      "type": "expansion",
+      "label": "Halifax VA -> Pulaski KY -> Morgan/Hendricks Co. IN Hardwick Pioneer Trail"
+    },
+    {
+      "from": "hw57_william_hardwick_virginia",
+      "to": "hw57_va_ky_in_hardwick",
+      "type": "expansion",
+      "label": "Westmoreland VA Hardwick/Hardidge Frontier Diffusion -> KY & Central IN"
+    },
+    {
+      "from": "rm57_medieval_spanish_romero",
+      "to": "rm57_spain_nicaragua_romero",
+      "type": "expansion",
+      "label": "Late-19th / Early-20th c. Peninsular Spanish Migration -> Nicaragua Romero Line"
+    },
+    {
+      "from": "vg57_americas_vargas_branches",
+      "to": "vg57_germany_nicaragua_vargas",
+      "type": "expansion",
+      "label": "Nicaraguan Vargas Families (Matagalpa, Jinotega, Granada) & European Intermarriages"
+    },
+    {
+      "from": "pc_hohenzollern_prussia",
+      "to": "vg57_germany_nicaragua_vargas",
+      "type": "expansion",
+      "label": "Late-1800s / Early-1900s German Emigration to Nicaragua's Coffee Highlands (Houwald)"
     }
   ]
 }

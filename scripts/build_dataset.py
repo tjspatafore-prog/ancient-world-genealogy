@@ -237,6 +237,12 @@ EXPLICIT_EDGE_RELATIONS = {
     ("esp_pelayo_castile_aragon", "vg57_ivan_de_vargas_madrid"): "successor_of",
     ("vg57_diego_de_vargas_nm", "rm57_romero_de_pedraza"): "contemporary_of",
     ("vg57_vargas_castile_extremadura", "vg57_americas_vargas_branches"): "successor_of",
+    ("mn57_galicia_montenegro", "mn57_nicaragua_montenegro"): "successor_of",
+    ("hw57_english_hardwick_roots", "hw57_va_ky_in_hardwick"): "successor_of",
+    ("hw57_william_hardwick_virginia", "hw57_va_ky_in_hardwick"): "successor_of",
+    ("rm57_medieval_spanish_romero", "rm57_spain_nicaragua_romero"): "successor_of",
+    ("vg57_americas_vargas_branches", "vg57_germany_nicaragua_vargas"): "successor_of",
+    ("pc_hohenzollern_prussia", "vg57_germany_nicaragua_vargas"): "successor_of",
 }
 
 
@@ -1668,8 +1674,8 @@ def main():
 
     compiled = {
         "metadata": {
-            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Five-Surname Research Compendium (v34.0)",
-            "version": "34.0.0",
+            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Five-Surname Research Compendium (v34.1)",
+            "version": "34.1.0",
             "counts": {
                 "total": len(all_nodes),
                 "biblicalConnected": bib_count,

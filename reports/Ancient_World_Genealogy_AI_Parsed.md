@@ -1,16 +1,16 @@
-# Ancient World Genealogy Atlas — Canonical Directed Graph & Five-Surname Research Compendium (v34.0) — Exhaustive Biblical Lineage Compendium (AI-Parsed Edition)
+# Ancient World Genealogy Atlas — Canonical Directed Graph & Five-Surname Research Compendium (v34.1) — Exhaustive Biblical Lineage Compendium (AI-Parsed Edition)
 
-- **Version:** 34.0.0
+- **Version:** 34.1.0
 - **Generated:** 2026-11-29
 - **Scope:** Every deduplicated individual, dynasty cluster, and source reference connected to `bib_adam` (Adam & Eve)
-- **Total Biblically Connected Records:** 4,382 (`person`: 3,816, `dynasty_cluster`: 529, `source_meta`: 37)
-- **Major Landmarks:** 841
-- **Total Verified Edges:** 5,537 (parent_of: 4,406, successor_of: 524, spouse_of: 257, contemporary_of: 216, foe_or_ally_of: 115, motif_parallel: 19)
+- **Total Biblically Connected Records:** 4,386 (`person`: 3,818, `dynasty_cluster`: 531, `source_meta`: 37)
+- **Major Landmarks:** 844
+- **Total Verified Edges:** 5,543 (parent_of: 4,406, successor_of: 530, spouse_of: 257, contemporary_of: 216, foe_or_ally_of: 115, motif_parallel: 19)
 - **Pending Bridge Appendix (Excluded from Main Chapters):** 110 non-DNA pre-Columbian Americas/Polynesia & unbridged global records (americas_pacific: 80, african: 30)
 
 ## Tradition Directory
 
-1. **Celtic, Norse, Slavic & European** (`europe_norse`, Northern, Eastern & Western Europe) — 700 records
+1. **Celtic, Norse, Slavic & European** (`europe_norse`, Northern, Eastern & Western Europe) — 704 records
 2. **African, Berber, Sudan & Ethiopian** (`african`, North Africa / Nubia / Ethiopia) — 170 records
 3. **Egyptian & Canaanite-Phoenician** (`levant_egypt`, Nile / Eastern Mediterranean) — 237 records
 4. **Greek & Mediterranean** (`greek`, Aegean / Anatolia / Italy) — 473 records
@@ -26,7 +26,7 @@
 
 ---
 
-## 1. Celtic, Norse, Slavic & European (`europe_norse` | Northern, Eastern & Western Europe | 700 records)
+## 1. Celtic, Norse, Slavic & European (`europe_norse` | Northern, Eastern & Western Europe | 704 records)
 
 ### [eur_ymir_borr] Ymir & Auðumbla → Búri → Borr & Bestla
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5175,7 +5175,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V [eng_plantagenet_kings] (expansion/successor_of: Medieval English Regional Hardwick / Hardidge Lineages (Derbyshire, Glos., Yorks.))
-- **Dynastic / Office Successors (1):** William Hardwick / Hardidge of Westmoreland County, Virginia (c. 1618–1668) [hw57_william_hardwick_virginia] (expansion/successor_of: Bristol/Gloucestershire Merchant Branch -> William Hardwick of Westmoreland Co., VA (1618–1668))
+- **Dynastic / Office Successors (2):** William Hardwick / Hardidge of Westmoreland County, Virginia (c. 1618–1668) [hw57_william_hardwick_virginia] (expansion/successor_of: Bristol/Gloucestershire Merchant Branch -> William Hardwick of Westmoreland Co., VA (1618–1668)) | Virginia → Pulaski Co., KY → Morgan/Hendricks Co., IN Pioneer Hardwicks (1750–1918) [hw57_va_ky_in_hardwick] (expansion/successor_of: Halifax VA -> Pulaski KY -> Morgan/Hendricks Co. IN Hardwick Pioneer Trail)
 - **Primary Sources:** Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland); Westmoreland County, Virginia Colonial Land Patents (William Hardwick/Hardidge)
 - **Notes:** Because 'Hardwick' derives from Old English heorde-wīc ('herd-farm'), independent English families arose across Derbyshire, Gloucestershire/Bristol, Yorkshire, and Cambridgeshire.
 
@@ -5283,6 +5283,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon [esp_pelayo_castile_aragon] (expansion/successor_of: Northwestern Iberian Reconquista -> Casa de Montenegro of Galicia & Asturias)
+- **Dynastic / Office Successors (1):** Nicaraguan Montenegro Lineages (León, Granada, Matagalpa, Jinotega & Estelí) [mn57_nicaragua_montenegro] (expansion/successor_of: Colonial & Post-Colonial Migration -> Nicaraguan Montenegro Lines (León, Granada & Matagalpa))
 - **Primary Sources:** Galician & Asturian Hidalgos (Casa de Montenegro / Verdes-Montenegro)
 - **Notes:** Distinct Iberian toponymic hidalgo house centered in Galicia (Lugo/Cospeito) and Asturias, bearing silver-and-black arms and bridging into colonial Latin America.
 
@@ -5317,7 +5318,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon [esp_pelayo_castile_aragon] (expansion/successor_of: Castilian, Andalusian & Galician Reconquista -> Medieval Spanish Romero Hidalgos)
-- **Dynastic / Office Successors (1):** Mediterranean Colonna Romano & Sicilian-Aragonese Allied Houses [rm57_mediterranean_romero_romano] (expansion/successor_of: Parallel Mediterranean Romano / Aragonese Allied Houses)
+- **Dynastic / Office Successors (2):** Mediterranean Colonna Romano & Sicilian-Aragonese Allied Houses [rm57_mediterranean_romero_romano] (expansion/successor_of: Parallel Mediterranean Romano / Aragonese Allied Houses) | Late-1800s / Early-1900s Direct Spain → Nicaragua Romero Line [rm57_spain_nicaragua_romero] (expansion/successor_of: Late-19th / Early-20th c. Peninsular Spanish Migration -> Nicaragua Romero Line)
 - **Allies, Rivals & Contemporaries (1):** Capt. Bartolomé Romero (b. 1563, Corral de Almaguer, Toledo → 1598 Oñate Expedition) [rm57_bartolome_romero_1598] (expansion/foe_or_ally_of: Corral de Almaguer (Toledo) Line -> Capt. Bartolomé Romero (1598 Oñate Expedition))
 - **Primary Sources:** Fray Angélico Chávez, Origins of New Mexico Families; Real Chancillería de Valladolid & Granada (Hidalguía Archives)
 - **Notes:** Derived from medieval Spanish 'romero' (pilgrim to Rome/Holy Land); multiple independent Castilian, Andalusian, and Galician families proved hidalguía before the Chancillerías of Valladolid and Granada.
@@ -5398,6 +5399,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> House of Tudor (Welsh-English Royal Union): Owen Tudor → Henry VII (1485) → Henry VIII → Edward VI → Queen Elizabeth I -> House of Stuart (Union of Scotland & England): King James VI & I (1603) → Charles I → Charles II → James II -> House of Hanover & Windsor (Living 2026!): Electress Sophia (Stewart) → George I → George III → Queen Victoria ('Grandmother of Europe'!) → Edward VII → George V → George VI → Queen Elizabeth II → King Charles III → Prince William -> House of Hohenzollern (Prussia/Germany): Frederick William ('Great Elector') → Frederick the Great (1740–1786) → Kaiser Wilhelm I → Kaiser Wilhelm II (1888–1918)
 - **Parents (2):** House of Habsburg: Rudolf I → Maximilian I → Emperor Charles V & Ferdinand I → Empress Maria Theresa → Emperor Franz II & Marie Antoinette [pc_habsburg_dynasty] (cognate/parent_of: Habsburg–Prussian Imperial Houses -> Frederick the Great -> Kaiser Wilhelm II) | House of Hanover & Windsor (Living 2026!): Electress Sophia (Stewart) → George I → George III → Queen Victoria ('Grandmother of Europe'!) → Edward VII → George V → George VI → Queen Elizabeth II → King Charles III → Prince William [pc_hanover_windsor_victoria] (direct/parent_of: Queen Victoria's daughter Victoria -> Kaiser Wilhelm II of Germany)
 - **Offspring (1):** German Emperor Kaiser Wilhelm I of Prussia (1797–1888) [roy6_kaiser_wilhelm1] (direct/parent_of: Hohenzollern -> Kaiser Wilhelm I)
+- **Dynastic / Office Successors (1):** Nicaraguan Vargas & German–Nicaraguan Highland Settlers (Late 1800s–Early 1900s) [vg57_germany_nicaragua_vargas] (expansion/successor_of: Late-1800s / Early-1900s German Emigration to Nicaragua's Coffee Highlands (Houwald))
 - **Primary Sources:** Betham Tables (1795); Modern Universal History
 - **Notes:** Frederick the Great modernized Prussia; Crown Prince Frederick III wed Britain's Princess Royal Victoria -> Kaiser Wilhelm II (first cousin of King George V & Tsaritsa Alexandra!).
 
@@ -7818,6 +7820,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Medieval English Habitational Hardwick Houses (Derbyshire, Gloucestershire & Yorkshire) [hw57_english_hardwick_roots] (expansion/successor_of: Bristol/Gloucestershire Merchant Branch -> William Hardwick of Westmoreland Co., VA (1618–1668))
+- **Dynastic / Office Successors (1):** Virginia → Pulaski Co., KY → Morgan/Hendricks Co., IN Pioneer Hardwicks (1750–1918) [hw57_va_ky_in_hardwick] (expansion/successor_of: Westmoreland VA Hardwick/Hardidge Frontier Diffusion -> KY & Central IN)
 - **Allies, Rivals & Contemporaries (1):** President George Washington (1732–1799 CE; 1st U.S. President; Gateway Descent from King Edward III) [fam6_george_washington] (expansion/contemporary_of: Westmoreland Co., VA Neighbor & Executor for Nathaniel Pope (Washington Ancestor))
 - **Primary Sources:** Westmoreland County, Virginia Colonial Land Patents (William Hardwick/Hardidge)
 - **Notes:** English merchant-tailor (will proved Bristol 1668) who settled in Maryland & Westmoreland County, Virginia; executor for Nathaniel Pope (ancestor of President George Washington). Genealogists note his Bristol/Gloucestershire branch is distinct from Bess of Hardwick's Derbyshire gentry line.
@@ -7833,6 +7836,30 @@
 - **Dynastic / Office Predecessors (1):** House of Crnojević of Crna Gora (Ivan Crnojević → Đurađ IV, 1426–1496) [mn57_crnojevic_montenegro] (expansion/successor_of: Montenegrin Sovereign Continuity -> House of Petrović-Njegoš (1697–1918))
 - **Primary Sources:** Historia Montenegro / Royal House of Petrović-Njegoš Chronicles
 - **Notes:** Ruled Montenegro for over two centuries from Cetinje, first as hereditary Prince-Bishops (Danilo I, Petar I, Petar II Petrović-Njegoš), then Princes (Danilo II) and King Nicholas I (Nikola I).
+
+### [rm57_spain_nicaragua_romero] Late-1800s / Early-1900s Direct Spain → Nicaragua Romero Line
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1870–20th c. CE | **Generation Tier:** 23 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Peninsular Spanish Migrant Stem to Nicaragua (Spanish Registro Civil 1871+ Era)
+- **Alt / Cognate Names:** Romero España-Nicaragua
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia) -> Late-1800s / Early-1900s Direct Spain → Nicaragua Romero Line
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Medieval Spanish Romero Hidalgo Houses (Castile, Toledo, Andalusia & Galicia) [rm57_medieval_spanish_romero] (expansion/successor_of: Late-19th / Early-20th c. Peninsular Spanish Migration -> Nicaragua Romero Line)
+- **Primary Sources:** Real Chancillería de Valladolid & Granada (Hidalguía Archives); Archivo General de Indias & Nicaragua Registros Civiles / Parroquiales
+- **Notes:** Documents the direct late-19th to early-20th century Peninsular Spanish migration of Romero families to Nicaragua (separate from the 1598 New Mexico Oñate expedition line), traceable through Spain's 1871+ national Registro Civil and diocesan baptisms.
+
+### [mn57_nicaragua_montenegro] Nicaraguan Montenegro Lineages (León, Granada, Matagalpa, Jinotega & Estelí)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 16th–20th c. CE | **Generation Tier:** 23 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Colonial & Northern Highland Nicaraguan Montenegro Families (e.g. Úbeda-Montenegro)
+- **Alt / Cognate Names:** Montenegro de Nicaragua; Úbeda-Montenegro
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Tubal -> Mariana's General History of Spain (1699 Book I Ch. I): Tubal (5th Son of Japheth, 131 yrs after Flood) → Ancient Kings of Spain -> Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE) -> Reconquista Spain (Mariana 1699): Don Pelayo of Asturias (718) → Alfonso VI of Castile & Leon → Ferdinand III & James I of Aragon -> Casa de Montenegro of Galicia & Asturias (Sanjurjo-Montenegro & Verdes-Montenegro) -> Nicaraguan Montenegro Lineages (León, Granada, Matagalpa, Jinotega & Estelí)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Casa de Montenegro of Galicia & Asturias (Sanjurjo-Montenegro & Verdes-Montenegro) [mn57_galicia_montenegro] (expansion/successor_of: Colonial & Post-Colonial Migration -> Nicaraguan Montenegro Lines (León, Granada & Matagalpa))
+- **Primary Sources:** Galician & Asturian Hidalgos (Casa de Montenegro / Verdes-Montenegro); Academia Nicaragüense de Ciencias Genealógicas (ANCG)
+- **Notes:** Traces the Nicaraguan Montenegro surname across colonial León and Granada and the north-central coffee highlands (Matagalpa, Jinotega, Estelí / San Rafael del Norte), bridging Spanish colonial & Galician Montenegro stems into modern Nicaraguan archives.
 
 ### [vg57_vargas_castile_extremadura] Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -7892,6 +7919,18 @@
 - **Primary Sources:** Mary S. Lovell, Bess of Hardwick: Empire Builder; Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)
 - **Notes:** Bess's daughter Elizabeth Cavendish married Charles Stuart, Earl of Lennox (grandson of Margaret Tudor & brother of Lord Darnley); their daughter Lady Arbella Stuart stood near the English & Scottish succession alongside King James VI & I.
 
+### [hw57_va_ky_in_hardwick] Virginia → Pulaski Co., KY → Morgan/Hendricks Co., IN Pioneer Hardwicks (1750–1918)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1750–1918 CE | **Generation Tier:** 24 | **Major Landmark:** No | **Steps From Adam:** 13
+- **Role / Title:** John E. Hardwick (Halifax VA) & Thomas Hardwick Sr. → Mooresville IN / Mattoon IL Corridor
+- **Alt / Cognate Names:** Thomas Hardwick Sr.; Mooresville–Mattoon Hardwicks
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> Medieval English Habitational Hardwick Houses (Derbyshire, Gloucestershire & Yorkshire) -> Virginia → Pulaski Co., KY → Morgan/Hendricks Co., IN Pioneer Hardwicks (1750–1918)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (2):** Medieval English Habitational Hardwick Houses (Derbyshire, Gloucestershire & Yorkshire) [hw57_english_hardwick_roots] (expansion/successor_of: Halifax VA -> Pulaski KY -> Morgan/Hendricks Co. IN Hardwick Pioneer Trail) | William Hardwick / Hardidge of Westmoreland County, Virginia (c. 1618–1668) [hw57_william_hardwick_virginia] (expansion/successor_of: Westmoreland VA Hardwick/Hardidge Frontier Diffusion -> KY & Central IN)
+- **Primary Sources:** Westmoreland County, Virginia Colonial Land Patents (William Hardwick/Hardidge); Hendricks & Morgan County, IN / Coles County, IL Pioneer & Vital Records
+- **Notes:** Tracks the documented Virginia -> Kentucky (Pulaski/Rockcastle) -> Central Indiana (Thomas Hardwick Sr., Hendricks/Morgan Co. & Mooresville) -> Mattoon, Coles Co., Illinois frontier migration corridor aligning directly with William Thomas Hardwick (b. 1858 Mooresville, IN; d. 1918 Mattoon, IL).
+
 ### [mn57_queen_elena_montenegro] Queen Elena of Italy & Princesses Militza, Anastasia & Zorka of Montenegro
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1864–1952 CE | **Generation Tier:** 24 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -7941,6 +7980,18 @@
 - **Primary Sources:** Burke's Peerage (Cavendish Dukes of Devonshire & Bentinck Dukes of Portland)
 - **Notes:** Cecilia Nina Cavendish-Bentinck married the 14th Earl of Strathmore; their daughter Lady Elizabeth Bowes-Lyon ('The Queen Mother') married King George VI, carrying Bess of Hardwick's descent directly into Queen Elizabeth II, King Charles III, and Prince William.
 
+### [vg57_germany_nicaragua_vargas] Nicaraguan Vargas & German–Nicaraguan Highland Settlers (Late 1800s–Early 1900s)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1850–20th c. CE | **Generation Tier:** 25 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Imperial Germany → Matagalpa/Jinotega Immigration & Nicaraguan Vargas Intermarriages
+- **Alt / Cognate Names:** Vargas Alemania-Nicaragua; Wargas / Matagalpa German Settlers
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> House of Tudor (Welsh-English Royal Union): Owen Tudor → Henry VII (1485) → Henry VIII → Edward VI → Queen Elizabeth I -> House of Stuart (Union of Scotland & England): King James VI & I (1603) → Charles I → Charles II → James II -> House of Hanover & Windsor (Living 2026!): Electress Sophia (Stewart) → George I → George III → Queen Victoria ('Grandmother of Europe'!) → Edward VII → George V → George VI → Queen Elizabeth II → King Charles III → Prince William -> House of Hohenzollern (Prussia/Germany): Frederick William ('Great Elector') → Frederick the Great (1740–1786) → Kaiser Wilhelm I → Kaiser Wilhelm II (1888–1918) -> Nicaraguan Vargas & German–Nicaraguan Highland Settlers (Late 1800s–Early 1900s)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (2):** Colonial New Spain, New Mexico & Latin American Vargas Branches [vg57_americas_vargas_branches] (expansion/successor_of: Nicaraguan Vargas Families (Matagalpa, Jinotega, Granada) & European Intermarriages) | House of Hohenzollern (Prussia/Germany): Frederick William ('Great Elector') → Frederick the Great (1740–1786) → Kaiser Wilhelm I → Kaiser Wilhelm II (1888–1918) [pc_hohenzollern_prussia] (expansion/successor_of: Late-1800s / Early-1900s German Emigration to Nicaragua's Coffee Highlands (Houwald))
+- **Primary Sources:** Götz Freiherr von Houwald, Los alemanes en Nicaragua; Eddy Kühl Aráuz, Matagalpa Archives
+- **Notes:** Connects late-19th/early-20th century German migration into Nicaragua's northern highlands (Matagalpa & Jinotega coffee estates, Houwald's Los alemanes en Nicaragua) with established Nicaraguan Vargas families via intermarriage, adapted spelling (Wargas/Varges), or German-born Latin American merchants.
+
 ### [vg57_americas_vargas_branches] Colonial New Spain, New Mexico & Latin American Vargas Branches
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 17th–20th c. CE | **Generation Tier:** 25 | **Major Landmark:** No | **Steps From Adam:** 18
@@ -7950,6 +8001,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Casa de Vargas of Castile, Extremadura & Andalusia (Vargas Machuca / Ponce de León) [vg57_vargas_castile_extremadura] (expansion/successor_of: Transatlantic Vargas Families across New Spain, New Mexico & South America)
+- **Dynastic / Office Successors (1):** Nicaraguan Vargas & German–Nicaraguan Highland Settlers (Late 1800s–Early 1900s) [vg57_germany_nicaragua_vargas] (expansion/successor_of: Nicaraguan Vargas Families (Matagalpa, Jinotega, Granada) & European Intermarriages)
 - **Primary Sources:** J.L. Kessell et al., The Vargas Project (Journals of Don Diego de Vargas, 1692–1704)
 - **Notes:** Tracks transatlantic Vargas families across New Mexico, Mexico, Colombia (Vargas Machuca), and Peru/Bolivia descending from multiple Castilian and Extremaduran branches.
 

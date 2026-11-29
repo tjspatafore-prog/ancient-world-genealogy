@@ -1,13 +1,13 @@
 {
-  "max_docs": 100,
-  "total_docs": 94,
-  "updated_at": "2026-11-29T19:18:05Z",
+  "max_docs": 125,
+  "total_docs": 125,
+  "updated_at": "2026-11-29T23:00:57Z",
   "by_surname": {
-    "spadafora": 14,
-    "montenegro": 20,
-    "hardwick": 20,
-    "romero": 20,
-    "vargas": 20
+    "spadafora": 25,
+    "montenegro": 25,
+    "hardwick": 25,
+    "romero": 25,
+    "vargas": 25
   },
   "documents": [
     {
@@ -699,25 +699,6 @@
         "per Parkington, grutulution way sent ‘by. the Dover ing on the appearance of the Bol: General for: Montenegro, 3s instruct | und East Kent Seott'sh Society top shevik, M. ‘Radek, at. the ‘Spurtacua fed to ‘contrudiet’ the numerous Field-M",
         "SSS MAXERS. A) Bvery ikind of Footwear \" OOK BINDING “Slipshtina’ voted the annexation of Montenegro with Serbia. ‘The’ Gov- , ernment, is about to return , Mon- i tenegro, “when the Skupshtina con only be convoked in-acgorda"
       ],
-      "extracted_years": []
-    },
-    {
-      "id": "arxiv-1512.04621",
-      "surname": "montenegro",
-      "surname_label": "Montenegro (Balkan Royal & Spanish/Italian Noble)",
-      "title": "The sharp affine $L^2$ Sobolev trace inequality and variants",
-      "creator": "Pablo Luis De Nápoli, Julián Haddad, Carlos Hugo Jiménez, Marcos Montenegro",
-      "year": "2015",
-      "language": "",
-      "file_type": "pdf",
-      "local_file": "sources/research_harvest/montenegro/arxiv-1512.04621.pdf",
-      "bytes": 205592,
-      "source_url": "https://archive.org/details/arxiv-1512.04621",
-      "download_url": "https://archive.org/download/arxiv-1512.04621/1512.04621.pdf",
-      "harvested_at": "2026-11-29T19:04:55Z",
-      "mention_count": 0,
-      "cross_surname_hits": {},
-      "excerpts": [],
       "extracted_years": []
     },
     {
@@ -2412,6 +2393,797 @@
       "excerpts": [
         "ael, y el cetro le afianza. Con eterna alabanza. De la pintura en su íhhor pasmoso; Vargas, Céspedes , Juanes el reposo Pierden por ella, el Lacio discurriendo; Y tú, Mengs sobrehumano, Tú, malogrado M",
         "a del difunto consejero de Estado don Fernando lia- serna» la de don Tomas Tamayo de Vargas, y la que me dijo ser de on jesaita, con todas las poesías de Horacio; y últimamente, la de un autor descon"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "costabile-vana-attesa-1939",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "Franco Costabile - Vana attesa (1939)",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1939",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/costabile-vana-attesa-1939.txt",
+      "bytes": 8465,
+      "source_url": "https://archive.org/details/costabile-vana-attesa-1939",
+      "download_url": "https://archive.org/download/costabile-vana-attesa-1939/Costabile%20-%20Vana%20attesa%20%281939%29_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:08Z",
+      "mention_count": 6,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "i GLI EDITORI [———_—____mmÉT_m_—@mb.scis-’@@6—@@—@@@——@@@ eccito conati ct | VANA I | NICASTRO EDITRICE NUCCI 1959-XVII COOOVOOOVOIPISISOCIOOIOOOVIOIOIOITOIICOTITIOIITOOIOTIOVIT BIBLIOTECA CASTRO ITYVNNWOI L",
+        ". Caterina Ionio) ca) . I Legionari Calabresi in Spagna (Giuseppe Silvestri Silva) N 3. Calabria che Scrive (Pasquale Rocca in collaborazione coi migliori Scrittori, Poeti e Giornalisti della Regione) 4. Gli Amanti di Doma",
+        "- ha solo l’ animo inquieto e la ‘ volontà dî giungere presto alla propria meta. GLI EDITORI NICASTRO «EDITRICE NUCCI 1959 - XVII IA ‘me pubblicazioni della Editrice Nuccì TIPOGRAFIA NUMISTRANA 1059 - XVII USCITE: V"
+      ],
+      "extracted_years": [
+        "1059",
+        "1959"
+      ]
+    },
+    {
+      "id": "il-progresso-anno-2-n.-14-18-ottobre-1921",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "Il Progresso - anno 2, n. 14, 18 ottobre 1921",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1921",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/il-progresso-anno-2-n.-14-18-ottobre-1921.txt",
+      "bytes": 88320,
+      "source_url": "https://archive.org/details/il-progresso-anno-2-n.-14-18-ottobre-1921",
+      "download_url": "https://archive.org/download/il-progresso-anno-2-n.-14-18-ottobre-1921/Il%20Progresso%20-%20anno%202%2C%20n.%2014%2C%2018%20ottobre%201921_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:10Z",
+      "mention_count": 41,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "REDAZIONE E AMMINISTRAZIONE Fratelli BEVILACQUA fu Carlo TIPOGRAFIA EDITRICE MODERNA - NICASTRO REDATTORE caPo: NICOLA DE BISAI bar=======da (C.C.con la posta) || Anno IL-Num. 14 NICASTRO | Ottobre 1921 De )]",
+        "he interes ; O AI sano la nuova vera “] salutare. il risveglio vitalità della nostra 3 civile di Nicastro. Par- E Sr n | ‘ . c c S o Da: doll'acquedorto buona volta portati AA SUADO co e all’esame del Governo È zione penosa dei cit",
+        "“er : - ni sorelle più fortu- | . altresi per le anime iCustr I 2 => | i p Avv. FIORE (Sindaco di Nicastro) nate. Avv. OTTORINO D'IPPOLITO > Consigliere Provinciale del Mandamento DO ble o ; ; ca è = È > i | Deputato Provinciale Annun"
+      ],
+      "extracted_years": [
+        "1921"
+      ]
+    },
+    {
+      "id": "il-risorgimento-anno-26-n.-22-24-giugno-1912",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "Il Risorgimento - anno 26, n. 22, 24 giugno 1912",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1912",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/il-risorgimento-anno-26-n.-22-24-giugno-1912.txt",
+      "bytes": 50059,
+      "source_url": "https://archive.org/details/il-risorgimento-anno-26-n.-22-24-giugno-1912",
+      "download_url": "https://archive.org/download/il-risorgimento-anno-26-n.-22-24-giugno-1912/Il%20Risorgimento%20-%20anno%2026%2C%20n.%2022%2C%2024%20giugno%201912_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:12Z",
+      "mention_count": 18,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "o, Fu proprio durante quei primi an- ni del prospero esordio professiona- le, che i cittadini di Nicastro, in un ta, in- AM MINISTRATI USE l’esistenza, costantemente ri- «»;_ ta dal malinconico saluto della sven- mome",
+        "mi- nistrazione successiva ben adoprata, avrebbe potuto formar la base della rinascita civile di Nicastro. Dopo una breve tregua, nella qua- le Salvatore Revda st raccolse non tanto forse per stanchezza, quanto certi atteggiamen",
+        "l’aggravio della sovrim- | “ posta, con un discorso eloquentissi- i 0 goischi quanti ‘amano Nicastro, non è che quella SET mei ui ‘tutte le varie 6 concitate fasi della vita pubblica di Salvatore Ren- su tutta la sua oper"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "a-sbumba-1902.03.28",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "‘A Sbumba - anno 1, n. 2, 28 marzo 1902 (‘A Sbumba Nova)",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1902",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/a-sbumba-1902.03.28.txt",
+      "bytes": 20807,
+      "source_url": "https://archive.org/details/a-sbumba-1902.03.28",
+      "download_url": "https://archive.org/download/a-sbumba-1902.03.28/%E2%80%98A%20Sbumba%20-%201902.03.28_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:15Z",
+      "mention_count": 4,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "ta-coppa nel- corrispondenza a Peluso de- . plorando che una Sbumba Nova . da poco. Retna in Nicastro, fomenti gli odi di parte e getti materie esplosive sul fuoco della particianeria. A cotesto Santo Alfonso che ammette il p",
+        "iudicati possono pensare e fare: è la dimostrazio- ne della inutilità di un Regio Commissario in Nicastro, inutili. * tà che si converte in danno allor: . quando quella dimora si 0 lungamente. GRASS i Bo quale no la giu- st",
+        "nti alle prece- denti amministrazioni chiedevano, per convincersi che nessuno utile la Città di Nicastro ne: abbia avuto o ne avrà fatto da un ke- gio Commissario piuttosto che da una amministrazione ordinaria. Forse gli aumenti"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "il-risorgimento-anno-27-n.-41-24-novembre-1913",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "Il Risorgimento - anno 27, n. 41, 24 novembre 1913",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1913",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/il-risorgimento-anno-27-n.-41-24-novembre-1913.txt",
+      "bytes": 43379,
+      "source_url": "https://archive.org/details/il-risorgimento-anno-27-n.-41-24-novembre-1913",
+      "download_url": "https://archive.org/download/il-risorgimento-anno-27-n.-41-24-novembre-1913/Il%20Risorgimento%20-%20anno%2027%2C%20n.%2041%2C%2024%20novembre%201913_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:17Z",
+      "mention_count": 15,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "ni politiche sono ‘come le comete: hanno “sempre la coda, lo strascico più o meno luminoso. A» Nicastro, da elezione» essa avuto la sua ‘coda : una coda che s° agita: e si dimena come quel la di una lucertola . a cui un gaio",
+        "unta verrà 2) distruggere ogni loro speranza, ogni Toro mania. Es- sa dirà che la elezione di Nicastro la vera, la sincera espressio- «ne del nostro popolo, essa dirà il verbo sano dela giustizia, di quella giustizia che s",
+        "re e proprie ancora non ‘‘.ne abbiamo sentito. No,.ce n’è una. di lagnanze: la sua; presenza a Nicastro. Ma di i questo non dobbiamo fare a lui una. qualsiasi. colpa. Tutti sanno | che la sna venuta fu causata da le. fami"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "il-risorgimento-anno-19-n.-40-9-novembre-1905",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "Il Risorgimento - anno 19, n. 40, 9 novembre 1905",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1905",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/il-risorgimento-anno-19-n.-40-9-novembre-1905.txt",
+      "bytes": 48974,
+      "source_url": "https://archive.org/details/il-risorgimento-anno-19-n.-40-9-novembre-1905",
+      "download_url": "https://archive.org/download/il-risorgimento-anno-19-n.-40-9-novembre-1905/Il%20Risorgimento%20-%20anno%2019%2C%20n.%2040%2C%209%20novembre%201905_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:18Z",
+      "mention_count": 9,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "i ONE Mardi SAR Ls e rair8 IOTAE 3) ddt) * ico NERO I:SCIPRPATIV'O. P. pa PROPRIETARI DI CALABRIA, ORGA) ‘ una benchè minima ‘corrispondente parte per la nostra viabilità, così vi- tale per i nostri interessi; votarono a",
+        "e che con coscienza di un fine agi- scono da stimolo sugli elementi del- ‘la vita pubblica. In Calabria è nel grado di estre- ma ‘acuzie quel male, che è comune alla maggior parte dell’Italia Meri- dionale: noi, cioè, abbiamo un",
+        "icche alcun poco dei milioni che ci bisognano; ‘e le \"arpie, ché te zino: Fino a che essi Nicastro, 9 Novembre 1905. INSERZIONI , 1. pagina, per linea 0 spa- Di 2: Lire 1,25, in 38 14,00 5 a convenirsi. — I mano- ' scri"
+      ],
+      "extracted_years": [
+        "1905"
+      ]
+    },
+    {
+      "id": "la-calabria.-settimanale-letterario-politico-amministrativo-anno-23-n.-4-4-dicembre-1943",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "La Calabria. Settimanale Letterario Politico Amministrativo - anno 23, n. 4, 4 dicembre 1943",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1943",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/la-calabria.-settimanale-letterario-politico-amministrativo-anno-23-n.-4-4-dicembre-1943.txt",
+      "bytes": 24338,
+      "source_url": "https://archive.org/details/la-calabria.-settimanale-letterario-politico-amministrativo-anno-23-n.-4-4-dicembre-1943",
+      "download_url": "https://archive.org/download/la-calabria.-settimanale-letterario-politico-amministrativo-anno-23-n.-4-4-dicembre-1943/La%20Calabria.%20Settimanale%20Letterario%20Politico%20Amministrativo%20-%20anno%2023%2C%20n.%204%2C%204%20dicembre%201943_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:20Z",
+      "mention_count": 4,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "NICASTRO > DICEMBRE 1948. Anno XXI — N. e Ogni copia . . L. 1,00 Inserzioni e pubblicità Prezzi a CONVENITSI. : i Red.re capo A",
+        "Letterario Politico Amministrativo MANALE Direzione ed Amminme presso lo Stab. Tip. “ La Calabria ,, di An- J .tonio Mancuso - Nicastro. | Direttore respile_ Bruno Mancuso Il razzismo. nel. pensiero tedesco AVIO credu",
+        "esaltatore della Bibbia Rivelazione ‘e della” Redenzione. Del resto, tutta la e ca I LA CALABRIA lirica) celebra fatti storici.della lotta per . la. purezza della razza; la solidarietà fra uomini e, Qpiti uniti dallo"
+      ],
+      "extracted_years": [
+        "1948"
+      ]
+    },
+    {
+      "id": "il-progresso-anno-2-n.-24-21-dicembre-1921",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "Il Progresso - anno 2, n. 24, 21 dicembre 1921",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1921",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/il-progresso-anno-2-n.-24-21-dicembre-1921.txt",
+      "bytes": 72721,
+      "source_url": "https://archive.org/details/il-progresso-anno-2-n.-24-21-dicembre-1921",
+      "download_url": "https://archive.org/download/il-progresso-anno-2-n.-24-21-dicembre-1921/Il%20Progresso%20-%20anno%202%2C%20n.%2024%2C%2021%20dicembre%201921_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:22Z",
+      "mention_count": 15,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "ono. ‘I DIREZIONE : REDAZIONE. e AMMINISTRAZIONE LA i | presso la Tipografia Editrice Moderna - Nicastro - Palazzo Montesanti Hi Estero Fr. 15: i del giornal e L. 1, 25 la lineao spazio. di ag I manoseritti. non si ° Inviare letter",
+        "illi- ‘Nicola de Blasi - Cav. Avv. 0. Spoglio Rag. da Giovanni ‘Liscotti Di lavoro al Com Nicastro ha - Mitata. e- sicura: che un popolo deve a- | vere per. il suo risorgimento. | Nata fra accanite lotte di parte, ve- n",
+        "i: uomini, ma ‘anche gli avversari | più irriducibili han dovuto riconoscere. che le sorti di Nicastro, mai; come in: questo momento, furono bene affidato ad . Un consesso municipale. . Sembîa che tutta la volontà di n: 2a, p"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "bollettino-ecclesiastico-della-diocesi-di-nicastro-ottobre-1959",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "Bollettino Ecclesiastico della Diocesi di Nicastro - ottobre 1959",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1959",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/bollettino-ecclesiastico-della-diocesi-di-nicastro-ottobre-1959.txt",
+      "bytes": 47267,
+      "source_url": "https://archive.org/details/bollettino-ecclesiastico-della-diocesi-di-nicastro-ottobre-1959",
+      "download_url": "https://archive.org/download/bollettino-ecclesiastico-della-diocesi-di-nicastro-ottobre-1959/Bollettino%20Ecclesiastico%20della%20Diocesi%20di%20Nicastro%20-%20ottobre%201959_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:23Z",
+      "mention_count": 2,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "ezza di tanto sublime Ideale. - Servirsi per l’invio delle offerte del C.C.P. Curia Vescovile Nicastro Ufficio Miss'onario n. 21-1184. Inviate una breve relazione in iscritto, alla Curia, delle iniziative svolte e dei risultati",
+        "Offerte per la Giurata ‘Pro SEMINARIO, del 17 magiio 1959 Riporto L. 17.750 Accaria L. 600 NICASTRO: Bella 1 Acconia it Cattedrale 33 15.000 Adami | 9 600 Pietà - 99 5.600 Amato a», 500 $. Caterina s 645 Angoli : i SS. Crocef"
+      ],
+      "extracted_years": [
+        "1184",
+        "1959"
+      ]
+    },
+    {
+      "id": "il-risorgimento-anno-27-n.-5-7-marzo-1913",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "Il Risorgimento - anno 27, n. 5, 7 marzo 1913",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1913",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/il-risorgimento-anno-27-n.-5-7-marzo-1913.txt",
+      "bytes": 38438,
+      "source_url": "https://archive.org/details/il-risorgimento-anno-27-n.-5-7-marzo-1913",
+      "download_url": "https://archive.org/download/il-risorgimento-anno-27-n.-5-7-marzo-1913/Il%20Risorgimento%20-%20anno%2027%2C%20n.%205%2C%207%20marzo%201913_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:25Z",
+      "mention_count": 22,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "ANNO XXVII — N. 5 be a Si (CONTO CORRENTI \"a =\" «°° Nicastro; 7 Marzo 1913 aa ra DIE ABBONAMENTO. la = \\ Ù Anno L. 6,00—Semestre L. 3.00 -— ‘Trimestre L. 1 ,D0 — Un numero sepa-",
+        "anismo delle sue for- ze, apparve alla coscienza sdegnosa della parte più eletta del Collegio di Nicastro, come un atto che feri- va il decoro e l’indipendenzi del corpo elettorale. La riunione di ieri, imponente e serena, ricca d",
+        "ra un entusiasmo ir- reprimibile: < L'assemblea, considerata la con- dizione del Collegio di Nicastro in seguito alla presentazione del signor Domenico Cefaly. e. le aspirazioni | della parte eletta-del Collegio'stesso, pro"
+      ],
+      "extracted_years": [
+        "1913"
+      ]
+    },
+    {
+      "id": "il-progresso-anno-3-n.-24-24-dicembre-1922_202505",
+      "surname": "spadafora",
+      "surname_label": "Spadafora / Spatafora / Spatafore (Sicily & Calabria)",
+      "title": "Il Progresso - anno 3, n. 24, 24 dicembre 1922",
+      "creator": "Centro di Documentazione e Studi su Lamezia Terme e il Comprensorio Lametino",
+      "year": "1922",
+      "language": "ita",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/spadafora/il-progresso-anno-3-n.-24-24-dicembre-1922_202505.txt",
+      "bytes": 54878,
+      "source_url": "https://archive.org/details/il-progresso-anno-3-n.-24-24-dicembre-1922_202505",
+      "download_url": "https://archive.org/download/il-progresso-anno-3-n.-24-24-dicembre-1922_202505/Il%20Progresso%20-%20anno%203%2C%20n.%2024%2C%2024%20dicembre%201922_djvu.txt",
+      "harvested_at": "2026-11-29T22:57:27Z",
+      "mention_count": 20,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "‘Anno II. N. 24 NICASTRO 4, dr . i Si 7 i FA? 3 4 pre eta Lena 4 AL DIREZIONE - REDAZIONE e AMMINISTRAZIONE presso la Tipografia Editri",
+        "ovo cammino da seguire. La il Sindaco Avv. Fio- re, qual rappresentante la Sezione fascista di Nicastro, ha portato an- che colà l'alta nostro autorità della sua parola e della sua competenza. Il Congresso é stato pari alla",
+        "mi discussi, e chi ha avuto il piacere di assistervi ha inteso che un’èra nuova comin cia per la Calabria, fatta di puri- tà, di fede e sopratutto di entusia-' smo, quale soltanto possono con- cepire le ardenti giovinezze che g"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "politicas-montarias-peruanas_extractivismo-dolarizacion",
+      "surname": "montenegro",
+      "surname_label": "Montenegro (Balkan Royal, Spanish & Nicaraguan)",
+      "title": "Las Políticas Monetarias Peruanas: Un Estudio Bibliográfico (Dolarización)",
+      "creator": "El Banco Central de Reserva del Perú (BCRP)",
+      "year": "1950",
+      "language": "spa",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/montenegro/politicas-montarias-peruanas_extractivismo-dolarizacion.txt",
+      "bytes": 7263429,
+      "source_url": "https://archive.org/details/politicas-montarias-peruanas_extractivismo-dolarizacion",
+      "download_url": "https://archive.org/download/politicas-montarias-peruanas_extractivismo-dolarizacion/turner2004_repaired_djvu.txt",
+      "harvested_at": "2026-11-29T22:58:12Z",
+      "mention_count": 176,
+      "cross_surname_hits": {
+        "montenegro": 19,
+        "vargas": 1
+      },
+      "excerpts": [
+        "THERLANDS Aruba Netherlands Antilles NEW ZEALAND Territories Overseas Cook Islands Niue NICARAGUA NIGER NIGERIA NORWAY Dependencies Svalbard Jan Mayen Bouvet Island Peter 1 Island Queen Maud Land OMAN PAKISTA",
+        "ND THE GRENADINES SAMOA SAN MARINO SAO TOMÉ E PRÍNCIPE SAUDI ARABIA SENEGAL SERBIA AND MONTENEGRO Republics and Provinces Montenegro Serbia Kosovo and Metohija Vojvodina SEYCHELLES SIERRA LEONE SINGAPORE SLOVAKIA",
+        "RITANIA MALTA MAURITIUS MALDIVES MALAWI MEXICO MALAYSIA MOZAMBIQUE NAMIBIA NIGER NIGERIA NICARAGUA THE NETHERLANDS NORWAY NEPAL NAURU NEW ZEALAND OMAN PANAMA PERU PAPUA NEW GUINEA PHILIPPINES PAKISTAN POLAND POR"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "Vol.1b.BelgiumToBritishEmpireInAmericaPeoplesOfAllNationsJ.a_990",
+      "surname": "montenegro",
+      "surname_label": "Montenegro (Balkan Royal, Spanish & Nicaraguan)",
+      "title": "Vol. 1B. Belgium to British Empire in America , Peoples of All Nations , J.A. Hammerton (Photojournalist Account and Commentary Early Twentieth Century Anthropology - origins circa 1920)",
+      "creator": "J.A. Hammerton (ed)",
+      "year": "",
+      "language": "English",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/montenegro/Vol.1b.BelgiumToBritishEmpireInAmericaPeoplesOfAllNationsJ.a_990.txt",
+      "bytes": 1695584,
+      "source_url": "https://archive.org/details/Vol.1b.BelgiumToBritishEmpireInAmericaPeoplesOfAllNationsJ.a_990",
+      "download_url": "https://archive.org/download/Vol.1b.BelgiumToBritishEmpireInAmericaPeoplesOfAllNationsJ.a_990/Vol.1b.BelgiumToBritishEmpireInAmericaPeoplesOfAllNationsJ.a.Hammerton_djvu.txt",
+      "harvested_at": "2026-11-29T22:58:16Z",
+      "mention_count": 33,
+      "cross_surname_hits": {
+        "montenegro": 9
+      },
+      "excerpts": [
+        "ADAGASCAR MANCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch \"West Indies NEWFOUNDLAND Labrador NEW ZEALAND See als",
+        "INO Sandwich Islands (See Hawaii) SANTO DOMINGO SCOTLAND SERBIA, CROATIA. SLOVENIA See also Montenegro SI AM SIBERIA Yakutsk Republic Silesia (See Czecho- slovakia, Germany Poland) SIN KIANG SOUTH AFRICA, UNION Cape ot Go",
+        "DAGASCAR MANCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch West Indies NEWFOUNDLAND Labrador NEW ZEALAND See also"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "Vol.6b.RussiaToSin-kiangPeoplesOfAllNationsJ.a.Hammerton",
+      "surname": "montenegro",
+      "surname_label": "Montenegro (Balkan Royal, Spanish & Nicaraguan)",
+      "title": "Vol. 6B. Russia to Sin-Kiang , Peoples of All Nations , J.A. Hammerton (Photojournalist Account and Commentary Early Twentieth Century - origins circa 1920)",
+      "creator": "J.A. Hammerton (ed)",
+      "year": "",
+      "language": "English",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/montenegro/Vol.6b.RussiaToSin-kiangPeoplesOfAllNationsJ.a.Hammerton.txt",
+      "bytes": 1932226,
+      "source_url": "https://archive.org/details/Vol.6b.RussiaToSin-kiangPeoplesOfAllNationsJ.a.Hammerton",
+      "download_url": "https://archive.org/download/Vol.6b.RussiaToSin-kiangPeoplesOfAllNationsJ.a.Hammerton/Vol.6b.RussiaToSin-kiangPeoplesOfAllNationsJ.a.Hammerton_djvu.txt",
+      "harvested_at": "2026-11-29T22:58:21Z",
+      "mention_count": 51,
+      "cross_surname_hits": {
+        "montenegro": 9
+      },
+      "excerpts": [
+        "NCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch \"West Indies NEWFOUNDLAND Labrador NEW ZEALAND",
+        "Islands (See Hawaii) SANTO DOMINGO SCOTLAND SERBIA, CROATIA. SLOVENIA See also Montenegro SI AM SIBERIA Yakutsk Republic Silesia (See Czecho- slovakia, Germany Poland) SIN KIANG SOUTH AFRICA,",
+        "NCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch West Indies NEWFOUNDLAND Labrador NEW ZEALAND"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "Vol.1a.AbyssiniaToAzerbaijanPeoplesOfAllNationsJ.a.Hammerton_584",
+      "surname": "montenegro",
+      "surname_label": "Montenegro (Balkan Royal, Spanish & Nicaraguan)",
+      "title": "Vol. 1A. Abyssinia to Azerbaijan , Peoples of All Nations , J.A. Hammerton (Photojournalist Account and Commentary Early Twentieth Century Anthropology - origins circa 1920)",
+      "creator": "J.A. Hammerton (ed)",
+      "year": "",
+      "language": "English",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/montenegro/Vol.1a.AbyssiniaToAzerbaijanPeoplesOfAllNationsJ.a.Hammerton_584.txt",
+      "bytes": 1806525,
+      "source_url": "https://archive.org/details/Vol.1a.AbyssiniaToAzerbaijanPeoplesOfAllNationsJ.a.Hammerton_584",
+      "download_url": "https://archive.org/download/Vol.1a.AbyssiniaToAzerbaijanPeoplesOfAllNationsJ.a.Hammerton_584/Vol.1a.AbyssiniaToAzerbaijanPeoplesOfAllNationsJ.a.Hammerton_djvu.txt",
+      "harvested_at": "2026-11-29T22:58:26Z",
+      "mention_count": 43,
+      "cross_surname_hits": {
+        "montenegro": 9
+      },
+      "excerpts": [
+        "ADAGASCAR MANCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch \"West Indies NEWFOUNDLAND Labrador NEW ZEALAND See als",
+        "INO Sandwich Islands (See Hawaii) SANTO DOMINGO SCOTLAND SERBIA, CROATIA. SLOVENIA See also Montenegro SI AM SIBERIA Yakutsk Republic Silesia (See Czecho- slovakia, Germany Poland) SIN KIANG SOUTH AFRICA, UNION Cape ot Go",
+        "DAGASCAR MANCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch West Indies NEWFOUNDLAND Labrador NEW ZEALAND See also"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "Vol.5a.JapanToMexicoPeoplesOfAllNationsJ.a.Hammerton",
+      "surname": "montenegro",
+      "surname_label": "Montenegro (Balkan Royal, Spanish & Nicaraguan)",
+      "title": "Vol. 5A. Japan to Mexico , Peoples of All Nations , J.A. Hammerton (Photojournalist Account and Commentary Early Twentieth Century Anthropology - origins circa 1920)",
+      "creator": "J.A. Hammerton (ed)",
+      "year": "",
+      "language": "English",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/montenegro/Vol.5a.JapanToMexicoPeoplesOfAllNationsJ.a.Hammerton.txt",
+      "bytes": 1927893,
+      "source_url": "https://archive.org/details/Vol.5a.JapanToMexicoPeoplesOfAllNationsJ.a.Hammerton",
+      "download_url": "https://archive.org/download/Vol.5a.JapanToMexicoPeoplesOfAllNationsJ.a.Hammerton/Vol.5a.JapanToMexicoPeoplesOfAllNationsJ.a.Hammerton_djvu.txt",
+      "harvested_at": "2026-11-29T22:58:35Z",
+      "mention_count": 43,
+      "cross_surname_hits": {
+        "montenegro": 9
+      },
+      "excerpts": [
+        "NCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch \"West Indies NEWFOUNDLAND Labrador NEW ZEALAND",
+        "Islands (See Hawaii) SANTO DOMINGO SCOTLAND SERBIA, CROATIA. SLOVENIA See also Montenegro SI AM SIBERIA Yakutsk Republic Silesia (See Czecho- slovakia, Germany Poland) SIN KIANG SOUTH AFRICA,",
+        "NCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch West Indies NEWFOUNDLAND Labrador NEW ZEALAND"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "Vol.7a.SouthAfricaToTheUkrainePeoplesOfAllNationsJ.a.Hammerton",
+      "surname": "montenegro",
+      "surname_label": "Montenegro (Balkan Royal, Spanish & Nicaraguan)",
+      "title": "Vol. 7A. South Africa to the Ukraine , Peoples of All Nations , J.A. Hammerton (Photojournalist Account and Commentary Early Twentieth Century Anthropology - origins circa 1920)",
+      "creator": "J.A. Hammerton (ed)",
+      "year": "",
+      "language": "English",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/montenegro/Vol.7a.SouthAfricaToTheUkrainePeoplesOfAllNationsJ.a.Hammerton.txt",
+      "bytes": 1924027,
+      "source_url": "https://archive.org/details/Vol.7a.SouthAfricaToTheUkrainePeoplesOfAllNationsJ.a.Hammerton",
+      "download_url": "https://archive.org/download/Vol.7a.SouthAfricaToTheUkrainePeoplesOfAllNationsJ.a.Hammerton/Vol.7a.SouthAfricaToTheUkrainePeoplesOfAllNationsJ.a.Hammerton_djvu.txt",
+      "harvested_at": "2026-11-29T22:58:40Z",
+      "mention_count": 43,
+      "cross_surname_hits": {
+        "montenegro": 9
+      },
+      "excerpts": [
+        "NCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch \"West Indies NEWFOUNDLAND Labrador NEW ZEALAND",
+        "Islands (See Hawaii) SANTO DOMINGO SCOTLAND SERBIA, CROATIA. SLOVENIA See also Montenegro SI AM SIBERIA Yakutsk Republic Silesia (See Czecho- slovakia, Germany Poland) SIN KIANG SOUTH AFRICA,",
+        "NCHURIA Mesopotamia (See Irak' MEXICO MONACO MONGOLIA Moravia (See Czecho- MONTENEGRO [Slovakia) MOROCCO NEPAL NETHERLANDS Dutch East Indies Dutch West Indies NEWFOUNDLAND Labrador NEW ZEALAND"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "viewofmyownessay00hard",
+      "surname": "hardwick",
+      "surname_label": "Hardwick / Hardidge (Derbyshire, Virginia & Midwest)",
+      "title": "View of my own: essays in literature and society",
+      "creator": "Hardwick, Elizabeth",
+      "year": "1962",
+      "language": "eng",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/hardwick/viewofmyownessay00hard.txt",
+      "bytes": 406464,
+      "source_url": "https://archive.org/details/viewofmyownessay00hard",
+      "download_url": "https://archive.org/download/viewofmyownessay00hard/viewofmyownessay00hard_djvu.txt",
+      "harvested_at": "2026-11-29T22:58:56Z",
+      "mention_count": 2,
+      "cross_surname_hits": {
+        "hardwick": 2
+      },
+      "excerpts": [
+        "tion http://www.archive.org/details/viewofmyownessayOOhard A View Of My Own Elizabeth Hardwick A VIEW OF MY OWN in Literature and Society Essays FARRAR, STRAUS AND CUDAHY New York Copyrigh"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "geoweekesgenealo00byuweek",
+      "surname": "hardwick",
+      "surname_label": "Hardwick / Hardidge (Derbyshire, Virginia & Midwest)",
+      "title": "Geo: Weekes: genealogy of the family of George Weekes, of Dorchester, Mass., 1635-1650; with some information in regard to other families of the same name: especially, Thomas, of Huntington, L. I., and Nathaniel, of Falmouth nd Hardwick, Mass",
+      "creator": "Weekes, Robert Dobb, b. 1819",
+      "year": "1885",
+      "language": "eng",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/hardwick/geoweekesgenealo00byuweek.txt",
+      "bytes": 881363,
+      "source_url": "https://archive.org/details/geoweekesgenealo00byuweek",
+      "download_url": "https://archive.org/download/geoweekesgenealo00byuweek/geoweekesgenealo00byuweek_djvu.txt",
+      "harvested_at": "2026-11-29T22:59:03Z",
+      "mention_count": 61,
+      "cross_surname_hits": {
+        "hardwick": 10
+      },
+      "excerpts": [
+        "HE NAME ESPECIALLY, THOMAS, OF Huntington, L. I.. AND NATHANIEL, of Falmouth and Hardwick, Mass. By ROBERT D. WEEKS. 1885. Press of L. J. Hardham, Newark, N. J. Copyright i88s, By Robert D.",
+        "f Oyster Bay, L. I., William and John, of Falmouth, Mass., Nathaniel and Thomas, of Hardwick, Cornelius, of Ware, Roland, of Petersham, Leonard and William, of Portsmouth, Richard, of Attleborough, Page.",
+        "ss. ; also to William F. Weeks, of New York City, for information in regard to the Hardwick family ; and to Mrs. Charles L. Alden, of Troy, N. Y., and Dr. Stephen Wickes, of Orange, N. J., for the h"
+      ],
+      "extracted_years": [
+        "1885"
+      ]
+    },
+    {
+      "id": "redefiningmultic00hard",
+      "surname": "hardwick",
+      "surname_label": "Hardwick / Hardidge (Derbyshire, Virginia & Midwest)",
+      "title": "Redefining Multicultural Education and Its Applications in the General Music Classroom",
+      "creator": "Hardwick, Emily C.",
+      "year": "2006",
+      "language": "eng",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/hardwick/redefiningmultic00hard.txt",
+      "bytes": 90731,
+      "source_url": "https://archive.org/details/redefiningmultic00hard",
+      "download_url": "https://archive.org/download/redefiningmultic00hard/redefiningmultic00hard_djvu.txt",
+      "harvested_at": "2026-11-29T22:59:05Z",
+      "mention_count": 1,
+      "cross_surname_hits": {
+        "hardwick": 1
+      },
+      "excerpts": [
+        "Multicultural Education and its Applications in the General Music Classroom Emily C. Hardwick July 2006 Table of Contents I. Introduction 1 II. The Evolution of Multicultural Education 2 III. Why the I"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "historyofhardwic00paig_0",
+      "surname": "hardwick",
+      "surname_label": "Hardwick / Hardidge (Derbyshire, Virginia & Midwest)",
+      "title": "History of Hardwick, Massachusetts, with a genealogical register",
+      "creator": "Paige, Lucius R. q (Lucius Robinson), d 1802-1896",
+      "year": "1883",
+      "language": "eng",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/hardwick/historyofhardwic00paig_0.txt",
+      "bytes": 2106727,
+      "source_url": "https://archive.org/details/historyofhardwic00paig_0",
+      "download_url": "https://archive.org/download/historyofhardwic00paig_0/historyofhardwic00paig_0_djvu.txt",
+      "harvested_at": "2026-11-29T22:59:26Z",
+      "mention_count": 634,
+      "cross_surname_hits": {
+        "hardwick": 245
+      },
+      "excerpts": [
+        "t of which were the Records of the Proprietors, of the Church, and of the Town, of Hardwick, including the Registry of Births and Deaths by the Town Clerk, and of Baptisms from the beginning, and of De",
+        "f many towns in those counties, from which came so many of the early inhabitants of Hardwick ; and also the records of Bennington and Barnard in Vermont, which towns were originally settled by emigrants f",
+        "ned. My special thanks are due to Albert E. Knight, Esq., the veteran Town Clerk of Hardwick, not only for the facilities granted to me, when making personal investi- gations, but for promptly and patientl"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "publicationsofca115camb",
+      "surname": "hardwick",
+      "surname_label": "Hardwick / Hardidge (Derbyshire, Virginia & Midwest)",
+      "title": "Publications of the Cambridge Antiquarian Society",
+      "creator": "Cambridge Antiquarian Society (Cambridge, England)",
+      "year": "1849",
+      "language": "eng",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/hardwick/publicationsofca115camb.txt",
+      "bytes": 198151,
+      "source_url": "https://archive.org/details/publicationsofca115camb",
+      "download_url": "https://archive.org/download/publicationsofca115camb/publicationsofca115camb_djvu.txt",
+      "harvested_at": "2026-11-29T22:59:36Z",
+      "mention_count": 1,
+      "cross_surname_hits": {
+        "hardwick": 1
+      },
+      "excerpts": [
+        "INQUIRY TOUCHING SAINT CATHARINE OF ALEXANDRIA TO WHICH IS ADDED BY CHARLES HARDWICK, M.A. FELLOW AND CHAPLAIN OF ST CATHARINES HALL, CAMBRIDGE. CAMBRIDGE : PRINTED AT THE VNIVERSITY PRESS. PU"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "HowWeSeeTheSkyANakedEyeTourOfDayAndNightNodrm",
+      "surname": "romero",
+      "surname_label": "Romero (Castile, Andalusia, Nicaragua & New Mexico)",
+      "title": "Joaquín Sorolla (Spanish 1863 - 1923)",
+      "creator": "",
+      "year": "",
+      "language": "",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/romero/HowWeSeeTheSkyANakedEyeTourOfDayAndNightNodrm.txt",
+      "bytes": 486973,
+      "source_url": "https://archive.org/details/HowWeSeeTheSkyANakedEyeTourOfDayAndNightNodrm",
+      "download_url": "https://archive.org/download/HowWeSeeTheSkyANakedEyeTourOfDayAndNightNodrm/How%20We%20See%20the%20Sky_%20A%20Naked-Eye%20Tour%20of%20Day%20and%20Night_nodrm_djvu.txt",
+      "harvested_at": "2026-11-29T22:59:56Z",
+      "mention_count": 1,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "my in Culture 14, no. 2 (1999). 4. Sixto Ramon Gimenez Benitez, Alejandro Martin Lopez, and Anahi Granada, “The Sun and the Moon as Marks of Time and Space among the Mocovi of the Argentinean Chaco,” Archaeoastronomy: The Journal of"
+      ],
+      "extracted_years": [
+        "1999"
+      ]
+    },
+    {
+      "id": "JFTDLDES",
+      "surname": "romero",
+      "surname_label": "Romero (Castile, Andalusia, Nicaragua & New Mexico)",
+      "title": "Desarrollo literario de El Salvador",
+      "creator": "Juan Felipe Toruño",
+      "year": "1958",
+      "language": "spa",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/romero/JFTDLDES.txt",
+      "bytes": 816150,
+      "source_url": "https://archive.org/details/JFTDLDES",
+      "download_url": "https://archive.org/download/JFTDLDES/JFTDLDES_djvu.txt",
+      "harvested_at": "2026-11-29T23:00:07Z",
+      "mention_count": 33,
+      "cross_surname_hits": {
+        "romero": 2
+      },
+      "excerpts": [
+        "por medio de la pre- sente Ácta: 1% —Que recibimos en nuestros respectivos domicilios de León, Nicaragua, Guatemala y San Salvador, los diez y ocho tra- bajos presentados a concurso y enumerados a continuación: Nostalgia del Paraí",
+        "al, con excepción de casi todo el territorio de Costa Rica y de algunas porciones de El Salvador y Nicaragua.” Barón Castro se expresa así: “Este antiguo imperio (el maya) —que no deja de ser una asignación arbitraria— abarca parte de",
+        "ibro épico- narrativo: La Araucana; Gonzálo Jiménez de Quesada, conquis- tador del Nuevo Reino de Granada y fundador de Santa Fé de Bogotá, es licenciado en Derecho, hombre de teoréticas y autor de volúmenes que se perdieron, conocié"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "AHUSLibro0795",
+      "surname": "romero",
+      "surname_label": "Romero (Castile, Andalusia, Nicaragua & New Mexico)",
+      "title": "Libro 0795. Expedientes académicos de alumnos, años 1825-1845",
+      "creator": "Universidad de Sevilla",
+      "year": "1825",
+      "language": "spa",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/romero/AHUSLibro0795.txt",
+      "bytes": 731648,
+      "source_url": "https://archive.org/details/AHUSLibro0795",
+      "download_url": "https://archive.org/download/AHUSLibro0795/AHUSLibro0795_djvu.txt",
+      "harvested_at": "2026-11-29T23:00:10Z",
+      "mention_count": 3,
+      "cross_surname_hits": {
+        "romero": 3,
+        "vargas": 1
+      },
+      "excerpts": [
+        "no A | pe AN A Yo o | Y»ANTIAGO ROMERO, COLEGIAL Prpetuo, Catedrático de Sagrada Teología, y Secretauo de Cudios del Colegio Mayor de Santo Jomas, Orden de Wrodwa",
+        ">— E, de TILA RA | | ) Sevilla Lo. de vn embr de 1832, a PS le te Lo. Je VELEZ Fr. Santiago Romero 5 Ñ LY S z 27 Secrel! 110% ps ed Da de MTL APB2 A JE EIIA Zo LA? A IAN ! ME SE, Le E Tp A ol , S PAG IE Le LIC I",
+        "LL aci y) le AR A E ento ES Lo AN La AE CEÍS E 2) Pp DIJO » ] 3 Os 7 Upozámr B| SANTIAGO ROMERO, COLEGIAL 31 Perpetuo , Catedrático de Sagrada J eoto ogta, Y decretanio de adios del Colegio Mayor de Santo Jomas, Orden de"
+      ],
+      "extracted_years": [
+        "1832"
+      ]
+    },
+    {
+      "id": "investigacion_y_docencia_de_la_creattividad_978-84-338-6316-4",
+      "surname": "romero",
+      "surname_label": "Romero (Castile, Andalusia, Nicaragua & New Mexico)",
+      "title": "Investigacion Y Docencia De La Creatividad Desde Una Perspectiva Interdisciplinar 978 84 338 6316 4",
+      "creator": "",
+      "year": "",
+      "language": "Galician",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/romero/investigacion_y_docencia_de_la_creattividad_978-84-338-6316-4.txt",
+      "bytes": 2069563,
+      "source_url": "https://archive.org/details/investigacion_y_docencia_de_la_creattividad_978-84-338-6316-4",
+      "download_url": "https://archive.org/download/investigacion_y_docencia_de_la_creattividad_978-84-338-6316-4/Investigacion_y_docencia_de_la_creatividad_desde_una_perspectiva_interdisciplinar_978-84-338-6316-4_djvu.txt",
+      "harvested_at": "2026-11-29T23:00:20Z",
+      "mention_count": 297,
+      "cross_surname_hits": {
+        "romero": 8,
+        "vargas": 2
+      },
+      "excerpts": [
+        "vestigación y Docencia de la Creatividad, CICREART 2017, celebrado en el Parque de las Ciencias de Granada del 16 al 18 de marzo, y organizado por el Departamento de Escultura de la üniversidad de Granada y la Fundación José Luis Tejad",
+        "una Pablo Garcia Sempere Balbino Montiano Bemtez Ana Isabel Tejada Muñoz y Pablo Tejada Romero Granadino de nacimiento. Alberto Amate Muñoz es un chico alegre, diveitido, generoso, empático y dispuesto siempre a ayuda",
+        "disciplinar ACTAS DEL III CONGRESO INTERNACIONAL DE INVESTIGACIÓN Y DOCENCIA DE LA CREATIVIDAD Granada, 16-18 de marzo de 2017 Pablo García Sempere Balbino Montiano Benítez Ana Isabel Tejada Muñoz Pablo Luis Tejada Romero (Co"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "investigacion_y_docencia_de_la_creatividad_978-84-338-6316-4",
+      "surname": "romero",
+      "surname_label": "Romero (Castile, Andalusia, Nicaragua & New Mexico)",
+      "title": "Investigación y Docencia de la Creatividad desde una Perspectiva Interdisciplinar 978 84 338 6316 4",
+      "creator": "",
+      "year": "",
+      "language": "Galician",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/romero/investigacion_y_docencia_de_la_creatividad_978-84-338-6316-4.txt",
+      "bytes": 2069563,
+      "source_url": "https://archive.org/details/investigacion_y_docencia_de_la_creatividad_978-84-338-6316-4",
+      "download_url": "https://archive.org/download/investigacion_y_docencia_de_la_creatividad_978-84-338-6316-4/Investigacion_y_docencia_de_la_creatividad_desde_una_perspectiva_interdisciplinar_978-84-338-6316-4_djvu.txt",
+      "harvested_at": "2026-11-29T23:00:33Z",
+      "mention_count": 297,
+      "cross_surname_hits": {
+        "romero": 8,
+        "vargas": 2
+      },
+      "excerpts": [
+        "vestigación y Docencia de la Creatividad, CICREART 2017, celebrado en el Parque de las Ciencias de Granada del 16 al 18 de marzo, y organizado por el Departamento de Escultura de la üniversidad de Granada y la Fundación José Luis Tejad",
+        "una Pablo Garcia Sempere Balbino Montiano Bemtez Ana Isabel Tejada Muñoz y Pablo Tejada Romero Granadino de nacimiento. Alberto Amate Muñoz es un chico alegre, diveitido, generoso, empático y dispuesto siempre a ayuda",
+        "disciplinar ACTAS DEL III CONGRESO INTERNACIONAL DE INVESTIGACIÓN Y DOCENCIA DE LA CREATIVIDAD Granada, 16-18 de marzo de 2017 Pablo García Sempere Balbino Montiano Benítez Ana Isabel Tejada Muñoz Pablo Luis Tejada Romero (Co"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "cia-readingroom-document-cia-rdp79t01018a000100030001-7",
+      "surname": "vargas",
+      "surname_label": "Vargas (Castile, German-Nicaraguan & Americas)",
+      "title": "CIA Reading Room cia-rdp79t01018a000100030001-7: ADMINISTRATIVE DIVISION IN THE WESTERN HEMISPHERE COUNTRIES",
+      "creator": "CIA Reading Room",
+      "year": "1998",
+      "language": "english",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/vargas/cia-readingroom-document-cia-rdp79t01018a000100030001-7.txt",
+      "bytes": 51524,
+      "source_url": "https://archive.org/details/cia-readingroom-document-cia-rdp79t01018a000100030001-7",
+      "download_url": "https://archive.org/download/cia-readingroom-document-cia-rdp79t01018a000100030001-7/cia-rdp79t01018a000100030001-7_djvu.txt",
+      "harvested_at": "2026-11-29T23:00:41Z",
+      "mention_count": 7,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "A-RDP79T01018A000100030001-7 Approved For Release 1999/09/2#tsr&ida8DP79T01018A000100030001-7 NICARAGUA Capital: Managua First-Order Administrative Second-Order Administrative Division Division (number) Departamento Capital M",
+        "Jinotepe 8 Chinande ga Chinandegs, 13 Chontales Juigalpa 8 Estelf Estelf 5 Granada Granada, y Jinotega Jinotega y Leon Leon ibe Madriz Somoto T Managua Managua 1/ 6 Masaya Masaya 9 Matagalpa Matagalpa 10 Nueva Segovia Ocotal 1",
+        "visionales gs) 1950. At U.S. Bureau of the Census. Map Reference: Mapa Esso, La Remiblica de Nicaragua, 1:930,000, Esso Standard Oil Co., 1950. CIA Map Library Call No. 73056. For general orientation only; internal boundaries are"
+      ],
+      "extracted_years": [
+        "1950",
+        "1999",
+        "930"
+      ]
+    },
+    {
+      "id": "goetz-von-houwald-los-alemanes-en-nicaragua-1975",
+      "surname": "vargas",
+      "surname_label": "Vargas (Castile, German-Nicaraguan & Americas)",
+      "title": "Los Alemanes En Nicaragua.",
+      "creator": "Instituto de Historia de Nicaragua y Centroamerica",
+      "year": "2021",
+      "language": "spa",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/vargas/goetz-von-houwald-los-alemanes-en-nicaragua-1975.txt",
+      "bytes": 818712,
+      "source_url": "https://archive.org/details/goetz-von-houwald-los-alemanes-en-nicaragua-1975",
+      "download_url": "https://archive.org/download/goetz-von-houwald-los-alemanes-en-nicaragua-1975/Goetz_Von_Houwald_Los_Alemanes_en_Nicaragua_1975_djvu.txt",
+      "harvested_at": "2026-11-29T23:00:49Z",
+      "mention_count": 1244,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "DE AMERICA — 1975 Impreso en los talleres de Editorial y Litografía San José, S.A., Managua, Nicaragua OBRAS PUBLICADAS POR EL FONDO DE PROMOCION CULTURAL DEL BANCO DE AMERICA: SERIE: ESTUDIOS ARQUELOGICOS Nicaragua Antiqui",
+        "mentos Diplomáticos de William Carey Jones Documentos Diplomáticos para servir a la Historia de Nicaragua — José de Marcoleta SERIE LITERARIA Pequeñeces. .. Cuiscomeñas de Antón Colorado — Enrique Guzmán Versos y Versiones No",
+        "1.— El Fondo tendrá como objetivo mediato la promoción y desarrollo de los valores culturales de Nicaragua; y 1.—-El fondo tendrá como objetivo inmediato la formación de una colección de obras de carácter histórico, litera- rio, ar"
+      ],
+      "extracted_years": [
+        "1975"
+      ]
+    },
+    {
+      "id": "cia-readingroom-document-cia-rdp99-01448r000301210005-7",
+      "surname": "vargas",
+      "surname_label": "Vargas (Castile, German-Nicaraguan & Americas)",
+      "title": "CIA Reading Room cia-rdp99-01448r000301210005-7: OVERSIGHT AND COUNTERINTELLIGENCE DRAW SPEAKERS' FOCUS AT DINNERS",
+      "creator": "CIA Reading Room",
+      "year": "2013",
+      "language": "english",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/vargas/cia-readingroom-document-cia-rdp99-01448r000301210005-7.txt",
+      "bytes": 132050,
+      "source_url": "https://archive.org/details/cia-readingroom-document-cia-rdp99-01448r000301210005-7",
+      "download_url": "https://archive.org/download/cia-readingroom-document-cia-rdp99-01448r000301210005-7/cia-rdp99-01448r000301210005-7_djvu.txt",
+      "harvested_at": "2026-11-29T23:00:51Z",
+      "mention_count": 7,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "es, and in 1983 was the recipient of a Jefferson Fellowship. In 1984, he traveled to El Salvador, Nicaragua, Honduras and Cuba. His presentation was rousing and fast-paced, clearly one of the best before the chapter in the past year.",
+        "ut a hundred of them have been captured, and all proved to have been trained in Cuba and armed by Nicaragua, with a goal of creating a communist revolution in Honduras. Guate- mala, with its history of government repression has been t",
+        "Democrats in Congress took the Sandinistas seriously.” Caldwell’s impressions from his visit to Nicaragua: a gagged press, a minimum of 3,000 political prisoners, one dominant party remindful of the USSR or Nazi Ger- many, a smother"
+      ],
+      "extracted_years": [
+        "1983",
+        "1984"
+      ]
+    },
+    {
+      "id": "anales-aghg-tomo-xxxii-anyo-xxxii-nos-1al-4-ene-dic-1959",
+      "surname": "vargas",
+      "surname_label": "Vargas (Castile, German-Nicaraguan & Americas)",
+      "title": "Anales AGHG Tomo XXXII Anyo XXXII Nos 1 al 4 Enero a Diciembre 1959",
+      "creator": "Academia de Geografía e Historia de Guatemala (AGHG)",
+      "year": "1959",
+      "language": "spa",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/vargas/anales-aghg-tomo-xxxii-anyo-xxxii-nos-1al-4-ene-dic-1959.txt",
+      "bytes": 528705,
+      "source_url": "https://archive.org/details/anales-aghg-tomo-xxxii-anyo-xxxii-nos-1al-4-ene-dic-1959",
+      "download_url": "https://archive.org/download/anales-aghg-tomo-xxxii-anyo-xxxii-nos-1al-4-ene-dic-1959/AnalesAGHG_TomoXXXII_AnyoXXXII_Nos1al4_Ene-Dic1959_djvu.txt",
+      "harvested_at": "2026-11-29T23:00:55Z",
+      "mention_count": 12,
+      "cross_surname_hits": {
+        "romero": 11,
+        "vargas": 1
+      },
+      "excerpts": [
+        "uí faltan muchas fojas, que se hallan... en el borrador, con que da noticias de las turvaciones de Nicaragua, como aguas y temblores y de otras muchas cosas... y... así en la ciudad vieja como... Vazquez cuenta los temblores del año de",
+        "uedar solo y mandar a su plazer; y tanbien los otros días, enbió al licenciado ra- mírez a los de nicaragua con siete pesos e medio de buen oro de salario por cada día, sin lo que tiene señalado de antes, y costa hecha, porque los pue-",
+        "parte de la lluviosa Costa Rica y luego, por tierra, emprende su regreso bordeando las costas de Nicaragua sobre el mar Pacífico. Sin dejar sospechar la im- portancia de su visita, se encamina a la región donde Mr. Bailey había llevad"
+      ],
+      "extracted_years": []
+    },
+    {
+      "id": "cia-readingroom-document-cia-rdp90m00004r000300010003-1",
+      "surname": "vargas",
+      "surname_label": "Vargas (Castile, German-Nicaraguan & Americas)",
+      "title": "CIA Reading Room cia-rdp90m00004r000300010003-1: LETTER TO VERNON A. WALTERS FROM DAVID D. GRIES",
+      "creator": "CIA Reading Room",
+      "year": "1987",
+      "language": "english",
+      "file_type": "txt",
+      "local_file": "sources/research_harvest/vargas/cia-readingroom-document-cia-rdp90m00004r000300010003-1.txt",
+      "bytes": 111175,
+      "source_url": "https://archive.org/details/cia-readingroom-document-cia-rdp90m00004r000300010003-1",
+      "download_url": "https://archive.org/download/cia-readingroom-document-cia-rdp90m00004r000300010003-1/cia-rdp90m00004r000300010003-1_djvu.txt",
+      "harvested_at": "2026-11-29T23:00:57Z",
+      "mention_count": 1,
+      "cross_surname_hits": {},
+      "excerpts": [
+        "CAL UNDERPINNINGS OF THE U.S. INTELLIGENCE COMMUNITY 17 guns to Costa Rica for use in a war with Nicaragua, which would have the effect of driving out the Americans there. Pivotal then, as now. were the Miskito Indians.* President B"
       ],
       "extracted_years": []
     }

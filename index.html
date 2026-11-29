@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ancient World Genealogy Atlas — Universal Biblical &amp; Noahic Lineages</title>
-  <meta name="description" content="Universal World Genealogy Atlas (v34.0 Canonical Directed Graph &amp; Five-Surname Research Compendium): Automated 100-Doc Research Harvester, Spatafore-Montenegro Five-Surname Lineages &amp; Downloadable PDF/Markdown/CSV/JSONL Reports." />
+  <meta name="description" content="Universal World Genealogy Atlas (v34.1 Canonical Directed Graph &amp; Five-Surname Research Compendium): Automated 125-Doc Research Harvester, Spatafore-Montenegro Five-Surname Lineages &amp; Downloadable PDF/Markdown/CSV/JSONL Reports." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -69,7 +69,7 @@
           <h1 class="text-xs sm:text-sm font-semibold leading-tight truncate">Ancient World Genealogy Atlas</h1>
           <span id="versionBadge" class="text-[10px] sm:text-[11px] px-1.5 py-0.5 rounded bg-[var(--accent)] text-[var(--muted-foreground)] font-mono shrink-0">Loading…</span>
         </div>
-        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Five-Surname Research &amp; Directed Compendium (v34.0) &bull; Automated 100-Doc Harvester &amp; Reports</p>
+        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Five-Surname Research &amp; Directed Compendium (v34.1) &bull; Automated 125-Doc Harvester &amp; Reports</p>
       </div>
     </div>
 
@@ -382,7 +382,7 @@
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
             <div class="flex items-center gap-2">
               <span class="font-bold text-sm">🔎 Automated Genealogy Research Harvester</span>
-              <span id="researchCapBadge" class="text-[11px] font-mono px-2 py-0.5 rounded bg-[var(--primary)]/15 text-[var(--primary)] border border-[var(--primary)]/40 font-semibold">0 / 100 Max Docs</span>
+              <span id="researchCapBadge" class="text-[11px] font-mono px-2 py-0.5 rounded bg-[var(--primary)]/15 text-[var(--primary)] border border-[var(--primary)]/40 font-semibold">0 / 125 Max Docs</span>
             </div>
             <div class="flex flex-wrap items-center gap-1.5">
               <input id="researchSearch" type="text" placeholder="Search harvested titles, authors &amp; excerpts..."
@@ -745,7 +745,7 @@ let activePathNodes = new Set();
 let activePathEdges = new Set();
 let pathOnlyMode = false;
 let sortedPathNodes = [];
-let RESEARCH_CATALOG = { max_docs: 100, total_docs: 0, by_surname: {}, documents: [] };
+let RESEARCH_CATALOG = { max_docs: 125, total_docs: 0, by_surname: {}, documents: [] };
 let researchServerOnline = false;
 let researchFilter = "all";
 let spataforeFilter = "all";
@@ -2194,18 +2194,18 @@ const FIVE_SURNAME_SECTIONS = [
         desc: "Traditional Sicilian nobiliaries (Mugnos, Inveges, Mango di Casalgerardo) derive the house from Basilio Spadafora, captain of the guard / sword-bearer under Emperor Isaac I Komnenos (c. 1058), leading to Giovanni Spatafora, documented secretary to Emperor Frederick II in Sicily (c. 1230)."
       },
       {
-        label: "Option C — Regional Sicilian & Calabrian Branches (Messina, Palermo & Cosenza Spatafore)",
-        badge: "Regional Civil & Cadet Option",
+        label: "Option C — Regional Sicilian & Calabrian Branches (San Giovanni in Fiore / Cosenza & Nicastro-Sambiase / Catanzaro -> WV & PA)",
+        badge: "Calabria & Immigration Bridge",
         badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
         nodeId: "sp57_calabria_sicily_spatafore",
-        desc: "Covers regional Sicilian (Spadafora town 1459, Messina, Palermo, Randazzo) and Calabrian (Cosenza / San Giovanni in Fiore) cadet and civil branches requiring 18th–19th c. Stato Civile parish proof to determine exact connection to the Maletto/Venetico stem."
+        desc: "Covers regional Sicilian (Spadafora town 1459, Messina, Palermo, Randazzo) and Calabrian (San Giovanni in Fiore / Cosenza & Nicastro / Sambiase in Catanzaro) branches migrating into Fairmont/Lumberport WV and Washington PA (e.g. Joseph Spatafore b. 1878 & Mary Sellaro b. 1886)."
       }
     ]
   },
   {
     key: "montenegro",
-    title: "2. Montenegro (Balkan Crna Gora Royalty + Italian & Spanish Noble Lines)",
-    subtitle: "Encompasses three distinct historical tracks: the Balkan royal dynasties of Montenegro, the Genoese–Neapolitan patrician house, and the Galician–Asturian Casa de Montenegro.",
+    title: "2. Montenegro (Balkan Crna Gora Royalty + Italian, Spanish & Nicaraguan Lines)",
+    subtitle: "Encompasses four distinct historical tracks: Balkan royal dynasties, Genoese–Neapolitan patricians, Galician Casa de Montenegro, and colonial/modern Nicaraguan lineages.",
     accent: "#38bdf8",
     branches: [
       {
@@ -2228,13 +2228,20 @@ const FIVE_SURNAME_SECTIONS = [
         badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
         nodeId: "mn57_galicia_montenegro",
         desc: "Noah -> Japheth -> Tubal (Mariana 1699) -> Visigoths & Don Pelayo -> Northwestern Iberian Casa de Montenegro (Sanjurjo-Montenegro & Verdes-Montenegro of Lugo, Cospeito & Mondoñedo)."
+      },
+      {
+        label: "Option D — Colonial & Modern Nicaraguan Montenegro (León, Granada, Matagalpa, Jinotega & Estelí)",
+        badge: "Nicaraguan Branch Option",
+        badgeClass: "bg-emerald-500/15 text-emerald-400 border-emerald-500/40",
+        nodeId: "mn57_nicaragua_montenegro",
+        desc: "Traces Nicaraguan Montenegro families across colonial León & Granada (ANCG archives) and north-central Matagalpa / Jinotega / Estelí highlands (e.g. Úbeda-Montenegro) linking back into Spanish Galician Montenegro stems."
       }
     ]
   },
   {
     key: "hardwick",
-    title: "3. Hardwick / Hardidge (Derbyshire Plantagenet Peerage & Colonial Virginia)",
-    subtitle: "Separates Bess of Hardwick's documented Plantagenet-to-Windsor royal line in Derbyshire from independent regional English & colonial Virginia Hardwick branches.",
+    title: "3. Hardwick / Hardidge (Derbyshire Peerage, Virginia & VA -> KY -> Indiana Pioneer Corridor)",
+    subtitle: "Separates Bess of Hardwick's Plantagenet-to-Windsor royal line in Derbyshire from colonial Virginia and the Virginia -> Pulaski KY -> Morgan/Hendricks IN pioneer corridor.",
     accent: "#10b981",
     branches: [
       {
@@ -2257,31 +2264,45 @@ const FIVE_SURNAME_SECTIONS = [
         badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
         nodeId: "hw57_william_hardwick_virginia",
         desc: "Bristol/Gloucestershire merchant-planter settled in Maryland & Westmoreland County, Virginia (associate & executor for Nathaniel Pope, ancestor of George Washington); independent English farmstead stock distinct from Derbyshire's Hardwick Hall."
+      },
+      {
+        label: "Option D — Virginia -> Pulaski Co., KY -> Mooresville, IN / Mattoon, IL Corridor (1750–1918)",
+        badge: "Midwest Pioneer Corridor",
+        badgeClass: "bg-emerald-500/15 text-emerald-400 border-emerald-500/40",
+        nodeId: "hw57_va_ky_in_hardwick",
+        desc: "Matches the documented migration trail from John E. Hardwick (Halifax Co., VA) & Thomas Hardwick Sr. (c. 1750 VA -> Hendricks/Morgan Co., IN) through Pulaski Co., KY to Mooresville, IN & Mattoon, Coles Co., IL (William Thomas Hardwick, 1858–1918)."
       }
     ]
   },
   {
     key: "romero",
-    title: "4. Romero / Colonna Romano (Castile, Andalusia, New Mexico & Mediterranean)",
-    subtitle: "Traces Castilian hidalgo roots and the documented 1598 New Mexico founding line alongside parallel Italian Colonna Romano connections.",
+    title: "4. Romero / Colonna Romano (Spain -> Nicaragua, Castile -> New Mexico & Mediterranean)",
+    subtitle: "Separates direct late-1800s/early-1900s Peninsular Spanish migration to Nicaragua from the 1598 New Mexico founding line and Italian Colonna Romano connections.",
     accent: "#ec4899",
     branches: [
       {
-        label: "Option A — Castilian Hidalgo Roots -> Capt. Bartolomé Romero (1598 Oñate) -> Romero de Pedraza (New Mexico)",
-        badge: "Archival Colonial Pedigree",
+        label: "Option A — Direct Late-1800s / Early-1900s Peninsular Spain -> Nicaragua Migration",
+        badge: "Late-1800s Spain -> Nicaragua",
         badgeClass: "bg-emerald-500/15 text-emerald-400 border-emerald-500/40",
+        nodeId: "rm57_spain_nicaragua_romero",
+        desc: "Noah -> Japheth -> Tubal -> Medieval Spanish Romero Hidalgos -> Direct late-19th to early-20th c. Spanish migration into Nicaragua (traceable via Nicaragua civil/parish records back to Spain's 1871+ national Registro Civil)."
+      },
+      {
+        label: "Option B — Castilian Hidalgo Roots -> Capt. Bartolomé Romero (1598 Oñate) -> Romero de Pedraza (New Mexico)",
+        badge: "1598 Colonial New Mexico",
+        badgeClass: "bg-sky-500/15 text-sky-400 border-sky-500/40",
         nodeId: "rm57_romero_de_pedraza",
         desc: "Noah -> Japheth -> Tubal -> Reconquista Castile -> Capt. Bartolomé Romero (b. 1563 Corral de Almaguer, Toledo; 1598 Oñate expedition + Lucía López Robledo) -> Matías Romero + Doña Isabel de Pedraza -> 1693 Santa Fe Reconquest families."
       },
       {
-        label: "Option B — Independent Medieval Spanish Romero Hidalgos (Castile, Andalusia, Galicia & Aragon)",
+        label: "Option C — Independent Medieval Spanish Romero Hidalgos (Castile, Andalusia, Galicia & Aragon)",
         badge: "Iberian Regional Option",
         badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
         nodeId: "rm57_medieval_spanish_romero",
         desc: "Independent medieval Spanish lineages named for pilgrims ('romeros') to Rome or Jerusalem, proving hidalguía in Seville, Córdoba, Toledo, and Galicia."
       },
       {
-        label: "Option C — Mediterranean Colonna Romano House (1768 Spadafora–Ventimiglia Alliance)",
+        label: "Option D — Mediterranean Colonna Romano House (1768 Spadafora–Ventimiglia Alliance)",
         badge: "Mediterranean Allied Line",
         badgeClass: "bg-sky-500/15 text-sky-400 border-sky-500/40",
         nodeId: "rm57_mediterranean_romero_romano",
@@ -2291,8 +2312,8 @@ const FIVE_SURNAME_SECTIONS = [
   },
   {
     key: "vargas",
-    title: "5. Vargas (Casa de Vargas of Madrid, Seville 1248 & New Mexico 1692)",
-    subtitle: "One of Castile's most storied medieval knightly houses (Iván de Vargas, Garci & Diego Pérez de Vargas), culminating in Don Diego de Vargas of New Mexico.",
+    title: "5. Vargas (Casa de Vargas of Castile, German-Nicaraguan Highlands & Americas)",
+    subtitle: "Connects medieval Castilian Casa de Vargas (Madrid & Seville 1248) alongside late-1800s/early-1900s German-Nicaraguan coffee highland settlement in Matagalpa & Jinotega.",
     accent: "#a855f7",
     branches: [
       {
@@ -2303,11 +2324,18 @@ const FIVE_SURNAME_SECTIONS = [
         desc: "Noah -> Japheth -> Tubal -> Alfonso VI / Castile (Iván de Vargas of Madrid, c. 1083) -> Ferdinand III's knights Garci Pérez de Vargas & Diego 'El Machuca' (Córdoba 1236 & Seville 1248) -> Casa de Vargas -> Don Diego de Vargas, Marqués de la Nava de Barcinas (1643–1704)."
       },
       {
-        label: "Option B — Broad Transatlantic Vargas Branches (Vargas Machuca, Extremadura & Latin America)",
+        label: "Option B — Late-1800s / Early-1900s German -> Nicaragua Highlands & Vargas Line (Matagalpa / Jinotega)",
+        badge: "German -> Nicaragua Option",
+        badgeClass: "bg-sky-500/15 text-sky-400 border-sky-500/40",
+        nodeId: "vg57_germany_nicaragua_vargas",
+        desc: "Covers late-19th to early-20th c. German migration to Nicaragua's coffee highlands (Los alemanes en Nicaragua, Götz Freiherr von Houwald) intersecting Nicaraguan Vargas families via intermarriage, adapted spelling (Wargas/Varges), or German-resident Hispanic merchants."
+      },
+      {
+        label: "Option C — Broad Transatlantic Vargas Branches (Vargas Machuca, Extremadura & Latin America)",
         badge: "Transatlantic Option",
         badgeClass: "bg-amber-500/15 text-amber-400 border-amber-500/40",
         nodeId: "vg57_americas_vargas_branches",
-        desc: "Separate colonial Castilian, Extremaduran, and Andalusian Vargas branches spreading across New Spain, Colombia, Peru, Bolivia, and the American Southwest."
+        desc: "Separate colonial Castilian, Extremaduran, and Andalusian Vargas branches spreading across Nicaragua, New Spain, Colombia, Peru, Bolivia, and the American Southwest."
       }
     ]
   }
@@ -2445,7 +2473,7 @@ async function loadResearchCatalog() {
 
 function updateResearchCountsUI() {
   const total = RESEARCH_CATALOG?.total_docs || (RESEARCH_CATALOG?.documents || []).length || 0;
-  const maxD = RESEARCH_CATALOG?.max_docs || 100;
+  const maxD = RESEARCH_CATALOG?.max_docs || 125;
   const badge = document.getElementById("researchCapBadge");
   const bar = document.getElementById("researchCapBar");
   if (badge) badge.textContent = `${total} / ${maxD} Max Docs`;
@@ -2499,7 +2527,7 @@ async function triggerLocalHarvest() {
     renderResearchTab();
     return;
   }
-  researchActionMsg = "Harvesting Internet Archive genealogy documents into sources/research_harvest/ (capped at 100 total)…";
+  researchActionMsg = "Harvesting Internet Archive genealogy documents into sources/research_harvest/ (capped at 125 total)…";
   renderResearchTab();
   try {
     const res = await fetch(`${researchServerOnline}/api/research/harvest`, {
@@ -2548,7 +2576,7 @@ function copyHarvesterCmd() {
   const surname = document.getElementById("harvestSurnameSel")?.value || "all";
   const maxNew = Number(document.getElementById("harvestBatchCount")?.value || 10);
   const total = RESEARCH_CATALOG?.total_docs || 0;
-  const cmd = `python scripts/research_harvester.py --surname ${surname} --max-total ${Math.min(100, total + maxNew)}`;
+  const cmd = `python scripts/research_harvester.py --surname ${surname} --max-total ${Math.min(125, total + maxNew)}`;
   navigator.clipboard?.writeText(cmd);
   researchActionMsg = `Copied CLI command: ${cmd}`;
   renderResearchTab();
@@ -2561,7 +2589,7 @@ function renderResearchTab() {
 
   const docs = RESEARCH_CATALOG?.documents || [];
   const total = docs.length;
-  const maxD = RESEARCH_CATALOG?.max_docs || 100;
+  const maxD = RESEARCH_CATALOG?.max_docs || 125;
   const remaining = Math.max(0, maxD - total);
   const localQ = (document.getElementById("researchSearch")?.value || "").trim().toLowerCase();
   const q = localQ || searchQuery;
@@ -2592,14 +2620,14 @@ function renderResearchTab() {
           <option value="vargas">Vargas</option>
         </select>
         <input id="harvestBatchCount" type="number" min="1" max="${Math.max(1, remaining)}" value="${Math.min(10, Math.max(1, remaining))}"
-          class="px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]" title="Max new documents to fetch (strict 100 total ceiling)" />
-        <input id="harvestCustomQuery" type="text" placeholder="Optional custom query (e.g. 'Bianca Lancia' OR 'Diego de Vargas')..."
+          class="px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]" title="Max new documents to fetch (strict 125 total ceiling)" />
+        <input id="harvestCustomQuery" type="text" placeholder="Optional custom query (e.g. 'Matagalpa' OR 'San Giovanni in Fiore')..."
           class="md:col-span-2 px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder:text-[var(--placeholder)]" />
       </div>
       <div class="flex flex-wrap items-center gap-2 text-xs">
         <button onclick="triggerLocalHarvest()" ${remaining === 0 ? "disabled" : ""}
           class="px-3 py-1.5 rounded font-semibold ${remaining === 0 ? "bg-[var(--accent)] text-[var(--muted-foreground)] cursor-not-allowed" : "bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90"}">
-          ${remaining === 0 ? "100 / 100 Harvest Cap Reached" : "⬇ Run Automated Harvest (Save to sources/)"}
+          ${remaining === 0 ? "125 / 125 Harvest Cap Reached" : "⬇ Run Automated Harvest (Save to sources/)"}
         </button>
         <button onclick="runLiveArchiveSearch()" class="px-3 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--accent)] font-medium">
           🌐 Preview Live Internet Archive Search
