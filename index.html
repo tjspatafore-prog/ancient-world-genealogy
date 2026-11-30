@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ancient World Genealogy Atlas — Universal Biblical &amp; Noahic Lineages</title>
-  <meta name="description" content="Universal World Genealogy Atlas (v35.2 Canonical Directed Graph &amp; Wave 2 Harvest-Mined Compendium): 125-Doc Surname + 250-Doc Biblical Research Harvesters, 84 World Map Pins, 104 Migration Arcs &amp; Downloadable Reports." />
+  <meta name="description" content="Universal World Genealogy Atlas (v35.3 Canonical Directed Graph &amp; Wave 3 Harvest-Mined Compendium): 125-Doc Surname + 250-Doc Biblical Research Harvesters, 90 World Map Pins, 114 Migration Arcs &amp; Downloadable Reports." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -69,7 +69,7 @@
           <h1 class="text-xs sm:text-sm font-semibold leading-tight truncate">Ancient World Genealogy Atlas</h1>
           <span id="versionBadge" class="text-[10px] sm:text-[11px] px-1.5 py-0.5 rounded bg-[var(--accent)] text-[var(--muted-foreground)] font-mono shrink-0">Loading…</span>
         </div>
-        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Wave 2 Harvest-Mined &amp; Directed Atlas (v35.2) &bull; 84 Map Pins &amp; 250+125 Research Docs</p>
+        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Wave 3 Harvest-Mined &amp; Directed Atlas (v35.3) &bull; 90 Map Pins &amp; 250+125 Research Docs</p>
       </div>
     </div>
 
@@ -680,7 +680,14 @@ const MAP_PINS = [
   { id:"pin_kanem", label:"Kanem-Bornu / Lake Chad (Sayfawa Diwan)", lat:13.0, lon:14.0, nodeId:"w2m60_sayfawa_kanem_bridge", trad:"african", desc:"mod60 (Ibn Khaldun & Bornu Diwan): Yemeni Sayf ibn Dhi Yazan -> Sayfawa Mai Dugu & Mai Dunama Dabbalemi" },
   { id:"pin_preslav", label:"Preslav & Ohrid (First Bulgarian Empire)", lat:43.2, lon:26.8, nodeId:"w2m60_tsar_samuel_bulgaria", trad:"europe_norse", desc:"mod60 (Michael the Great & Bulgar Annals): Bulgar Dulo -> Asparukh, Krum, Boris I, Simeon I & Tsar Samuel" },
   { id:"pin_mercia", label:"Mercia & Northumbria (Offa, Edwin & Oswald)", lat:52.8, lon:-1.6, nodeId:"w2m60_king_offa_mercia", trad:"europe_norse", desc:"mod60 (Giles Six Old English Chronicles & Bede): King Edwin, St. Oswald, Oswiu of Northumbria & King Offa of Mercia" },
-  { id:"pin_kamakura", label:"Kamakura & Kyoto (Suiko, Fujiwara & Hojo)", lat:35.3, lon:139.5, nodeId:"w2m60_hojo_tokimune", trad:"japan_korea", desc:"mod60 (Papinot Dict. Japan Vol. 2): Empresses Suiko & Jito -> Fujiwara Michinaga -> Taira Kiyomori -> Hojo Tokimune -> Hideyoshi" }
+  { id:"pin_kamakura", label:"Kamakura & Kyoto (Suiko, Fujiwara & Hojo)", lat:35.3, lon:139.5, nodeId:"w2m60_hojo_tokimune", trad:"japan_korea", desc:"mod60 (Papinot Dict. Japan Vol. 2): Empresses Suiko & Jito -> Fujiwara Michinaga -> Taira Kiyomori -> Hojo Tokimune -> Hideyoshi" },
+  // v35.3 Wave 3 Harvest-Mined Pins (+6)
+  { id:"pin_cyprus", label:"Paphos, Salamis & Kition (Cyprus)", lat:34.9, lon:33.2, nodeId:"w3m61_cinyras_paphos_cyprus", trad:"greek", desc:"mod61 (Cesnola 1878): Priest-King Cinyras of Paphos, Teucer & Evagoras of Salamis, King Pumayyaton of Kition" },
+  { id:"pin_syracuse", label:"Syracuse (Gelon, Dionysius I & Hiero II)", lat:37.1, lon:15.3, nodeId:"w3m61_dionysius1_syracuse", trad:"greek", desc:"mod61 (Smith Dict. & Polybius): Deinomenids Gelon & Hiero I -> Dionysius I -> Timoleon/Agathocles -> Hiero II & Archimedes" },
+  { id:"pin_samos", label:"Samos & Cappadocia (Polycrates & Basil)", lat:37.7, lon:26.9, nodeId:"w3m61_polycrates_samos", trad:"greek", desc:"mod61 (Smith Dict. & Fathers of the Church): Polycrates of Samos -> Ignatius/Polycarp -> Cappadocian Fathers & Chrysostom" },
+  { id:"pin_edessa", label:"Edessa / Urfa (Abgar V, Thoros & Joscelin)", lat:37.2, lon:38.8, nodeId:"w3m61_joscelin1_edessa", trad:"europe_norse", desc:"mod61 (Matthew of Edessa): King Abgar V -> Thoros Curopalates -> Counts Joscelin I & II of Courtenay" },
+  { id:"pin_moravia", label:"Bohemia & Moravia (King Samo's Empire)", lat:49.2, lon:16.6, nodeId:"w3m61_king_samo_slavs", trad:"europe_norse", desc:"mod61 (Chronicle of Fredegar IV): King Samo (r. 623-658 CE) first recorded West Slavic realm & Moravian/Czech origins" },
+  { id:"pin_mataram", label:"Demak & Mataram (Raden Patah & Senapati)", lat:-7.8, lon:110.4, nodeId:"w3m61_panembahan_senapati_mataram", trad:"southeast_asia", desc:"mod61 (Purwalelana & Babad Tanah Jawi): Raden Patah of Demak -> Senapati -> Sultan Agung -> Amangkurat I of Mataram" }
 ];
 
 const MAP_ARCS = [
@@ -794,7 +801,18 @@ const MAP_ARCS = [
   { from:"pin_steppe_west", to:"pin_preslav", type:"expansion", label:"Oghuz/Bulgar Dulo Clan -> Khan Asparukh (681), Krum, Boris I, Tsar Simeon I & Samuel" },
   { from:"pin_preslav", to:"pin_istanbul", type:"cognate", label:"First Bulgarian Empire (Preslav/Ohrid) & Byzantine emperors Zeno, Anastasius, Phocas & Basil II" },
   { from:"pin_london", to:"pin_mercia", type:"expansion", label:"Bede & Six Old English Chronicles: Edwin, St. Oswald & Oswiu (Northumbria) + Offa (Mercia)" },
-  { from:"pin_japan", to:"pin_kamakura", type:"expansion", label:"Papinot Dict. Japan Vol. 2: Suiko -> Fujiwara Michinaga -> Taira Kiyomori -> Hojo Tokimune -> Hideyoshi" }
+  { from:"pin_japan", to:"pin_kamakura", type:"expansion", label:"Papinot Dict. Japan Vol. 2: Suiko -> Fujiwara Michinaga -> Taira Kiyomori -> Hojo Tokimune -> Hideyoshi" },
+  // v35.3 Wave 3 Harvest-Mined Arcs (+10)
+  { from:"pin_levant", to:"pin_cyprus", type:"expansion", label:"Cesnola 1878: Tyrian-Kition Phoenician kingship (Pumayyaton / Pygmalion) & Apostolic Antioch-Cyprus" },
+  { from:"pin_greece", to:"pin_cyprus", type:"cognate", label:"Javan/Kittim -> Paphos (Cinyras) & Salamis on Cyprus (Teucer -> Evagoras I)" },
+  { from:"pin_greece", to:"pin_syracuse", type:"expansion", label:"Corinthian/Dorian colonization -> Syracuse Deinomenids, Dionysius I, Agathocles & Hiero II" },
+  { from:"pin_syracuse", to:"pin_rome", type:"cognate", label:"Syracusan alliances (Hiero II & Archimedes Circle) bridging Sicily into Rome" },
+  { from:"pin_greece", to:"pin_samos", type:"expansion", label:"Neleid Ionian colonization -> Polycrates of Samos & Seven Sages of Miletus" },
+  { from:"pin_samos", to:"pin_istanbul", type:"cognate", label:"Fathers of the Church: St. John -> Ignatius/Polycarp -> Cappadocian Fathers -> Chrysostom at Constantinople" },
+  { from:"pin_antioch", to:"pin_edessa", type:"cognate", label:"Matthew of Edessa: Antioch & Jerusalem -> Thoros Curopalates & Courtenay Counts Joscelin I-II" },
+  { from:"pin_edessa", to:"pin_armenia", type:"expansion", label:"Bagratuni & Roupenid Cilician Armenia marital-military ties with Edessa" },
+  { from:"pin_warsaw", to:"pin_moravia", type:"expansion", label:"Fredegar Chronicle: Slavic dispersion -> King Samo's 7th-c. Bohemian/Moravian confederation" },
+  { from:"pin_singhasari", to:"pin_mataram", type:"expansion", label:"Purwalelana & Babad: Majapahit -> Raden Patah (Demak) -> Senapati -> Sultan Agung (Mataram)" }
 ];
 
 // Runtime State
@@ -2941,16 +2959,16 @@ function renderBiblicalResearchTab() {
   const pendingNodes = NODES.filter(n => !n.biblicalConnected && n.tradition !== "dna");
   const pendingAmericas = pendingNodes.filter(n => n.tradition === "americas_pacific").length;
   const pendingAfrica = pendingNodes.filter(n => n.tradition === "african").length;
-  const gapBridges = NODES.filter(n => String(n.id || "").startsWith("gap58_") || String(n.id || "").startsWith("bib59_") || String(n.id || "").startsWith("w2m60_"));
+  const gapBridges = NODES.filter(n => String(n.id || "").startsWith("gap58_") || String(n.id || "").startsWith("bib59_") || String(n.id || "").startsWith("w2m60_") || String(n.id || "").startsWith("w3m61_"));
 
   const auditHtml = `
     <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h2 class="text-sm font-bold">🗺️ Live Atlas Gap Audit &amp; v35.2 Bridge Status</h2>
+          <h2 class="text-sm font-bold">🗺️ Live Atlas Gap Audit &amp; v35.3 Bridge Status</h2>
           <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Live topological scan across ${NODES.length.toLocaleString()} nodes &amp; ${EDGES.length.toLocaleString()} edges tracking Biblical/Noahic coverage and remaining Pending Bridge clusters.</p>
         </div>
-        <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">${gapBridges.length} New mod58+mod59+mod60 Bridges Installed</span>
+        <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">${gapBridges.length} New mod58–61 Bridges Installed</span>
       </div>
       <div class="grid grid-cols-2 md:grid-cols-4 gap-2 text-xs">
         <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
@@ -2962,7 +2980,7 @@ function renderBiblicalResearchTab() {
           <div class="text-base font-bold text-[var(--primary)] font-mono">${pendingNodes.length} (${pendingAmericas} Am/Pac • ${pendingAfrica} Afr)</div>
         </div>
         <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
-          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">mod58–60 Bridges</div>
+          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">mod58–61 Bridges</div>
           <div class="text-base font-bold text-[var(--link)] font-mono">${gapBridges.length} Intermediate Hubs</div>
         </div>
         <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">

@@ -57,6 +57,7 @@ from modules import (
     mod58_biblical_bridges_and_gap_fill,
     mod59_harvest_mined_bridges,
     mod60_unmined_books_wave2,
+    mod61_unmined_books_wave3,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -311,6 +312,43 @@ EXPLICIT_EDGE_RELATIONS = {
     ("ber_branes_botr", "w2m60_idris1_idris2_morocco"): "contemporary_of",
     ("w2m60_emperor_zeno_isaurian", "got8_theodoric_great"): "contemporary_of",
     ("chn_fuxi_nuwa", "jpn_kotoamatsukami"): "successor_of",
+    ("bib_javan", "grk_chaos_gaia"): "successor_of",
+    ("grk_hellen", "grkr_b3_sparta"): "successor_of",
+    ("grk_hellen", "grkr_b3_leda"): "successor_of",
+    ("grk_cronus_rhea", "rom3_king_latinus"): "successor_of",
+    ("rom3_king_latinus", "chr13_turnus_rutuli"): "successor_of",
+    ("w2m60_medon_neleus_ionia", "unb_grk_thales"): "successor_of",
+    ("grk_romulus_remus", "cls9_aemilius_paullus"): "successor_of",
+    ("grk_hellen", "cls9_gelon_hiero1"): "successor_of",
+    ("bib_nimrod", "mes_apsu_tiamat"): "successor_of",
+    ("bib_aram", "mit7_kirta_parshatatar"): "successor_of",
+    ("bib_ashkenaz", "eur_ymir_borr"): "successor_of",
+    ("bib_japheth", "chn_pangu"): "successor_of",
+    ("w3m61_cinyras_paphos_cyprus", "grkr_b3_21_teucer_founder_of_cypriot_sa"): "contemporary_of",
+    ("cls_tyre_royal_line", "w3m61_pygmalion_kition_cyprus"): "successor_of",
+    ("w2m60_medon_neleus_ionia", "w3m61_polycrates_samos"): "successor_of",
+    ("cls9_gelon_hiero1", "w3m61_dionysius1_syracuse"): "successor_of",
+    ("w3m61_dionysius1_syracuse", "cls9_timoleon_agathocles"): "successor_of",
+    ("cls9_timoleon_agathocles", "w3m61_hiero2_archimedes_syracuse"): "successor_of",
+    ("unb_grk_epaminondas", "w3m61_pelopidas_thebes"): "contemporary_of",
+    ("bib59_gagik_i_ani", "w3m61_thoros_edessa"): "successor_of",
+    ("w3m61_thoros_edessa", "eur9_baldwin1_jerusalem"): "contemporary_of",
+    ("eur9_baldwin2_jerusalem", "w3m61_joscelin1_edessa"): "successor_of",
+    ("bib59_ruben_lewon_cilicia", "w3m61_joscelin1_edessa"): "contemporary_of",
+    ("eth_ezana", "w3m61_st_frumentius_aksum"): "contemporary_of",
+    ("modr_eth_02_amda_seyon_i_1314_1344", "w3m61_emperor_baeda_maryam1"): "successor_of",
+    ("w3m61_emperor_baeda_maryam1", "eth_haile_selassie"): "successor_of",
+    ("sea_java_raden_wijaya", "w3m61_raden_patah_demak"): "successor_of",
+    ("w3m61_raden_patah_demak", "w3m61_panembahan_senapati_mataram"): "successor_of",
+    ("eur_slavic_brothers", "w3m61_king_samo_slavs"): "successor_of",
+    ("got8_leovigild", "w3m61_sisenand_chintila_visigoths"): "successor_of",
+    ("w3m61_sisenand_chintila_visigoths", "esp_visigoths_reccared_roderick"): "successor_of",
+    ("bib16_apo_04_apostle_john_the_evangelist_", "w3m61_st_ignatius_polycarp"): "successor_of",
+    ("w3m61_st_ignatius_polycarp", "w3m61_cappadocian_fathers_basil"): "successor_of",
+    ("mon_rom_theodosius1", "w3m61_cappadocian_fathers_basil"): "contemporary_of",
+    ("w3m61_cappadocian_fathers_basil", "w3m61_st_chrysostom_jerome"): "successor_of",
+    ("eas5_qin_shi_huang", "w3m61_meng_tian_qin"): "contemporary_of",
+    ("isl_umayyad_abbasid_fatimid", "w3m61_al_mansur_andalus"): "successor_of",
 }
 
 
@@ -1618,6 +1656,7 @@ def main():
         mod58_biblical_bridges_and_gap_fill.build_module(),
         mod59_harvest_mined_bridges.build_module(),
         mod60_unmined_books_wave2.build_module(),
+        mod61_unmined_books_wave3.build_module(),
     ]
 
     for mod in modules:
@@ -1745,8 +1784,8 @@ def main():
 
     compiled = {
         "metadata": {
-            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Wave 2 Harvest-Mined Compendium (v35.2)",
-            "version": "35.2.0",
+            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Wave 3 Harvest-Mined Compendium (v35.3)",
+            "version": "35.3.0",
             "counts": {
                 "total": len(all_nodes),
                 "biblicalConnected": bib_count,

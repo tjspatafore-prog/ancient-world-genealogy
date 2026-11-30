@@ -95,8 +95,8 @@ def main():
         arc_refs = re.findall(r'from:"(pin_[^"]+)",\s*to:"(pin_[^"]+)"', js)
         bad_arcs = [(a, b) for a, b in arc_refs if a not in pin_ids or b not in pin_ids]
         assert not bad_arcs, f"Broken World Map arc pin IDs: {bad_arcs}"
-        assert len(pins) >= 84, f"Expected >= 84 World Map pins in v35.2, found {len(pins)}"
-        assert len(arc_refs) >= 104, f"Expected >= 104 World Map arcs in v35.2, found {len(arc_refs)}"
+        assert len(pins) >= 90, f"Expected >= 90 World Map pins in v35.3, found {len(pins)}"
+        assert len(arc_refs) >= 114, f"Expected >= 114 World Map arcs in v35.3, found {len(arc_refs)}"
         for req_id in ("view-spatafore", "spataforeContainer", "view-research", "researchContainer", "view-bibresearch", "bibresearchContainer"):
             assert req_id in html, f"Missing v35 UI container/tab id in index.html: {req_id}"
         print(f"\nUI VERIFIED OK: JS syntax valid + all {len(pins)} World Map pins & {len(arc_refs)} arcs + Spatafore-Montenegro, Surname Research & Biblical Research tabs resolve cleanly")
@@ -283,12 +283,19 @@ def main():
         ("bib_noah", "w2m60_idris1_idris2_morocco", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Abraham -> Hasan -> Idris I & Idris II of Fez (Ibn Khaldun)"),
         ("bib_noah", "w2m60_king_offa_mercia", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Woden -> Penda -> King Offa of Mercia (Giles Chronicles)"),
         ("bib_noah", "w2m60_sayfawa_kanem_bridge", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Saba -> Sayf ibn Dhi Yazan -> Sayfawa Kanem-Bornu Diwan"),
+        ("bib_noah", "w3m61_cinyras_paphos_cyprus", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Javan -> King Cinyras of Paphos (Cyprus, Cesnola)"),
+        ("bib_noah", "w3m61_dionysius1_syracuse", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Hellen -> Deinomenids -> Dionysius I of Syracuse (Smith)"),
+        ("bib_noah", "w3m61_joscelin1_edessa", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Baldwin II -> Counts Joscelin I & II of Edessa (Matthew of Edessa)"),
+        ("bib_noah", "w3m61_panembahan_senapati_mataram", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Majapahit -> Raden Patah -> Panembahan Senapati of Mataram"),
+        ("bib_noah", "w3m61_king_samo_slavs", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Japheth -> Slavs -> King Samo of Bohemia/Moravia (Fredegar)"),
+        ("bib_noah", "w3m61_cappadocian_fathers_basil", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> St. John -> Ignatius/Polycarp -> Cappadocian Fathers St. Basil"),
+        ("bib_noah", "w3m61_al_mansur_andalus", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Umayyads -> Al-Mansur / Almanzor of Cordoba (Hitti)"),
     ]
 
     print("\nSample Cross-Tradition Ancestry Paths:")
     for s, t, allowed, title in tests:
         path = find_path(nodes_by_id, edges, s, t, allowed)
-        if t.startswith("gap58_") or t.startswith("bib59_") or t.startswith("w2m60_") or t == "amp_poly_kumulipo":
+        if t.startswith("gap58_") or t.startswith("bib59_") or t.startswith("w2m60_") or t.startswith("w3m61_") or t == "amp_poly_kumulipo":
             assert path, f"Missing expected v35 gap-fill/harvest-mined path {s} -> {t}"
         print(f"\n[{title}]")
         if not path:
@@ -467,6 +474,14 @@ def main():
             "cls_tyre_royal_line",
             "isl10_najm_ad_din_ayyub",
             "roy11_tsar_simeon1_bulgaria",
+            "grk_chaos_gaia",
+            "mes_apsu_tiamat",
+            "mit7_kirta_parshatatar",
+            "eur_ymir_borr",
+            "chn_pangu",
+            "anc11_evagoras_cyprus",
+            "unb_grk_thales",
+            "cls9_gelon_hiero1",
         ):
             mode = rec_by_id[upg_id].get("adam_path_mode")
             assert mode in {"directed_lineage", "directed_historical"}, f"Expected directed upgrade on {upg_id}, got {mode}: {rec_by_id[upg_id].get('lineage_path_from_adam')}"
@@ -474,7 +489,7 @@ def main():
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
             f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}), "
-            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.2 REGRESSION SUITE OK"
+            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.3 REGRESSION SUITE OK"
         )
 
 

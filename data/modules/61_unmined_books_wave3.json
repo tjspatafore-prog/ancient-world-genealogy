@@ -1,0 +1,625 @@
+{
+  "module": "61_unmined_books_wave3",
+  "title": "Wave 3 Deep Mine of Unmined Harvested Chronicles & Final Collateral Root Upgrades (v35.3)",
+  "nodes": [
+    {
+      "id": "w3m61_cinyras_paphos_cyprus",
+      "name": "King Cinyras of Paphos (Priest-King of Cyprus)",
+      "altNames": [
+        "Kinyras of Cyprus"
+      ],
+      "tradition": "greek",
+      "tier": 11,
+      "era": "c. 12th c. BCE Trad.",
+      "role": "Cypriot Priest-King of Paphos & Sovereign Ally at the Time of Troy",
+      "sources": [
+        "Cesnola (Cyprus: Its Ancient Cities, Tombs & Temples, 1878)",
+        "Homer (Iliad XI.20)",
+        "Pindar"
+      ],
+      "notes": "Founded Paphos and Cypriot kingship contemporaneous with Teucer's foundation of Salamis in Cyprus.",
+      "major": true
+    },
+    {
+      "id": "w3m61_pygmalion_kition_cyprus",
+      "name": "King Pumayyaton / Pygmalion of Kition & Idalion (Cyprus)",
+      "altNames": [
+        "Pumayyaton of Kition"
+      ],
+      "tradition": "levant_egypt",
+      "tier": 14,
+      "era": "r. 361–312 BCE",
+      "role": "Last Phoenician King of Kition & Tamassos on Cyprus; Deposed by Ptolemy I",
+      "sources": [
+        "Cesnola (Cyprus, 1878)",
+        "Phoenician Royal Coins & Inscriptions of Kition"
+      ],
+      "notes": "Late Tyrian-affiliated Phoenician monarch of Kition bridging eastern Cypriot Semitic kingship to Hellenistic Egypt.",
+      "major": false
+    },
+    {
+      "id": "w3m61_polycrates_samos",
+      "name": "Polycrates Tyrant of Samos (Aegean Thalassocracy)",
+      "altNames": [
+        "Polycrates of Samos"
+      ],
+      "tradition": "greek",
+      "tier": 14,
+      "era": "r. 538–522 BCE",
+      "role": "Builder of the Tunnel of Eupalinos & Samian Naval Power; Ally of Amasis II",
+      "sources": [
+        "Smith (Dictionary of Greek & Roman Biography)",
+        "Herodotus III.39–60"
+      ],
+      "notes": "Leading Ionian ruler of Samos after the Neleid Ionian colonization, executed by Oroetes of Sardis.",
+      "major": true
+    },
+    {
+      "id": "w3m61_dionysius1_syracuse",
+      "name": "Dionysius I the Elder of Syracuse",
+      "altNames": [
+        "Dionysius the Elder"
+      ],
+      "tradition": "greek",
+      "tier": 15,
+      "era": "r. 405–367 BCE",
+      "role": "Archon of Sicily & Defender of Greek Syracuse Against Carthage",
+      "sources": [
+        "Smith (Dictionary of Greek & Roman Biography)",
+        "Diodorus Siculus XIII–XV",
+        "Plutarch"
+      ],
+      "notes": "Pre-eminent Sicilian Greek ruler between the Deinomenids (Gelon/Hiero I) and Timoleon/Agathocles.",
+      "major": true
+    },
+    {
+      "id": "w3m61_hiero2_archimedes_syracuse",
+      "name": "King Hiero II of Syracuse & Archimedes Circle",
+      "altNames": [
+        "Hieron II",
+        "Archimedes"
+      ],
+      "tradition": "greek",
+      "tier": 15,
+      "era": "r. 270–215 BCE",
+      "role": "Hellenistic King of Syracuse, Kinsman-Patron of Archimedes & Roman Ally",
+      "sources": [
+        "Smith (Dictionary of Greek & Roman Biography)",
+        "Polybius",
+        "Livy XXIV"
+      ],
+      "notes": "Anchored independent Greco-Sicilian kingship following Agathocles up to the Roman siege of 212 BCE.",
+      "major": false
+    },
+    {
+      "id": "w3m61_pelopidas_thebes",
+      "name": "Pelopidas of Thebes (Sacred Band Commander)",
+      "altNames": [
+        "Pelopidas"
+      ],
+      "tradition": "greek",
+      "tier": 15,
+      "era": "d. 364 BCE",
+      "role": "Theban Boeotarch & Co-Architect of Theban Hegemony with Epaminondas",
+      "sources": [
+        "Smith (Dictionary of Greek & Roman Biography)",
+        "Plutarch (Life of Pelopidas)"
+      ],
+      "notes": "Led the Sacred Band at Tegyra and Leuctra alongside Epaminondas against Sparta and Alexander of Pherae.",
+      "major": false
+    },
+    {
+      "id": "w3m61_thoros_edessa",
+      "name": "Thoros Curopalates of Edessa (Byzantine-Armenian Prince)",
+      "altNames": [
+        "T'oros of Edessa"
+      ],
+      "tradition": "iranian",
+      "tier": 20,
+      "era": "r. 1094–1098 CE",
+      "role": "Armenian Ruler of Edessa Who Adopted Baldwin I of Boulogne",
+      "sources": [
+        "Chronicle of Matthew of Edessa",
+        "William of Tyre",
+        "Fulcher of Chartres"
+      ],
+      "notes": "Served under Bagratid-Byzantine titles and forged the First Crusade alliance in Upper Mesopotamia.",
+      "major": false
+    },
+    {
+      "id": "w3m61_joscelin1_edessa",
+      "name": "Counts Joscelin I & Joscelin II of Courtenay (Edessa)",
+      "altNames": [
+        "Joscelin I of Courtenay",
+        "Joscelin II"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "1072–1159 CE",
+      "role": "Princes of Galilee & Crusaders Counts of Edessa",
+      "sources": [
+        "Chronicle of Matthew of Edessa",
+        "Smbat Sparapet",
+        "William of Tyre"
+      ],
+      "notes": "Kinsmen of Baldwin II of Jerusalem and allied by marriage to Roupenid Cilician Armenia.",
+      "major": true
+    },
+    {
+      "id": "w3m61_st_frumentius_aksum",
+      "name": "St. Frumentius / Abuna Salama I (Illuminator of Aksum)",
+      "altNames": [
+        "Abuna Salama",
+        "Fremnatos"
+      ],
+      "tradition": "african",
+      "tier": 17,
+      "era": "c. 300–383 CE",
+      "role": "1st Bishop of Aksum Consecrated by St. Athanasius Under Emperor Ezana",
+      "sources": [
+        "A.H.M. Jones & E. Monroe (History of Abyssinia, 1935)",
+        "Rufinus (HE X.9–10)"
+      ],
+      "notes": "Syrian-born scholar who evangelized Aksum and translated early Scriptures under Christian Emperor Ezana.",
+      "major": true
+    },
+    {
+      "id": "w3m61_emperor_baeda_maryam1",
+      "name": "Emperors Baeda Maryam I & Na'od of Ethiopia",
+      "altNames": [
+        "Baeda Maryam",
+        "Emperor Na'od"
+      ],
+      "tradition": "african",
+      "tier": 21,
+      "era": "r. 1468–1508 CE",
+      "role": "Solomonic Emperors of Ethiopia Preceding Lebna Dengel",
+      "sources": [
+        "A.H.M. Jones & E. Monroe (History of Abyssinia, 1935)",
+        "Royal Ethiopian Chronicles"
+      ],
+      "notes": "Key late medieval Solomonic succession bridging Amda Seyon I / Zara Yaqob toward Gondar and Haile Selassie I.",
+      "major": false
+    },
+    {
+      "id": "w3m61_raden_patah_demak",
+      "name": "Raden Patah of Demak (1st Sultan of Demak, Java)",
+      "altNames": [
+        "Senapati Jinbun",
+        "Sultan Shah Alam Akbar"
+      ],
+      "tradition": "southeast_asia",
+      "tier": 21,
+      "era": "r. 1475–1518 CE",
+      "role": "Founder of the Sultanate of Demak Linking Majapahit to Islamic Java",
+      "sources": [
+        "The Javanese Travels of Purwalelana",
+        "Babad Tanah Jawi"
+      ],
+      "notes": "Recognized in Javanese chronicles as son of the Majapahit house who established Demak as Java's post-Majapahit pivot.",
+      "major": true
+    },
+    {
+      "id": "w3m61_panembahan_senapati_mataram",
+      "name": "Panembahan Senapati (Founder of the Mataram Sultanate)",
+      "altNames": [
+        "Sutawijaya",
+        "Senapati Ing Alaga"
+      ],
+      "tradition": "southeast_asia",
+      "tier": 22,
+      "era": "r. 1587–1601 CE",
+      "role": "Founder of the Mataram Dynasty of Central Java; Grandfather of Sultan Agung",
+      "sources": [
+        "The Javanese Travels of Purwalelana",
+        "Babad Tanah Jawi"
+      ],
+      "notes": "Descendant of Pajang-Demak Javanese royalty who founded Mataram at Kotagede before Sultan Agung.",
+      "major": true
+    },
+    {
+      "id": "w3m61_amangkurat1_mataram",
+      "name": "Susuhunan Amangkurat I of Mataram",
+      "altNames": [
+        "Amangkurat Agung",
+        "Raden Mas Sayidin"
+      ],
+      "tradition": "southeast_asia",
+      "tier": 22,
+      "era": "r. 1646–1677 CE",
+      "role": "Son & Successor of Sultan Agung of Mataram; Ancestor of Surakarta & Yogyakarta",
+      "sources": [
+        "The Javanese Travels of Purwalelana",
+        "Babad Tanah Jawi"
+      ],
+      "notes": "Direct heir of Sultan Agung whose sons Pakubuwono I and Hamengkubuwono ancestry shape modern Javanese royal houses.",
+      "major": false
+    },
+    {
+      "id": "w3m61_king_samo_slavs",
+      "name": "King Samo (First Recorded West Slavic Confederation)",
+      "altNames": [
+        "Samo of Bohemia"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "r. 623–658 CE",
+      "role": "Founder of Samo's Empire Across Bohemia, Moravia & Carantania",
+      "sources": [
+        "Chronicle of Fredegar IV.48, 68",
+        "Die Verfasser der Fredegar-Chronik"
+      ],
+      "notes": "Earliest named Slavic polity in European Latin sources, resisting both Avar khagans and Frankish King Dagobert I.",
+      "major": true
+    },
+    {
+      "id": "w3m61_sisenand_chintila_visigoths",
+      "name": "Kings Sisenand & Chintila of Visigothic Spain (Toledo)",
+      "altNames": [
+        "Sisenand",
+        "Chintila"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "r. 631–639 CE",
+      "role": "Visigothic Monarchs of the Fourth & Fifth Councils of Toledo",
+      "sources": [
+        "Chronicle of Fredegar IV.73",
+        "Isidore / Toledo Councils"
+      ],
+      "notes": "Documented in Fredegar's Chronicle bridging Leovigild & Reccared toward 7th-century Visigothic Toledo.",
+      "major": false
+    },
+    {
+      "id": "w3m61_st_ignatius_polycarp",
+      "name": "St. Ignatius of Antioch & St. Polycarp of Smyrna",
+      "altNames": [
+        "Ignatius Theophorus",
+        "Polycarp of Smyrna"
+      ],
+      "tradition": "biblical",
+      "tier": 16,
+      "era": "c. 35–155 CE",
+      "role": "Apostolic Fathers & Direct Disciples of St. John the Apostle",
+      "sources": [
+        "The Fathers of the Church (147 Vols.)",
+        "Irenaeus (Against Heresies III.3.4)",
+        "Eusebius HE"
+      ],
+      "notes": "Bridges the Twelve Apostles directly into second-century Smyrna, Antioch, and Lyon (Irenaeus).",
+      "major": true
+    },
+    {
+      "id": "w3m61_cappadocian_fathers_basil",
+      "name": "St. Basil the Great, St. Gregory of Nyssa & St. Macrina",
+      "altNames": [
+        "Basil of Caesarea",
+        "Gregory of Nyssa"
+      ],
+      "tradition": "biblical",
+      "tier": 17,
+      "era": "c. 330–395 CE",
+      "role": "Cappadocian Christian Noble Dynasty Under Emperor Theodosius I",
+      "sources": [
+        "The Fathers of the Church (147 Vols.)",
+        "St. Gregory of Nazianzus"
+      ],
+      "notes": "Pontic-Cappadocian scholarly family anchoring Nicene Christianity between Alexandria, Caesarea, and Constantinople.",
+      "major": true
+    },
+    {
+      "id": "w3m61_st_chrysostom_jerome",
+      "name": "St. John Chrysostom & St. Jerome of Stridon",
+      "altNames": [
+        "John Chrysostom",
+        "Hieronymus"
+      ],
+      "tradition": "biblical",
+      "tier": 17,
+      "era": "c. 347–420 CE",
+      "role": "Archbishop of Constantinople & Translator of the Latin Vulgate Bible",
+      "sources": [
+        "The Fathers of the Church (147 Vols.)",
+        "Patrologia Latina"
+      ],
+      "notes": "Patristic doctors bridging Antioch, Cappadocia, Bethlehem, and Western-Eastern Biblical textual transmission.",
+      "major": false
+    },
+    {
+      "id": "w3m61_meng_tian_qin",
+      "name": "General Meng Tian of Qin (Builder of the Qin Great Wall)",
+      "altNames": [
+        "Meng T'ien"
+      ],
+      "tradition": "chinese",
+      "tier": 15,
+      "era": "c. 250–210 BCE",
+      "role": "Qin Commander Under Qin Shi Huang Who Linked the Northern Ramparts Against Xiongnu",
+      "sources": [
+        "The Great Wall of China (1909)",
+        "Sima Qian (Shiji Ch. 88)"
+      ],
+      "notes": "Architect of China's unified northern frontier defenses against Xiongnu Modu/Touman on the steppe border.",
+      "major": false
+    },
+    {
+      "id": "w3m61_al_mansur_andalus",
+      "name": "Al-Mansur Ibn Abi Amir (Almanzor of Cordoba)",
+      "altNames": [
+        "Almanzor",
+        "Muhammad ibn Abi Amir"
+      ],
+      "tradition": "arabian",
+      "tier": 20,
+      "era": "938–1002 CE",
+      "role": "Yemenite-Ma'afir Chamberlain & De Facto Ruler of the Umayyad Caliphate of Cordoba",
+      "sources": [
+        "Philip K. Hitti (History of the Arabs)",
+        "Ibn Hayyan",
+        "Ibn Khaldun"
+      ],
+      "notes": "Ma'afir Yemenite-Arab statesman of al-Andalus contemporary with León/Castile and early Navarre.",
+      "major": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "bib_javan",
+      "to": "grk_chaos_gaia",
+      "type": "syncretic",
+      "label": "Biblical Javan / Ionian cosmogony (Hesiod Theogony & Bochart Phaleg)"
+    },
+    {
+      "from": "grkr_div_02_demeter_goddess_of_harvest",
+      "to": "grkr_div_11_persephone_queen_of_underwor",
+      "type": "direct",
+      "label": "mother of Persephone (Hesiod Theogony 912)"
+    },
+    {
+      "from": "grk_hellen",
+      "to": "grkr_b3_sparta",
+      "type": "expansion",
+      "label": "Laconian royal house of Eurotas & Queen Sparta"
+    },
+    {
+      "from": "grk_hellen",
+      "to": "grkr_b3_leda",
+      "type": "expansion",
+      "label": "Aetolian-Spartan house of Thestius & Queen Leda"
+    },
+    {
+      "from": "grk_cronus_rhea",
+      "to": "rom3_king_latinus",
+      "type": "expansion",
+      "label": "Saturn -> Picus -> Faunus -> King Latinus of Laurentum (Virgil)"
+    },
+    {
+      "from": "rom3_king_latinus",
+      "to": "chr13_turnus_rutuli",
+      "type": "expansion",
+      "label": "Italic Laurentum-Rutuli royal horizon (Ardea)"
+    },
+    {
+      "from": "grk_heracles",
+      "to": "jos_sparta_lycurgus",
+      "type": "expansion",
+      "label": "Heraclid Eurypontid Spartan descent to Lawgiver Lycurgus"
+    },
+    {
+      "from": "w2m60_medon_neleus_ionia",
+      "to": "unb_grk_thales",
+      "type": "expansion",
+      "label": "Neleus founder of Miletus -> Milesian school of Thales"
+    },
+    {
+      "from": "grkr_b3_21_teucer_founder_of_cypriot_sa",
+      "to": "anc11_evagoras_cyprus",
+      "type": "expansion",
+      "label": "Teucrid royal house of Salamis in Cyprus to Evagoras I (Cesnola)"
+    },
+    {
+      "from": "grk_romulus_remus",
+      "to": "cls9_aemilius_paullus",
+      "type": "expansion",
+      "label": "Roman patrician Gens Aemilia -> Aemilius Paullus Macedonicus"
+    },
+    {
+      "from": "grk_hellen",
+      "to": "cls9_gelon_hiero1",
+      "type": "expansion",
+      "label": "Dorian-Rhodian Greek colonization of Sicily -> Deinomenids of Syracuse"
+    },
+    {
+      "from": "bib_nimrod",
+      "to": "mes_apsu_tiamat",
+      "type": "syncretic",
+      "label": "Babylonian Enuma Elish cosmogonic tradition of Shinar/Babel"
+    },
+    {
+      "from": "bib_aram",
+      "to": "mit7_kirta_parshatatar",
+      "type": "expansion",
+      "label": "Upper Mesopotamian Hurrian-Mitanni kingdom of Aram-Naharaim"
+    },
+    {
+      "from": "bib_ashkenaz",
+      "to": "eur_ymir_borr",
+      "type": "syncretic",
+      "label": "Anderson & Snorri: Japhetic / Ashkenaz northern cosmogony of Ymir & Borr"
+    },
+    {
+      "from": "bib_japheth",
+      "to": "chn_pangu",
+      "type": "syncretic",
+      "label": "Comparative East Asian primal creation tradition (Pangu / Fuxi)"
+    },
+    {
+      "from": "bib_javan",
+      "to": "w3m61_cinyras_paphos_cyprus",
+      "type": "expansion",
+      "label": "Javan/Kittim Cypriot royal house of Paphos (Cesnola)"
+    },
+    {
+      "from": "w3m61_cinyras_paphos_cyprus",
+      "to": "grkr_b3_21_teucer_founder_of_cypriot_sa",
+      "type": "cognate",
+      "label": "pre-Trojan Cypriot kingship contemporaneous with Teucer"
+    },
+    {
+      "from": "cls_tyre_royal_line",
+      "to": "w3m61_pygmalion_kition_cyprus",
+      "type": "expansion",
+      "label": "Tyrian-Cypriot Phoenician kingship of Kition (Pumayyaton)"
+    },
+    {
+      "from": "w2m60_medon_neleus_ionia",
+      "to": "w3m61_polycrates_samos",
+      "type": "expansion",
+      "label": "Ionian Aegean thalassocracy centered at Samos"
+    },
+    {
+      "from": "cls9_gelon_hiero1",
+      "to": "w3m61_dionysius1_syracuse",
+      "type": "expansion",
+      "label": "Syracusan tyranny succession (Deinomenids -> Dionysius I)"
+    },
+    {
+      "from": "w3m61_dionysius1_syracuse",
+      "to": "cls9_timoleon_agathocles",
+      "type": "expansion",
+      "label": "Sicilian sovereignty preceding Timoleon & Agathocles"
+    },
+    {
+      "from": "cls9_timoleon_agathocles",
+      "to": "w3m61_hiero2_archimedes_syracuse",
+      "type": "expansion",
+      "label": "Hellenistic Syracuse succession to King Hiero II"
+    },
+    {
+      "from": "unb_grk_epaminondas",
+      "to": "w3m61_pelopidas_thebes",
+      "type": "cognate",
+      "label": "Theban Sacred Band co-commander with Epaminondas"
+    },
+    {
+      "from": "bib59_gagik_i_ani",
+      "to": "w3m61_thoros_edessa",
+      "type": "expansion",
+      "label": "Armenian Bagratid-Byzantine nobility in Upper Mesopotamia"
+    },
+    {
+      "from": "w3m61_thoros_edessa",
+      "to": "eur9_baldwin1_jerusalem",
+      "type": "cognate",
+      "label": "adopted co-ruler Baldwin I as heir of Edessa (1098 CE)"
+    },
+    {
+      "from": "eur9_baldwin2_jerusalem",
+      "to": "w3m61_joscelin1_edessa",
+      "type": "expansion",
+      "label": "Courtenay-Bourcq Crusader succession in Edessa"
+    },
+    {
+      "from": "bib59_ruben_lewon_cilicia",
+      "to": "w3m61_joscelin1_edessa",
+      "type": "cognate",
+      "label": "Cilician-Edessan marital & military alliance (Matthew of Edessa)"
+    },
+    {
+      "from": "eth_ezana",
+      "to": "w3m61_st_frumentius_aksum",
+      "type": "cognate",
+      "label": "Ezana converted & appointed St. Frumentius (Abuna Salama I)"
+    },
+    {
+      "from": "modr_eth_02_amda_seyon_i_1314_1344",
+      "to": "w3m61_emperor_baeda_maryam1",
+      "type": "expansion",
+      "label": "Solomonic Ethiopian succession (Amda Seyon -> Baeda Maryam I & Na'od)"
+    },
+    {
+      "from": "w3m61_emperor_baeda_maryam1",
+      "to": "eth_haile_selassie",
+      "type": "expansion",
+      "label": "Solomonic continuation toward modern Ethiopia"
+    },
+    {
+      "from": "sea_java_raden_wijaya",
+      "to": "w3m61_raden_patah_demak",
+      "type": "expansion",
+      "label": "Majapahit -> Demak Sultanate transition (Purwalelana)"
+    },
+    {
+      "from": "w3m61_raden_patah_demak",
+      "to": "w3m61_panembahan_senapati_mataram",
+      "type": "expansion",
+      "label": "Demak -> Pajang -> Mataram Sultanate succession"
+    },
+    {
+      "from": "w3m61_panembahan_senapati_mataram",
+      "to": "stk13_sultan_agung_mataram",
+      "type": "direct",
+      "label": "grandfather of Sultan Agung of Mataram"
+    },
+    {
+      "from": "stk13_sultan_agung_mataram",
+      "to": "w3m61_amangkurat1_mataram",
+      "type": "direct",
+      "label": "father of Susuhunan Amangkurat I"
+    },
+    {
+      "from": "eur_slavic_brothers",
+      "to": "w3m61_king_samo_slavs",
+      "type": "expansion",
+      "label": "West Slavic state formation under King Samo (Fredegar)"
+    },
+    {
+      "from": "got8_leovigild",
+      "to": "w3m61_sisenand_chintila_visigoths",
+      "type": "expansion",
+      "label": "Visigothic Kingdom of Toledo succession (Fredegar IV.73)"
+    },
+    {
+      "from": "w3m61_sisenand_chintila_visigoths",
+      "to": "esp_visigoths_reccared_roderick",
+      "type": "expansion",
+      "label": "7th-century Toledan Visigothic succession"
+    },
+    {
+      "from": "bib16_apo_04_apostle_john_the_evangelist_",
+      "to": "w3m61_st_ignatius_polycarp",
+      "type": "expansion",
+      "label": "Johannine apostolic succession (Ignatius of Antioch & Polycarp)"
+    },
+    {
+      "from": "w3m61_st_ignatius_polycarp",
+      "to": "w3m61_cappadocian_fathers_basil",
+      "type": "expansion",
+      "label": "early Anatolian Nicene patristic continuity"
+    },
+    {
+      "from": "mon_rom_theodosius1",
+      "to": "w3m61_cappadocian_fathers_basil",
+      "type": "cognate",
+      "label": "Theodosian Nicene settlement (Constantinople 381 CE)"
+    },
+    {
+      "from": "w3m61_cappadocian_fathers_basil",
+      "to": "w3m61_st_chrysostom_jerome",
+      "type": "expansion",
+      "label": "4th-5th century Christian Biblical-Patristic canonization"
+    },
+    {
+      "from": "eas5_qin_shi_huang",
+      "to": "w3m61_meng_tian_qin",
+      "type": "cognate",
+      "label": "Qin Imperial Commander building the unified Great Wall"
+    },
+    {
+      "from": "isl_umayyad_abbasid_fatimid",
+      "to": "w3m61_al_mansur_andalus",
+      "type": "expansion",
+      "label": "Umayyad Cordoba Amirid regency (Almanzor)"
+    }
+  ]
+}
