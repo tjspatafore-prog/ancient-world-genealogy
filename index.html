@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ancient World Genealogy Atlas — Universal Biblical &amp; Noahic Lineages</title>
-  <meta name="description" content="Universal World Genealogy Atlas (v35.4 Canonical Directed Graph &amp; Wave 4 100%-Directed Compendium): 125-Doc Surname + 250-Doc Biblical Research Harvesters, 96 World Map Pins, 124 Migration Arcs &amp; Downloadable Reports." />
+  <meta name="description" content="Universal World Genealogy Atlas (v35.5 Canonical Directed Graph &amp; 100-Pin World Map Edition): 125-Doc Surname + 250-Doc Biblical Research Harvesters, 100 World Map Pins, 130 Migration Arcs &amp; Downloadable Reports." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -69,7 +69,7 @@
           <h1 class="text-xs sm:text-sm font-semibold leading-tight truncate">Ancient World Genealogy Atlas</h1>
           <span id="versionBadge" class="text-[10px] sm:text-[11px] px-1.5 py-0.5 rounded bg-[var(--accent)] text-[var(--muted-foreground)] font-mono shrink-0">Loading…</span>
         </div>
-        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Wave 4 100%-Directed Compendium (v35.4) &bull; 96 Map Pins &amp; 250+125 Research Docs</p>
+        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Wave 4 100%-Directed Atlas (v35.5) &bull; 100 Map Pins &amp; 130 Migration Arcs</p>
       </div>
     </div>
 
@@ -694,7 +694,12 @@ const MAP_PINS = [
   { id:"pin_edinburgh", label:"Edinburgh / St Giles (Regent Moray & John Knox)", lat:55.9, lon:-3.2, nodeId:"w4m62_regent_moray_john_knox", trad:"europe_norse", desc:"mod62 (Life of John Knox): Regent James Stewart Earl of Moray & Scottish Reformation Court" },
   { id:"pin_jaipur", label:"Amber & Jaipur (Man Singh I & Sawai Jai Singh II)", lat:26.9, lon:75.8, nodeId:"w4m62_sawai_jai_singh2_jaipur", trad:"vedic", desc:"mod62 (Tod Annals of Rajasthan): Kushwaha Solar line -> Raja Man Singh I -> Astronomer-King Sawai Jai Singh II" },
   { id:"pin_mandalay", label:"Pegu & Mandalay (King Wareru & King Thibaw Min)", lat:22.0, lon:96.1, nodeId:"w4m62_king_thibaw_mandalay", trad:"vedic", desc:"mod62 (Harvey History of Burma 1925): King Wareru of Hanthawaddy & King Mindon -> King Thibaw Min of Mandalay" },
-  { id:"pin_nanjing", label:"Nanjing & Luoyang (Ban Gu, Xu Guangqi & Matteo Ricci)", lat:32.1, lon:118.8, nodeId:"w4m62_xu_guangqi_matteo_ricci", trad:"chinese", desc:"mod62 (Hanshu & Broomhall 1907): Historians Ban Biao, Ban Gu & Ban Zhao + Ming Paul Xu Guangqi & Matteo Ricci" }
+  { id:"pin_nanjing", label:"Nanjing & Luoyang (Ban Gu, Xu Guangqi & Matteo Ricci)", lat:32.1, lon:118.8, nodeId:"w4m62_xu_guangqi_matteo_ricci", trad:"chinese", desc:"mod62 (Hanshu & Broomhall 1907): Historians Ban Biao, Ban Gu & Ban Zhao + Ming Paul Xu Guangqi & Matteo Ricci" },
+  // v35.5 100-Pin World Map Milestone (+4)
+  { id:"pin_cordoba", label:"Cordoba (Umayyad Al-Andalus & Almanzor)", lat:37.9, lon:-4.8, nodeId:"w3m61_al_mansur_andalus", trad:"arabian", desc:"Umayyad Caliphate of Cordoba -> Al-Mansur Ibn Abi Amir (Almanzor) & Iberian Chronicle Bridges" },
+  { id:"pin_konya", label:"Konya / Iconium (Seljuks of Rum)", lat:37.9, lon:32.5, nodeId:"sel_tughril_alparslan", trad:"steppe", desc:"Seljuk Imperial Transition: Seljuk -> Tughril Beg -> Alp Arslan -> Malik Shah -> Sultanate of Rum (Kilij Arslan)" },
+  { id:"pin_hattusa", label:"Hattusa (Hittite Empire / Anatolia)", lat:40.0, lon:34.6, nodeId:"hit7_suppiluliuma2", trad:"mesopotamian", desc:"Bronze Age Anatolian Empire: Hattusili, Suppiluliuma I & Suppiluliuma II -> Neo-Hittite Kuzi-Teshub at Carchemish" },
+  { id:"pin_niani", label:"Niani (Mali Empire — Sundiata & Mansa Musa)", lat:11.4, lon:-8.4, nodeId:"af_sundiata", trad:"african", desc:"Keita Imperial Heartlands: Sundiata Keita -> Mansa Uli I, Mansa Abubakari II, Mansa Musa & Mansa Sulayman" }
 ];
 
 const MAP_ARCS = [
@@ -830,7 +835,14 @@ const MAP_ARCS = [
   { from:"pin_rajasthan", to:"pin_jaipur", type:"expansion", label:"Tod Annals: Solar Kushwaha Rajputs -> Raja Man Singh I -> Sawai Jai Singh II (Jaipur)" },
   { from:"pin_jaipur", to:"pin_delhi", type:"cognate", label:"Jaipur Jantar Mantar astronomer-kings & Mughal imperial court alliance (Delhi/Agra)" },
   { from:"pin_burma", to:"pin_mandalay", type:"expansion", label:"Harvey Burma 1925: Tagaung & Pagan -> Wareru of Pegu -> Konbaung King Thibaw Min at Mandalay" },
-  { from:"pin_beijing", to:"pin_nanjing", type:"cognate", label:"Hanshu (Ban Gu/Ban Zhao) & Late Ming Astronomy (Paul Xu Guangqi & Matteo Ricci)" }
+  { from:"pin_beijing", to:"pin_nanjing", type:"cognate", label:"Hanshu (Ban Gu/Ban Zhao) & Late Ming Astronomy (Paul Xu Guangqi & Matteo Ricci)" },
+  // v35.5 100-Pin World Map Milestone Arcs (+6)
+  { from:"pin_maghreb", to:"pin_cordoba", type:"expansion", label:"Umayyad Caliphate of Cordoba & Amirid Al-Mansur crossing North Africa into Andalusia" },
+  { from:"pin_cordoba", to:"pin_spain", type:"cognate", label:"Iberian Medieval Kingdoms of León, Castile & Asturias in dialogue with Cordoba" },
+  { from:"pin_iran", to:"pin_konya", type:"expansion", label:"Seljuk westward advance across Persia -> Konya (Sultanate of Rum)" },
+  { from:"pin_konya", to:"pin_istanbul", type:"expansion", label:"Seljuk Anatolia (Kilij Arslan) bridging into the Ottoman Empire" },
+  { from:"pin_meso", to:"pin_hattusa", type:"cognate", label:"Mesopotamian-Anatolian Bronze Age diplomatic Letters & Hattusa royal archives" },
+  { from:"pin_ghana", to:"pin_niani", type:"expansion", label:"Soninke Wagadu-Ghana heritage passing into Sundiata Keita's Mali capital at Niani" }
 ];
 
 // Runtime State

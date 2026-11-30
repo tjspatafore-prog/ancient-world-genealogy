@@ -95,8 +95,8 @@ def main():
         arc_refs = re.findall(r'from:"(pin_[^"]+)",\s*to:"(pin_[^"]+)"', js)
         bad_arcs = [(a, b) for a, b in arc_refs if a not in pin_ids or b not in pin_ids]
         assert not bad_arcs, f"Broken World Map arc pin IDs: {bad_arcs}"
-        assert len(pins) >= 96, f"Expected >= 96 World Map pins in v35.4, found {len(pins)}"
-        assert len(arc_refs) >= 124, f"Expected >= 124 World Map arcs in v35.4, found {len(arc_refs)}"
+        assert len(pins) >= 100, f"Expected >= 100 World Map pins in v35.5, found {len(pins)}"
+        assert len(arc_refs) >= 130, f"Expected >= 130 World Map arcs in v35.5, found {len(arc_refs)}"
         for req_id in ("view-spatafore", "spataforeContainer", "view-research", "researchContainer", "view-bibresearch", "bibresearchContainer"):
             assert req_id in html, f"Missing v35 UI container/tab id in index.html: {req_id}"
         print(f"\nUI VERIFIED OK: JS syntax valid + all {len(pins)} World Map pins & {len(arc_refs)} arcs + Spatafore-Montenegro, Surname Research & Biblical Research tabs resolve cleanly")
@@ -501,7 +501,7 @@ def main():
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
             f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}), "
-            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.4 100%-DIRECTED REGRESSION SUITE OK"
+            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.5 100-PIN & 100%-DIRECTED REGRESSION SUITE OK"
         )
 
 
