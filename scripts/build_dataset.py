@@ -56,6 +56,7 @@ from modules import (
     mod57_spatafore_montenegro_five_surnames,
     mod58_biblical_bridges_and_gap_fill,
     mod59_harvest_mined_bridges,
+    mod60_unmined_books_wave2,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -285,6 +286,31 @@ EXPLICIT_EDGE_RELATIONS = {
     ("bib59_tabinshwehti_toungoo", "bur8_bayinnaung"): "successor_of",
     ("mal_parameswara_iskandar", "bib59_merah_silu_pasai"): "contemporary_of",
     ("bib59_merah_silu_pasai", "sea_java_raden_wijaya"): "contemporary_of",
+    ("w2m60_bohemond1_antioch", "w2m60_tancred_galilee_antioch"): "successor_of",
+    ("isl_umayyad_abbasid_fatimid", "w2m60_zengi_nur_ad_din"): "successor_of",
+    ("w2m60_zengi_nur_ad_din", "isl10_najm_ad_din_ayyub"): "successor_of",
+    ("rom3_augustus", "w2m60_emperor_zeno_isaurian"): "successor_of",
+    ("w2m60_emperor_zeno_isaurian", "w2m60_emperor_anastasius1"): "successor_of",
+    ("w2m60_emperor_anastasius1", "mon_rom_justinian1"): "successor_of",
+    ("byz8_justin2_maurice", "w2m60_emperor_phocas"): "successor_of",
+    ("w2m60_emperor_phocas", "mon_rom_heraclius"): "successor_of",
+    ("roy11_tsar_simeon1_bulgaria", "w2m60_tsar_samuel_bulgaria"): "successor_of",
+    ("jpn_jingu_ojin", "w2m60_empress_suiko_jito"): "successor_of",
+    ("w2m60_fujiwara_michinaga", "w2m60_taira_kiyomori"): "successor_of",
+    ("unb_jpn_oda_nobunaga", "w2m60_toyotomi_hideyoshi"): "successor_of",
+    ("w2m60_toyotomi_hideyoshi", "unb_jpn_tokugawa_ieyasu"): "successor_of",
+    ("bib59_abd_al_mumin_almohad", "w2m60_abu_zakariya_hafsid"): "successor_of",
+    ("bib59_abd_al_mumin_almohad", "w2m60_abu_yusuf_marinid"): "successor_of",
+    ("w2m60_king_edwin_oswald_northumbria", "w2m60_king_oswiu_northumbria"): "successor_of",
+    ("cel13_penda_mercia", "w2m60_king_offa_mercia"): "successor_of",
+    ("mon_eth_kaleb", "w2m60_abraha_yemen"): "successor_of",
+    ("w2m60_abraha_yemen", "ar4_sayf_ibn_dhi_yazan"): "contemporary_of",
+    ("bib59_simon_the_just", "w2m60_tobiads_joseph_hyrcanus"): "contemporary_of",
+    ("gap58_itthobaal_ahiram_son", "cls_tyre_royal_line"): "successor_of",
+    ("stp_oghuz", "roy11_khan_asparukh_boris1"): "successor_of",
+    ("ber_branes_botr", "w2m60_idris1_idris2_morocco"): "contemporary_of",
+    ("w2m60_emperor_zeno_isaurian", "got8_theodoric_great"): "contemporary_of",
+    ("chn_fuxi_nuwa", "jpn_kotoamatsukami"): "successor_of",
 }
 
 
@@ -1591,6 +1617,7 @@ def main():
         mod57_spatafore_montenegro_five_surnames.build_module(),
         mod58_biblical_bridges_and_gap_fill.build_module(),
         mod59_harvest_mined_bridges.build_module(),
+        mod60_unmined_books_wave2.build_module(),
     ]
 
     for mod in modules:
@@ -1718,8 +1745,8 @@ def main():
 
     compiled = {
         "metadata": {
-            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Harvest-Mined Biblical Compendium (v35.1)",
-            "version": "35.1.0",
+            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Wave 2 Harvest-Mined Compendium (v35.2)",
+            "version": "35.2.0",
             "counts": {
                 "total": len(all_nodes),
                 "biblicalConnected": bib_count,

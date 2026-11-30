@@ -1,32 +1,32 @@
-# Ancient World Genealogy Atlas — Canonical Directed Graph & Harvest-Mined Biblical Compendium (v35.1) — Exhaustive Biblical Lineage Compendium (AI-Parsed Edition)
+# Ancient World Genealogy Atlas — Canonical Directed Graph & Wave 2 Harvest-Mined Compendium (v35.2) — Exhaustive Biblical Lineage Compendium (AI-Parsed Edition)
 
-- **Version:** 35.1.0
-- **Generated:** 2026-11-29
+- **Version:** 35.2.0
+- **Generated:** 2026-11-30
 - **Scope:** Every deduplicated individual, dynasty cluster, and source reference connected to `bib_adam` (Adam & Eve)
-- **Total Biblically Connected Records:** 4,441 (`person`: 3,873, `dynasty_cluster`: 531, `source_meta`: 37)
-- **Major Landmarks:** 865
-- **Total Verified Edges:** 5,624 (parent_of: 4,439, successor_of: 568, spouse_of: 257, contemporary_of: 226, foe_or_ally_of: 115, motif_parallel: 19)
+- **Total Biblically Connected Records:** 4,469 (`person`: 3,901, `dynasty_cluster`: 531, `source_meta`: 37)
+- **Major Landmarks:** 879
+- **Total Verified Edges:** 5,675 (parent_of: 4,464, successor_of: 590, spouse_of: 257, contemporary_of: 230, foe_or_ally_of: 115, motif_parallel: 19)
 - **Pending Bridge Appendix (Excluded from Main Chapters):** 110 non-DNA pre-Columbian Americas/Polynesia & unbridged global records (americas_pacific: 80, african: 30)
 
 ## Tradition Directory
 
-1. **Celtic, Norse, Slavic & European** (`europe_norse`, Northern, Eastern & Western Europe) — 716 records
-2. **African, Berber, Sudan & Ethiopian** (`african`, North Africa / Nubia / Ethiopia) — 179 records
+1. **Celtic, Norse, Slavic & European** (`europe_norse`, Northern, Eastern & Western Europe) — 727 records
+2. **African, Berber, Sudan & Ethiopian** (`african`, North Africa / Nubia / Ethiopia) — 185 records
 3. **Egyptian & Canaanite-Phoenician** (`levant_egypt`, Nile / Eastern Mediterranean) — 245 records
-4. **Greek & Mediterranean** (`greek`, Aegean / Anatolia / Italy) — 474 records
-5. **Biblical & Extra-Biblical** (`biblical`, Levant / Ancient Near East) — 1,143 records
-6. **Arabian (Adnanite & Qahtanite)** (`arabian`, Arabian Peninsula) — 211 records
+4. **Greek & Mediterranean** (`greek`, Aegean / Anatolia / Italy) — 477 records
+5. **Biblical & Extra-Biblical** (`biblical`, Levant / Ancient Near East) — 1,145 records
+6. **Arabian (Adnanite & Qahtanite)** (`arabian`, Arabian Peninsula) — 212 records
 7. **Mesopotamian (Sumer / Akkad)** (`mesopotamian`, Mesopotamia) — 346 records
 8. **Iranian, Armenian & Caucasian** (`iranian`, Iran / Caucasus / Central Asia) — 285 records
 9. **India, Kashmir, Ceylon, Burma & Tibet** (`vedic`, South Asia & Himalayas) — 369 records
 10. **Eurasian Steppe / Turkic** (`steppe`, Inner Asia / Eurasian Steppe) — 134 records
 11. **Ancient Chinese (Sinitic)** (`chinese`, East Asia / Yellow River) — 188 records
-12. **Ancient Japanese & Korean** (`japan_korea`, East Asia / Archipelago) — 85 records
+12. **Ancient Japanese & Korean** (`japan_korea`, East Asia / Archipelago) — 90 records
 13. **Southeast Asia (Khmer, Siam, Java & Dai Viet)** (`southeast_asia`, Mainland & Maritime SE Asia) — 66 records
 
 ---
 
-## 1. Celtic, Norse, Slavic & European (`europe_norse` | Northern, Eastern & Western Europe | 716 records)
+## 1. Celtic, Norse, Slavic & European (`europe_norse` | Northern, Eastern & Western Europe | 727 records)
 
 ### [eur_ymir_borr] Ymir & Auðumbla → Búri → Borr & Bestla
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1139,6 +1139,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> Venerable Bede's Anglo-Saxon Heptarchy (731 CE): Hengist & Horsa (from Woden) → King Ethelbert of Kent, Edwin & St. Oswald of Northumbria & Offa of Mercia -> King Penda of Mercia (Pagan Warrior Bretwalda)
 - **Parents (1):** Venerable Bede's Anglo-Saxon Heptarchy (731 CE): Hengist & Horsa (from Woden) → King Ethelbert of Kent, Edwin & St. Oswald of Northumbria & Offa of Mercia [bri_bede_heptarchy_woden] (direct/parent_of: Iclingas of Mercia (Bede))
 - **Offspring (1):** Kings Wulfhere, Aethelred & Aethelbald of Mercia [cel13_wulfhere_aethelbald_mercia] (direct/parent_of: Mercian Heirs of Penda)
+- **Dynastic / Office Successors (1):** King Offa of Mercia (Rex Anglorum) [w2m60_king_offa_mercia] (expansion/successor_of: Mercian Iclingas royal succession to King Offa)
 - **Primary Sources:** Venerable Bede, Ecclesiastical History of the English Nation (1723); Aylett Sammes, Antiquities of Ancient Britain
 - **Notes:** Allied with Cadwallon ap Cadfan of Gwynedd in Bede Book II-III before falling at Winwaed.
 
@@ -1437,6 +1438,20 @@
 - **Primary Sources:** Julius Caesar, The Commentaries (Gallic & Civil Wars, 1753)
 - **Notes:** Diviciacus addressed the Roman Senate and befriended Cicero; Dumnorix wed Orgetorix's daughter.
 
+### [w2m60_emperor_zeno_isaurian] Emperor Zeno the Isaurian (Tarasicodissa)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** r. 474–491 CE | **Generation Tier:** 18 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Eastern Roman Emperor Who Commissioned Theoderic the Ostrogoth to Italy
+- **Alt / Cognate Names:** Flavius Zeno Augustus
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) [rom3_augustus] (expansion/successor_of: Eastern Roman imperial office succession)
+- **Dynastic / Office Successors (1):** Emperor Anastasius I Dicorus (Silentiarius) [w2m60_emperor_anastasius1] (expansion/successor_of: imperial successor at Constantinople)
+- **Allies, Rivals & Contemporaries (1):** King Theoderic the Great of Italy (+ Audofleda, Sister of Clovis I, 493–526 CE) [got8_theodoric_great] (cognate/contemporary_of: commissioned Theoderic's Italian campaign (488 CE))
+- **Primary Sources:** Chronicle of Michael the Great (Book IX); Evagrius Scholasticus; Jordanes (Getica)
+- **Notes:** Eastern Roman sovereign bridging 5th-century Constantinople with Theoderic the Great's Italian kingdom.
+
 ### [cel13_riderch_hael_strathclyde] King Rhydderch Hael of Alt Clut (Strathclyde)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** d. c. 614 CE | **Generation Tier:** 18 | **Major Landmark:** No | **Steps From Adam:** 18
@@ -1460,6 +1475,19 @@
 - **Allies, Rivals & Contemporaries (1):** King Urien Rheged & Owain mab Urien [cel13_urien_rheged] (expansion/contemporary_of: Court Patron of Taliesin)
 - **Primary Sources:** W.F. Skene, The Four Ancient Books of Wales Vol. 1; Brut y Tywysogion (Chronicle of the Princes)
 - **Notes:** Composed historical praise poems preserved in Peniarth MS 2 (The Book of Taliesin, Skene Vol. 1).
+
+### [w2m60_emperor_anastasius1] Emperor Anastasius I Dicorus (Silentiarius)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** r. 491–518 CE | **Generation Tier:** 18 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** Eastern Roman Emperor Who Reformed Imperial Finance Before Justin I & Justinian I
+- **Alt / Cognate Names:** Anastasius I Dicorus
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Emperor Zeno the Isaurian (Tarasicodissa) [w2m60_emperor_zeno_isaurian] (expansion/successor_of: imperial successor at Constantinople)
+- **Dynastic / Office Successors (1):** Emperor Justinian I & Empress Theodora (527–565 CE) [mon_rom_justinian1] (expansion/successor_of: Eastern Roman imperial bridge to Justinian I)
+- **Primary Sources:** Chronicle of Michael the Great (Book IX); John Malalas (Chronicon Paschale)
+- **Notes:** Direct Eastern Roman imperial bridge between Zeno and the Justinianic Dynasty.
 
 ### [ger14_commius_atrebates] King Commius of the Atrebates (Gaul & Britain)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1548,7 +1576,7 @@
 - **Alt / Cognate Names:** Hengist & Horsa; Ethelbert of Kent; St. Oswald; Offa of Mercia
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> Venerable Bede's Anglo-Saxon Heptarchy (731 CE): Hengist & Horsa (from Woden) → King Ethelbert of Kent, Edwin & St. Oswald of Northumbria & Offa of Mercia
 - **Parents (2):** House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) [eur_wessex_alfred_norman] (expansion/parent_of: Venerable Bede: Wodenic Heptarchy pedigrees shared with Cerdic & Wessex) | Ancient British Kings vs. Rome (Strutt 1779 & Caesar Commentaries): Cassivellaunus (54 BCE) → Cunobelinus → Caractacus & Queen Boadicea [bri_strutt_cassivellaunus_boadicea] (expansion/parent_of: Strutt Chronicle of England: Transition from Romano-Britons to Hengist, Horsa & Anglo-Saxon Heptarchy)
-- **Offspring (6):** King Hengist of Kent (Leader of Anglo-Saxon Arrival, c. 449 CE; Bede HE I.15) [eur5_hengist] (direct/parent_of: Woden pedigree -> Hengist of Kent) | King Cerdic of Wessex (r. 519–534 CE; Direct Male Ancestor of English Kings) [eur5_cerdic_wessex] (direct/parent_of: Woden pedigree -> Cerdic of Wessex) | King Aethelberht of Kent & Queen Bertha [cel13_aethelberht_kent_bertha] (direct/parent_of: Oiscings of Kent (Bede II.5)) | King Raedwald of East Anglia (Wuffingas Bretwalda) [cel13_raedwald_east_anglia] (direct/parent_of: Wuffingas of East Anglia (Bede II.15)) | King Penda of Mercia (Pagan Warrior Bretwalda) [cel13_penda_mercia] (direct/parent_of: Iclingas of Mercia (Bede)) | King Oswiu of Northumbria & Abbess St. Hilda of Whitby [cel13_oswiu_hilda_whitby] (direct/parent_of: Bernician-Deiran Northumbrian Line)
+- **Offspring (7):** King Hengist of Kent (Leader of Anglo-Saxon Arrival, c. 449 CE; Bede HE I.15) [eur5_hengist] (direct/parent_of: Woden pedigree -> Hengist of Kent) | King Cerdic of Wessex (r. 519–534 CE; Direct Male Ancestor of English Kings) [eur5_cerdic_wessex] (direct/parent_of: Woden pedigree -> Cerdic of Wessex) | King Aethelberht of Kent & Queen Bertha [cel13_aethelberht_kent_bertha] (direct/parent_of: Oiscings of Kent (Bede II.5)) | King Raedwald of East Anglia (Wuffingas Bretwalda) [cel13_raedwald_east_anglia] (direct/parent_of: Wuffingas of East Anglia (Bede II.15)) | King Penda of Mercia (Pagan Warrior Bretwalda) [cel13_penda_mercia] (direct/parent_of: Iclingas of Mercia (Bede)) | King Oswiu of Northumbria & Abbess St. Hilda of Whitby [cel13_oswiu_hilda_whitby] (direct/parent_of: Bernician-Deiran Northumbrian Line) | King Edwin & St. Oswald of Northumbria [w2m60_king_edwin_oswald_northumbria] (expansion/parent_of: Northumbrian Idingas/Bretwalda lines (Bede HE))
 - **Primary Sources:** Venerable Bede Ecclesiastical History of the English Nation (1723 ed.); Joseph Strutt Chronicle of England (1779)
 - **Notes:** Bede explicitly traces Kentish brothers Hengist & Horsa (and fellow Heptarchy dynasties of Kent, Northumbria, Mercia, East Anglia & Wessex) to Woden -> Ethelbert of Kent (baptized 597), St. Edwin & St. Oswald of Northumbria, and Offa of Mercia.
 
@@ -1574,6 +1602,18 @@
 - **Primary Sources:** Joseph Strutt, Chronicle of England / Ancient Britons and Saxons (1779)
 - **Notes:** Great-grandsons of Alfred the Great covered in Strutt's 1779 Chronicle from Bath's 973 coronation to Assandun.
 
+### [w2m60_king_edwin_oswald_northumbria] King Edwin & St. Oswald of Northumbria
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** r. 616–642 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 12
+- **Role / Title:** Bretwalda Rulers of Deira & Bernicia Who Christianized Northern England
+- **Alt / Cognate Names:** Edwin of Deira; St. Oswald of Northumbria
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> Venerable Bede's Anglo-Saxon Heptarchy (731 CE): Hengist & Horsa (from Woden) → King Ethelbert of Kent, Edwin & St. Oswald of Northumbria & Offa of Mercia -> King Edwin & St. Oswald of Northumbria
+- **Parents (1):** Venerable Bede's Anglo-Saxon Heptarchy (731 CE): Hengist & Horsa (from Woden) → King Ethelbert of Kent, Edwin & St. Oswald of Northumbria & Offa of Mercia [bri_bede_heptarchy_woden] (expansion/parent_of: Northumbrian Idingas/Bretwalda lines (Bede HE))
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** King Oswiu of Northumbria (Synod of Whitby 664) [w2m60_king_oswiu_northumbria] (expansion/successor_of: brother/successor of St. Oswald at Bamburgh)
+- **Primary Sources:** Giles (Six Old English Chronicles, 1848); Bede (Historia Ecclesiastica II-III)
+- **Notes:** Anglo-Saxon Heptarchy Bretwaldas traced via Bede from Woden, bridging pagan Northumbria to Lindisfarne.
+
 ### [rus_rurik_dynasty] Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 862–969 CE (Varangian Founders of Rus') | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 12
@@ -1596,6 +1636,19 @@
 - **Dynastic / Office Successors (1):** House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) [mn57_balsic_zeta] (expansion/successor_of: Medieval Duklja to Zeta Dynastic Continuity -> House of Balšić)
 - **Primary Sources:** Historia Montenegro / Royal House of Petrović-Njegoš Chronicles; Chronicle of the Priest of Duklja & Serbian Nemanjić / Balšić Annals
 - **Notes:** Founded medieval Montenegrin statehood in Duklja after Stefan Vojislav's 1042 victory over Byzantium; King Mihailo I received papal royal regalia in 1077 before absorption into Nemanjić Zeta.
+
+### [roy11_khan_asparukh_boris1] Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 681–907 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 12
+- **Role / Title:** Khans & Christianizer of Bulgaria
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Turk (Oljai Khan) → Tatar & Mongol → Oghuz Khagan -> Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (2):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession) | Turk (Oljai Khan) → Tatar & Mongol → Oghuz Khagan [stp_oghuz] (expansion/successor_of: Eurasian Steppe Bulgar Dulo Clan (Kubrat -> Khan Asparukh 681 CE))
+- **Dynastic / Office Successors (1):** Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE) [roy11_tsar_simeon1_bulgaria] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession)
+- **Primary Sources:** Bulgarian Chronicles; De Administrando Imperio
+- **Notes:** Chronicle succession in Bulgarian Chronicles, De Administrando Imperio.
 
 ### [eur5_cerdic_wessex] King Cerdic of Wessex (r. 519–534 CE; Direct Male Ancestor of English Kings)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1653,6 +1706,18 @@
 - **Primary Sources:** Jordanes Getica XIII-LX
 - **Notes:** Complete royal genealogy of the Gothic Amali from Gapt (Gaut) -> Hulmul -> Augis -> Amal -> Ostrogotha -> Achiulf -> Hermanaric & Vandalarius -> Thiudimer -> Theoderic the Great, alongside Alaric I of the Visigoths.
 
+### [w2m60_king_offa_mercia] King Offa of Mercia (Rex Anglorum)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** r. 757–796 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 13
+- **Role / Title:** Overlord of Southern Britain & Correspondent of Charlemagne
+- **Alt / Cognate Names:** Offa of Mercia
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> Venerable Bede's Anglo-Saxon Heptarchy (731 CE): Hengist & Horsa (from Woden) → King Ethelbert of Kent, Edwin & St. Oswald of Northumbria & Offa of Mercia -> King Penda of Mercia (Pagan Warrior Bretwalda) -> King Offa of Mercia (Rex Anglorum)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** King Penda of Mercia (Pagan Warrior Bretwalda) [cel13_penda_mercia] (expansion/successor_of: Mercian Iclingas royal succession to King Offa)
+- **Primary Sources:** Giles (Six Old English Chronicles); Asser's Life of Alfred
+- **Notes:** Iclingas descendant of Penda whose daughter Eadburh wed Beorhtric of Wessex, equal peer to Charlemagne.
+
 ### [eur_merovingian_carolingian] Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 450-843 CE (Anderson 1732 Table 216; Betham Tab. CXVI) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 13
@@ -1678,6 +1743,19 @@
 - **Spouses / Consorts (1):** Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary [rus_yaroslav_wise] (cognate/spouse_of: Yaroslav's sister Maria Dobroniega marries Casimir I (Piast) & Boleslaw I marries into Kiev)
 - **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
 - **Notes:** Mieszko I's daughter wed Eric the Victorious of Sweden & Sweyn Forkbeard of Denmark (birthing Cnut the Great!); his son Mieszko II fathered Casimir I (+ Maria Dobroniega of Kiev, sister of Yaroslav the Wise!) — graduating Poland cleanly into Biblically Connected!
+
+### [roy11_tsar_simeon1_bulgaria] Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 864–927 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 13
+- **Role / Title:** 1st Tsar / Emperor of Bulgaria
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Turk (Oljai Khan) → Tatar & Mongol → Oghuz Khagan -> Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE) -> Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE) [roy11_khan_asparukh_boris1] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession)
+- **Dynastic / Office Successors (2):** Tsars Samuel, Ivan Asen II & Simeon II of Bulgaria (10th c. – 2026 Living Line) [roy11_tsar_samuel_ivan_asen2] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession) | Tsar Samuel of Bulgaria (Cometopuli Dynasty) [w2m60_tsar_samuel_bulgaria] (expansion/successor_of: First Bulgarian Empire succession (Cometopuli))
+- **Primary Sources:** Bulgarian Chronicles; De Administrando Imperio
+- **Notes:** Educated in Constantinople; proclaimed Tsar of Bulgarians and Greeks.
 
 ### [esp_visigoths_reccared_roderick] Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1724,6 +1802,18 @@
 - **Offspring (2):** King Edward the Elder (899–924 CE) [mon_eng_edward_elder] (direct/parent_of: William Howell 1685, Strutt 1779: succession) | Aethelflaed, Lady of the Mercians [cel13_aethelflaed_lady_mercians] (direct/parent_of: Daughter of Alfred the Great)
 - **Primary Sources:** William Howell 1685; Strutt 1779
 - **Notes:** King Alfred the Great (871–899 CE) (William Howell 1685, Strutt 1779).
+
+### [w2m60_king_oswiu_northumbria] King Oswiu of Northumbria (Synod of Whitby 664)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** r. 642–670 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 13
+- **Role / Title:** 7th Bretwalda; Brother & Successor of St. Oswald
+- **Alt / Cognate Names:** Oswy of Northumbria
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> Venerable Bede's Anglo-Saxon Heptarchy (731 CE): Hengist & Horsa (from Woden) → King Ethelbert of Kent, Edwin & St. Oswald of Northumbria & Offa of Mercia -> King Edwin & St. Oswald of Northumbria -> King Oswiu of Northumbria (Synod of Whitby 664)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** King Edwin & St. Oswald of Northumbria [w2m60_king_edwin_oswald_northumbria] (expansion/successor_of: brother/successor of St. Oswald at Bamburgh)
+- **Primary Sources:** Giles (Six Old English Chronicles); Bede HE III.24-25
+- **Notes:** Slayer of Penda at Winwaed and convener of the Synod of Whitby uniting Anglo-Saxon church chronology.
 
 ### [bur_gonderic_gundobad] Kingdom of Burgundy: King Gonderic → King Gundobad (Burgundian Law) → King Sigismund
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1986,7 +2076,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE)
 - **Parents (2):** King Pepin the Short (751–768 CE) [mon_fra_pepin_short] (direct/parent_of: Mézeray 1683, Modern Universal History Vol. 9: succession) | Charles Martel (Tours, 732 CE) [mon_fra_charles_martel] (direct/parent_of: Grandfather Charles Martel)
-- **Offspring (3):** Emperor Louis the Pious (814–840 CE) [mon_fra_louis_pious] (direct/parent_of: Mézeray 1683, Modern Universal History Vol. 9: succession) | Presidents Theodore Roosevelt & Franklin D. Roosevelt (Delano / House of Lannoy → Charlemagne) [liv10_roosevelt_delano] (expansion/parent_of: Philippe de Lannoy / Burgundian-Frankish Royal Gateway to Roosevelts) | Kings Louis VI ('the Fat') & Louis VII (+ Abbot Suger) [eur14_louis6_louis7_suger] (expansion/parent_of: Capetian Ile-de-France Royal Line)
+- **Offspring (6):** Emperor Louis the Pious (814–840 CE) [mon_fra_louis_pious] (direct/parent_of: Mézeray 1683, Modern Universal History Vol. 9: succession) | Presidents Theodore Roosevelt & Franklin D. Roosevelt (Delano / House of Lannoy → Charlemagne) [liv10_roosevelt_delano] (expansion/parent_of: Philippe de Lannoy / Burgundian-Frankish Royal Gateway to Roosevelts) | Kings Louis VI ('the Fat') & Louis VII (+ Abbot Suger) [eur14_louis6_louis7_suger] (expansion/parent_of: Capetian Ile-de-France Royal Line) | William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) [eur9_william_silent] (expansion/parent_of: Carolingian-Ottonian-Nassau descent to William I the Silent of Orange) | Count Eustace II of Boulogne & St. Ida of Lorraine [w2m60_eustace_ida_boulogne] (expansion/parent_of: Carolingian Ardennes-Boulogne noble descent) | Count Raymond IV of Toulouse (Raymond de Saint-Gilles) [w2m60_raymond4_toulouse_tripoli] (expansion/parent_of: Occitan Carolingian aristocratic heritage)
 - **Spouses / Consorts (1):** Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE) [byz8_irene_athens] (expansion/spouse_of: 802 CE Imperial Marriage Proposal between Empress Irene and Emperor Charlemagne)
 - **Allies, Rivals & Contemporaries (2):** Duke Widukind of Saxony (Contender Against Charlemagne) [ger14_widukind_saxony] (expansion/foe_or_ally_of: Saxon Settlement & Baptism (785 CE)) | Duke Tassilo III of Bavaria (Agilolfing Dynasty) [ger14_tassilo3_bavaria] (expansion/contemporary_of: Cousin / Agilolfing Bavarian Integration)
 - **Primary Sources:** Mézeray 1683; Modern Universal History Vol. 9
@@ -2320,7 +2410,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Magog -> Goths / Scythians (Berig → Filimer) — Race of Magog -> Gapt (Gaut) → Amal (Amali) → Hermanaric → Theoderic the Great (Ostrogoths) & Alaric I (Visigoths) -> King Ostrogotha → Kniva (Early Gothic Monarchs of Scythia & Moesia) -> King Ermanaric the Great (Oium Gothic Empire on Dnieper & Black Sea, d. 376 CE) -> King Valamir & King Theodemir (+ Ereleuva; Parents of Theoderic) -> King Theoderic the Great of Italy (+ Audofleda, Sister of Clovis I, 493–526 CE)
 - **Parents (2):** King Valamir & King Theodemir (+ Ereleuva; Parents of Theoderic) [got8_valamir_theodemir] (direct/parent_of: Jordanes Getica, Modern Universal History Vol. 8: succession) | King Thiudimer & Erelieva of the Ostrogoths [bib59_thiudimer_ostrogoths] (direct/parent_of: father of Theoderic the Great (Jordanes Getica LII))
 - **Offspring (1):** Queen Amalasuntha of the Ostrogoths (+ Eutharic; Daughter of Theoderic, d. 535 CE) [got8_amalasuntha] (direct/parent_of: Jordanes Getica, Modern Universal History Vol. 8: succession)
-- **Allies, Rivals & Contemporaries (5):** King Clovis I of the Franks (481–511 CE) [mon_fra_clovis1] (expansion/contemporary_of: 493 CE Royal Marriage: Theoderic the Great wed Audofleda, sister of King Clovis I) | King Alaric II (+ Thiudigotho, Daughter of Theoderic the Great, 484–507 CE) [got8_alaric2] (expansion/contemporary_of: Marriage of Alaric II to Thiudigotho, daughter of Theoderic the Great) | Gothic Kings Cniva (250 CE) & Fritigern (Adrianople 378 CE) [ger14_kniva_fritigern_goths] (expansion/contemporary_of: Earlier Danubian Gothic Leadership) | King Radagaisus & Magister Militum Flavius Stilicho [ger14_radagaisus_stilicho] (expansion/contemporary_of: Late Imperial Gothic-Vandal Wars) | King Odoacer of Italy (476 - 493 CE) [ger14_odoacer_italy] (expansion/foe_or_ally_of: Ostrogothic Conquest of Italy (493 CE))
+- **Allies, Rivals & Contemporaries (6):** King Clovis I of the Franks (481–511 CE) [mon_fra_clovis1] (expansion/contemporary_of: 493 CE Royal Marriage: Theoderic the Great wed Audofleda, sister of King Clovis I) | King Alaric II (+ Thiudigotho, Daughter of Theoderic the Great, 484–507 CE) [got8_alaric2] (expansion/contemporary_of: Marriage of Alaric II to Thiudigotho, daughter of Theoderic the Great) | Gothic Kings Cniva (250 CE) & Fritigern (Adrianople 378 CE) [ger14_kniva_fritigern_goths] (expansion/contemporary_of: Earlier Danubian Gothic Leadership) | King Radagaisus & Magister Militum Flavius Stilicho [ger14_radagaisus_stilicho] (expansion/contemporary_of: Late Imperial Gothic-Vandal Wars) | King Odoacer of Italy (476 - 493 CE) [ger14_odoacer_italy] (expansion/foe_or_ally_of: Ostrogothic Conquest of Italy (493 CE)) | Emperor Zeno the Isaurian (Tarasicodissa) [w2m60_emperor_zeno_isaurian] (cognate/contemporary_of: commissioned Theoderic's Italian campaign (488 CE))
 - **Primary Sources:** Jordanes Getica; Modern Universal History Vol. 8
 - **Notes:** Raised hostage at Constantinople; defeated Odoacer; married Clovis I's sister Audofleda.
 
@@ -3008,6 +3098,19 @@
 - **Primary Sources:** Lebor Gabála Érenn; Geoffrey Keating Foras Feasa ar Éirinn
 - **Notes:** Father of Eógan (O'Neill), Conall Gulban (O'Donnell / St. Columba) & Lóegaire (met St. Patrick!).
 
+### [w2m60_emperor_phocas] Emperor Phocas of Byzantium
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** r. 602–610 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 22
+- **Role / Title:** Byzantine Emperor Between Maurice and the Heraclian Restoration
+- **Alt / Cognate Names:** Flavius Phocas Augustus
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Justin II → Tiberius II → Emperor Maurice (565–602 CE) -> Emperor Phocas of Byzantium
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Emperor Justin II → Tiberius II → Emperor Maurice (565–602 CE) [byz8_justin2_maurice] (expansion/successor_of: Byzantine imperial successor after Maurice)
+- **Dynastic / Office Successors (1):** Emperor Heraclius (610–641 CE) [mon_rom_heraclius] (expansion/successor_of: overthrown predecessor of Emperor Heraclius)
+- **Primary Sources:** Chronicle of Michael the Great (Book X); Theophanes Confessor
+- **Notes:** Interregnum emperor whose reign separates Maurice from Emperor Heraclius's Sassanian war and restoration.
+
 ### [gael9_cairbre_lifechair] High King Cairbre Lifechair (Son of Cormac mac Airt, Battle of Gabhra)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 3rd c. CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 22
@@ -3085,6 +3188,18 @@
 - **Primary Sources:** O'Hart Irish Pedigrees Vol. 1
 - **Notes:** Founder of the Northern Uí Néill kings of Ailech & Tyrone.
 
+### [gap58_manuel_erotikos_komnenos] Manuel Erotikos Komnenos
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 955–1020 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 25
+- **Role / Title:** Byzantine Strategos under Basil II; Progenitor of the Komnenos Dynasty
+- **Alt / Cognate Names:** Manuel Komnenos
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Manuel Erotikos Komnenos
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Emperor Isaac I Komnenos [gap58_isaac_i_komnenos] (direct/parent_of: father of Isaac I Komnenos)
+- **Dynastic / Office Predecessors (1):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Paphlagonian military lineage under Basil II)
+- **Primary Sources:** Michael Psellus; Nicephorus Bryennius; Anna Komnene (Alexiad)
+- **Notes:** Patriarch of the Komnenid house rising under Basil II in Paphlagonia and Thrace.
+
 ### [gael9_st_columba] St. Columba / Colm Cille (Prince of Cenél Conaill & Abbot of Iona, 521–597 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 521–597 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 25
@@ -3096,44 +3211,6 @@
 - **Allies, Rivals & Contemporaries (1):** King Áedán mac Gabráin of Dál Riata (Ordained by St. Columba, r. 574–608 CE) [gael9_aedan_mac_gabrain] (expansion/contemporary_of: 574 CE Royal Ordination of King Áedán by St. Columba on Iona)
 - **Primary Sources:** Adomnán Life of Columba; O'Hart Vol. 1
 - **Notes:** Great-great-grandson of Niall of the Nine Hostages; founded Iona and ordained King Áedán mac Gabráin of Dál Riata.
-
-### [gap58_manuel_erotikos_komnenos] Manuel Erotikos Komnenos
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 955–1020 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 28
-- **Role / Title:** Byzantine Strategos under Basil II; Progenitor of the Komnenos Dynasty
-- **Alt / Cognate Names:** Manuel Komnenos
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Manuel Erotikos Komnenos
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Emperor Isaac I Komnenos [gap58_isaac_i_komnenos] (direct/parent_of: father of Isaac I Komnenos)
-- **Dynastic / Office Predecessors (1):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Paphlagonian military lineage under Basil II)
-- **Primary Sources:** Michael Psellus; Nicephorus Bryennius; Anna Komnene (Alexiad)
-- **Notes:** Patriarch of the Komnenid house rising under Basil II in Paphlagonia and Thrace.
-
-### [roy11_tsar_simeon1_bulgaria] Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 864–927 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** collateral_other
-- **Role / Title:** 1st Tsar / Emperor of Bulgaria
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE) [roy11_khan_asparukh_boris1] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession)
-- **Dynastic / Office Successors (1):** Tsars Samuel, Ivan Asen II & Simeon II of Bulgaria (10th c. – 2026 Living Line) [roy11_tsar_samuel_ivan_asen2] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession)
-- **Primary Sources:** Bulgarian Chronicles; De Administrando Imperio
-- **Notes:** Educated in Constantinople; proclaimed Tsar of Bulgarians and Greeks.
-
-### [roy11_khan_asparukh_boris1] Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 681–907 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Khans & Christianizer of Bulgaria
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession)
-- **Dynastic / Office Successors (1):** Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE) [roy11_tsar_simeon1_bulgaria] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession)
-- **Primary Sources:** Bulgarian Chronicles; De Administrando Imperio
-- **Notes:** Chronicle succession in Bulgarian Chronicles, De Administrando Imperio.
 
 ### [eng_plantagenet_kings] House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -3312,6 +3389,18 @@
 - **Spouses / Consorts (1):** Unified Catholic & Habsburg Spain (Mariana 1699): Ferdinand of Aragon & Isabella of Castile (1492) → Emperor Charles V → King Philip II [esp_ferdinand_isabella_habsburg] (direct/spouse_of: Mariana 1699: Direct Castile-Aragon marriage union (1469) -> Charles V -> Philip II)
 - **Primary Sources:** Juan de Mariana The General History of Spain (1699)
 - **Notes:** Follows the Christian continuity from Don Pelayo at Covadonga (718 CE) through Alfonso VI of Castile and Leon (father-in-law of Count Henry of Burgundy/Portugal), St. Ferdinand III, and James I the Conqueror of Aragon.
+
+### [w2m60_tsar_samuel_bulgaria] Tsar Samuel of Bulgaria (Cometopuli Dynasty)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** r. 997–1014 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 14
+- **Role / Title:** Tsar of the First Bulgarian Empire in Ohrid; Rival of Emperor Basil II
+- **Alt / Cognate Names:** Samuil of Bulgaria
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Turk (Oljai Khan) → Tatar & Mongol → Oghuz Khagan -> Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE) -> Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE) -> Tsar Samuel of Bulgaria (Cometopuli Dynasty)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE) [roy11_tsar_simeon1_bulgaria] (expansion/successor_of: First Bulgarian Empire succession (Cometopuli))
+- **Primary Sources:** Chronicle of Michael the Great; John Skylitzes; De Administrando Imperio Tradition
+- **Notes:** Led Bulgaria's heroic Ohrid resistance after Tsar Simeon I and Boris II prior to Basil II's conquest.
 
 ### [eur5_igor_kiev] Grand Prince Igor' of Kiev (Son of Rurik, r. 912–945 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -3658,6 +3747,17 @@
 - **Primary Sources:** Modern Universal History Vol. 12
 - **Notes:** Doubled Poland's territory; sister Elizabeth married Charles I of Hungary, birthing King Louis I the Great of Hungary & Poland.
 
+### [w2m60_eustace_ida_boulogne] Count Eustace II of Boulogne & St. Ida of Lorraine
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1015–1113 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Carolingian Noble House of Boulogne; Parents of Godfrey of Bouillon & Baldwin I
+- **Alt / Cognate Names:** Eustace II of Boulogne; Ida of Boulogne
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Eustace II of Boulogne & St. Ida of Lorraine
+- **Parents (1):** Emperor Charlemagne (768–814 CE) [mon_fra_charlemagne] (expansion/parent_of: Carolingian Ardennes-Boulogne noble descent)
+- **Offspring (1):** Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) [eur9_godfrey_bouillon] (direct/parent_of: parents of Godfrey of Bouillon & Baldwin I (William of Tyre))
+- **Primary Sources:** William of Tyre (History of Deeds Done Beyond the Sea, IX.5); Vita Beatae Idae
+- **Notes:** Bridges Carolingian royal descent directly to Godfrey of Bouillon and Baldwin I of Jerusalem.
+
 ### [ger14_widukind_saxony] Duke Widukind of Saxony (Contender Against Charlemagne)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** fl. 777 - 785 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 16
@@ -3692,6 +3792,17 @@
 - **Offspring (2):** Lorenzo de' Medici ('Il Magnifico', 1449–1492; Patron of Leonardo & Michelangelo) [roy6_lorenzo_magnificent] (direct/parent_of: Cosimo -> Piero -> Lorenzo the Magnificent) | Lorenzo de' Medici ('The Magnificent', Patron of Michelangelo & da Vinci, 1449–1492 CE) [eur9_lorenzo_magnificent] (direct/parent_of: Modern Universal History Vol. 9–11, Anderson 1732: succession)
 - **Primary Sources:** Florentine Chronicles; Modern Universal History Vol. 9–11; Anderson 1732
 - **Notes:** Patron of Renaissance humanism. | Chronicle succession in Modern Universal History Vol. 9–11, Anderson 1732.
+
+### [w2m60_raymond4_toulouse_tripoli] Count Raymond IV of Toulouse (Raymond de Saint-Gilles)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1041–1105 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Count of Toulouse, Marquis of Provence & Founder of County of Tripoli
+- **Alt / Cognate Names:** Raymond of Saint-Gilles
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Raymond IV of Toulouse (Raymond de Saint-Gilles)
+- **Parents (1):** Emperor Charlemagne (768–814 CE) [mon_fra_charlemagne] (expansion/parent_of: Occitan Carolingian aristocratic heritage)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** William of Tyre (Books I-X); Raymond of Aguilers
+- **Notes:** Occitan Carolingian magnate who led the Provençal Crusader host to Jerusalem and Tripoli.
 
 ### [eur6_casimir1_poland] Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -4003,6 +4114,17 @@
 - **Primary Sources:** Modern Universal History Vols. 10-11; Mascou 1737
 - **Notes:** Emperor Frederick II Hohenstaufen (1220–1250 CE) (Modern Universal History Vols. 10-11, Mascou 1737).
 
+### [eur9_godfrey_bouillon] Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1060–1100 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** 1st Ruler of Crusader Jerusalem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Eustace II of Boulogne & St. Ida of Lorraine -> Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE)
+- **Parents (1):** Count Eustace II of Boulogne & St. Ida of Lorraine [w2m60_eustace_ida_boulogne] (direct/parent_of: parents of Godfrey of Bouillon & Baldwin I (William of Tyre))
+- **Offspring (1):** King Baldwin I of Jerusalem (1100–1118 CE) [eur9_baldwin1_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
+- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
+
 ### [mon_rus_nevsky] Grand Prince St. Alexander Nevsky (1221–1263 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1221–1263 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -4243,6 +4365,17 @@
 - **Offspring (1):** Grand Prince St. Alexander Nevsky (1221–1263 CE) [mon_rus_nevsky] (direct/parent_of: Yuri Dolgoruky -> Vsevolod Big Nest -> Yaroslav II -> St. Alexander Nevsky)
 - **Primary Sources:** Laurentian Chronicle
 - **Notes:** Mentioned in 1147 CE as founder of Moscow; grandfather of St. Alexander Nevsky.
+
+### [eur9_baldwin1_jerusalem] King Baldwin I of Jerusalem (1100–1118 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1060s–1118 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** 1st King of Jerusalem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Eustace II of Boulogne & St. Ida of Lorraine -> Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) -> King Baldwin I of Jerusalem (1100–1118 CE)
+- **Parents (1):** Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) [eur9_godfrey_bouillon] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Offspring (1):** King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) [eur9_baldwin2_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
+- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
 
 ### [eur6_bela3] King Béla III of Hungary (+ Margaret of France, r. 1172–1196)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -4504,6 +4637,17 @@
 - **Primary Sources:** Hungarian Illuminated Chronicle; Modern Universal History
 - **Notes:** Issued the Golden Bull of 1222.
 
+### [eur9_baldwin2_jerusalem] King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** d. 1131 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** King of Jerusalem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Eustace II of Boulogne & St. Ida of Lorraine -> Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) -> King Baldwin I of Jerusalem (1100–1118 CE) -> King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE)
+- **Parents (1):** King Baldwin I of Jerusalem (1100–1118 CE) [eur9_baldwin1_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Offspring (1):** Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) [eur9_melisende_fulk] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
+- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
+
 ### [mon_eng_henry1] King Henry I Beauclerc (1100–1135)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1100–1135 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 19
@@ -4625,7 +4769,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Sceaf (Son Born in Noah's Ark — Ethelwerd's Chronicle) -> King Skjöldr / Scyld Scefing (Eponym of Danish Skjöldung Kings, Beowulf & Edda) -> King Ragnar Lodbrok ('Hairy-Breeches', 9th c. CE Legendary Sea-King) -> King Sigurd Snake-in-the-Eye (Son of Ragnar; Ancestor of Harthacnut & Canute) -> King Canute / Cnut the Great (1016–1035 CE) -> King St. Edward the Confessor (1042–1066) -> King Harold II Godwinson (1066) -> King William I the Conqueror (1066–1087) -> Tancred of Hauteville (Norman Nobleman of Cotentin; Ancestor of Kings of Sicily) -> Robert Guiscard (Duke of Apulia & Calabria, 1059–1085 CE)
 - **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
+- **Offspring (1):** Prince Bohemond I of Taranto & Antioch [w2m60_bohemond1_antioch] (direct/parent_of: father of Prince Bohemond I of Antioch)
 - **Dynastic / Office Predecessors (1):** Tancred of Hauteville (Norman Nobleman of Cotentin; Ancestor of Kings of Sicily) [eur9_tancred_hauteville] (expansion/successor_of: Modern Universal History Vol. 10, Hauteville Chronicles: succession)
 - **Dynastic / Office Successors (1):** Count Roger I Bosso of Sicily (Brother of Robert Guiscard, 1071–1101 CE) [eur9_roger1_sicily] (expansion/successor_of: Modern Universal History Vol. 10, Hauteville Chronicles: succession)
 - **Primary Sources:** Modern Universal History Vol. 10; Hauteville Chronicles
@@ -4686,6 +4830,29 @@
 - **Allies, Rivals & Contemporaries (1):** Gudrid Thorbjarnardóttir (Mother of Snorri Thorfinnsson, First European Born in America) [chr6_gudrid_vinland] (expansion/foe_or_ally_of: Vinland expedition kinship: Erik's family & Gudrid Thorbjarnardóttir)
 - **Primary Sources:** Saga of the Greenlanders
 - **Notes:** Son of Erik the Red who explored Helluland, Markland & Vinland (Newfoundland).
+
+### [w2m60_bohemond1_antioch] Prince Bohemond I of Taranto & Antioch
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1054–1111 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 20
+- **Role / Title:** Norman Crusader Leader & 1st Prince of Antioch; Eldest Son of Robert Guiscard
+- **Alt / Cognate Names:** Bohemond of Taranto; Bohemond I
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Sceaf (Son Born in Noah's Ark — Ethelwerd's Chronicle) -> King Skjöldr / Scyld Scefing (Eponym of Danish Skjöldung Kings, Beowulf & Edda) -> King Ragnar Lodbrok ('Hairy-Breeches', 9th c. CE Legendary Sea-King) -> King Sigurd Snake-in-the-Eye (Son of Ragnar; Ancestor of Harthacnut & Canute) -> King Canute / Cnut the Great (1016–1035 CE) -> King St. Edward the Confessor (1042–1066) -> King Harold II Godwinson (1066) -> King William I the Conqueror (1066–1087) -> Tancred of Hauteville (Norman Nobleman of Cotentin; Ancestor of Kings of Sicily) -> Robert Guiscard (Duke of Apulia & Calabria, 1059–1085 CE) -> Prince Bohemond I of Taranto & Antioch
+- **Parents (1):** Robert Guiscard (Duke of Apulia & Calabria, 1059–1085 CE) [eur9_robert_guiscard] (direct/parent_of: father of Prince Bohemond I of Antioch)
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** Prince Tancred of Galilee & Regent of Antioch [w2m60_tancred_galilee_antioch] (expansion/successor_of: uncle & predecessor of Prince Tancred)
+- **Primary Sources:** William of Tyre (Book II-XI); Anna Komnene (Alexiad)
+- **Notes:** Son of Hauteville conqueror Robert Guiscard who established the Norman Principality of Antioch.
+
+### [eur9_melisende_fulk] Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1105–1161 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 20
+- **Role / Title:** Queen Regnant of Jerusalem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Eustace II of Boulogne & St. Ida of Lorraine -> Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) -> King Baldwin I of Jerusalem (1100–1118 CE) -> King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) -> Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England)
+- **Parents (1):** King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) [eur9_baldwin2_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Offspring (2):** King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE) [eur9_amalric1_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession) | King Henry II Plantagenet (1154–1189) [mon_eng_henry2] (direct/parent_of: Father of Geoffrey of Anjou & grandfather of King Henry II Plantagenet)
+- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
+- **Notes:** Melisende (Armenian-Frankish queen) & Fulk V of Anjou (father of Geoffrey Plantagenet -> Henry II).
 
 ### [eur9_roger1_sicily] Count Roger I Bosso of Sicily (Brother of Robert Guiscard, 1071–1101 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -4970,6 +5137,18 @@
 - **Primary Sources:** Mariana 1699
 - **Notes:** King Alfonso X the Wise of Castile (1252–1284) (Mariana 1699).
 
+### [eur9_amalric1_jerusalem] King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1136–1174 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** King of Jerusalem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Eustace II of Boulogne & St. Ida of Lorraine -> Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) -> King Baldwin I of Jerusalem (1100–1118 CE) -> King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) -> Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) -> King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE)
+- **Parents (1):** Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) [eur9_melisende_fulk] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Offspring (1):** King Baldwin IV the Leper of Jerusalem (Victory at Montgisard, 1174–1185 CE) [eur9_baldwin4_leper] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Spouses / Consorts (1):** Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I) [byz8_maria_komnene_jerusalem] (direct/spouse_of: 1167 CE Marriage: King Amalric I & Byzantine Princess Maria Komnene)
+- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
+- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
+
 ### [mon_eng_henry5] King Henry V (Agincourt, 1413–1422)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1413–1422 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 21
@@ -5003,6 +5182,18 @@
 - **Offspring (1):** King William I the Lion of Scotland (Grandson of David I, r. 1165–1214 CE) [gael9_william_lion] (direct/parent_of: Howell 1685, Anderson Royal Genealogies 1732: succession)
 - **Primary Sources:** Howell 1685; Anderson Royal Genealogies 1732
 - **Notes:** Chronicle succession in Howell 1685, Anderson Royal Genealogies 1732.
+
+### [w2m60_tancred_galilee_antioch] Prince Tancred of Galilee & Regent of Antioch
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1075–1112 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Norman Crusader Prince of Galilee & Edessa; Nephew of Bohemond I
+- **Alt / Cognate Names:** Tancred de Hauteville
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Sceaf (Son Born in Noah's Ark — Ethelwerd's Chronicle) -> King Skjöldr / Scyld Scefing (Eponym of Danish Skjöldung Kings, Beowulf & Edda) -> King Ragnar Lodbrok ('Hairy-Breeches', 9th c. CE Legendary Sea-King) -> King Sigurd Snake-in-the-Eye (Son of Ragnar; Ancestor of Harthacnut & Canute) -> King Canute / Cnut the Great (1016–1035 CE) -> King St. Edward the Confessor (1042–1066) -> King Harold II Godwinson (1066) -> King William I the Conqueror (1066–1087) -> Tancred of Hauteville (Norman Nobleman of Cotentin; Ancestor of Kings of Sicily) -> Robert Guiscard (Duke of Apulia & Calabria, 1059–1085 CE) -> Prince Bohemond I of Taranto & Antioch -> Prince Tancred of Galilee & Regent of Antioch
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Prince Bohemond I of Taranto & Antioch [w2m60_bohemond1_antioch] (expansion/successor_of: uncle & predecessor of Prince Tancred)
+- **Primary Sources:** William of Tyre (Books VIII-XI); Ralph of Caen (Gesta Tancredi)
+- **Notes:** Hauteville kinsman of Bohemond I ruling Galilee and governing Antioch during Bohemond's captivity.
 
 ### [gael9_marjorie_bruce_stewart] Princess Marjorie Bruce (+ Walter Stewart; Mother of Robert II)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5047,6 +5238,17 @@
 - **Offspring (1):** High King Ruaidrí Ua Conchobair / Rory O'Connor (Last High King of Ireland, r. 1166–1186) [gael9_rory_oconnor] (direct/parent_of: Annals of the Four Masters, O'Hart Irish Pedigrees: succession)
 - **Primary Sources:** Annals of the Four Masters; O'Hart Irish Pedigrees
 - **Notes:** Chronicle succession in Annals of the Four Masters, O'Hart Irish Pedigrees.
+
+### [eur9_baldwin4_leper] King Baldwin IV the Leper of Jerusalem (Victory at Montgisard, 1174–1185 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1161–1185 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 22
+- **Role / Title:** King of Jerusalem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Eustace II of Boulogne & St. Ida of Lorraine -> Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) -> King Baldwin I of Jerusalem (1100–1118 CE) -> King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) -> Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) -> King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE) -> King Baldwin IV the Leper of Jerusalem (Victory at Montgisard, 1174–1185 CE)
+- **Parents (1):** King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE) [eur9_amalric1_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Offspring (1):** Queens Sibylla & Isabella I → Yolanda / Isabella II (+ Emperor Frederick II Hohenstaufen) [eur9_sibylla_isabella_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
+- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
 
 ### [mon_eng_henry6] King Henry VI (1422–1461)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5150,6 +5352,18 @@
 - **Primary Sources:** Lithuanian Chronicles; Jan Dlugosz
 - **Notes:** Wed Queen Jadwiga of Poland, uniting Poland and Lithuania.
 
+### [eur9_sibylla_isabella_jerusalem] Queens Sibylla & Isabella I → Yolanda / Isabella II (+ Emperor Frederick II Hohenstaufen)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1160–1228 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 23
+- **Role / Title:** Heiresses of Jerusalem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Eustace II of Boulogne & St. Ida of Lorraine -> Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) -> King Baldwin I of Jerusalem (1100–1118 CE) -> King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) -> Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) -> King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE) -> King Baldwin IV the Leper of Jerusalem (Victory at Montgisard, 1174–1185 CE) -> Queens Sibylla & Isabella I → Yolanda / Isabella II (+ Emperor Frederick II Hohenstaufen)
+- **Parents (1):** King Baldwin IV the Leper of Jerusalem (Victory at Montgisard, 1174–1185 CE) [eur9_baldwin4_leper] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** Emperor Frederick II Hohenstaufen (1220–1250 CE) [mon_hre_frederick2] (expansion/spouse_of: 1225 CE Marriage: Isabella II of Jerusalem wed HRE Emperor Frederick II)
+- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
+- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
+
 ### [mon_eng_richard3] King Richard III (1483–1485)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1483–1485 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 24
@@ -5163,10 +5377,10 @@
 
 ### [roy11_stefan_nemanja] Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1113–1228 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 28
+- **Era / Years:** 1113–1228 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 25
 - **Role / Title:** Founder of Nemanjić Serbia
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession)
@@ -5176,10 +5390,10 @@
 
 ### [gap58_isaac_i_komnenos] Emperor Isaac I Komnenos
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 1007–1060 CE (r. 1057–1059) | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 29
+- **Era / Years:** c. 1007–1060 CE (r. 1057–1059) | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 26
 - **Role / Title:** Byzantine Emperor; First Komnenid Ruler
 - **Alt / Cognate Names:** Isaakios I Komnenos
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Manuel Erotikos Komnenos -> Emperor Isaac I Komnenos
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Manuel Erotikos Komnenos -> Emperor Isaac I Komnenos
 - **Parents (1):** Manuel Erotikos Komnenos [gap58_manuel_erotikos_komnenos] (direct/parent_of: father of Isaac I Komnenos)
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Successors (1):** Emperor Romanos IV Diogenes [gap58_romanos_iv_diogenes] (expansion/successor_of: imperial predecessor bridge)
@@ -5189,10 +5403,10 @@
 
 ### [roy11_stefan_dusan] Emperor Stefan Uroš IV Dušan ('Dušan the Mighty', Serbian Empire, 1331–1355 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 1308–1355 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 29
+- **Era / Years:** c. 1308–1355 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 26
 - **Role / Title:** Tsar of Serbs & Greeks
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE) -> Emperor Stefan Uroš IV Dušan ('Dušan the Mighty', Serbian Empire, 1331–1355 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE) -> Emperor Stefan Uroš IV Dušan ('Dušan the Mighty', Serbian Empire, 1331–1355 CE)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE) [roy11_stefan_nemanja] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession)
@@ -5202,10 +5416,10 @@
 
 ### [gap58_romanos_iv_diogenes] Emperor Romanos IV Diogenes
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 1030–1072 CE (r. 1068–1071) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
+- **Era / Years:** c. 1030–1072 CE (r. 1068–1071) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
 - **Role / Title:** Byzantine Emperor at Manzikert; Military Predecessor to Alexios I
 - **Alt / Cognate Names:** Romanus IV Diogenes
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Manuel Erotikos Komnenos -> Emperor Isaac I Komnenos -> Emperor Romanos IV Diogenes
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Manuel Erotikos Komnenos -> Emperor Isaac I Komnenos -> Emperor Romanos IV Diogenes
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Emperor Isaac I Komnenos [gap58_isaac_i_komnenos] (expansion/successor_of: imperial predecessor bridge)
@@ -5215,95 +5429,16 @@
 
 ### [roy11_prince_lazar_kosovo] Prince St. Lazar Hrebeljanović (Kosovo 1389) & Despot Stefan Lazarević (d. 1427 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 1329–1427 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
+- **Era / Years:** c. 1329–1427 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
 - **Role / Title:** Serbian Prince & Despot
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE) -> Emperor Stefan Uroš IV Dušan ('Dušan the Mighty', Serbian Empire, 1331–1355 CE) -> Prince St. Lazar Hrebeljanović (Kosovo 1389) & Despot Stefan Lazarević (d. 1427 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE) -> Emperor Stefan Uroš IV Dušan ('Dušan the Mighty', Serbian Empire, 1331–1355 CE) -> Prince St. Lazar Hrebeljanović (Kosovo 1389) & Despot Stefan Lazarević (d. 1427 CE)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Emperor Stefan Uroš IV Dušan ('Dušan the Mighty', Serbian Empire, 1331–1355 CE) [roy11_stefan_dusan] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession)
 - **Spouses / Consorts (1):** House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) [mn57_balsic_zeta] (direct/spouse_of: Royal Marriage: Jelena Lazarević (dau. of Prince Lazar) + Đurađ II Balšić)
 - **Primary Sources:** Serbian Royal Chronicles; Echard Roman History
 - **Notes:** Chronicle succession in Serbian Royal Chronicles, Echard Roman History.
-
-### [eur9_melisende_fulk] Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1105–1161 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Queen Regnant of Jerusalem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> King Henry II Plantagenet (1154–1189) [Bridged at King Henry II Plantagenet (1154–1189) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189)]
-- **Parents (1):** King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) [eur9_baldwin2_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Offspring (2):** King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE) [eur9_amalric1_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession) | King Henry II Plantagenet (1154–1189) [mon_eng_henry2] (direct/parent_of: Father of Geoffrey of Anjou & grandfather of King Henry II Plantagenet)
-- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
-- **Notes:** Melisende (Armenian-Frankish queen) & Fulk V of Anjou (father of Geoffrey Plantagenet -> Henry II).
-
-### [eur9_godfrey_bouillon] Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1060–1100 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** 1st Ruler of Crusader Jerusalem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> King Baldwin I of Jerusalem (1100–1118 CE) -> King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) -> Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) -> King Henry II Plantagenet (1154–1189) [Bridged at King Henry II Plantagenet (1154–1189) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** King Baldwin I of Jerusalem (1100–1118 CE) [eur9_baldwin1_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
-- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
-
-### [eur9_amalric1_jerusalem] King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1136–1174 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** King of Jerusalem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I) [Bridged at Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) -> Emperor Manuel I Komnenos (1143–1180 CE) -> Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I)]
-- **Parents (1):** Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) [eur9_melisende_fulk] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Offspring (1):** King Baldwin IV the Leper of Jerusalem (Victory at Montgisard, 1174–1185 CE) [eur9_baldwin4_leper] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Spouses / Consorts (1):** Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I) [byz8_maria_komnene_jerusalem] (direct/spouse_of: 1167 CE Marriage: King Amalric I & Byzantine Princess Maria Komnene)
-- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
-- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
-
-### [eur9_baldwin1_jerusalem] King Baldwin I of Jerusalem (1100–1118 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1060s–1118 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** 1st King of Jerusalem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) -> Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) -> King Henry II Plantagenet (1154–1189) [Bridged at King Henry II Plantagenet (1154–1189) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189)]
-- **Parents (1):** Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) [eur9_godfrey_bouillon] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Offspring (1):** King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) [eur9_baldwin2_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
-- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
-
-### [eur9_baldwin2_jerusalem] King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** d. 1131 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** King of Jerusalem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) -> King Henry II Plantagenet (1154–1189) [Bridged at King Henry II Plantagenet (1154–1189) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> King Henry II Plantagenet (1154–1189)]
-- **Parents (1):** King Baldwin I of Jerusalem (1100–1118 CE) [eur9_baldwin1_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Offspring (1):** Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) [eur9_melisende_fulk] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
-- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
-
-### [eur9_baldwin4_leper] King Baldwin IV the Leper of Jerusalem (Victory at Montgisard, 1174–1185 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1161–1185 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** King of Jerusalem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Queens Sibylla & Isabella I → Yolanda / Isabella II (+ Emperor Frederick II Hohenstaufen) -> Emperor Frederick II Hohenstaufen (1220–1250 CE) [Bridged at Emperor Frederick II Hohenstaufen (1220–1250 CE) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Emperor Otto I the Great (962–973 CE, HRE) -> Emperor Henry IV (1056–1105 CE) -> Emperor Frederick I Barbarossa (1155–1190 CE) -> Emperor Frederick II Hohenstaufen (1220–1250 CE)]
-- **Parents (1):** King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE) [eur9_amalric1_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Offspring (1):** Queens Sibylla & Isabella I → Yolanda / Isabella II (+ Emperor Frederick II Hohenstaufen) [eur9_sibylla_isabella_jerusalem] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
-- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
-
-### [eur9_sibylla_isabella_jerusalem] Queens Sibylla & Isabella I → Yolanda / Isabella II (+ Emperor Frederick II Hohenstaufen)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1160–1228 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Heiresses of Jerusalem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Emperor Frederick II Hohenstaufen (1220–1250 CE) [Bridged at Emperor Frederick II Hohenstaufen (1220–1250 CE) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Emperor Otto I the Great (962–973 CE, HRE) -> Emperor Henry IV (1056–1105 CE) -> Emperor Frederick I Barbarossa (1155–1190 CE) -> Emperor Frederick II Hohenstaufen (1220–1250 CE)]
-- **Parents (1):** King Baldwin IV the Leper of Jerusalem (Victory at Montgisard, 1174–1185 CE) [eur9_baldwin4_leper] (direct/parent_of: William of Tyre, Modern Universal History Vols. 8–9: succession)
-- **Offspring (0):** None / Terminal Leaf
-- **Spouses / Consorts (1):** Emperor Frederick II Hohenstaufen (1220–1250 CE) [mon_hre_frederick2] (expansion/spouse_of: 1225 CE Marriage: Isabella II of Jerusalem wed HRE Emperor Frederick II)
-- **Primary Sources:** William of Tyre; Modern Universal History Vols. 8–9
-- **Notes:** Chronicle succession in William of Tyre, Modern Universal History Vols. 8–9.
 
 ### [eng_tudor_monarchs] House of Tudor (Welsh-English Royal Union): Owen Tudor → Henry VII (1485) → Henry VIII → Edward VI → Queen Elizabeth I
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5411,6 +5546,18 @@
 - **Allies, Rivals & Contemporaries (1):** House of Medici (Florence & France): Cosimo il Vecchio → Lorenzo the Magnificent → Popes Leo X & Clement VII → Queens Catherine de' Medici & Marie de' Medici [pc_medici_house] (expansion/contemporary_of: Medici patronage of Leonardo, Michelangelo & Galileo)
 - **Primary Sources:** Vasari Lives; Isaac Newton Chronology Amended (1728)
 - **Notes:** Includes Sir Isaac Newton (whose 1728 Chronology of Ancient Kingdoms Amended is one of our 265 sources!) alongside Leonardo, Michelangelo, and Galileo.
+
+### [roy11_tsar_samuel_ivan_asen2] Tsars Samuel, Ivan Asen II & Simeon II of Bulgaria (10th c. – 2026 Living Line)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 997–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** Tsars of Bulgaria
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Turk (Oljai Khan) → Tatar & Mongol → Oghuz Khagan -> Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE) -> Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE) -> Tsars Samuel, Ivan Asen II & Simeon II of Bulgaria (10th c. – 2026 Living Line)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE) [roy11_tsar_simeon1_bulgaria] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession)
+- **Primary Sources:** Bulgarian Chronicles; De Administrando Imperio
+- **Notes:** Chronicle succession in Bulgarian Chronicles, De Administrando Imperio.
 
 ### [fam_shakespeare_joan] William Shakespeare (→ Susanna, Hamnet & Judith) & St. Joan of Arc (1412–1431)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5642,6 +5789,17 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Modern Universal History Vol. 14; Betham (1795)
 - **Notes:** Louis XIV's Bourbon line ruled France, Spain (Philip V) & Naples/Sicily; Napoleon wed Habsburg Archduchess Marie Louise (niece of Marie Antoinette!), fathering Napoleon II (King of Rome).
+
+### [eur9_william_silent] William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1533–1584 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Father of the Netherlands
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE)
+- **Parents (1):** Emperor Charlemagne (768–814 CE) [mon_fra_charlemagne] (expansion/parent_of: Carolingian-Ottonian-Nassau descent to William I the Silent of Orange)
+- **Offspring (1):** Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) [eur9_maurice_frederick_nassau] (direct/parent_of: Modern Universal History Vol. 13, Anderson 1732: succession)
+- **Primary Sources:** Modern Universal History Vol. 13; Anderson 1732
+- **Notes:** Married Anna of Saxony & Louise de Coligny; ancestor of Dutch monarchs & British King William III.
 
 ### [fam_columbus_vasco_polo] Age of Discovery Navigators: Marco Polo, Vasco da Gama (→ Estêvão da Gama) & Christopher Columbus (→ Diego Columbus, Dukes of Veragua!)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5932,6 +6090,17 @@
 - **Primary Sources:** Vasari Lives
 - **Notes:** Great Renaissance statesman.
 
+### [eur9_maurice_frederick_nassau] Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1567–1647 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Stadtholders of the Dutch Republic
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) -> Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE)
+- **Parents (1):** William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) [eur9_william_silent] (direct/parent_of: Modern Universal History Vol. 13, Anderson 1732: succession)
+- **Offspring (1):** Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) [eur9_william2_orange] (direct/parent_of: Modern Universal History Vol. 13, Anderson 1732: succession)
+- **Primary Sources:** Modern Universal History Vol. 13; Anderson 1732
+- **Notes:** Chronicle succession in Modern Universal History Vol. 13, Anderson 1732.
+
 ### [roy6_catherine_aragon] Queen Catherine of Aragon (Daughter of Ferdinand & Isabella; Mother of Mary I of England)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1485–1536 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -6124,6 +6293,17 @@
 - **Primary Sources:** Modern Universal History Vol. 9–11; Anderson 1732
 - **Notes:** Chronicle succession in Modern Universal History Vol. 9–11, Anderson 1732.
 
+### [eur9_william2_orange] Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1626–1650 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Prince of Orange & Father of William III
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) -> Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) -> Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650)
+- **Parents (1):** Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) [eur9_maurice_frederick_nassau] (direct/parent_of: Modern Universal History Vol. 13, Anderson 1732: succession)
+- **Offspring (2):** King William III & Queen Mary II (1689–1702) [mon_eng_william_mary] (direct/parent_of: Father of King William III of England & Orange) | King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) [liv10_william1_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
+- **Primary Sources:** Modern Universal History Vol. 13; Anderson 1732
+- **Notes:** Chronicle succession in Modern Universal History Vol. 13, Anderson 1732.
+
 ### [mon_rus_michael1] Tsar Michael I Romanov (1613–1645)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1613–1645 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
@@ -6203,6 +6383,17 @@
 - **Allies, Rivals & Contemporaries (1):** Empress Eleni of Ethiopia (d. 1522; Regent Who Initiated Portuguese Alliance) [chr6_empress_eleni] (expansion/foe_or_ally_of: 1509–1520 CE Ethiopian-Portuguese Alliance (Mateus Embassy to Lisbon))
 - **Primary Sources:** History of Portugal 1661 & 1726; Portuguese Asia
 - **Notes:** King Manuel I the Fortunate (1495–1521) (History of Portugal 1661 & 1726, Portuguese Asia).
+
+### [liv10_william1_netherlands] King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1772–1843 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** 1st King of the Netherlands
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) -> Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) -> Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) -> King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840)
+- **Parents (1):** Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) [eur9_william2_orange] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
+- **Offspring (2):** Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE) [liv10_wilhelmina_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession) | LIVING (2026): Grand Duke Henri & Grand Duke Guillaume V of Luxembourg (Nassau-Weilburg) [liv10_luxembourg_guillaume5_2026] (direct/parent_of: Nassau-Orange / Nassau-Weilburg 1815 Grand Ducal Succession)
+- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
+- **Notes:** Chronicle succession in Almanach de Gotha, Koninklijk Huis.
 
 ### [eur14_sebastian_cardinal_henry] Kings John III, Sebastian (Alcacer Quibir 1578) & Cardinal Henry I
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -6401,6 +6592,17 @@
 - **Primary Sources:** Modern Universal History Vol. 9
 - **Notes:** King Louis XI (1461–1483) (Modern Universal History Vol. 9).
 
+### [liv10_luxembourg_guillaume5_2026] LIVING (2026): Grand Duke Henri & Grand Duke Guillaume V of Luxembourg (Nassau-Weilburg)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1955–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 20
+- **Role / Title:** Living 2026 Sovereigns of Luxembourg
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) -> Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) -> Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) -> King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) -> LIVING (2026): Grand Duke Henri & Grand Duke Guillaume V of Luxembourg (Nassau-Weilburg)
+- **Parents (1):** King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) [liv10_william1_netherlands] (direct/parent_of: Nassau-Orange / Nassau-Weilburg 1815 Grand Ducal Succession)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Almanach de Gotha
+- **Notes:** Senior House of Nassau-Weilburg grand ducal line continuing in 2026.
+
 ### [eur6_queen_christina] Queen Christina of Sweden (r. 1632–1654)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1626–1689 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 20
@@ -6411,6 +6613,17 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Modern Universal History Vol. 12
 - **Notes:** Daughter of Gustavus Adolphus.
+
+### [liv10_wilhelmina_netherlands] Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1880–1962 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 20
+- **Role / Title:** Queen of the Netherlands
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) -> Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) -> Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) -> King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) -> Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE)
+- **Parents (1):** King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) [liv10_william1_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
+- **Offspring (1):** Queen Juliana of the Netherlands (Reigned 1948–1980 CE) [liv10_juliana_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
+- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
+- **Notes:** Chronicle succession in Almanach de Gotha, Koninklijk Huis.
 
 ### [ind9_afonso_albuquerque] Afonso de Albuquerque (Goa 1510, Malacca 1511 & Hormuz; Governor of India)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -6526,6 +6739,17 @@
 - **Primary Sources:** J.E. Lloyd History of Wales (1912); Welsh Royal Genealogies
 - **Notes:** United Welsh Gwynedd royal line with French Valois & English Crown.
 
+### [liv10_juliana_netherlands] Queen Juliana of the Netherlands (Reigned 1948–1980 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1909–2004 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Queen of the Netherlands
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) -> Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) -> Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) -> King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) -> Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE) -> Queen Juliana of the Netherlands (Reigned 1948–1980 CE)
+- **Parents (1):** Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE) [liv10_wilhelmina_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
+- **Offspring (1):** Princess (former Queen) Beatrix of the Netherlands (r. 1980–2013; Living 2026) [liv10_beatrix_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
+- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
+- **Notes:** Chronicle succession in Almanach de Gotha, Koninklijk Huis.
+
 ### [eur14_francis1_henry2_catherine] Kings Francis I, Henry II & Queen Catherine de' Medici
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1494 - 1589 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 22
@@ -6607,6 +6831,17 @@
 - **Primary Sources:** William Howell 1685; Anderson 1732
 - **Notes:** Chronicle succession in William Howell 1685, Anderson 1732.
 
+### [liv10_beatrix_netherlands] Princess (former Queen) Beatrix of the Netherlands (r. 1980–2013; Living 2026)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1938–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 22
+- **Role / Title:** Queen of the Netherlands (Living 2026)
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) -> Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) -> Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) -> King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) -> Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE) -> Queen Juliana of the Netherlands (Reigned 1948–1980 CE) -> Princess (former Queen) Beatrix of the Netherlands (r. 1980–2013; Living 2026)
+- **Parents (1):** Queen Juliana of the Netherlands (Reigned 1948–1980 CE) [liv10_juliana_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
+- **Offspring (1):** LIVING (2026): King Willem-Alexander & Princess Catharina-Amalia of the Netherlands [liv10_willem_alexander_2026] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
+- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
+- **Notes:** Chronicle succession in Almanach de Gotha, Koninklijk Huis.
+
 ### [mn57_riccardo_montenegro_1248] Riccardo da Montenegro (Grand Justiciar 1248) & Genoese-Neapolitan Patricians
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 12th–15th c. CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 22
@@ -6631,6 +6866,17 @@
 - **Offspring (1):** Tsar Boris Godunov (1598–1605) [mon_rus_boris_godunov] (direct/parent_of: Modern Universal History Vol. 13: succession)
 - **Primary Sources:** Modern Universal History Vol. 13
 - **Notes:** Tsar Ivan IV the Terrible (1st Tsar of All Russia, 1547) (Modern Universal History Vol. 13).
+
+### [liv10_willem_alexander_2026] LIVING (2026): King Willem-Alexander & Princess Catharina-Amalia of the Netherlands
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1967–Present CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 23
+- **Role / Title:** Reigning King of the Netherlands & Heir (Living 2026)
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) -> Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) -> Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) -> King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) -> Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE) -> Queen Juliana of the Netherlands (Reigned 1948–1980 CE) -> Princess (former Queen) Beatrix of the Netherlands (r. 1980–2013; Living 2026) -> LIVING (2026): King Willem-Alexander & Princess Catharina-Amalia of the Netherlands
+- **Parents (1):** Princess (former Queen) Beatrix of the Netherlands (r. 1980–2013; Living 2026) [liv10_beatrix_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
+- **Notes:** Present-day reigning Orange-Nassau monarch of the Netherlands (2026).
 
 ### [roy11_francis2_austria] Emperor Francis II / I (Final Holy Roman Emperor & 1st Emperor of Austria, 1792–1835)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -7308,117 +7554,6 @@
 - **Dynastic / Office Predecessors (1):** King Louis-Philippe I of the French (House of Orléans, r. 1830–1848 CE) [roy11_louis_philippe] (expansion/successor_of: Almanach de Gotha, French Royal Archives: succession)
 - **Primary Sources:** Almanach de Gotha; French Royal Archives
 - **Notes:** Chronicle succession in Almanach de Gotha, French Royal Archives.
-
-### [liv10_willem_alexander_2026] LIVING (2026): King Willem-Alexander & Princess Catharina-Amalia of the Netherlands
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1967–Present CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** collateral_other
-- **Role / Title:** Reigning King of the Netherlands & Heir (Living 2026)
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Princess (former Queen) Beatrix of the Netherlands (r. 1980–2013; Living 2026) [liv10_beatrix_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
-- **Notes:** Present-day reigning Orange-Nassau monarch of the Netherlands (2026).
-
-### [eur9_william_silent] William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1533–1584 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Father of the Netherlands
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) -> Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) -> King William III & Queen Mary II (1689–1702) [Bridged at King William III & Queen Mary II (1689–1702) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> House of Tudor (Welsh-English Royal Union): Owen Tudor → Henry VII (1485) → Henry VIII → Edward VI → Queen Elizabeth I -> House of Stuart (Union of Scotland & England): King James VI & I (1603) → Charles I → Charles II → James II -> King James VI & I (1603–1625, KJV Bible) -> King Charles I (1625–1649) -> King Charles II (Restoration, 1660–1685) -> King James II & VII (1685–1688) -> King William III & Queen Mary II (1689–1702)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) [eur9_maurice_frederick_nassau] (direct/parent_of: Modern Universal History Vol. 13, Anderson 1732: succession)
-- **Primary Sources:** Modern Universal History Vol. 13; Anderson 1732
-- **Notes:** Married Anna of Saxony & Louise de Coligny; ancestor of Dutch monarchs & British King William III.
-
-### [liv10_william1_netherlands] King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1772–1843 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** 1st King of the Netherlands
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) [eur9_william2_orange] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
-- **Offspring (2):** Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE) [liv10_wilhelmina_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession) | LIVING (2026): Grand Duke Henri & Grand Duke Guillaume V of Luxembourg (Nassau-Weilburg) [liv10_luxembourg_guillaume5_2026] (direct/parent_of: Nassau-Orange / Nassau-Weilburg 1815 Grand Ducal Succession)
-- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
-- **Notes:** Chronicle succession in Almanach de Gotha, Koninklijk Huis.
-
-### [liv10_luxembourg_guillaume5_2026] LIVING (2026): Grand Duke Henri & Grand Duke Guillaume V of Luxembourg (Nassau-Weilburg)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1955–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Living 2026 Sovereigns of Luxembourg
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) [liv10_william1_netherlands] (direct/parent_of: Nassau-Orange / Nassau-Weilburg 1815 Grand Ducal Succession)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Almanach de Gotha
-- **Notes:** Senior House of Nassau-Weilburg grand ducal line continuing in 2026.
-
-### [eur9_william2_orange] Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1626–1650 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Prince of Orange & Father of William III
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> King William III & Queen Mary II (1689–1702) [Bridged at King William III & Queen Mary II (1689–1702) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> House of Tudor (Welsh-English Royal Union): Owen Tudor → Henry VII (1485) → Henry VIII → Edward VI → Queen Elizabeth I -> House of Stuart (Union of Scotland & England): King James VI & I (1603) → Charles I → Charles II → James II -> King James VI & I (1603–1625, KJV Bible) -> King Charles I (1625–1649) -> King Charles II (Restoration, 1660–1685) -> King James II & VII (1685–1688) -> King William III & Queen Mary II (1689–1702)]
-- **Parents (1):** Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE) [eur9_maurice_frederick_nassau] (direct/parent_of: Modern Universal History Vol. 13, Anderson 1732: succession)
-- **Offspring (2):** King William III & Queen Mary II (1689–1702) [mon_eng_william_mary] (direct/parent_of: Father of King William III of England & Orange) | King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) [liv10_william1_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
-- **Primary Sources:** Modern Universal History Vol. 13; Anderson 1732
-- **Notes:** Chronicle succession in Modern Universal History Vol. 13, Anderson 1732.
-
-### [eur9_maurice_frederick_nassau] Princes Maurice & Frederick Henry of Orange-Nassau (1567–1647 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1567–1647 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Stadtholders of the Dutch Republic
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) -> King William III & Queen Mary II (1689–1702) [Bridged at King William III & Queen Mary II (1689–1702) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> House of Wessex (Cerdic → Egbert → Alfred the Great → Æthelstan) & Normans (Rollo → William the Conqueror) -> House of Plantagenet (England): Henry II → Richard I Lionheart → King John → Edward I → Edward III → Henry V -> House of Tudor (Welsh-English Royal Union): Owen Tudor → Henry VII (1485) → Henry VIII → Edward VI → Queen Elizabeth I -> House of Stuart (Union of Scotland & England): King James VI & I (1603) → Charles I → Charles II → James II -> King James VI & I (1603–1625, KJV Bible) -> King Charles I (1625–1649) -> King Charles II (Restoration, 1660–1685) -> King James II & VII (1685–1688) -> King William III & Queen Mary II (1689–1702)]
-- **Parents (1):** William I the Silent, Prince of Orange (Founder of Dutch Republic, 1533–1584 CE) [eur9_william_silent] (direct/parent_of: Modern Universal History Vol. 13, Anderson 1732: succession)
-- **Offspring (1):** Prince William II of Orange (+ Princess Mary Stuart, Daughter of Charles I, 1626–1650) [eur9_william2_orange] (direct/parent_of: Modern Universal History Vol. 13, Anderson 1732: succession)
-- **Primary Sources:** Modern Universal History Vol. 13; Anderson 1732
-- **Notes:** Chronicle succession in Modern Universal History Vol. 13, Anderson 1732.
-
-### [liv10_beatrix_netherlands] Princess (former Queen) Beatrix of the Netherlands (r. 1980–2013; Living 2026)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1938–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Queen of the Netherlands (Living 2026)
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Queen Juliana of the Netherlands (Reigned 1948–1980 CE) [liv10_juliana_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
-- **Offspring (1):** LIVING (2026): King Willem-Alexander & Princess Catharina-Amalia of the Netherlands [liv10_willem_alexander_2026] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
-- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
-- **Notes:** Chronicle succession in Almanach de Gotha, Koninklijk Huis.
-
-### [liv10_juliana_netherlands] Queen Juliana of the Netherlands (Reigned 1948–1980 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1909–2004 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Queen of the Netherlands
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE) [liv10_wilhelmina_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
-- **Offspring (1):** Princess (former Queen) Beatrix of the Netherlands (r. 1980–2013; Living 2026) [liv10_beatrix_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
-- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
-- **Notes:** Chronicle succession in Almanach de Gotha, Koninklijk Huis.
-
-### [liv10_wilhelmina_netherlands] Queen Wilhelmina of the Netherlands (Reigned 1890–1948 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1880–1962 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Queen of the Netherlands
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** King William I of the Netherlands (1st King of United Kingdom of the Netherlands, 1815–1840) [liv10_william1_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
-- **Offspring (1):** Queen Juliana of the Netherlands (Reigned 1948–1980 CE) [liv10_juliana_netherlands] (direct/parent_of: Almanach de Gotha, Koninklijk Huis: succession)
-- **Primary Sources:** Almanach de Gotha; Koninklijk Huis
-- **Notes:** Chronicle succession in Almanach de Gotha, Koninklijk Huis.
-
-### [roy11_tsar_samuel_ivan_asen2] Tsars Samuel, Ivan Asen II & Simeon II of Bulgaria (10th c. – 2026 Living Line)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 997–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Tsars of Bulgaria
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE) [roy11_tsar_simeon1_bulgaria] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession)
-- **Primary Sources:** Bulgarian Chronicles; De Administrando Imperio
-- **Notes:** Chronicle succession in Bulgarian Chronicles, De Administrando Imperio.
 
 ### [mn57_crnojevic_montenegro] House of Crnojević of Crna Gora (Ivan Crnojević → Đurađ IV, 1426–1496)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -8243,7 +8378,7 @@
 
 ---
 
-## 2. African, Berber, Sudan & Ethiopian (`african` | North Africa / Nubia / Ethiopia | 179 records)
+## 2. African, Berber, Sudan & Ethiopian (`african` | North Africa / Nubia / Ethiopia | 185 records)
 
 ### [af_oduduwa] Olodumare → Obatala & Oduduwa (Progenitor of the Yoruba)
 - **Record Type:** `dynasty_cluster` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
@@ -8363,8 +8498,9 @@
 - **Alt / Cognate Names:** Branes; Botr (Madghis al-Abtar); Zenata & Sanhaja
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara)
 - **Parents (2):** Canaan [bib_canaan] (expansion/parent_of: Ibn Khaldun Histoire des Berbères Vol. 3 pp. 189-191 (citing Ibn Hazm): Berbers descend from Canaan (Kenan) b. Ham b. Noah via Mazigh/Madghis) | Mazigh → Baranis & Botr → Queen Dihya (Imazighen / Berbers) [af_mazigh] (direct/parent_of: Mazigh -> Berr -> Bernes (Branes) & Madghis al-Abtar (Botr))
-- **Offspring (4):** Koceila (Auréba) & Queen al-Kahina / Dihya (Jerawa Zenata, 7th c. CE) [ber_koceila_kahina] (direct/parent_of: Ibn Khaldun Vol. 3 p. 193: Amazigh resistance leaders descended from Branes & Botr) | Futuh Misr (Ibn 'Abd al-Hakam): 'Amr ibn al-'As (Egypt), Uqba ibn Nafi (Maghreb) & Tariq ibn Ziyad (Al-Andalus, 711 CE) [hak_futuh_misr_andalus] (cognate/parent_of: Futuh Misr documents Uqba ibn Nafi & Tariq ibn Ziyad alongside North African Berber tribes) | Berr / Mazigh (Patriarch of the Imazighen in Ibn Khaldun) [ber4_berr] (direct/parent_of: Berber Noahic anchor -> Berr / Mazigh) | Caliph Abd al-Mu'min ibn Ali (Almohad Founder) [bib59_abd_al_mumin_almohad] (expansion/parent_of: Zenata/Kumiya Amazigh Almohad state (Ibn Khaldun Vol. 2))
+- **Offspring (5):** Koceila (Auréba) & Queen al-Kahina / Dihya (Jerawa Zenata, 7th c. CE) [ber_koceila_kahina] (direct/parent_of: Ibn Khaldun Vol. 3 p. 193: Amazigh resistance leaders descended from Branes & Botr) | Futuh Misr (Ibn 'Abd al-Hakam): 'Amr ibn al-'As (Egypt), Uqba ibn Nafi (Maghreb) & Tariq ibn Ziyad (Al-Andalus, 711 CE) [hak_futuh_misr_andalus] (cognate/parent_of: Futuh Misr documents Uqba ibn Nafi & Tariq ibn Ziyad alongside North African Berber tribes) | Berr / Mazigh (Patriarch of the Imazighen in Ibn Khaldun) [ber4_berr] (direct/parent_of: Berber Noahic anchor -> Berr / Mazigh) | Caliph Abd al-Mu'min ibn Ali (Almohad Founder) [bib59_abd_al_mumin_almohad] (expansion/parent_of: Zenata/Kumiya Amazigh Almohad state (Ibn Khaldun Vol. 2)) | Buluggin ibn Ziri (Founder of the Zirid Dynasty) [w2m60_buluggin_zirid] (expansion/parent_of: Sanhaja Talkata Zirid dynasty (Ibn Khaldun Vol. 2))
 - **Dynastic / Office Successors (1):** Kaya Magan Cissé (Founder of Wagadu / Ghana) [gap58_kaya_magan_cisse] (cognate/successor_of: trans-Saharan Amazigh-Wagadu tradition)
+- **Allies, Rivals & Contemporaries (1):** Idris I & Idris II of Morocco (Founders of Fez) [w2m60_idris1_idris2_morocco] (cognate/contemporary_of: Awraba Amazigh alliance crowning Idris I)
 - **Primary Sources:** Ibn Khaldun Histoire des Berbères Vol. 1, 3 & 4
 - **Notes:** Ibn Khaldun transmits the Berber genealogies dividing the Imazighen into the Branes (Sanhaja, Masmuda, Kutama, Auréba) and Botr / Madghis al-Abtar (Zenata, Luwata, Hawwara, Nefzaoua), explicitly preserving Ibn Hazm's chain tracing Madghis through Ber -> Herik -> Bedian -> Canaan -> Ham -> Noah.
 
@@ -9047,6 +9183,19 @@
 - **Primary Sources:** Sergew Hable Sellassie (Ancient & Medieval Ethiopian History to 1270); Kebra Nagast / Ethiopian Synaxarium
 - **Notes:** Son and successor of Emperor Kaleb bridging golden-age Christian Aksum toward the medieval Zagwe transition.
 
+### [w2m60_abraha_yemen] Abraha al-Ashram (Aksumite Viceroy of Saba & Yemen)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** r. c. 535–570 CE | **Generation Tier:** 18 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Christian Ethiopian Viceroy in South Arabia & Year of the Elephant Ruler
+- **Alt / Cognate Names:** Abraha of Sanaa
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Cush (Kush) -> Ityopis (Ethiopic, son of Cush) → Aksumawi -> Arwe (Serpent King) → Angabo → Gedur → Tawasya -> Queen Makeda (Queen of Sheba / Saba / Bilqis) -> Menelik I (Solomonic Dynasty of Ethiopia) -> Zagduru → Bazen → Emperor Ezana & King Kaleb of Aksum -> Yekuno Amlak → Zara Yaqob → Menelik II → Haile Selassie I -> Gondar Solomonic Emperors (Ludolf 1684): Lebna Dengel → Galawdewos → Emperor Susenyos → Emperor Fasilides (Founder of Gondar, 1632) -> Emperor Ezana of Aksum (Christianized Aksum, 4th c.) -> Emperor Kaleb / Elesbaan of Aksum (c. 520 CE) -> Abraha al-Ashram (Aksumite Viceroy of Saba & Yemen)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Emperor Kaleb / Elesbaan of Aksum (c. 520 CE) [mon_eth_kaleb] (expansion/successor_of: Aksumite viceroy of Saba & Yemen under Kaleb)
+- **Allies, Rivals & Contemporaries (1):** Sayf ibn Dhi Yazan (Restorer of Himyar against Aksum, c. 575 CE) [ar4_sayf_ibn_dhi_yazan] (cognate/contemporary_of: Himyarite overthrow of Aksumite Yemenite viceroyalty)
+- **Primary Sources:** Philip K. Hitti (History of the Arabs); Sabaic Murayghan Inscription (CIH 541); al-Tabari
+- **Notes:** Appointed under Aksumite King Kaleb after the Himyar campaign, governing Yemen prior to Sayf ibn Dhi Yazan.
+
 ### [afr_kush_05_harsiotef_napata] Harsiotef of Kush
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
 - **Era / Years:** c. 404–369 BCE (Budge Vol. II p.204) | **Generation Tier:** 18 | **Major Landmark:** No | **Steps From Adam:** 21
@@ -9105,6 +9254,17 @@
 - **Dynastic / Office Successors (1):** Tunka Manin (Emperor of Ghana / Koumbi Saleh) [gap58_tunka_manin_ghana] (expansion/successor_of: Soninke Wagadu royal succession)
 - **Primary Sources:** Tarikh al-Sudan; Tarikh al-Fattash; Soninke Oral Wagadu Traditions
 - **Notes:** Trans-Saharan Sahelian bridge connecting Maghrebi/Berber trade traditions to West African imperial statehood.
+
+### [w2m60_buluggin_zirid] Buluggin ibn Ziri (Founder of the Zirid Dynasty)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** r. 972–984 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 13
+- **Role / Title:** Sanhaja Amazigh Viceroy & Founder of Algiers, Miliana & Zirid Ifriqiya
+- **Alt / Cognate Names:** Bologhine ibn Ziri
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) -> Buluggin ibn Ziri (Founder of the Zirid Dynasty)
+- **Parents (1):** Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) [ber_branes_botr] (expansion/parent_of: Sanhaja Talkata Zirid dynasty (Ibn Khaldun Vol. 2))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Ibn Khaldun (Histoire des Berbères Vol. 2)
+- **Notes:** Led the Sanhaja Talkata federation in Maghreb and Tunisia before the Almohad era.
 
 ### [nub9_silko_nobatia] King Silko of Nobatia (Kalabsha Inscription, c. 450 CE; Defeated Blemmyes)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
@@ -9230,13 +9390,25 @@
 - **Primary Sources:** Arkell History of the Sudan; MacMichael Arabs in the Sudan Vol. 1
 - **Notes:** Chronicle succession in Arkell History of the Sudan, MacMichael Arabs in the Sudan Vol. 1.
 
+### [w2m60_idris1_idris2_morocco] Idris I & Idris II of Morocco (Founders of Fez)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** 745–828 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 18
+- **Role / Title:** Hasanid Descendants Allied with Amazigh Awraba; Founders of Moroccan State
+- **Alt / Cognate Names:** Moulay Idris I; Idris II of Fez
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Hasan ibn Ali → Hasan al-Muthanna → Abdallah al-Kamil → Musa al-Jawn → Idris -> Idris I & Idris II of Morocco (Founders of Fez)
+- **Parents (1):** Hasan ibn Ali → Hasan al-Muthanna → Abdallah al-Kamil → Musa al-Jawn → Idris [mod_hasan_muthanna] (direct/parent_of: Hasanid Alid descent to Idris I of Fez)
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) [ber_branes_botr] (cognate/contemporary_of: Awraba Amazigh alliance crowning Idris I)
+- **Primary Sources:** Ibn Khaldun (Histoire des Berbères Vol. 1-2); al-Bakri
+- **Notes:** Escaped Abbasid Iraq to ally with Berber Awraba tribes, founding the Idrisid Kingdom and city of Fez.
+
 ### [unb_afr_kanem_dugu] Kanem-Bornu Empire: King Dugu (Sefawa) → Mai Humai (c. 1075 CE)
 - **Record Type:** `dynasty_cluster` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
 - **Era / Years:** 8th–11th c. CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 18
 - **Role / Title:** Sayfawa / Duguwa Roots
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Cush (Kush) -> Ityopis (Ethiopic, son of Cush) → Aksumawi -> Arwe (Serpent King) → Angabo → Gedur → Tawasya -> Queen Makeda (Queen of Sheba / Saba / Bilqis) -> Menelik I (Solomonic Dynasty of Ethiopia) -> Mukarrib Karib'il Watar of Saba (Contemporary of Sennacherib, c. 685 BCE) -> Sayf ibn Dhi Yazan (Restorer of Himyar against Aksum, c. 575 CE) -> Kanem-Bornu Empire: King Dugu (Sefawa) → Mai Humai (c. 1075 CE)
-- **Parents (1):** Sayf ibn Dhi Yazan (Restorer of Himyar against Aksum, c. 575 CE) [ar4_sayf_ibn_dhi_yazan] (expansion/parent_of: Diwan / Girgam of Bornu: Sayfawa dynasty traces descent from Himyarite prince Sayf ibn Dhi Yazan)
+- **Parents (2):** Sayf ibn Dhi Yazan (Restorer of Himyar against Aksum, c. 575 CE) [ar4_sayf_ibn_dhi_yazan] (expansion/parent_of: Diwan / Girgam of Bornu: Sayfawa dynasty traces descent from Himyarite prince Sayf ibn Dhi Yazan) | Sayfawa Chronicle Bridge (Saif ibn Dhi Yazan -> Kanem-Bornu Diwan) [w2m60_sayfawa_kanem_bridge] (expansion/parent_of: Duguwa / Sayfawa Mai dynasty of Kanem-Bornu)
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Successors (2):** Mai Dunama Dabbalemi (Kanem Peak, c. 1210–1248) [unb_afr_dunama_dabbalemi] (expansion/successor_of: Diwan / Girgam of Bornu: succession) | Queen Magajiya Daurama & Bayajidda (Founders of the Seven Hausa Bakwai States) [afr10_bayajidda_daurama] (expansion/successor_of: Kano Chronicle, Sokoto Caliphate Archives: succession)
 - **Primary Sources:** Diwan / Girgam of Bornu
@@ -9252,6 +9424,17 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Sallust Jugurtha; Betham Tab. XC–XCI
 - **Notes:** Son of King Juba II and Queen Cleopatra Selene II; grandson of Mark Antony & Cleopatra VII!
+
+### [w2m60_sayfawa_kanem_bridge] Sayfawa Chronicle Bridge (Saif ibn Dhi Yazan -> Kanem-Bornu Diwan)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** c. 7th–9th c. CE Trad. | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 18
+- **Role / Title:** Girgam / Diwan Chronicle Tracing Kanem-Bornu Sayfawa Mais to Yemeni Sayf ibn Dhi Yazan
+- **Alt / Cognate Names:** Sefawa of Kanem; Diwan of Bornu
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Cush (Kush) -> Ityopis (Ethiopic, son of Cush) → Aksumawi -> Arwe (Serpent King) → Angabo → Gedur → Tawasya -> Queen Makeda (Queen of Sheba / Saba / Bilqis) -> Menelik I (Solomonic Dynasty of Ethiopia) -> Mukarrib Karib'il Watar of Saba (Contemporary of Sennacherib, c. 685 BCE) -> Sayf ibn Dhi Yazan (Restorer of Himyar against Aksum, c. 575 CE) -> Sayfawa Chronicle Bridge (Saif ibn Dhi Yazan -> Kanem-Bornu Diwan)
+- **Parents (1):** Sayf ibn Dhi Yazan (Restorer of Himyar against Aksum, c. 575 CE) [ar4_sayf_ibn_dhi_yazan] (syncretic/parent_of: Kanem-Bornu Diwan & Ibn Khaldun Vol. 1: Sayf -> Lake Chad Sayfawa)
+- **Offspring (1):** Kanem-Bornu Empire: King Dugu (Sefawa) → Mai Humai (c. 1075 CE) [unb_afr_kanem_dugu] (expansion/parent_of: Duguwa / Sayfawa Mai dynasty of Kanem-Bornu)
+- **Primary Sources:** Ibn Khaldun (Vol. 1: Bornu/Kanem); Diwan of the Sultans of Bornu; Hitti
+- **Notes:** Trans-Saharan historical chronicle connecting Lake Chad's Duguwa/Sayfawa Mai rulers to pre-Islamic Himyarite heritage.
 
 ### [af_meroe_ergamenes_natakamani] Meroitic Kingdom Horizon (c. 270 BCE – 50 CE)
 - **Record Type:** `dynasty_cluster` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
@@ -9299,7 +9482,7 @@
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (1):** Emperor Gebre Mesqel of Aksum [bib59_gebre_mesqel_aksum] (direct/parent_of: father of Emperor Gebre Mesqel (Sellassie))
 - **Dynastic / Office Predecessors (1):** Emperor Ezana of Aksum (Christianized Aksum, 4th c.) [mon_eth_ezana] (expansion/successor_of: Hiob Ludolf 1684, Kebra Nagast: succession)
-- **Dynastic / Office Successors (1):** King Gebre Mesqel Lalibela (Rock Churches, 12th c.) [mon_eth_lalibela] (expansion/successor_of: Hiob Ludolf 1684, Kebra Nagast: succession)
+- **Dynastic / Office Successors (2):** King Gebre Mesqel Lalibela (Rock Churches, 12th c.) [mon_eth_lalibela] (expansion/successor_of: Hiob Ludolf 1684, Kebra Nagast: succession) | Abraha al-Ashram (Aksumite Viceroy of Saba & Yemen) [w2m60_abraha_yemen] (expansion/successor_of: Aksumite viceroy of Saba & Yemen under Kaleb)
 - **Allies, Rivals & Contemporaries (1):** King Yusuf As'ar Dhu-Nuwas of Himyar (r. 517–525 CE; Clashed with King Kaleb of Aksum) [ar4_dhu_nuwas] (cognate/foe_or_ally_of: Aksumite King Kaleb defeats Dhu-Nuwas in Yemen (525 CE))
 - **Primary Sources:** Hiob Ludolf 1684; Kebra Nagast
 - **Notes:** Emperor Kaleb / Elesbaan of Aksum (c. 520 CE) (Hiob Ludolf 1684, Kebra Nagast).
@@ -9417,6 +9600,7 @@
 - **Parents (1):** Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) [ber_branes_botr] (expansion/parent_of: Zenata/Kumiya Amazigh Almohad state (Ibn Khaldun Vol. 2))
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Emir Yusuf ibn Tashfin (Almoravid Founder of Marrakesh; Battle of Sagrajas 1086) [isl10_yusuf_ibn_tashfin] (expansion/successor_of: Almoravid -> Almohad Maghreb succession)
+- **Dynastic / Office Successors (2):** Abu Zakariya Yahya I & Caliph Al-Mustansir (Hafsids) [w2m60_abu_zakariya_hafsid] (expansion/successor_of: Almohad -> Hafsid Caliphate of Tunis) | Sultan Abu Yusuf Yaqub ibn Abd al-Haqq (Marinids) [w2m60_abu_yusuf_marinid] (expansion/successor_of: Almohad -> Marinid Sultanate of Fez)
 - **Primary Sources:** Ibn Khaldun (Histoire des Berbères Vol. 2, 1852)
 - **Notes:** Zenata/Kumiya Berber disciple of Ibn Tumart who unified the entire Maghreb and Islamic Spain from Marrakesh.
 
@@ -9834,6 +10018,18 @@
 - **Primary Sources:** Arkell History of Sudan; MacMichael History of Arabs in Sudan
 - **Notes:** Amara Dunqas founded the Funj Sultanate at Sennar in 1504 CE; Funj royal genealogies claimed descent from Umayyad refugees passing through Abyssinia and Nubia.
 
+### [w2m60_abu_zakariya_hafsid] Abu Zakariya Yahya I & Caliph Al-Mustansir (Hafsids)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** 1203–1277 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 14
+- **Role / Title:** Founders of the Hafsid Caliphate of Tunis (Ifriqiya)
+- **Alt / Cognate Names:** Abu Zakariya al-Hafsi
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) -> Caliph Abd al-Mu'min ibn Ali (Almohad Founder) -> Abu Zakariya Yahya I & Caliph Al-Mustansir (Hafsids)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Caliph Abd al-Mu'min ibn Ali (Almohad Founder) [bib59_abd_al_mumin_almohad] (expansion/successor_of: Almohad -> Hafsid Caliphate of Tunis)
+- **Primary Sources:** Ibn Khaldun (Histoire des Berbères Vols. 1-2)
+- **Notes:** Masmuda Hintata successors to Almohad Caliph Abd al-Mu'min ruling Tunis for three centuries.
+
 ### [nub9_amara_dunqas] Sultan Amara Dunqas (Founder of Funj Sultanate of Sennar, 1504–1534 CE)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
 - **Era / Years:** r. 1504–1534 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 14
@@ -9844,6 +10040,18 @@
 - **Offspring (2):** Shaykh Abdallah Jamma & Shaykh Ajib al-Kafuta (Abdallab Arab Viceroys of Qerri) [nub9_abdallah_jamma] (direct/parent_of: Funj Chronicle, Arkell History of Sudan: succession) | Sultan Sulayman Solong (Keira Founder of Darfur, 1603–1637 CE) → Sultan Ali Dinar (d. 1916) [nub9_darfur_sulayman_solong] (expansion/parent_of: Westward Sudanese Islamic sultanates (Sennar & Darfur))
 - **Primary Sources:** Funj Chronicle; Arkell History of Sudan
 - **Notes:** Allied with Abdallab Arab chieftain Abdallah Jamma to establish the Funj Sultanate.
+
+### [w2m60_abu_yusuf_marinid] Sultan Abu Yusuf Yaqub ibn Abd al-Haqq (Marinids)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** r. 1258–1286 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** Zenata Berber Sultan of Fez; Founder of Fes Jdid
+- **Alt / Cognate Names:** Abu Yusuf Yaqub al-Marini
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) -> Caliph Abd al-Mu'min ibn Ali (Almohad Founder) -> Sultan Abu Yusuf Yaqub ibn Abd al-Haqq (Marinids)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Caliph Abd al-Mu'min ibn Ali (Almohad Founder) [bib59_abd_al_mumin_almohad] (expansion/successor_of: Almohad -> Marinid Sultanate of Fez)
+- **Primary Sources:** Ibn Khaldun (Histoire des Berbères Vols. 1-4)
+- **Notes:** Rose from Zenata Zanata/Marinid nomads after the Almohad collapse to rule Morocco and campaign in Granada.
 
 ### [unb_afr_ewuare_benin] Oba Ewuare the Great of Benin (1440–1473)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
@@ -11080,11 +11288,11 @@
 
 ### [eur5_scota] Princess Scota (Daughter of Pharaoh Cingris; Wife of Niul & Mother of Goídel Glas)
 - **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
-- **Era / Years:** Exodus Era (Lebor Gabála; Keating) | **Generation Tier:** 9 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
+- **Era / Years:** Exodus Era (Lebor Gabála; Keating) | **Generation Tier:** 9 | **Major Landmark:** No | **Steps From Adam:** 23
 - **Role / Title:** Egyptian-Gaelic Matriarch
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Goídel Glas / Gaedhal Glas (Son of Niul & Scota; Eponym of the Gaels) [Bridged at Goídel Glas / Gaedhal Glas (Son of Niul & Scota; Eponym of the Gaels) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Magog -> Baath (King of Scythia) → Fenius Farsa (Inventor of Letters at Shinar/Babel) -> Fénius Farsaid (Scythian Inventor of Gaelic at Babel) → Nel -> Prince Nel / Niul (Son of Fénius; Wed Egyptian Princess Scota) -> Goídel Glas / Gaedhal Glas (Son of Niul & Scota; Eponym of the Gaels)]
-- **Parents (0):** None / Root or Preceding Anchor
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Heth (Hittites) -> Labarna I (Founder of Old Hittite Kingdom, c. 1680–1650 BCE) -> Hattusili I / Labarna II (Founder of Hattusa Capital) -> Mursili I (Sacked Babylon 1595 BCE, Ending Hammurabi's Dynasty) -> King Telipinu (Edict of Telipinu Royal Succession Law) -> Tudhaliya I/II (Founder of Hittite New Kingdom) -> Suppiluliuma I (Hittite Empire Peak; Amarna Letters EA 41) -> Prince Zannanza of Hatti (Betrothed to Ankhesenamun; Slain en route to Egypt) -> Akhenaten (Amenhotep IV) & Nefertiti -> Tutankhamun (+ Ankhesenamun) → Ay → Horemheb -> Ramesses I → Seti I → Ramesses II the Great (+ Nefertari) -> Princess Scota (Daughter of Pharaoh Cingris; Wife of Niul & Mother of Goídel Glas)
+- **Parents (1):** Ramesses I → Seti I → Ramesses II the Great (+ Nefertari) [eg_ramesses2] (syncretic/parent_of: Lebor Gabala / O'Hart: Pharaoh Cingris -> Princess Scota)
 - **Offspring (1):** Goídel Glas / Gaedhal Glas (Son of Niul & Scota; Eponym of the Gaels) [eur5_goidel_glas] (direct/parent_of: Mother Princess Scota -> Goídel Glas)
 - **Primary Sources:** Lebor Gabála Érenn; Keating
 - **Notes:** Egyptian princess married to Scythian scholar Niul; eponym of Scotland ('Scotia').
@@ -11365,7 +11573,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos)
 - **Parents (1):** Ahiram of Byblos (Phoenician King) [gap58_ahiram_byblos] (direct/parent_of: father of (KAI 1 inscription))
 - **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Successors (1):** King Abibaal of Tyre (Father of Hiram I, Josephus Ag. Ap. I.18) [cls3_abibaal] (expansion/successor_of: successor in Phoenician coastal kingship)
+- **Dynastic / Office Successors (2):** King Abibaal of Tyre (Father of Hiram I, Josephus Ag. Ap. I.18) [cls3_abibaal] (expansion/successor_of: successor in Phoenician coastal kingship) | Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido [cls_tyre_royal_line] (expansion/successor_of: Phoenician Byblos-Tyre coastal royal succession)
 - **Primary Sources:** KAI 1 (Byblos Inscription); Phoenician Royal Epigraphy
 - **Notes:** Explicitly named 'Ittobaal son of Ahiram, King of Gebal' in the earliest dated alphabetic royal epitaph.
 
@@ -11931,7 +12139,7 @@
 - **Alt / Cognate Names:** Ozymandias; Pi-Ramesses (Exod 1:11)
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Heth (Hittites) -> Labarna I (Founder of Old Hittite Kingdom, c. 1680–1650 BCE) -> Hattusili I / Labarna II (Founder of Hattusa Capital) -> Mursili I (Sacked Babylon 1595 BCE, Ending Hammurabi's Dynasty) -> King Telipinu (Edict of Telipinu Royal Succession Law) -> Tudhaliya I/II (Founder of Hittite New Kingdom) -> Suppiluliuma I (Hittite Empire Peak; Amarna Letters EA 41) -> Prince Zannanza of Hatti (Betrothed to Ankhesenamun; Slain en route to Egypt) -> Akhenaten (Amenhotep IV) & Nefertiti -> Tutankhamun (+ Ankhesenamun) → Ay → Horemheb -> Ramesses I → Seti I → Ramesses II the Great (+ Nefertari)
 - **Parents (1):** Tutankhamun (+ Ankhesenamun) → Ay → Horemheb [eg_tutankhamun] (expansion/parent_of: Horemheb -> Ramesses I -> Seti I -> Ramesses II (Dynasty 19))
-- **Offspring (2):** Merneptah (Israel Stele, c. 1208 BCE) [eg_merneptah] (direct/parent_of: 13th son of Ramesses II) | Nel + Princess Scota (Daughter of Pharaoh!) → Goídel Glas (Gaels) [eur_scota_goidel] (syncretic/parent_of: Irish chronicles name Pharaoh's daughter Scota as mother of the Gaels/Scots)
+- **Offspring (3):** Merneptah (Israel Stele, c. 1208 BCE) [eg_merneptah] (direct/parent_of: 13th son of Ramesses II) | Nel + Princess Scota (Daughter of Pharaoh!) → Goídel Glas (Gaels) [eur_scota_goidel] (syncretic/parent_of: Irish chronicles name Pharaoh's daughter Scota as mother of the Gaels/Scots) | Princess Scota (Daughter of Pharaoh Cingris; Wife of Niul & Mother of Goídel Glas) [eur5_scota] (syncretic/parent_of: Lebor Gabala / O'Hart: Pharaoh Cingris -> Princess Scota)
 - **Dynastic / Office Successors (1):** Ramesses III (Defender Against Sea Peoples / Peleset) [eg_ramesses3] (expansion/successor_of: Twentieth Dynasty Medinet Habu Succession)
 - **Spouses / Consorts (1):** Princess Maathorneferure (Hittite Princess Married Pharaoh Ramesses II, 1246 BCE) [hit7_maathorneferure] (expansion/spouse_of: 1246 BCE Royal Marriage: Princess Maathorneferure wed Pharaoh Ramesses II)
 - **Archetypal / Motif Parallels (1):** Moses (Moshe) [bib_moses] (parallel/motif_parallel: Pi-Ramesses ('Raamses', Exod 1:11) — classic historical horizon for the Exodus)
@@ -12098,6 +12306,18 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Josephus Against Apion I.18 (Menander); Betham Tab. XCII
 - **Notes:** Succeeded Hiram I through Abdastartus.
+
+### [cls_tyre_royal_line] Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido
+- **Record Type:** `dynasty_cluster` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
+- **Era / Years:** c. 990-774 BCE (Josephus Against Apion I.18; Betham Tab. XCII) | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 15
+- **Role / Title:** Phoenician Maritime Dynasty Linking Solomon, Ahab & Carthage
+- **Alt / Cognate Names:** Abibaal; Ethbaal I (father of Jezebel); Mattan I; Pygmalion of Tyre
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido
+- **Parents (1):** King Hiram of Tyre, King Mesha of Moab (Mesha Stele) & Hazael of Aram [for_hiram_syria_moab] (direct/parent_of: King Hiram I -> Ethbaal I -> Mattan I -> Pygmalion & Dido (Josephus))
+- **Offspring (3):** 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) [kg_i3_omri_ahab] (direct/parent_of: Ethbaal I of Tyre is father of Queen Jezebel (wife of King Ahab, 1 Kgs 16:31)) | Ethbaal of Tyre → Mattan I → Queen Dido (Elissa of Carthage) [grk_dido_carthage] (direct/parent_of: Mattan I -> Princess Elissa/Dido founder of Carthage (814 BCE)) | King Abibaal of Tyre (Father of Hiram I, Josephus Ag. Ap. I.18) [cls3_abibaal] (direct/parent_of: Tyrian Royal Line (Josephus Ag. Ap. I.18))
+- **Dynastic / Office Predecessors (1):** Ithobaal (son of Ahiram of Byblos) [gap58_itthobaal_ahiram_son] (expansion/successor_of: Phoenician Byblos-Tyre coastal royal succession)
+- **Primary Sources:** Josephus Against Apion I.18; Betham 1795 Tab. XCII-XCIII; 1 Kings 5, 16:31
+- **Notes:** Menander of Ephesus (quoted by Josephus!) preserves the complete Tyrian royal archive: Hiram I (ally of David & Solomon) -> ... -> Ethbaal I (Priest of Astarte, father of Queen Jezebel who married King Ahab of Israel!) -> Baal-ezer II -> Mattan I -> Pygmalion & Princess Elissa/Dido (founder of Carthage, 814 BCE)!
 
 ### [eg_shoshenq1] Shoshenq I (Biblical Shishak, 22nd Libyan Dynasty)
 - **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
@@ -12391,17 +12611,6 @@
 - **Spouses / Consorts (1):** Osorkon I (Son of Shoshenq I & Karamat; Dyn. XXII) [egr_3ip_12_osorkon_i_dyn_xxii] (direct/spouse_of: Maatkare bat Psusennes II marries Osorkon I)
 - **Primary Sources:** Manetho Aegyptiaca (Loeb); Willockx King List 1-6; Budge Book of Kings Vol. II
 - **Notes:** Son of Pinudjem II; daughter Maatkare married Osorkon I of Dyn. XXII.
-
-### [cls_tyre_royal_line] Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido
-- **Record Type:** `dynasty_cluster` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
-- **Era / Years:** c. 990-774 BCE (Josephus Against Apion I.18; Betham Tab. XCII) | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Phoenician Maritime Dynasty Linking Solomon, Ahab & Carthage
-- **Alt / Cognate Names:** Abibaal; Ethbaal I (father of Jezebel); Mattan I; Pygmalion of Tyre
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) [Bridged at 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE)]
-- **Parents (1):** King Hiram of Tyre, King Mesha of Moab (Mesha Stele) & Hazael of Aram [for_hiram_syria_moab] (direct/parent_of: King Hiram I -> Ethbaal I -> Mattan I -> Pygmalion & Dido (Josephus))
-- **Offspring (3):** 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) [kg_i3_omri_ahab] (direct/parent_of: Ethbaal I of Tyre is father of Queen Jezebel (wife of King Ahab, 1 Kgs 16:31)) | Ethbaal of Tyre → Mattan I → Queen Dido (Elissa of Carthage) [grk_dido_carthage] (direct/parent_of: Mattan I -> Princess Elissa/Dido founder of Carthage (814 BCE)) | King Abibaal of Tyre (Father of Hiram I, Josephus Ag. Ap. I.18) [cls3_abibaal] (direct/parent_of: Tyrian Royal Line (Josephus Ag. Ap. I.18))
-- **Primary Sources:** Josephus Against Apion I.18; Betham 1795 Tab. XCII-XCIII; 1 Kings 5, 16:31
-- **Notes:** Menander of Ephesus (quoted by Josephus!) preserves the complete Tyrian royal archive: Hiram I (ally of David & Solomon) -> ... -> Ethbaal I (Priest of Astarte, father of Queen Jezebel who married King Ahab of Israel!) -> Baal-ezer II -> Mattan I -> Pygmalion & Princess Elissa/Dido (founder of Carthage, 814 BCE)!
 
 ### [eg_ptolemy_cleopatra] Ptolemy I → Ptolemy II (Manetho & LXX) → Cleopatra VII
 - **Record Type:** `dynasty_cluster` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
@@ -13192,7 +13401,7 @@
 
 ---
 
-## 4. Greek & Mediterranean (`greek` | Aegean / Anatolia / Italy | 474 records)
+## 4. Greek & Mediterranean (`greek` | Aegean / Anatolia / Italy | 477 records)
 
 ### [grk_chaos_gaia] Chaos → Gaia (Earth) & Uranus (Sky)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -13535,7 +13744,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> King Aegialeus of Sicyon (1st King in Eusebius Chronicle, p. 53) [Bridged at King Aegialeus of Sicyon (1st King in Eusebius Chronicle, p. 53) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Yonton / Jonitus (Yônṭôn — 4th Son of Noah) -> Nimrod (Mighty Hunter of Shinar) -> King Aegialeus of Sicyon (1st King in Eusebius Chronicle, p. 53)]
 - **Parents (1):** Oceanus & Tethys / Hyperion & Coeus [grk_oceanus_hyperion] (direct/parent_of: Oceanus -> River God Inachus -> Io)
-- **Offspring (4):** Epaphus (King of Egypt) & Queen Memphis [grk_epaphus] (direct/parent_of: Zeus + Io -> Epaphus (King of Egypt)) | Aleus & Auge of Arcadia (Ancestors of Telephus of Mysia, Apollodorus III.ix) [grk_arcadia_pelasgus_atalanta] (expansion/parent_of: Niobe -> Pelasgus -> Arcas -> Aleus -> Auge) | King Phoroneus of Argos (Son of Inachus; First Man of Greece) [grkr_her_01_phoroneus_first_man_of_argos] (direct/parent_of: Apollodorus II.i.1: Inachus -> Phoroneus) | King Aegialeus of Sicyon (1st King in Eusebius Chronicle, p. 53) [cls3_aegialeus_sicyon] (direct/parent_of: Apollodorus II.i.1 & Eusebius p.53: Inachus -> Aegialeus of Sicyon)
+- **Offspring (5):** Epaphus (King of Egypt) & Queen Memphis [grk_epaphus] (direct/parent_of: Zeus + Io -> Epaphus (King of Egypt)) | Aleus & Auge of Arcadia (Ancestors of Telephus of Mysia, Apollodorus III.ix) [grk_arcadia_pelasgus_atalanta] (expansion/parent_of: Niobe -> Pelasgus -> Arcas -> Aleus -> Auge) | King Phoroneus of Argos (Son of Inachus; First Man of Greece) [grkr_her_01_phoroneus_first_man_of_argos] (direct/parent_of: Apollodorus II.i.1: Inachus -> Phoroneus) | King Aegialeus of Sicyon (1st King in Eusebius Chronicle, p. 53) [cls3_aegialeus_sicyon] (direct/parent_of: Apollodorus II.i.1 & Eusebius p.53: Inachus -> Aegialeus of Sicyon) | King Phoroneus of Argos (Lawgiver of Peloponnese) [w2m60_phoroneus_argos] (direct/parent_of: son of Inachus (Eusebius Chronicon Peloponnesian table))
 - **Primary Sources:** Apollodorus II.1.1-3; Aeschylus Prometheus Bound
 - **Notes:** Inachus (son of Oceanus) fathers Phoroneus (first mortal king of Argos) and Io, who wanders across the Bosporus into Egypt!
 
@@ -14131,6 +14340,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> The Parian Chronicle (264 BCE Marble) & Lucian: Epoch 1 Cecrops (1582 BCE) & Epoch 2 Deucalion's Flood (1529 BCE) -> Erichthonius & Pandion I (Early Kings of Athens Anchor, Apollodorus III.xiv)
 - **Parents (2):** Chaos → Gaia (Earth) & Uranus (Sky) [grk_chaos_gaia] (direct/parent_of: Early Attic royal succession) | The Parian Chronicle (264 BCE Marble) & Lucian: Epoch 1 Cecrops (1582 BCE) & Epoch 2 Deucalion's Flood (1529 BCE) [par_cecrops_deucalion_flood] (cognate/parent_of: Parian Chronicle Epoch 1 anchors Cecrops as 1st King of Athens (1582 BCE))
 - **Offspring (1):** King Cecrops I of Athens (1st King of Attica; Eusebius 1556 BCE Trad.) [grkr_b3_23_king_cecrops_of_athens] (direct/parent_of: Autochthonous 1st King of Athens)
+- **Dynastic / Office Successors (1):** King Codrus of Athens (Melanthid Last King) [w2m60_codrus_athens] (expansion/successor_of: Attic royal succession to last king Codrus)
 - **Primary Sources:** Apollodorus Library III.xiv.1-III.xv.8; Eusebius Chronicle
 - **Notes:** Cecrops -> Erichthonius -> Pandion I -> Erechtheus -> Pandion II -> Aegeus -> Theseus.
 
@@ -14440,6 +14650,17 @@
 - **Offspring (1):** King Oedipus of Thebes (Son of Laius & Jocasta; Solver of the Sphinx) [grkr_b3_06_king_oedipus_of_thebes_jocas] (direct/parent_of: Laius + Jocasta -> Oedipus)
 - **Primary Sources:** Apollodorus III.v.5–7
 - **Notes:** Wed Jocasta (Epicaste), daughter of Menoeceus.
+
+### [w2m60_phoroneus_argos] King Phoroneus of Argos (Lawgiver of Peloponnese)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** c. 1800 BCE Trad. | **Generation Tier:** 10 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Role / Title:** Son of Inachus; First Mortal Lawgiver of Argos in Eusebius
+- **Alt / Cognate Names:** Phoroneus
+- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Parents (1):** Inachus (Argos) → Phoroneus & Io [grk_inachus_io] (direct/parent_of: son of Inachus (Eusebius Chronicon Peloponnesian table))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Eusebius (Chronicon, Peloponnesian Tables); Pausanias II.15
+- **Notes:** Cited by Eusebius as contemporary with ancient Egyptian/Phoenician foundations, anchoring Peloponnesian chronology.
 
 ### [grkr_b3_05_polydorus_labdacus_laius] King Polydorus of Thebes (Son of Cadmus & Harmonia)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -14908,6 +15129,18 @@
 - **Primary Sources:** Apollodorus Epitome II.10–14
 - **Notes:** Father of Aegisthus.
 
+### [w2m60_codrus_athens] King Codrus of Athens (Melanthid Last King)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** c. 1089–1068 BCE Trad. | **Generation Tier:** 12 | **Major Landmark:** Yes | **Steps From Adam:** 12
+- **Role / Title:** Last Heroic King of Athens; Sacrificed Himself to Save Attica
+- **Alt / Cognate Names:** Kodros of Athens
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> The Parian Chronicle (264 BCE Marble) & Lucian: Epoch 1 Cecrops (1582 BCE) & Epoch 2 Deucalion's Flood (1529 BCE) -> Erichthonius & Pandion I (Early Kings of Athens Anchor, Apollodorus III.xiv) -> King Codrus of Athens (Melanthid Last King)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Archon Medon of Athens & Neleus of Miletus [w2m60_medon_neleus_ionia] (direct/parent_of: father of Archon Medon & Neleus of Miletus)
+- **Dynastic / Office Predecessors (1):** Erichthonius & Pandion I (Early Kings of Athens Anchor, Apollodorus III.xiv) [grk_athens_cecrops_theseus] (expansion/successor_of: Attic royal succession to last king Codrus)
+- **Primary Sources:** Eusebius (Chronicon, Athenian King List); Herodotus; Pausanias
+- **Notes:** Eusebian terminus of Athenian kingship, ancestor of the Archons for Life and Ionian city founders.
+
 ### [gap58_mita_mushki_midas] Mita of Mushki (King Midas of Phrygia)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
 - **Era / Years:** c. 738–696 BCE | **Generation Tier:** 12 | **Major Landmark:** Yes | **Steps From Adam:** 12
@@ -14930,6 +15163,17 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Pausanias Description of Greece; H.F. Clinton Fasti Hellenici Vols. 1 & 3 (1830–1834)
 - **Notes:** Pausanias preserves local genealogies for Attica, Sicyon (Aegialeus), Arcadia (Pelasgus -> Lycaon -> Arcas), and Messenia, synchronized year-by-year with Biblical/Persian history in Clinton's Fasti Hellenici.
+
+### [w2m60_medon_neleus_ionia] Archon Medon of Athens & Neleus of Miletus
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** c. 1068–1048 BCE Trad. | **Generation Tier:** 12 | **Major Landmark:** No | **Steps From Adam:** 13
+- **Role / Title:** Sons of King Codrus; First Life Archon of Athens & Founder of Ionian Miletus
+- **Alt / Cognate Names:** Medon; Neileus of Miletus
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> The Parian Chronicle (264 BCE Marble) & Lucian: Epoch 1 Cecrops (1582 BCE) & Epoch 2 Deucalion's Flood (1529 BCE) -> Erichthonius & Pandion I (Early Kings of Athens Anchor, Apollodorus III.xiv) -> King Codrus of Athens (Melanthid Last King) -> Archon Medon of Athens & Neleus of Miletus
+- **Parents (1):** King Codrus of Athens (Melanthid Last King) [w2m60_codrus_athens] (direct/parent_of: father of Archon Medon & Neleus of Miletus)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Eusebius (Chronicon, Ionian Migration Synchronism); Pausanias VII.2
+- **Notes:** Synchronizes the end of Attic kingship with the Ionian colonization of western Anatolia.
 
 ### [grk_romulus_remus] Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus
 - **Record Type:** `dynasty_cluster` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -17443,6 +17687,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1)
 - **Parents (3):** Atia Balba (Niece of Julius Caesar; Mother of Augustus & Octavia Minor) [rom3_atia] (direct/parent_of: Mother Atia -> Emperor Augustus) | Gaius Julius Caesar (100–44 BCE; Dictator Perpetuo) [rom3_julius_caesar] (expansion/parent_of: Adoptive father Julius Caesar -> Augustus) | Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero [rom_julio_claudians] (direct/parent_of: Julio-Claudian Dynasty founder Augustus)
 - **Offspring (1):** Julia the Elder (Sole Biological Child of Emperor Augustus) [rom3_julia_elder] (direct/parent_of: Father Augustus -> Julia the Elder)
+- **Dynastic / Office Successors (1):** Emperor Zeno the Isaurian (Tarasicodissa) [w2m60_emperor_zeno_isaurian] (expansion/successor_of: Eastern Roman imperial office succession)
 - **Spouses / Consorts (1):** Empress Livia Drusilla / Julia Augusta (Wife of Augustus; Mother of Tiberius & Drusus) [rom3_livia_drusilla] (direct/spouse_of: 51-year marriage of Augustus & Empress Livia)
 - **Allies, Rivals & Contemporaries (2):** Prince Arminius (Hermann) of the Cherusci (Teutoburg 9 CE) [ger14_arminius_cherusci] (expansion/foe_or_ally_of: Rhine-Weser Frontier (Teutoburg 9 CE)) | King Maroboduus of the Marcomanni (Bohemia Confederation) [ger14_maroboduus_marcomanni] (expansion/foe_or_ally_of: Bohemian Marcomanni Diplomatic Frontier)
 - **Primary Sources:** Luke 2:1; Suetonius Divus Augustus; Betham Tab. CXXI
@@ -17689,6 +17934,20 @@
 - **Primary Sources:** Echard Roman History; Herodian; Pliny; Suetonius
 - **Notes:** Emperor Domitian (81–96 CE) (Echard Roman History, Herodian, Pliny, Suetonius).
 
+### [mon_rom_justinian1] Emperor Justinian I & Empress Theodora (527–565 CE)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 527–565 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 20
+- **Role / Title:** Sovereign / Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE)
+- **Parents (1):** Emperor Justin I (Uncle of Justinian I, 518–527 CE) [byz8_justin1] (direct/parent_of: Uncle and adoptive father of Emperor Justinian I)
+- **Offspring (1):** Emperor Justin II → Tiberius II → Emperor Maurice (565–602 CE) [byz8_justin2_maurice] (direct/parent_of: Nephew-to-son-in-law imperial succession)
+- **Dynastic / Office Predecessors (2):** Emperor Theodosius I the Great (379–395 CE) [mon_rom_theodosius1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession) | Emperor Anastasius I Dicorus (Silentiarius) [w2m60_emperor_anastasius1] (expansion/successor_of: Eastern Roman imperial bridge to Justinian I)
+- **Dynastic / Office Successors (1):** Emperor Heraclius (610–641 CE) [mon_rom_heraclius] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
+- **Allies, Rivals & Contemporaries (2):** Chronicon Paschale (284–628 CE) & John Malalas Chronographia: Diamerismos & Anastasius → Justin I → Justinian I [chr_paschale_malalas] (direct/contemporary_of: Chronicon Paschale & Malalas Books 16–18: Justinianic era) | King Totila / Baduila (Gothic Resistance vs Justinian & Belisarius, 541–552 CE) [got8_totila] (expansion/foe_or_ally_of: Gothic War (535–554 CE): Totila vs Justinian I & Belisarius)
+- **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
+- **Notes:** Emperor Justinian I & Empress Theodora (527–565 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
+
 ### [mon_rom_nero] Emperor Nero (54–68 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
 - **Era / Years:** 54–68 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 20
@@ -17767,6 +18026,19 @@
 - **Primary Sources:** Chronicon Paschale; Ammianus Marcellinus; Echard Roman History Vol. 4
 - **Notes:** Ruled the Eastern Roman Empire 337–361 CE. | Chronicle succession in Ammianus Marcellinus, Echard Roman History Vol. 4.
 
+### [mon_rom_heraclius] Emperor Heraclius (610–641 CE)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 610–641 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Sovereign / Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Emperor Constans II (Grandson of Heraclius, 641–668 CE) [byz8_constans2] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
+- **Dynastic / Office Predecessors (2):** Emperor Justinian I & Empress Theodora (527–565 CE) [mon_rom_justinian1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession) | Emperor Phocas of Byzantium [w2m60_emperor_phocas] (expansion/successor_of: overthrown predecessor of Emperor Heraclius)
+- **Dynastic / Office Successors (1):** Emperor Leo III the Isaurian (717–741 CE) [mon_rom_leo3] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
+- **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
+- **Notes:** Emperor Heraclius (610–641 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
+
 ### [mon_rom_julian] Emperor Julian (361–363 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
 - **Era / Years:** 361–363 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 21
@@ -17779,6 +18051,18 @@
 - **Dynastic / Office Successors (1):** Emperor Theodosius I the Great (379–395 CE) [mon_rom_theodosius1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
 - **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
 - **Notes:** Emperor Julian (361–363 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
+
+### [byz8_justin2_maurice] Emperor Justin II → Tiberius II → Emperor Maurice (565–602 CE)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 565–602 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Late Justinianic Emperors
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Justin II → Tiberius II → Emperor Maurice (565–602 CE)
+- **Parents (1):** Emperor Justinian I & Empress Theodora (527–565 CE) [mon_rom_justinian1] (direct/parent_of: Nephew-to-son-in-law imperial succession)
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** Emperor Phocas of Byzantium [w2m60_emperor_phocas] (expansion/successor_of: Byzantine imperial successor after Maurice)
+- **Primary Sources:** Echard Roman History Vol. 4; Chronicon Paschale
+- **Notes:** Nephew Justin II and generals Tiberius II & Maurice, whose daughter Maria wed Khosrow II of Persia.
 
 ### [mon_rom_nerva] Emperor Nerva (96–98 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -17814,6 +18098,30 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Ante-Nicene Fathers Vol. 6 (Julius Africanus, Gregory Thaumaturgus, Dionysius, Arnobius, Lactantius)
 - **Notes:** Pontic aristocrat and canonical writer in ANF Vol. 6 who evangelized Cappadocia and Pontus.
+
+### [byz8_constans2] Emperor Constans II (Grandson of Heraclius, 641–668 CE)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 630–668 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 22
+- **Role / Title:** Heraclian Emperor
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Constans II (Grandson of Heraclius, 641–668 CE)
+- **Parents (1):** Emperor Heraclius (610–641 CE) [mon_rom_heraclius] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
+- **Offspring (1):** Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE) [byz8_constantine4] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
+- **Primary Sources:** Echard Roman History Vol. 4; Theophanes
+- **Notes:** Chronicle succession in Echard Roman History Vol. 4, Theophanes.
+
+### [mon_rom_leo3] Emperor Leo III the Isaurian (717–741 CE)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 717–741 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 22
+- **Role / Title:** Sovereign / Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE) [byz8_constantine5] (direct/parent_of: Echard Roman History Vol. 5: succession)
+- **Dynastic / Office Predecessors (1):** Emperor Heraclius (610–641 CE) [mon_rom_heraclius] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
+- **Dynastic / Office Successors (1):** Emperor Basil I the Macedonian (867–886 CE) [mon_rom_basil1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
+- **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
+- **Notes:** Emperor Leo III the Isaurian (717–741 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
 
 ### [mon_rom_theodosius1] Emperor Theodosius I the Great (379–395 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -17886,6 +18194,41 @@
 - **Primary Sources:** Chronicon Paschale (Whitby p.80)
 - **Notes:** Proclaimed Augustus by father Theodosius I at the Hebdomon in Constantinople (383 CE); father of Theodosius II.
 
+### [mon_rom_basil1] Emperor Basil I the Macedonian (867–886 CE)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 867–886 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 23
+- **Role / Title:** Sovereign / Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) [byz8_leo6_wise] (direct/parent_of: Echard Roman History Vol. 5, De Administrando Imperio: succession)
+- **Dynastic / Office Predecessors (1):** Emperor Leo III the Isaurian (717–741 CE) [mon_rom_leo3] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
+- **Dynastic / Office Successors (1):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
+- **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
+- **Notes:** Emperor Basil I the Macedonian (867–886 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
+
+### [byz8_constantine4] Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 652–685 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 23
+- **Role / Title:** Heraclian Emperor
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Constans II (Grandson of Heraclius, 641–668 CE) -> Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE)
+- **Parents (1):** Emperor Constans II (Grandson of Heraclius, 641–668 CE) [byz8_constans2] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
+- **Offspring (1):** Emperor Justinian II Rhinotmetos (685–711 CE) [byz8_justinian2] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
+- **Primary Sources:** Echard Roman History Vol. 4; Theophanes
+- **Notes:** Chronicle succession in Echard Roman History Vol. 4, Theophanes.
+
+### [byz8_constantine5] Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 718–775 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 23
+- **Role / Title:** Isaurian Emperor
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE)
+- **Parents (1):** Emperor Leo III the Isaurian (717–741 CE) [mon_rom_leo3] (direct/parent_of: Echard Roman History Vol. 5: succession)
+- **Offspring (1):** Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE) [byz8_irene_athens] (direct/parent_of: Echard Roman History Vol. 5: succession)
+- **Primary Sources:** Echard Roman History Vol. 5
+- **Notes:** Chronicle succession in Echard Roman History Vol. 5.
+
 ### [mon_rom_hadrian] Emperor Hadrian (117–138 CE, Hadrian's Wall)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
 - **Era / Years:** 117–138 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 23
@@ -17909,20 +18252,6 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Chronicon Paschale
 - **Notes:** Son of Theodosius I & Aelia Flaccilla.
-
-### [mon_rom_justinian1] Emperor Justinian I & Empress Theodora (527–565 CE)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 527–565 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 23
-- **Role / Title:** Sovereign / Monarch
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE)
-- **Parents (1):** Emperor Justin I (Uncle of Justinian I, 518–527 CE) [byz8_justin1] (direct/parent_of: Uncle and adoptive father of Emperor Justinian I)
-- **Offspring (1):** Emperor Justin II → Tiberius II → Emperor Maurice (565–602 CE) [byz8_justin2_maurice] (direct/parent_of: Nephew-to-son-in-law imperial succession)
-- **Dynastic / Office Predecessors (1):** Emperor Theodosius I the Great (379–395 CE) [mon_rom_theodosius1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Dynastic / Office Successors (1):** Emperor Heraclius (610–641 CE) [mon_rom_heraclius] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Allies, Rivals & Contemporaries (2):** Chronicon Paschale (284–628 CE) & John Malalas Chronographia: Diamerismos & Anastasius → Justin I → Justinian I [chr_paschale_malalas] (direct/contemporary_of: Chronicon Paschale & Malalas Books 16–18: Justinianic era) | King Totila / Baduila (Gothic Resistance vs Justinian & Belisarius, 541–552 CE) [got8_totila] (expansion/foe_or_ally_of: Gothic War (535–554 CE): Totila vs Justinian I & Belisarius)
-- **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
-- **Notes:** Emperor Justinian I & Empress Theodora (527–565 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
 
 ### [byz8_valens] Emperor Valens (Eastern Roman Emperor, 364–378 CE; Battle of Adrianople)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -17958,6 +18287,18 @@
 - **Primary Sources:** Pliny the Younger, Panegyric on Trajan
 - **Notes:** Delivered the consular Panegyricus to Emperor Trajan (100 CE) and preserved early imperial Bithynia correspondence.
 
+### [byz8_irene_athens] Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** c. 752–803 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 24
+- **Role / Title:** Byzantine Empress Regnant
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE) -> Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE)
+- **Parents (1):** Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE) [byz8_constantine5] (direct/parent_of: Echard Roman History Vol. 5: succession)
+- **Offspring (1):** Emperor Theophilos → Emperor Michael III (Amorian Dynasty, 829–867 CE) [byz8_theophilos_michael3] (direct/parent_of: Echard Roman History Vol. 5: succession)
+- **Spouses / Consorts (1):** Emperor Charlemagne (768–814 CE) [mon_fra_charlemagne] (expansion/spouse_of: 802 CE Imperial Marriage Proposal between Empress Irene and Emperor Charlemagne)
+- **Primary Sources:** Echard Roman History Vol. 5
+- **Notes:** Restored icons (Nicaea II, 787 CE); exchanged marriage embassy with Charlemagne.
+
 ### [mon_rom_antoninus_pius] Emperor Antoninus Pius (138–161 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
 - **Era / Years:** 138–161 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 24
@@ -17982,29 +18323,27 @@
 - **Primary Sources:** Ammianus Marcellinus; Echard Roman History Vol. 4
 - **Notes:** Chronicle succession in Ammianus Marcellinus, Echard Roman History Vol. 4.
 
-### [mon_rom_heraclius] Emperor Heraclius (610–641 CE)
+### [byz8_justinian2] Emperor Justinian II Rhinotmetos (685–711 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 610–641 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 24
-- **Role / Title:** Sovereign / Monarch
+- **Era / Years:** 668–711 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 24
+- **Role / Title:** Last Heraclian Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Emperor Constans II (Grandson of Heraclius, 641–668 CE) [byz8_constans2] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
-- **Dynastic / Office Predecessors (1):** Emperor Justinian I & Empress Theodora (527–565 CE) [mon_rom_justinian1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Dynastic / Office Successors (1):** Emperor Leo III the Isaurian (717–741 CE) [mon_rom_leo3] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
-- **Notes:** Emperor Heraclius (610–641 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
-
-### [byz8_justin2_maurice] Emperor Justin II → Tiberius II → Emperor Maurice (565–602 CE)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 565–602 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 24
-- **Role / Title:** Late Justinianic Emperors
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Justin II → Tiberius II → Emperor Maurice (565–602 CE)
-- **Parents (1):** Emperor Justinian I & Empress Theodora (527–565 CE) [mon_rom_justinian1] (direct/parent_of: Nephew-to-son-in-law imperial succession)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Constans II (Grandson of Heraclius, 641–668 CE) -> Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE) -> Emperor Justinian II Rhinotmetos (685–711 CE)
+- **Parents (1):** Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE) [byz8_constantine4] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
 - **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Echard Roman History Vol. 4; Chronicon Paschale
-- **Notes:** Nephew Justin II and generals Tiberius II & Maurice, whose daughter Maria wed Khosrow II of Persia.
+- **Primary Sources:** Echard Roman History Vol. 4; Theophanes
+- **Notes:** Chronicle succession in Echard Roman History Vol. 4, Theophanes.
+
+### [byz8_leo6_wise] Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 866–912 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 24
+- **Role / Title:** Macedonian Emperor
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE)
+- **Parents (1):** Emperor Basil I the Macedonian (867–886 CE) [mon_rom_basil1] (direct/parent_of: Echard Roman History Vol. 5, De Administrando Imperio: succession)
+- **Offspring (1):** Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) [byz8_constantine7] (direct/parent_of: Echard Roman History Vol. 5, De Administrando Imperio: succession)
+- **Primary Sources:** Echard Roman History Vol. 5; De Administrando Imperio
+- **Notes:** Chronicle succession in Echard Roman History Vol. 5, De Administrando Imperio.
 
 ### [byz8_theodosius2] Emperor Theodosius II (Codex Theodosianus & Theodosian Walls, 408–450 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -18028,30 +18367,6 @@
 - **Primary Sources:** Chronicon Paschale
 - **Notes:** Western Emperor during Attila's campaigns.
 
-### [byz8_constans2] Emperor Constans II (Grandson of Heraclius, 641–668 CE)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 630–668 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 25
-- **Role / Title:** Heraclian Emperor
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Constans II (Grandson of Heraclius, 641–668 CE)
-- **Parents (1):** Emperor Heraclius (610–641 CE) [mon_rom_heraclius] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
-- **Offspring (1):** Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE) [byz8_constantine4] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
-- **Primary Sources:** Echard Roman History Vol. 4; Theophanes
-- **Notes:** Chronicle succession in Echard Roman History Vol. 4, Theophanes.
-
-### [mon_rom_leo3] Emperor Leo III the Isaurian (717–741 CE)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 717–741 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 25
-- **Role / Title:** Sovereign / Monarch
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE) [byz8_constantine5] (direct/parent_of: Echard Roman History Vol. 5: succession)
-- **Dynastic / Office Predecessors (1):** Emperor Heraclius (610–641 CE) [mon_rom_heraclius] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Dynastic / Office Successors (1):** Emperor Basil I the Macedonian (867–886 CE) [mon_rom_basil1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
-- **Notes:** Emperor Leo III the Isaurian (717–741 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
-
 ### [mon_rom_marcus_aurelius] Emperor Marcus Aurelius (161–180 CE, Philosopher)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
 - **Era / Years:** 161–180 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 25
@@ -18064,6 +18379,17 @@
 - **Dynastic / Office Successors (1):** Emperor Commodus (180–192 CE) [mon_rom_commodus] (expansion/successor_of: Echard Roman History, Herodian, Pliny, Suetonius: succession)
 - **Primary Sources:** Echard Roman History; Herodian; Pliny; Suetonius
 - **Notes:** Emperor Marcus Aurelius (161–180 CE, Philosopher) (Echard Roman History, Herodian, Pliny, Suetonius).
+
+### [byz8_theophilos_michael3] Emperor Theophilos → Emperor Michael III (Amorian Dynasty, 829–867 CE)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** 829–867 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 25
+- **Role / Title:** Amorian Emperors
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE) -> Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE) -> Emperor Theophilos → Emperor Michael III (Amorian Dynasty, 829–867 CE)
+- **Parents (1):** Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE) [byz8_irene_athens] (direct/parent_of: Echard Roman History Vol. 5: succession)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Echard Roman History Vol. 5
+- **Notes:** Chronicle succession in Echard Roman History Vol. 5.
 
 ### [byz8_pulcheria_marcian] Empress St. Pulcheria (+ Emperor Marcian; Council of Chalcedon 451 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -18087,19 +18413,6 @@
 - **Primary Sources:** Echard Roman History; Suetonius / SHA
 - **Notes:** Transmitted Antonine imperial legitimacy to Marcus Aurelius & Commodus.
 
-### [mon_rom_basil1] Emperor Basil I the Macedonian (867–886 CE)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 867–886 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 26
-- **Role / Title:** Sovereign / Monarch
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) [byz8_leo6_wise] (direct/parent_of: Echard Roman History Vol. 5, De Administrando Imperio: succession)
-- **Dynastic / Office Predecessors (1):** Emperor Leo III the Isaurian (717–741 CE) [mon_rom_leo3] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Dynastic / Office Successors (1):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
-- **Notes:** Emperor Basil I the Macedonian (867–886 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
-
 ### [mon_rom_commodus] Emperor Commodus (180–192 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
 - **Era / Years:** 180–192 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 26
@@ -18113,28 +18426,6 @@
 - **Primary Sources:** Echard Roman History; Herodian; Pliny; Suetonius
 - **Notes:** Emperor Commodus (180–192 CE) (Echard Roman History, Herodian, Pliny, Suetonius).
 
-### [byz8_constantine4] Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 652–685 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 26
-- **Role / Title:** Heraclian Emperor
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Constans II (Grandson of Heraclius, 641–668 CE) -> Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE)
-- **Parents (1):** Emperor Constans II (Grandson of Heraclius, 641–668 CE) [byz8_constans2] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
-- **Offspring (1):** Emperor Justinian II Rhinotmetos (685–711 CE) [byz8_justinian2] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
-- **Primary Sources:** Echard Roman History Vol. 4; Theophanes
-- **Notes:** Chronicle succession in Echard Roman History Vol. 4, Theophanes.
-
-### [byz8_constantine5] Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 718–775 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 26
-- **Role / Title:** Isaurian Emperor
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE)
-- **Parents (1):** Emperor Leo III the Isaurian (717–741 CE) [mon_rom_leo3] (direct/parent_of: Echard Roman History Vol. 5: succession)
-- **Offspring (1):** Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE) [byz8_irene_athens] (direct/parent_of: Echard Roman History Vol. 5: succession)
-- **Primary Sources:** Echard Roman History Vol. 5
-- **Notes:** Chronicle succession in Echard Roman History Vol. 5.
-
 ### [byz8_leo1_zeno] Emperor Leo I the Thracian → Emperor Zeno & Ariadne (457–491 CE)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
 - **Era / Years:** 457–491 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 26
@@ -18146,18 +18437,6 @@
 - **Primary Sources:** Echard Roman History Vol. 4; Chronicon Paschale
 - **Notes:** Chronicle succession in Echard Roman History Vol. 4, Chronicon Paschale.
 
-### [byz8_irene_athens] Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** c. 752–803 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 27
-- **Role / Title:** Byzantine Empress Regnant
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE) -> Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE)
-- **Parents (1):** Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE) [byz8_constantine5] (direct/parent_of: Echard Roman History Vol. 5: succession)
-- **Offspring (1):** Emperor Theophilos → Emperor Michael III (Amorian Dynasty, 829–867 CE) [byz8_theophilos_michael3] (direct/parent_of: Echard Roman History Vol. 5: succession)
-- **Spouses / Consorts (1):** Emperor Charlemagne (768–814 CE) [mon_fra_charlemagne] (expansion/spouse_of: 802 CE Imperial Marriage Proposal between Empress Irene and Emperor Charlemagne)
-- **Primary Sources:** Echard Roman History Vol. 5
-- **Notes:** Restored icons (Nicaea II, 787 CE); exchanged marriage embassy with Charlemagne.
-
 ### [byz8_justin1] Emperor Justin I (Uncle of Justinian I, 518–527 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
 - **Era / Years:** 450–527 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 27
@@ -18168,28 +18447,6 @@
 - **Offspring (1):** Emperor Justinian I & Empress Theodora (527–565 CE) [mon_rom_justinian1] (direct/parent_of: Uncle and adoptive father of Emperor Justinian I)
 - **Primary Sources:** Echard Roman History Vol. 4; Procopius
 - **Notes:** Imperial commander elevated after Anastasius I; mentor and uncle of Justinian I.
-
-### [byz8_justinian2] Emperor Justinian II Rhinotmetos (685–711 CE)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 668–711 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 27
-- **Role / Title:** Last Heraclian Emperor
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Constans II (Grandson of Heraclius, 641–668 CE) -> Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE) -> Emperor Justinian II Rhinotmetos (685–711 CE)
-- **Parents (1):** Emperor Constantine IV Pogonatos (First Arab Siege of Constantinople, 668–685 CE) [byz8_constantine4] (direct/parent_of: Echard Roman History Vol. 4, Theophanes: succession)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Echard Roman History Vol. 4; Theophanes
-- **Notes:** Chronicle succession in Echard Roman History Vol. 4, Theophanes.
-
-### [byz8_leo6_wise] Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 866–912 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 27
-- **Role / Title:** Macedonian Emperor
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE)
-- **Parents (1):** Emperor Basil I the Macedonian (867–886 CE) [mon_rom_basil1] (direct/parent_of: Echard Roman History Vol. 5, De Administrando Imperio: succession)
-- **Offspring (1):** Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) [byz8_constantine7] (direct/parent_of: Echard Roman History Vol. 5, De Administrando Imperio: succession)
-- **Primary Sources:** Echard Roman History Vol. 5; De Administrando Imperio
-- **Notes:** Chronicle succession in Echard Roman History Vol. 5, De Administrando Imperio.
 
 ### [mon_rom_septimius_severus] Emperor Septimius Severus (193–211 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -18217,17 +18474,6 @@
 - **Dynastic / Office Successors (1):** Emperor Elagabalus (218–222 CE) [mon_rom_elagabalus] (expansion/successor_of: Echard Roman History, Herodian, Pliny, Suetonius: succession)
 - **Primary Sources:** Echard Roman History; Herodian; Pliny; Suetonius
 - **Notes:** Emperor Caracalla (198–217 CE) (Echard Roman History, Herodian, Pliny, Suetonius).
-
-### [byz8_theophilos_michael3] Emperor Theophilos → Emperor Michael III (Amorian Dynasty, 829–867 CE)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 829–867 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 28
-- **Role / Title:** Amorian Emperors
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Constantine V Kopronymos (Son of Leo III, 741–775 CE) -> Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE) -> Emperor Theophilos → Emperor Michael III (Amorian Dynasty, 829–867 CE)
-- **Parents (1):** Empress Irene of Athens (First Sole Female Byzantine Emperor, 797–802 CE) [byz8_irene_athens] (direct/parent_of: Echard Roman History Vol. 5: succession)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Echard Roman History Vol. 5
-- **Notes:** Chronicle succession in Echard Roman History Vol. 5.
 
 ### [cls9_julia_domna] Empress Julia Domna of Emesa (+ Septimius Severus; Mother of Caracalla, d. 217 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -18301,12 +18547,25 @@
 - **Primary Sources:** Anna Komnene Alexiad; Modern Universal History Vol. 13
 - **Notes:** Princess Zoe (Sophia) Palaiologina, niece of final Byzantine Emperor Constantine XI (d. 1453), married Grand Prince Ivan III the Great of Moscow in 1472 — making the Romanov/Rurikid Tsars direct biological heirs of Christian Constantinople!
 
+### [byz8_maria_komnene_jerusalem] Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** c. 1154–1217 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 22
+- **Role / Title:** Queen of Jerusalem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> Charles Martel (Tours, 732 CE) -> Emperor Charlemagne (768–814 CE) -> Count Eustace II of Boulogne & St. Ida of Lorraine -> Godfrey of Bouillon (Advocate of the Holy Sepulchre, 1099–1100 CE) -> King Baldwin I of Jerusalem (1100–1118 CE) -> King Baldwin II of Jerusalem (Bourcq, 1118–1131 CE) -> Queen Melisende of Jerusalem (+ King Fulk V of Anjou; Grandfather of Henry II of England) -> King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE) -> Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE) [eur9_amalric1_jerusalem] (direct/spouse_of: 1167 CE Marriage: King Amalric I & Byzantine Princess Maria Komnene)
+- **Allies, Rivals & Contemporaries (1):** Emperor Manuel I Komnenos (1143–1180 CE) [byz8_manuel1_komnenos] (expansion/contemporary_of: Great-uncle of Queen Maria Komnene of Jerusalem (+ King Amalric I))
+- **Primary Sources:** William of Tyre; Echard Vol. 5
+- **Notes:** Married King Amalric I of Jerusalem; mother of Queen Isabella I, uniting Komnenian & Crusader royal blood.
+
 ### [mon_rom_basil2] Emperor Basil II Bulgaroktonos (976–1025 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 976–1025 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
+- **Era / Years:** 976–1025 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 24
 - **Role / Title:** Sovereign / Monarch
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE)
 - **Parents (1):** Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) [byz8_romanos2] (direct/parent_of: Father-to-son Macedonian succession)
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Emperor Basil I the Macedonian (867–886 CE) [mon_rom_basil1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
@@ -18316,10 +18575,10 @@
 
 ### [mon_rom_alexios1] Emperor Alexios I Komnenos (1081–1118 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1081–1118 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 28
+- **Era / Years:** 1081–1118 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 25
 - **Role / Title:** Sovereign / Monarch
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (2):** Princess Anna Komnene (1083–1153; Historian Author of The Alexiad) [roy6_anna_komnene] (direct/parent_of: Alexios I Komnenos -> daughter Anna Komnene) | Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) [byz8_john2_komnenos] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
 - **Dynastic / Office Predecessors (2):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession) | Emperor Romanos IV Diogenes [gap58_romanos_iv_diogenes] (expansion/successor_of: military succession to Alexios I)
@@ -18330,10 +18589,10 @@
 
 ### [byz8_constantine7] Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 905–959 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 28
+- **Era / Years:** 905–959 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 25
 - **Role / Title:** Scholar Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE)
 - **Parents (1):** Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) [byz8_leo6_wise] (direct/parent_of: Echard Roman History Vol. 5, De Administrando Imperio: succession)
 - **Offspring (1):** Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) [byz8_romanos2] (direct/parent_of: Echard Roman History Vol. 5, De Administrando Imperio: succession)
 - **Primary Sources:** Echard Roman History Vol. 5; De Administrando Imperio
@@ -18341,10 +18600,10 @@
 
 ### [byz8_john2_komnenos] Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1087–1143 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 29
+- **Era / Years:** 1087–1143 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 26
 - **Role / Title:** Komnenian Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE)
 - **Parents (1):** Emperor Alexios I Komnenos (1081–1118 CE) [mon_rom_alexios1] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
 - **Offspring (1):** Emperor Manuel I Komnenos (1143–1180 CE) [byz8_manuel1_komnenos] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
 - **Primary Sources:** Echard Roman History Vol. 5; Choniates
@@ -18352,10 +18611,10 @@
 
 ### [mon_rom_michael8] Emperor Michael VIII Palaiologos (1259–1282 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1259–1282 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 29
+- **Era / Years:** 1259–1282 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 26
 - **Role / Title:** Sovereign / Monarch
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (1):** Emperor Andronikos II Palaiologos (1282–1328 CE) [byz8_andronikos2] (direct/parent_of: Echard Roman History Vol. 5: succession)
 - **Dynastic / Office Predecessors (2):** Emperor Alexios I Komnenos (1081–1118 CE) [mon_rom_alexios1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession) | Emperor Theodore I Laskaris (Empire of Nicaea, 1205–1221 CE) [byz8_theodore1_laskaris] (expansion/successor_of: Empire of Nicaea -> Palaiologan restoration of Constantinople (1261))
@@ -18365,10 +18624,10 @@
 
 ### [byz8_romanos2] Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 938–963 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 29
+- **Era / Years:** 938–963 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 26
 - **Role / Title:** Macedonian Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE)
 - **Parents (1):** Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) [byz8_constantine7] (direct/parent_of: Echard Roman History Vol. 5, De Administrando Imperio: succession)
 - **Offspring (3):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (direct/parent_of: Father-to-son Macedonian succession) | Emperor Constantine VIII (Brother of Basil II, 1025–1028 CE) [byz8_constantine8] (direct/parent_of: Son of Romanos II) | Princess Anna Porphyrogenita (+ St. Vladimir the Great of Kiev, 988 CE) [byz8_anna_porphyrogenita] (direct/parent_of: Daughter of Romanos II & sister of Basil II)
 - **Allies, Rivals & Contemporaries (1):** Empress Theophanu (+ Holy Roman Emperor Otto II, Mother of Otto III) [byz8_theophanu_hre] (expansion/contemporary_of: Byzantine Macedonian / Skleraina imperial niece)
@@ -18377,10 +18636,10 @@
 
 ### [roy6_anna_komnene] Princess Anna Komnene (1083–1153; Historian Author of The Alexiad)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1083–1153 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 29
+- **Era / Years:** 1083–1153 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 26
 - **Role / Title:** Daughter of Emperor Alexios I Komnenos
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Princess Anna Komnene (1083–1153; Historian Author of The Alexiad)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Princess Anna Komnene (1083–1153; Historian Author of The Alexiad)
 - **Parents (1):** Emperor Alexios I Komnenos (1081–1118 CE) [mon_rom_alexios1] (direct/parent_of: Alexios I Komnenos -> daughter Anna Komnene)
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Anna Komnene Alexiad
@@ -18388,10 +18647,10 @@
 
 ### [byz8_andronikos2] Emperor Andronikos II Palaiologos (1282–1328 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1259–1332 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
+- **Era / Years:** 1259–1332 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
 - **Role / Title:** Palaiologan Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE)
 - **Parents (1):** Emperor Michael VIII Palaiologos (1259–1282 CE) [mon_rom_michael8] (direct/parent_of: Echard Roman History Vol. 5: succession)
 - **Offspring (1):** Emperor John V Palaiologos (1341–1391 CE) [byz8_john5_palaiologos] (direct/parent_of: Echard Roman History Vol. 5: succession)
 - **Primary Sources:** Echard Roman History Vol. 5
@@ -18399,10 +18658,10 @@
 
 ### [byz8_constantine8] Emperor Constantine VIII (Brother of Basil II, 1025–1028 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 960–1028 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
+- **Era / Years:** 960–1028 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
 - **Role / Title:** Macedonian Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) -> Emperor Constantine VIII (Brother of Basil II, 1025–1028 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) -> Emperor Constantine VIII (Brother of Basil II, 1025–1028 CE)
 - **Parents (1):** Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) [byz8_romanos2] (direct/parent_of: Son of Romanos II)
 - **Offspring (1):** Empresses Zoë Porphyrogenita & Theodora (Final Macedonian Heiresses, 1028–1056 CE) [byz8_empress_zoe_theodora] (direct/parent_of: Daughters of Constantine VIII)
 - **Primary Sources:** Echard Roman History Vol. 5
@@ -18410,10 +18669,10 @@
 
 ### [mon_rom_constantine11] Emperor Constantine XI Palaiologos (d. 1453 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1449–1453 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
+- **Era / Years:** 1449–1453 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
 - **Role / Title:** Sovereign / Monarch
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Constantine XI Palaiologos (d. 1453 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Constantine XI Palaiologos (d. 1453 CE)
 - **Parents (1):** Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE) [byz8_manuel2_palaiologos] (direct/parent_of: Son of Emperor Manuel II Palaiologos)
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Emperor Michael VIII Palaiologos (1259–1282 CE) [mon_rom_michael8] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
@@ -18422,10 +18681,10 @@
 
 ### [byz8_manuel1_komnenos] Emperor Manuel I Komnenos (1143–1180 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1118–1180 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
+- **Era / Years:** 1118–1180 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
 - **Role / Title:** Komnenian Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) -> Emperor Manuel I Komnenos (1143–1180 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) -> Emperor Manuel I Komnenos (1143–1180 CE)
 - **Parents (1):** Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) [byz8_john2_komnenos] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
 - **Offspring (1):** Emperors Andronikos I Komnenos & Isaac II Angelos → Alexios III [byz8_andronikos1_isaac2] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
 - **Allies, Rivals & Contemporaries (1):** Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I) [byz8_maria_komnene_jerusalem] (expansion/contemporary_of: Great-uncle of Queen Maria Komnene of Jerusalem (+ King Amalric I))
@@ -18434,10 +18693,10 @@
 
 ### [byz8_theophanu_hre] Empress Theophanu (+ Holy Roman Emperor Otto II, Mother of Otto III)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** c. 955–991 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
+- **Era / Years:** c. 955–991 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
 - **Role / Title:** Holy Roman Empress & Regent
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) -> Empress Theophanu (+ Holy Roman Emperor Otto II, Mother of Otto III)
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) -> Empress Theophanu (+ Holy Roman Emperor Otto II, Mother of Otto III)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Spouses / Consorts (1):** Emperors Otto II (+ Theophanu) → Emperor Otto III of the Holy Roman Empire [byz8_otto2_otto3] (expansion/spouse_of: 972 CE Imperial Marriage: Byzantine Princess Theophanu & Emperor Otto II)
@@ -18447,10 +18706,10 @@
 
 ### [byz8_anna_porphyrogenita] Princess Anna Porphyrogenita (+ St. Vladimir the Great of Kiev, 988 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 963–1011 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
+- **Era / Years:** 963–1011 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
 - **Role / Title:** Byzantine Princess & Grand Princess of Kiev
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) -> Princess Anna Porphyrogenita (+ St. Vladimir the Great of Kiev, 988 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) -> Princess Anna Porphyrogenita (+ St. Vladimir the Great of Kiev, 988 CE)
 - **Parents (1):** Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) [byz8_romanos2] (direct/parent_of: Daughter of Romanos II & sister of Basil II)
 - **Offspring (0):** None / Terminal Leaf
 - **Spouses / Consorts (1):** St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) [rus_vladimir_great] (direct/spouse_of: 988 CE Royal Marriage: Anna Porphyrogenita & St. Vladimir of Kiev)
@@ -18459,10 +18718,10 @@
 
 ### [byz8_john5_palaiologos] Emperor John V Palaiologos (1341–1391 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1332–1391 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 31
+- **Era / Years:** 1332–1391 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 28
 - **Role / Title:** Palaiologan Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE)
 - **Parents (1):** Emperor Andronikos II Palaiologos (1282–1328 CE) [byz8_andronikos2] (direct/parent_of: Echard Roman History Vol. 5: succession)
 - **Offspring (1):** Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE) [byz8_manuel2_palaiologos] (direct/parent_of: Echard Roman History Vol. 5: succession)
 - **Spouses / Consorts (1):** Emperor John VI Kantakouzenos (1347–1354 CE) [byz8_john6_kantakouzenos] (expansion/spouse_of: Byzantine co-emperorship & marriage alliance)
@@ -18471,10 +18730,10 @@
 
 ### [byz8_andronikos1_isaac2] Emperors Andronikos I Komnenos & Isaac II Angelos → Alexios III
 - **Record Type:** `dynasty_cluster` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1183–1204 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 31
+- **Era / Years:** 1183–1204 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 28
 - **Role / Title:** Komnenoi & Angeloi Emperors
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) -> Emperor Manuel I Komnenos (1143–1180 CE) -> Emperors Andronikos I Komnenos & Isaac II Angelos → Alexios III
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) -> Emperor Manuel I Komnenos (1143–1180 CE) -> Emperors Andronikos I Komnenos & Isaac II Angelos → Alexios III
 - **Parents (1):** Emperor Manuel I Komnenos (1143–1180 CE) [byz8_manuel1_komnenos] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
 - **Offspring (1):** Emperor Theodore I Laskaris (Empire of Nicaea, 1205–1221 CE) [byz8_theodore1_laskaris] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
 - **Primary Sources:** Echard Roman History Vol. 5; Choniates
@@ -18482,34 +18741,21 @@
 
 ### [byz8_empress_zoe_theodora] Empresses Zoë Porphyrogenita & Theodora (Final Macedonian Heiresses, 1028–1056 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 978–1056 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 31
+- **Era / Years:** 978–1056 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 28
 - **Role / Title:** Macedonian Empresses Regnant
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) -> Emperor Constantine VIII (Brother of Basil II, 1025–1028 CE) -> Empresses Zoë Porphyrogenita & Theodora (Final Macedonian Heiresses, 1028–1056 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Leo VI the Wise (Basilika Law Code, 886–912 CE) -> Emperor Constantine VII Porphyrogenitos (De Administrando Imperio, 913–959 CE) -> Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) -> Emperor Constantine VIII (Brother of Basil II, 1025–1028 CE) -> Empresses Zoë Porphyrogenita & Theodora (Final Macedonian Heiresses, 1028–1056 CE)
 - **Parents (1):** Emperor Constantine VIII (Brother of Basil II, 1025–1028 CE) [byz8_constantine8] (direct/parent_of: Daughters of Constantine VIII)
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Echard Roman History Vol. 5
 - **Notes:** Daughters of Constantine VIII.
 
-### [byz8_maria_komnene_jerusalem] Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I)
-- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** c. 1154–1217 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 31
-- **Role / Title:** Queen of Jerusalem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) -> Emperor Manuel I Komnenos (1143–1180 CE) -> Queen Maria Komnene of Jerusalem (Grandniece of Manuel I; Wed King Amalric I)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Spouses / Consorts (1):** King Amalric I of Jerusalem (+ Queen Maria Komnene, 1163–1174 CE) [eur9_amalric1_jerusalem] (direct/spouse_of: 1167 CE Marriage: King Amalric I & Byzantine Princess Maria Komnene)
-- **Allies, Rivals & Contemporaries (1):** Emperor Manuel I Komnenos (1143–1180 CE) [byz8_manuel1_komnenos] (expansion/contemporary_of: Great-uncle of Queen Maria Komnene of Jerusalem (+ King Amalric I))
-- **Primary Sources:** William of Tyre; Echard Vol. 5
-- **Notes:** Married King Amalric I of Jerusalem; mother of Queen Isabella I, uniting Komnenian & Crusader royal blood.
-
 ### [byz8_john6_kantakouzenos] Emperor John VI Kantakouzenos (1347–1354 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** c. 1292–1383 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 32
+- **Era / Years:** c. 1292–1383 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 29
 - **Role / Title:** Byzantine Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor John VI Kantakouzenos (1347–1354 CE)
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor John VI Kantakouzenos (1347–1354 CE)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (1):** Princess Theodora Kantakouzene (+ Ottoman Sultan Orhan Ghazi, 1346 CE) [byz8_theodora_kantakouzene] (direct/parent_of: Daughter of Emperor John VI Kantakouzenos)
 - **Spouses / Consorts (1):** Emperor John V Palaiologos (1341–1391 CE) [byz8_john5_palaiologos] (expansion/spouse_of: Byzantine co-emperorship & marriage alliance)
@@ -18518,10 +18764,10 @@
 
 ### [byz8_theodore1_laskaris] Emperor Theodore I Laskaris (Empire of Nicaea, 1205–1221 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** c. 1175–1221 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 32
+- **Era / Years:** c. 1175–1221 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 29
 - **Role / Title:** Founder of Nicaean Empire
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) -> Emperor Manuel I Komnenos (1143–1180 CE) -> Emperors Andronikos I Komnenos & Isaac II Angelos → Alexios III -> Emperor Theodore I Laskaris (Empire of Nicaea, 1205–1221 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) -> Emperor Manuel I Komnenos (1143–1180 CE) -> Emperors Andronikos I Komnenos & Isaac II Angelos → Alexios III -> Emperor Theodore I Laskaris (Empire of Nicaea, 1205–1221 CE)
 - **Parents (1):** Emperors Andronikos I Komnenos & Isaac II Angelos → Alexios III [byz8_andronikos1_isaac2] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Successors (1):** Emperor Michael VIII Palaiologos (1259–1282 CE) [mon_rom_michael8] (expansion/successor_of: Empire of Nicaea -> Palaiologan restoration of Constantinople (1261))
@@ -18530,10 +18776,10 @@
 
 ### [byz8_theodora_kantakouzene] Princess Theodora Kantakouzene (+ Ottoman Sultan Orhan Ghazi, 1346 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** c. 1330–1396 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 33
+- **Era / Years:** c. 1330–1396 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
 - **Role / Title:** Byzantine Princess & Ottoman Hatun
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor John VI Kantakouzenos (1347–1354 CE) -> Princess Theodora Kantakouzene (+ Ottoman Sultan Orhan Ghazi, 1346 CE)
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor John VI Kantakouzenos (1347–1354 CE) -> Princess Theodora Kantakouzene (+ Ottoman Sultan Orhan Ghazi, 1346 CE)
 - **Parents (1):** Emperor John VI Kantakouzenos (1347–1354 CE) [byz8_john6_kantakouzenos] (direct/parent_of: Daughter of Emperor John VI Kantakouzenos)
 - **Offspring (0):** None / Terminal Leaf
 - **Spouses / Consorts (1):** Sultan Orhan Ghazi (1324–1362) [mon_ott_orhan] (expansion/spouse_of: 1346 CE Royal Marriage: Theodora Kantakouzene wed Ottoman Sultan Orhan Ghazi)
@@ -18554,10 +18800,10 @@
 
 ### [byz8_manuel2_palaiologos] Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1350–1425 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 32
+- **Era / Years:** 1350–1425 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 29
 - **Role / Title:** Palaiologan Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE)
 - **Parents (1):** Emperor John V Palaiologos (1341–1391 CE) [byz8_john5_palaiologos] (direct/parent_of: Echard Roman History Vol. 5: succession)
 - **Offspring (3):** Emperor John VIII Palaiologos (Council of Florence, 1425–1448 CE) [byz8_john8_palaiologos] (direct/parent_of: Echard Roman History Vol. 5: succession) | Despot Thomas Palaiologos of the Morea (Brother of Constantine XI; Father of Zoe/Sophia) [byz8_thomas_palaiologos] (direct/parent_of: Son of Emperor Manuel II Palaiologos) | Emperor Constantine XI Palaiologos (d. 1453 CE) [mon_rom_constantine11] (direct/parent_of: Son of Emperor Manuel II Palaiologos)
 - **Primary Sources:** Echard Roman History Vol. 5
@@ -18565,10 +18811,10 @@
 
 ### [byz8_thomas_palaiologos] Despot Thomas Palaiologos of the Morea (Brother of Constantine XI; Father of Zoe/Sophia)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1409–1465 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 33
+- **Era / Years:** 1409–1465 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 30
 - **Role / Title:** Despot of the Morea
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE) -> Despot Thomas Palaiologos of the Morea (Brother of Constantine XI; Father of Zoe/Sophia)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE) -> Despot Thomas Palaiologos of the Morea (Brother of Constantine XI; Father of Zoe/Sophia)
 - **Parents (1):** Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE) [byz8_manuel2_palaiologos] (direct/parent_of: Son of Emperor Manuel II Palaiologos)
 - **Offspring (1):** Princess Zoe / Sophia Palaiologina (Niece of Constantine XI; Wife of Ivan III of Moscow) [roy6_sophia_palaiologina] (direct/parent_of: Father of Zoe / Sophia Palaiologina (+ Ivan III of Moscow))
 - **Primary Sources:** Echard Roman History Vol. 5
@@ -18576,10 +18822,10 @@
 
 ### [byz8_john8_palaiologos] Emperor John VIII Palaiologos (Council of Florence, 1425–1448 CE)
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
-- **Era / Years:** 1392–1448 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 33
+- **Era / Years:** 1392–1448 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 30
 - **Role / Title:** Palaiologan Emperor
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE) -> Emperor John VIII Palaiologos (Council of Florence, 1425–1448 CE)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Ascanius (Iulus) → Alba Longa Kings → Rhea Silvia → Romulus & Remus -> Gens Julia → Julius Caesar & Emperor Augustus (Rome) -> Julio-Claudian Emperors: Augustus (+ Livia) → Tiberius, Caligula, Claudius & Nero -> Emperor Augustus / Gaius Octavius (27 BCE–14 CE; Luke 2:1) -> Emperor Zeno the Isaurian (Tarasicodissa) -> Emperor Anastasius I Dicorus (Silentiarius) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE) -> Emperor Michael VIII Palaiologos (1259–1282 CE) -> Emperor Andronikos II Palaiologos (1282–1328 CE) -> Emperor John V Palaiologos (1341–1391 CE) -> Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE) -> Emperor John VIII Palaiologos (Council of Florence, 1425–1448 CE)
 - **Parents (1):** Emperor Manuel II Palaiologos (Diplomatic Tour to London & Paris, 1391–1425 CE) [byz8_manuel2_palaiologos] (direct/parent_of: Echard Roman History Vol. 5: succession)
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Echard Roman History Vol. 5
@@ -18671,7 +18917,7 @@
 
 ---
 
-## 5. Biblical & Extra-Biblical (`biblical` | Levant / Ancient Near East | 1,143 records)
+## 5. Biblical & Extra-Biblical (`biblical` | Levant / Ancient Near East | 1,145 records)
 
 ### [bib_adam] Adam & Eve (Hawwah)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -21933,7 +22179,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah
 - **Parents (2):** Jacob (Israel) [bib_jacob] (direct/parent_of: Via Leah (Gen 46)) | Leah (Wife 1 of Jacob; Daughter of Laban; Mother of 6 Sons & Dinah) [cb_leah] (direct/parent_of: Gen 29:35: Mother of Judah)
-- **Offspring (11):** Er [jud_er] (direct/parent_of: Child (Genesis 38, Genesis 46:12)) | Onan [jud_onan] (direct/parent_of: Child (Genesis 38, Genesis 46:12)) | Shelah (son of Judah) [jud_shelah] (direct/parent_of: Child (Genesis 38, Genesis 46:12)) | Zerah (son of Judah) [jud_zerah] (direct/parent_of: Child (Genesis 38, Genesis 46:12)) | Perez (Pharez) [jud_perez] (direct/parent_of: Child (Genesis 38:29, Ruth 4:18-22)) | Bath-shua / Betasuel (Jubilees 34:20) / Aliyath bat Shua (Jasher 45) — Wife 1 of Judah [cb_shua_dau_judah] (direct/parent_of: Gen 38:2: Bath-shua / Betasuel / Aliyath) | Tamar (Mother of Perez & Zerah by Judah; Messianic Matriarch in Matt 1:3) [cb_tamar_judah] (direct/parent_of: Gen 38:24: Mother of Perez & Zerah) | Jabez ('More Honorable Than His Brothers', 1 Chr 4:9–10) [chr41_jabez] (direct/parent_of: 1 Chr 4:9–10: Judah -> Jabez) | Mered of Judah + Bithiah Daughter of Pharaoh (1 Chr 4:18) → Miriam, Shammai & Ishbah [chr41_mered_bithiah_pharaoh] (direct/parent_of: 1 Chr 4:17–18: Mered + Bithiah daughter of Pharaoh -> Miriam, Shammai & Ishbah) | Shua, Tamar & Achor-Hazor Royal Wars of Judah [sam13_testament_judah_tamar] (direct/parent_of: Judahite Testamentary Record) | Prophet Amos of Tekoa (760–750 BCE) [pro2_amos] (direct/parent_of: Tekoa / Judahite Shepherd-Prophet)
+- **Offspring (14):** Er [jud_er] (direct/parent_of: Child (Genesis 38, Genesis 46:12)) | Onan [jud_onan] (direct/parent_of: Child (Genesis 38, Genesis 46:12)) | Shelah (son of Judah) [jud_shelah] (direct/parent_of: Child (Genesis 38, Genesis 46:12)) | Zerah (son of Judah) [jud_zerah] (direct/parent_of: Child (Genesis 38, Genesis 46:12)) | Perez (Pharez) [jud_perez] (direct/parent_of: Child (Genesis 38:29, Ruth 4:18-22)) | Bath-shua / Betasuel (Jubilees 34:20) / Aliyath bat Shua (Jasher 45) — Wife 1 of Judah [cb_shua_dau_judah] (direct/parent_of: Gen 38:2: Bath-shua / Betasuel / Aliyath) | Tamar (Mother of Perez & Zerah by Judah; Messianic Matriarch in Matt 1:3) [cb_tamar_judah] (direct/parent_of: Gen 38:24: Mother of Perez & Zerah) | Jabez ('More Honorable Than His Brothers', 1 Chr 4:9–10) [chr41_jabez] (direct/parent_of: 1 Chr 4:9–10: Judah -> Jabez) | Mered of Judah + Bithiah Daughter of Pharaoh (1 Chr 4:18) → Miriam, Shammai & Ishbah [chr41_mered_bithiah_pharaoh] (direct/parent_of: 1 Chr 4:17–18: Mered + Bithiah daughter of Pharaoh -> Miriam, Shammai & Ishbah) | Shua, Tamar & Achor-Hazor Royal Wars of Judah [sam13_testament_judah_tamar] (direct/parent_of: Judahite Testamentary Record) | Prophet Amos of Tekoa (760–750 BCE) [pro2_amos] (direct/parent_of: Tekoa / Judahite Shepherd-Prophet) | Ahithophel of Giloh (Grandfather of Bathsheba; David's Counselor, 2 Sam 15, 23:34) [w2_ahithophel] (expansion/parent_of: Judahite clan of Giloh (Josh 15:51; 2 Sam 23:34)) | Elimelech & Naomi → Mahlon (+ Ruth) & Chilion (+ Orpah) [chr_elimelech_naomi] (expansion/parent_of: Ephrathite family of Bethlehem-Judah (Ruth 1:1-2)) | Mary of Jerusalem (Mother of John Mark; Cousin of Barnabas) [nt_disciples_bethany] (expansion/parent_of: Jerusalem Judean household of Mary & John Mark)
 - **Dynastic / Office Successors (1):** 9. Judge Ibzan of Bethlehem (Judg 12:8–10) [jdg_ibzan_elon_abdon] (expansion/successor_of: Lineage / Judges succession (Judges 12:8-10))
 - **Primary Sources:** Genesis 29-30, 46:8-27; Book of Jasher 45, 59
 - **Notes:** Child of Jacob & Leah (Gen 29-30, 46; Jasher 45, 59).
@@ -22104,7 +22350,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Naphtali
 - **Parents (2):** Jacob (Israel) [bib_jacob] (direct/parent_of: Via Bilhah (Gen 46)) | Bilhah (Concubine 1 of Jacob; Mother of Dan & Naphtali) [cb_bilhah] (direct/parent_of: Gen 30:8: Mother of Naphtali)
-- **Offspring (7):** Jahzeel [tri_naphtali_jahzeel] (direct/parent_of: Child of Naphtali (Gen 46)) | Guni [tri_naphtali_guni] (direct/parent_of: Child of Naphtali (Gen 46)) | Jezer [tri_naphtali_jezer] (direct/parent_of: Child of Naphtali (Gen 46)) | Shillem [tri_naphtali_shillem] (direct/parent_of: Child of Naphtali (Gen 46)) | Deuterocanonical & Vulgate Households (Dutripon pp. 10-15): Tobit & Tobias (+ Sarah bat Raguel), Judith of Bethulia, Susanna, Eleazar & 7 Maccabean Martyrs, Ben Sira & Prophetesses Huldah & Anna [dut_deuterocanon_lineages] (direct/parent_of: Tobit & Tobias (Tribe of Naphtali, exiled to Nineveh — Dutripon p. 10)) | Rasuyu of Mesopotamia (Jub 34:20) & Merimah bat Amuram (Jasher 45) — Wives of Naphtali [cb_w_naphtali] (expansion/parent_of: Jubilees 34:20 & Jasher 45: wives of Naphtali) | Rotheus (Chaldean Grandfather of Bilhah) & Zilpah [sam13_testament_naphtali_rotheus] (direct/parent_of: Maternal Pedigree via Bilhah & Rotheus)
+- **Offspring (9):** Jahzeel [tri_naphtali_jahzeel] (direct/parent_of: Child of Naphtali (Gen 46)) | Guni [tri_naphtali_guni] (direct/parent_of: Child of Naphtali (Gen 46)) | Jezer [tri_naphtali_jezer] (direct/parent_of: Child of Naphtali (Gen 46)) | Shillem [tri_naphtali_shillem] (direct/parent_of: Child of Naphtali (Gen 46)) | Deuterocanonical & Vulgate Households (Dutripon pp. 10-15): Tobit & Tobias (+ Sarah bat Raguel), Judith of Bethulia, Susanna, Eleazar & 7 Maccabean Martyrs, Ben Sira & Prophetesses Huldah & Anna [dut_deuterocanon_lineages] (direct/parent_of: Tobit & Tobias (Tribe of Naphtali, exiled to Nineveh — Dutripon p. 10)) | Rasuyu of Mesopotamia (Jub 34:20) & Merimah bat Amuram (Jasher 45) — Wives of Naphtali [cb_w_naphtali] (expansion/parent_of: Jubilees 34:20 & Jasher 45: wives of Naphtali) | Rotheus (Chaldean Grandfather of Bilhah) & Zilpah [sam13_testament_naphtali_rotheus] (direct/parent_of: Maternal Pedigree via Bilhah & Rotheus) | Raguel (+ Wife Edna; Kinsmen at Ecbatana, Tobit 7:2) [bib16_deut_raguel_edna] (expansion/parent_of: Tribe of Naphtali exiles at Ecbatana (Tobit 1:1, 7:2)) | Jonah / John of Bethsaida (Father of Simon Peter & Andrew) [nt_jonah_peter_andrew] (expansion/parent_of: Galilean Bethsaida lineage (Naphtali/Galilee))
 - **Primary Sources:** Genesis 29-30, 46:8-27; Book of Jasher 45, 59
 - **Notes:** Child of Jacob & Bilhah (Gen 29-30, 46; Jasher 45, 59).
 
@@ -22126,7 +22372,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Zebulun
 - **Parents (2):** Jacob (Israel) [bib_jacob] (direct/parent_of: Via Leah (Gen 46)) | Leah (Wife 1 of Jacob; Daughter of Laban; Mother of 6 Sons & Dinah) [cb_leah] (direct/parent_of: Gen 30:20: Mother of Zebulun)
-- **Offspring (5):** Sered [tri_zebulun_sered] (direct/parent_of: Child of Zebulun (Gen 46)) | Elon [tri_zebulun_elon] (direct/parent_of: Child of Zebulun (Gen 46)) | Jahleel [tri_zebulun_jahleel] (direct/parent_of: Child of Zebulun (Gen 46)) | Ni'iman (Jubilees 34:20) & Merushah bat Molilad (Jasher 45, Midian's Line) — Wives of Zebulun [cb_w_zebulun] (expansion/parent_of: Jubilees 34:20 & Jasher 45: wives of Zebulun) | Prophet Jonah ben Amittai of Gath-hepher (2 Kgs 14:25; Jonah 1:1) [pro2_jonah] (expansion/parent_of: 2 Kgs 14:25: Prophet Jonah of Gath-hepher (Zebulun))
+- **Offspring (6):** Sered [tri_zebulun_sered] (direct/parent_of: Child of Zebulun (Gen 46)) | Elon [tri_zebulun_elon] (direct/parent_of: Child of Zebulun (Gen 46)) | Jahleel [tri_zebulun_jahleel] (direct/parent_of: Child of Zebulun (Gen 46)) | Ni'iman (Jubilees 34:20) & Merushah bat Molilad (Jasher 45, Midian's Line) — Wives of Zebulun [cb_w_zebulun] (expansion/parent_of: Jubilees 34:20 & Jasher 45: wives of Zebulun) | Prophet Jonah ben Amittai of Gath-hepher (2 Kgs 14:25; Jonah 1:1) [pro2_jonah] (expansion/parent_of: 2 Kgs 14:25: Prophet Jonah of Gath-hepher (Zebulun)) | Zebedee of Galilee (Father of James & John) [nt_zebedee_salome] (expansion/parent_of: Galilean fishing house of Capernaum/Zebulun)
 - **Primary Sources:** Genesis 29-30, 46:8-27; Book of Jasher 45, 59
 - **Notes:** Child of Jacob & Leah (Gen 29-30, 46; Jasher 45, 59).
 
@@ -23920,6 +24166,17 @@
 - **Primary Sources:** Numbers 12:1; Book of Jasher 23–26; Comprehensive Tree PDF pp.11–12
 - **Notes:** Identified in Num 12:1 as Moses's Cushite wife; Jasher 23–26 expands her as Queen Adoniah, widow of King Kikanos of Cush.
 
+### [w2_ahithophel] Ahithophel of Giloh (Grandfather of Bathsheba; David's Counselor, 2 Sam 15, 23:34)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 1010–980 BCE (2 Sam 15–17) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Royal Counselor & Maternal Grandfather of Bathsheba
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah -> Ahithophel of Giloh (Grandfather of Bathsheba; David's Counselor, 2 Sam 15, 23:34)
+- **Parents (1):** Judah [tri_judah] (expansion/parent_of: Judahite clan of Giloh (Josh 15:51; 2 Sam 23:34))
+- **Offspring (1):** Eliam / Ammiel ben Ahithophel (Father of Bathsheba, 2 Sam 11:3, 23:34) [bib_bathsheba_uriah] (direct/parent_of: 2 Sam 23:34: Ahithophel -> Eliam)
+- **Primary Sources:** 2 Samuel 15:12, 23:34
+- **Notes:** Father of Eliam (2 Sam 23:34) and grandfather of Queen Bathsheba.
+
 ### [chr41_asher_shua] Asher (1 Chr 7:30–40): Heber → Japhlet, Shomer, Hotham & Sister Shua (F) → Zophah & Ithran
 - **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 1 Chronicles 7:30–40 (Myers 1965) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -23942,6 +24199,18 @@
 - **Offspring (1):** Shaharaim (Benjamite in Moab + Hushim & Hodesh, 1 Chr 8:8–11; Myers p.155) [chr2_ben_shaharaim] (direct/parent_of: 1 Chr 8:8: Benjamite Shaharaim in Moab)
 - **Primary Sources:** 1 Chronicles 7:6–12, 8:1–32; Myers 1 Chronicles (1965)
 - **Notes:** Includes Shaharaim (who fathered seven sons by Hodesh and Hushim in the country of Moab), Beriah & Shema (founders of Ono, Lod & Aijalon), and Jeiel's Gibeon clan.
+
+### [chr_elimelech_naomi] Elimelech & Naomi → Mahlon (+ Ruth) & Chilion (+ Orpah)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** Judges Era (Book of Ruth 1) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Bethlehem Ephrathite Family of Ruth
+- **Alt / Cognate Names:** Naomi; Ruth the Moabite; Orpah
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah -> Elimelech & Naomi → Mahlon (+ Ruth) & Chilion (+ Orpah)
+- **Parents (1):** Judah [tri_judah] (expansion/parent_of: Ephrathite family of Bethlehem-Judah (Ruth 1:1-2))
+- **Offspring (1):** Naomi (Wife of Elimelech) & Orpah (Wife of Chilion, Ruth 1) [cb_naomi_orpah] (direct/parent_of: Ruth 1: Naomi & Orpah)
+- **Spouses / Consorts (1):** Boaz of Bethlehem (+ Ruth the Moabite; Ruth 4; Matt 1:5) [jud_boaz_jesse] (direct/spouse_of: Ruth (widow of Mahlon) marries Boaz -> Obed -> Jesse (Ruth 4))
+- **Primary Sources:** Ruth 1:1-5; Gervais UsefulChart Exodus
+- **Notes:** Elimelech and Naomi migrate from Bethlehem to Moab; their sons Mahlon and Chilion marry Moabite women Ruth and Orpah. After Mahlon's death, Boaz redeems Ruth, fathering Obed -> Jesse -> King David.
 
 ### [chr41_gad_clans] Gadites in Bashan (1 Chr 5:11–17): Joel, Shapham, Janai, Shaphat & Abihail ben Huri
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -24031,6 +24300,17 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Numbers 16:1, 26:8-9; 1975 FamilyTree Chart; Bennett 1967 Chart
 - **Notes:** Pallu -> Eliab -> Dathan and Abiram, who joined Korah the Levite in challenging Moses and Aaron in the wilderness. Also Reubenite Prince Elizur son of Shedeur & Shammua son of Zaccur (spy).
+
+### [bib_bathsheba_uriah] Eliam / Ammiel ben Ahithophel (Father of Bathsheba, 2 Sam 11:3, 23:34)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** United Monarchy (2 Sam 11:3, 23:34) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** One of David's Mighty Thirty & Father of Queen Bathsheba
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah -> Ahithophel of Giloh (Grandfather of Bathsheba; David's Counselor, 2 Sam 15, 23:34) -> Eliam / Ammiel ben Ahithophel (Father of Bathsheba, 2 Sam 11:3, 23:34)
+- **Parents (1):** Ahithophel of Giloh (Grandfather of Bathsheba; David's Counselor, 2 Sam 15, 23:34) [w2_ahithophel] (direct/parent_of: 2 Sam 23:34: Ahithophel -> Eliam)
+- **Offspring (2):** King Solomon (Shlomo) [jud_solomon] (expansion/parent_of: Eliam -> Bathsheba -> Solomon (2 Sam 12:24)) | Bathsheba / Bath-shua (Wife 8 of David; Mother of Shammua, Shobab, Nathan & Solomon, Matt 1:6) [cb_w_dav_bathsheba] (direct/parent_of: 2 Sam 11:3: Eliam -> Queen Bathsheba)
+- **Primary Sources:** 2 Samuel 11:3, 23:34; 1 Chronicles 3:5
+- **Notes:** Son of counselor Ahithophel of Giloh and father of Bathsheba (mother of Nathan & Solomon).
 
 ### [chr_ephraim_joshua] Ephraim → Beriah & Sherah → Resheph → Elishama → Nun → Joshua
 - **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -24122,6 +24402,17 @@
 - **Primary Sources:** 1 Chronicles 4:17–18; Talmud Sanhedrin 19b
 - **Notes:** Son of Ezrah; married both a Judahite wife (Hodiah) and Pharaoh's daughter Bithiah.
 
+### [cb_naomi_orpah] Naomi (Wife of Elimelech) & Orpah (Wife of Chilion, Ruth 1)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** Bethlehem & Moab (Book of Ruth 1) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Matriarchs of the Book of Ruth
+- **Alt / Cognate Names:** Naomi wife of Elimelech; Orpah
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah -> Elimelech & Naomi → Mahlon (+ Ruth) & Chilion (+ Orpah) -> Naomi (Wife of Elimelech) & Orpah (Wife of Chilion, Ruth 1)
+- **Parents (1):** Elimelech & Naomi → Mahlon (+ Ruth) & Chilion (+ Orpah) [chr_elimelech_naomi] (direct/parent_of: Ruth 1: Naomi & Orpah)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Ruth 1:1–18; Comprehensive Tree PDF p.13
+- **Notes:** Naomi guided widowed Moabite daughter-in-law Ruth back to Bethlehem, while sister-in-law Orpah returned to Moab.
+
 ### [saul_ner] Ner ben Abiel (Uncle of Saul & Father of Abner, 1 Sam 14:50; 1 Chr 8:33)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 11th c. BCE (1 Sam 14:50) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -24212,6 +24503,18 @@
 - **Spouses / Consorts (1):** Ahinoam (Daughter of Ahimaaz; Queen of King Saul, 1 Sam 14:50) [cb_ahinoam_saul] (direct/spouse_of: 1 Sam 14:50: wife of King Saul)
 - **Primary Sources:** 1 Samuel 9-31; 1 Chronicles 8-9; Adam2Jesus Chart
 - **Notes:** Anointed by Samuel; father of Jonathan, Abinadab, Malchi-shua, Ish-bosheth, Armoni, Mephibosheth II, Merab, and Michal.
+
+### [prp14_nathan_ahijah_azariah] Court Prophets Nathan, Ahijah the Shilonite & Azariah ben Oded
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 1000 - 900 BCE | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Royal Prophets of David, Solomon & Asa (Lives Ch. 17-20)
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) -> Court Prophets Nathan, Ahijah the Shilonite & Azariah ben Oded
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (expansion/contemporary_of: Earlier Monarchic Prophets (Lives Ch. 17-20))
+- **Primary Sources:** The Lives of the Prophets (SBLMS1 / C.C. Torrey)
+- **Notes:** Included in SBLMS1's extended canon of prophets: Nathan of Gabaon, Ahijah of Shiloh, and Azariah of Subatha.
 
 ### [cb_elkanah_hannah_peninnah] Elkanah (+ Wife 1 Hannah & Wife 2 Peninnah) — Parents of Samuel (+ 3 Sons & 2 Daughters)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -24694,18 +24997,6 @@
 - **Primary Sources:** 1 Chronicles 2:35–41; Myers Anchor Bible 1 Chronicles p.109
 - **Notes:** Attai (Son of Jarha & Ahlai, 1 Chr 2:35–36).
 
-### [prp14_nathan_ahijah_azariah] Court Prophets Nathan, Ahijah the Shilonite & Azariah ben Oded
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** c. 1000 - 900 BCE | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 21
-- **Role / Title:** Royal Prophets of David, Solomon & Asa (Lives Ch. 17-20)
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) -> Court Prophets Nathan, Ahijah the Shilonite & Azariah ben Oded
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (expansion/contemporary_of: Earlier Monarchic Prophets (Lives Ch. 17-20))
-- **Primary Sources:** The Lives of the Prophets (SBLMS1 / C.C. Torrey)
-- **Notes:** Included in SBLMS1's extended canon of prophets: Nathan of Gabaon, Ahijah of Shiloh, and Azariah of Subatha.
-
 ### [chr2_reu_reaiah] Reaiah ben Micah (1 Chr 5:5)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 1 Chronicles 5:4–6 | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 21
@@ -24902,6 +25193,7 @@
 - **Parents (1):** High Priest Onias I (Son of Jaddua, c. 320–290 BCE) [bib16_pri_07_high_priest_onias_i] (direct/parent_of: father of Simon I the Just (Prideaux Vol. 1))
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Successors (1):** High Priests Onias III & Onias IV (Temple of Leontopolis) [bib59_onias_iii_iv_leontopolis] (expansion/successor_of: Zadokite-Oniad high priestly succession to Leontopolis)
+- **Allies, Rivals & Contemporaries (1):** Joseph ben Tobiah & Hyrcanus the Tobiad (Iraq al-Amir) [w2m60_tobiads_joseph_hyrcanus] (cognate/contemporary_of: Oniad-Tobiad Second Temple kinship & tax-farm alliance)
 - **Primary Sources:** Sirach 50:1-24; Pirkei Avot 1:2; Prideaux (Vol. 1, 1858); Josephus Ant. XII.2.5
 - **Notes:** Renowned Second Temple High Priest bridging Onias I into the late Hellenistic Oniad priesthood.
 
@@ -24948,51 +25240,6 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** 1 Chronicles 2:35–41; Myers Anchor Bible 1 Chronicles p.109
 - **Notes:** Elishama ben Jekamiah (13th Gen From Jarha, 1 Chr 2:41).
-
-### [w2_ahithophel] Ahithophel of Giloh (Grandfather of Bathsheba; David's Counselor, 2 Sam 15, 23:34)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** c. 1010–980 BCE (2 Sam 15–17) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Royal Counselor & Maternal Grandfather of Bathsheba
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Eliam / Ammiel ben Ahithophel (Father of Bathsheba, 2 Sam 11:3, 23:34) -> King Solomon (Shlomo) [Bridged at King Solomon (Shlomo) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King Solomon (Shlomo)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Eliam / Ammiel ben Ahithophel (Father of Bathsheba, 2 Sam 11:3, 23:34) [bib_bathsheba_uriah] (direct/parent_of: 2 Sam 23:34: Ahithophel -> Eliam)
-- **Primary Sources:** 2 Samuel 15:12, 23:34
-- **Notes:** Father of Eliam (2 Sam 23:34) and grandfather of Queen Bathsheba.
-
-### [bib_bathsheba_uriah] Eliam / Ammiel ben Ahithophel (Father of Bathsheba, 2 Sam 11:3, 23:34)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** United Monarchy (2 Sam 11:3, 23:34) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** One of David's Mighty Thirty & Father of Queen Bathsheba
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> King Solomon (Shlomo) [Bridged at King Solomon (Shlomo) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King Solomon (Shlomo)]
-- **Parents (1):** Ahithophel of Giloh (Grandfather of Bathsheba; David's Counselor, 2 Sam 15, 23:34) [w2_ahithophel] (direct/parent_of: 2 Sam 23:34: Ahithophel -> Eliam)
-- **Offspring (2):** King Solomon (Shlomo) [jud_solomon] (expansion/parent_of: Eliam -> Bathsheba -> Solomon (2 Sam 12:24)) | Bathsheba / Bath-shua (Wife 8 of David; Mother of Shammua, Shobab, Nathan & Solomon, Matt 1:6) [cb_w_dav_bathsheba] (direct/parent_of: 2 Sam 11:3: Eliam -> Queen Bathsheba)
-- **Primary Sources:** 2 Samuel 11:3, 23:34; 1 Chronicles 3:5
-- **Notes:** Son of counselor Ahithophel of Giloh and father of Bathsheba (mother of Nathan & Solomon).
-
-### [chr_elimelech_naomi] Elimelech & Naomi → Mahlon (+ Ruth) & Chilion (+ Orpah)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Judges Era (Book of Ruth 1) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Bethlehem Ephrathite Family of Ruth
-- **Alt / Cognate Names:** Naomi; Ruth the Moabite; Orpah
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Boaz of Bethlehem (+ Ruth the Moabite; Ruth 4; Matt 1:5) [Bridged at Boaz of Bethlehem (+ Ruth the Moabite; Ruth 4; Matt 1:5) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah -> Perez (Pharez) -> Hezron → Jerahmeel, Ram, Caleb (Chelubai) & Ashhur -> Boaz of Bethlehem (+ Ruth the Moabite; Ruth 4; Matt 1:5)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Naomi (Wife of Elimelech) & Orpah (Wife of Chilion, Ruth 1) [cb_naomi_orpah] (direct/parent_of: Ruth 1: Naomi & Orpah)
-- **Spouses / Consorts (1):** Boaz of Bethlehem (+ Ruth the Moabite; Ruth 4; Matt 1:5) [jud_boaz_jesse] (direct/spouse_of: Ruth (widow of Mahlon) marries Boaz -> Obed -> Jesse (Ruth 4))
-- **Primary Sources:** Ruth 1:1-5; Gervais UsefulChart Exodus
-- **Notes:** Elimelech and Naomi migrate from Bethlehem to Moab; their sons Mahlon and Chilion marry Moabite women Ruth and Orpah. After Mahlon's death, Boaz redeems Ruth, fathering Obed -> Jesse -> King David.
-
-### [cb_naomi_orpah] Naomi (Wife of Elimelech) & Orpah (Wife of Chilion, Ruth 1)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Bethlehem & Moab (Book of Ruth 1) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Matriarchs of the Book of Ruth
-- **Alt / Cognate Names:** Naomi wife of Elimelech; Orpah
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Elimelech & Naomi → Mahlon (+ Ruth) & Chilion (+ Orpah) [chr_elimelech_naomi] (direct/parent_of: Ruth 1: Naomi & Orpah)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Ruth 1:1–18; Comprehensive Tree PDF p.13
-- **Notes:** Naomi guided widowed Moabite daughter-in-law Ruth back to Bethlehem, while sister-in-law Orpah returned to Moab.
 
 ### [bib_anakim_goliath] Goliath of Gath (Philistine Giant Descended From Anakim, 1 Sam 17)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -25049,18 +25296,6 @@
 - **Offspring (1):** General Sisera of Harosheth-hagoyim (Judges 4:2–22) [bib16_foes_sisera] (cognate/parent_of: Judg 4:2: General Sisera serving Jabin)
 - **Primary Sources:** Judges 4:2–24
 - **Notes:** Ruled Hazor with 900 iron chariots under commander Sisera.
-
-### [cb_w_dav_bathsheba] Bathsheba / Bath-shua (Wife 8 of David; Mother of Shammua, Shobab, Nathan & Solomon, Matt 1:6)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Jerusalem (2 Sam 11–12; 1 Chr 3:5) | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 14
-- **Role / Title:** Queen Mother of Israel & Messianic Ancestress
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Heth (Hittites) -> Uriah the Hittite (Mighty Man of David; 1st Husband of Bathsheba, 2 Sam 11, 23:39) -> Bathsheba / Bath-shua (Wife 8 of David; Mother of Shammua, Shobab, Nathan & Solomon, Matt 1:6)
-- **Parents (1):** Eliam / Ammiel ben Ahithophel (Father of Bathsheba, 2 Sam 11:3, 23:34) [bib_bathsheba_uriah] (direct/parent_of: 2 Sam 11:3: Eliam -> Queen Bathsheba)
-- **Offspring (3):** Shammua / Shimea (Son by Bathsheba) [bib16_dav_08_shammua_son_by_bathsheba] (direct/parent_of: Mother of child (1 Chr 3:5; 2 Sam 5:14)) | Shobab (Son by Bathsheba) [bib16_dav_09_shobab_son_by_bathsheba] (direct/parent_of: Mother of child (1 Chr 3:5; 2 Sam 5:14)) | Nathan ben David (Son by Bathsheba — Luke 3:31) [bib16_dav_10_nathan_ben_david_son_by_bath] (direct/parent_of: Mother of child (1 Chr 3:5; Luke 3:31))
-- **Spouses / Consorts (2):** King David [jud_david] (direct/spouse_of: 2 Sam 12:24; 1 Chr 3:5: Wife 8 of David) | Uriah the Hittite (Mighty Man of David; 1st Husband of Bathsheba, 2 Sam 11, 23:39) [w2_uriah_hittite] (direct/spouse_of: 2 Sam 11:3: 1st marriage of Bathsheba to Uriah)
-- **Primary Sources:** 2 Samuel 11–12; 1 Chronicles 3:5; Matthew 1:6; Comprehensive Tree PDF p.14
-- **Notes:** Bore David's four surviving Jerusalem sons: Shammua, Shobab, Nathan (Luke 3 line), and Solomon (Matthew 1 line) — named 'wife of Uriah' in Matt 1:6.
 
 ### [bib16_foes_sisera] General Sisera of Harosheth-hagoyim (Judges 4:2–22)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -25810,6 +26045,18 @@
 - **Primary Sources:** Numbers 27:1-11; 1 Chronicles 7:15
 - **Notes:** Manasseh -> Machir -> Gilead -> Hepher -> Zelophehad, whose 5 daughters established landmark female inheritance rights in Israel!
 
+### [cb_w_dav_bathsheba] Bathsheba / Bath-shua (Wife 8 of David; Mother of Shammua, Shobab, Nathan & Solomon, Matt 1:6)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** Jerusalem (2 Sam 11–12; 1 Chr 3:5) | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 18
+- **Role / Title:** Queen Mother of Israel & Messianic Ancestress
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah -> Ahithophel of Giloh (Grandfather of Bathsheba; David's Counselor, 2 Sam 15, 23:34) -> Eliam / Ammiel ben Ahithophel (Father of Bathsheba, 2 Sam 11:3, 23:34) -> Bathsheba / Bath-shua (Wife 8 of David; Mother of Shammua, Shobab, Nathan & Solomon, Matt 1:6)
+- **Parents (1):** Eliam / Ammiel ben Ahithophel (Father of Bathsheba, 2 Sam 11:3, 23:34) [bib_bathsheba_uriah] (direct/parent_of: 2 Sam 11:3: Eliam -> Queen Bathsheba)
+- **Offspring (3):** Shammua / Shimea (Son by Bathsheba) [bib16_dav_08_shammua_son_by_bathsheba] (direct/parent_of: Mother of child (1 Chr 3:5; 2 Sam 5:14)) | Shobab (Son by Bathsheba) [bib16_dav_09_shobab_son_by_bathsheba] (direct/parent_of: Mother of child (1 Chr 3:5; 2 Sam 5:14)) | Nathan ben David (Son by Bathsheba — Luke 3:31) [bib16_dav_10_nathan_ben_david_son_by_bath] (direct/parent_of: Mother of child (1 Chr 3:5; Luke 3:31))
+- **Spouses / Consorts (2):** King David [jud_david] (direct/spouse_of: 2 Sam 12:24; 1 Chr 3:5: Wife 8 of David) | Uriah the Hittite (Mighty Man of David; 1st Husband of Bathsheba, 2 Sam 11, 23:39) [w2_uriah_hittite] (direct/spouse_of: 2 Sam 11:3: 1st marriage of Bathsheba to Uriah)
+- **Primary Sources:** 2 Samuel 11–12; 1 Chronicles 3:5; Matthew 1:6; Comprehensive Tree PDF p.14
+- **Notes:** Bore David's four surviving Jerusalem sons: Shammua, Shobab, Nathan (Luke 3 line), and Solomon (Matthew 1 line) — named 'wife of Uriah' in Matt 1:6.
+
 ### [w2_caleb_jephunneh] Caleb ben Jephunneh the Kenizzite (Father of Achsah, Num 13; Josh 14)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** Exodus & Conquest (Num 13:6; Josh 14:6–15) | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 18
@@ -25820,6 +26067,17 @@
 - **Offspring (2):** Achsah (Daughter of Caleb; Wife of 1st Judge Othniel, Judg 1:13) [cb_achsah] (direct/parent_of: Josh 15:16: Caleb -> daughter Achsah) | Hur (Son of Caleb ben Hezron & Ephrath; Supported Moses's Hands, Exod 17:10; 1 Chr 2:19) [chr2_hur] (direct/parent_of: 1 Chr 2:19: Caleb + Ephrath -> Hur)
 - **Primary Sources:** Numbers 13:6; Joshua 14:6–15; 1 Chronicles 4:15
 - **Notes:** Companion spy with Joshua who inherited Hebron and gave daughter Achsah to Othniel.
+
+### [prp14_jonah_amittai] Prophet Jonah ben Amittai (+ Widow's Son Tradition)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 8th Century BCE | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 18
+- **Role / Title:** Galilean Prophet of Gath-hepher & Nineveh Envoy
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) -> Prophet Jonah ben Amittai (+ Widow's Son Tradition)
+- **Parents (1):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (expansion/parent_of: Zarephath / Galilean Prophetic Cycle)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** The Lives of the Prophets (SBLMS1 / C.C. Torrey)
+- **Notes:** Lives of the Prophets connects Jonah to the widow of Zarephath, Elijah's ministry, and Tyre/Nineveh.
 
 ### [jdg_shamgar] 3. Judge Shamgar (son of Anath)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -26000,6 +26258,18 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** 1 Kings 3:1, 9:16; Comprehensive Tree PDF p.14
 - **Notes:** Daughter of 21st-Dynasty Pharaoh Siamun wed to King Solomon; brought Gezer as dowry.
+
+### [prp14_obadiah_shechem] Prophet Obadiah of Bethacharam near Shechem
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 9th Century BCE | **Generation Tier:** 16 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Third Captain Under Elijah & Disciple Prophet of Shechem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) -> Prophet Obadiah of Bethacharam near Shechem
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (expansion/contemporary_of: Carmel Disciple Tradition (SBLMS1))
+- **Primary Sources:** The Lives of the Prophets (SBLMS1 / C.C. Torrey)
+- **Notes:** Identified in SBLMS1 as the third captain spared by Elijah on Carmel who later prophesied against Edom.
 
 ### [cb_seila_jephthah] Seila (Daughter of Judge Jephthah, Judg 11:34; Named 'Seila' in Pseudo-Philo Ch. 40)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -26203,6 +26473,17 @@
 - **Primary Sources:** 1 Samuel 31:2; 1 Chronicles 8:33
 - **Notes:** Slain beside Saul and Jonathan at Mount Gilboa.
 
+### [w2m60_queen_berenice2_judea] Queen Berenice II of Chalcis & Judea (Acts 25–26)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 28–post 81 CE | **Generation Tier:** 16 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** Herodian Princess; Daughter of King Herod Agrippa I & Sister of Agrippa II
+- **Alt / Cognate Names:** Julia Berenice; Queen Berenice
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> King Herod I the Great (37-4 BCE) -> Prince Aristobulus IV (Son of Herod & Mariamne I, d. 7 BCE) -> King Herod Agrippa I (King of All Judea 41–44 CE, Acts 12) -> Queen Berenice II of Chalcis & Judea (Acts 25–26)
+- **Parents (1):** King Herod Agrippa I (King of All Judea 41–44 CE, Acts 12) [bib16_her_10_king_herod_agrippa_i_acts_12] (direct/parent_of: father of Queen Berenice II (Acts 25-26))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Judea from Cyrus to Titus (1899); Acts 25:13, 23; Josephus Ant. XIX-XX & Tacitus
+- **Notes:** Bridges the late Herodian monarchy (Chalcis, Cilicia) and Roman Flavian court history.
+
 ### [w2_joab] General Joab (Son of Zeruiah; Commander of Israel's Armies, 1 Chr 2:16)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** c. 1010–970 BCE (2 Sam 8:16; 1 Chr 2:16) | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 20
@@ -26346,17 +26627,6 @@
 - **Primary Sources:** Exodus 31:2–6; 1 Chronicles 2:20
 - **Notes:** Filled with the Spirit of God to craft the Ark and Tabernacle.
 
-### [prp14_jonah_amittai] Prophet Jonah ben Amittai (+ Widow's Son Tradition)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 8th Century BCE | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 21
-- **Role / Title:** Galilean Prophet of Gath-hepher & Nineveh Envoy
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) -> Prophet Jonah ben Amittai (+ Widow's Son Tradition)
-- **Parents (1):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (expansion/parent_of: Zarephath / Galilean Prophetic Cycle)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** The Lives of the Prophets (SBLMS1 / C.C. Torrey)
-- **Notes:** Lives of the Prophets connects Jonah to the widow of Zarephath, Elijah's ministry, and Tyre/Nineveh.
-
 ### [jdg2_ahitub_eli] Ahitub ben Phinehas (1 Sam 14:3, 22:9)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 11th c. BCE (1 Sam 14:3) | **Generation Tier:** 16 | **Major Landmark:** No | **Steps From Adam:** 21
@@ -26422,18 +26692,6 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** 2 Samuel 21:21; 1 Chronicles 20:7
 - **Notes:** Son of David's brother Shimea; slew the six-fingered giant of Gath.
-
-### [prp14_obadiah_shechem] Prophet Obadiah of Bethacharam near Shechem
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 9th Century BCE | **Generation Tier:** 16 | **Major Landmark:** No | **Steps From Adam:** 21
-- **Role / Title:** Third Captain Under Elijah & Disciple Prophet of Shechem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) -> Prophet Obadiah of Bethacharam near Shechem
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (expansion/contemporary_of: Carmel Disciple Tradition (SBLMS1))
-- **Primary Sources:** The Lives of the Prophets (SBLMS1 / C.C. Torrey)
-- **Notes:** Identified in SBLMS1 as the third captain spared by Elijah on Carmel who later prophesied against Edom.
 
 ### [jdg2_ahimelech] High Priest Ahimelech of Nob (Who Sheltered David, 1 Sam 21–22)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -26601,6 +26859,18 @@
 - **Dynastic / Office Predecessors (1):** High Priest Simon I the Just (Shimon ha-Tzaddik) [bib59_simon_the_just] (expansion/successor_of: Zadokite-Oniad high priestly succession to Leontopolis)
 - **Primary Sources:** 2 Maccabees 3-4; Josephus Ant. XII-XIII & War VII; Prideaux (Vol. 2, 1858)
 - **Notes:** Descendant line of Simon the Just establishing the Second Temple diaspora sanctuary at Leontopolis under Ptolemy VI.
+
+### [w2m60_tobiads_joseph_hyrcanus] Joseph ben Tobiah & Hyrcanus the Tobiad (Iraq al-Amir)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 240–175 BCE | **Generation Tier:** 16 | **Major Landmark:** No | **Steps From Adam:** 31
+- **Role / Title:** Ptolemaic Tax-Farmers of Coele-Syria Allied with High Priest Onias II & Simon II
+- **Alt / Cognate Names:** Tobiads; Hyrcanus of Tyrus
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Levi -> Kohath -> Amram -> Aaron (High Priest) -> High Priest Zadok I (David & Solomon's High Priest, 1 Chr 6:8) -> First Temple High Priests (Dutripon p. 23, #4–34): Abishua → Bukki → Uzzi → Zadok → Ahimaaz → Jehoiada → Hilkiah → Seraiah -> Ezra the Priest & Scribe (ben Seraiah, Ezra 7:1–5) -> Post-Exilic High Priestly Restoration Covenant (Jeshua → Jaddua) -> High Priest Jeshua (Joshua) ben Jehozadak (c. 538–490 BCE) -> High Priest Joiakim ben Jeshua (Neh 12:10, 12) -> High Priest Eliashib ben Joiakim (Nehemiah Era, Neh 3:1, 12:10) -> High Priest Joiada ben Eliashib (Neh 12:10–11) -> High Priest Johanan / Jonathan ben Joiada (Neh 12:11, 22; Elephantine Papyri!) -> High Priest Jaddua (Met Alexander the Great, 332 BCE) -> High Priest Onias I (Son of Jaddua, c. 320–290 BCE) -> High Priest Simon I the Just (Shimon ha-Tzaddik) -> Joseph ben Tobiah & Hyrcanus the Tobiad (Iraq al-Amir)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** High Priest Simon I the Just (Shimon ha-Tzaddik) [bib59_simon_the_just] (cognate/contemporary_of: Oniad-Tobiad Second Temple kinship & tax-farm alliance)
+- **Primary Sources:** Judea from Cyrus to Titus (1899); Josephus Ant. XII.4; Zenon Papyri
+- **Notes:** Transjordanian aristocratic family intertwined with Second Temple high priesthood before the Maccabean Revolt.
 
 ### [isr_ethbaal_sidon] King Ethbaal / Ithobaal I of Sidon & Tyre (Father of Queen Jezebel, 1 Kgs 16:31)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -26775,6 +27045,20 @@
 - **Primary Sources:** 2 Kings 15:33, 18:2, 21:1; 2 Chronicles 28:7; Comprehensive Tree PDF p.15
 - **Notes:** Jerusha (dau. of Zadok), Abi/Abijah (mother of Hezekiah), and Hephzibah (wife of Hezekiah, mother of Manasseh).
 
+### [kg_i3_omri_ahab] 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** Northern Kingdom of Israel (885-874 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Monarch of Northern Israel
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE)
+- **Parents (1):** Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido [cls_tyre_royal_line] (direct/parent_of: Ethbaal I of Tyre is father of Queen Jezebel (wife of King Ahab, 1 Kgs 16:31))
+- **Offspring (3):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (expansion/parent_of: Elijah ministers during House of Ahab) | Queen Athaliah (Daughter of Ahab & Jezebel; Queen of Judah 841–835 BCE) [cb_q_athaliah] (direct/parent_of: 2 Kgs 8:26: daughter of Ahab & Jezebel) | 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) [isr_ahab] (direct/parent_of: 1 Kgs 16:29: Omri -> King Ahab)
+- **Dynastic / Office Predecessors (1):** 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) [isr_zimri] (expansion/successor_of: Northern Israel dynastic succession (1-2 Kings))
+- **Spouses / Consorts (1):** Zeruah (Widow Mother of Jeroboam I, 1 Kgs 11:26) & Queen Jezebel (Daughter of Ethbaal of Sidon; Wife of Ahab) [cb_q_zeruah_jezebel] (direct/spouse_of: 1 Kgs 16:31: Queen Jezebel wife of Ahab)
+- **Allies, Rivals & Contemporaries (2):** 102. Shalmaneser III (35 yrs — Black Obelisk of Jehu & Battle of Qarqar!) [akl_102_shalmaneser3] (cognate/foe_or_ally_of: Battle of Qarqar (853 BCE) — Kurkh Monolith names 'Ahab the Israelite') | Assyrian Eponym Canon Synchronisms (George Smith 1875): Shalmaneser III (↔ Ahab & Jehu), Tiglath-Pileser III (↔ Uzziah/Menahem/Ahaz) & Sargon II (722 BCE Samaria) [asm_smith_eponym_canon] (cognate/contemporary_of: Shalmaneser III Kurkh Monolith / Eponym Canon synchronizes 853 BCE Battle of Qarqar with Ahab of Israel)
+- **Primary Sources:** 1-2 Kings; Adam2Jesus Chart
+- **Notes:** Founder of Samaria ('Bit-Humria' in Assyrian records & Mesha Stele); father of King Ahab.
+
 ### [kg_j13_jehoiachin] Jehoiachin / Jeconiah (19th King of Judah, 598–597 BCE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** Kingdom of Judah (598-560 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 16
@@ -26901,6 +27185,17 @@
 - **Primary Sources:** 2 Kings 21:19, 22:1; Comprehensive Tree PDF p.15
 - **Notes:** Mothers of late-7th-century Kings Amon and reforming King Josiah.
 
+### [bib16_deut_raguel_edna] Raguel (+ Wife Edna; Kinsmen at Ecbatana, Tobit 7:2)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 7th c. BCE (Ecbatana / Media — Tobit 7) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Parents of Sarah Wife of Tobias
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Naphtali -> Raguel (+ Wife Edna; Kinsmen at Ecbatana, Tobit 7:2)
+- **Parents (1):** Naphtali [tri_naphtali] (expansion/parent_of: Tribe of Naphtali exiles at Ecbatana (Tobit 1:1, 7:2))
+- **Offspring (1):** Sarah (Daughter of Raguel & Edna; Wife of Tobias, Tobit 3:7) [bib16_deut_sarah_raguel] (direct/parent_of: Raguel & Edna -> Sarah)
+- **Primary Sources:** Book of Tobit 7:2–14
+- **Notes:** Pious Naphtalite relatives of Tobit residing in Ecbatana.
+
 ### [pro2_shear_jashub] Shear-jashub (Elder Son of Prophet Isaiah, Isa 7:3)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 8th c. BCE (Isa 7:3) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -26925,6 +27220,19 @@
 - **Primary Sources:** 1-2 Kings; Adam2Jesus Chart
 - **Notes:** First King of the Northern Kingdom of Israel (10 tribes); sheltered earlier by Pharaoh Shishak in Egypt.
 
+### [isr_ahab] 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 17
+- **Role / Title:** Monarch / Royal of Northern Israel
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith)
+- **Parents (1):** 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) [kg_i3_omri_ahab] (direct/parent_of: 1 Kgs 16:29: Omri -> King Ahab)
+- **Offspring (3):** 8. King Ahaziah of Israel (Son of Ahab & Jezebel, 853–852 BCE) [isr_ahaziah] (direct/parent_of: 1 Kgs 22:51: Ahab -> Ahaziah) | 9. King Joram / Jehoram of Israel (Son of Ahab & Jezebel, 852–841 BCE) [isr_joram] (direct/parent_of: 2 Kgs 3:1: Ahab -> Joram) | Queen Athaliah (Daughter of Ahab & Jezebel; Queen of Judah 841–835 BCE) [cb_q_athaliah] (direct/parent_of: 2 Kgs 8:26: Father Ahab -> Queen Athaliah of Judah)
+- **Dynastic / Office Successors (1):** 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) [kg_i4_jehu] (expansion/successor_of: Northern Israel dynastic succession (1-2 Kings))
+- **Spouses / Consorts (1):** Queen Jezebel of Israel (Daughter of Ethbaal; Wife of Ahab, 1 Kgs 16:31) [isr_jezebel] (direct/spouse_of: 1 Kgs 16:31: Marriage of Ahab & Queen Jezebel)
+- **Primary Sources:** 1–2 Kings
+- **Notes:** 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith).
+
 ### [kg_j11_josiah] King Josiah (16th King of Judah, 640–609 BCE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** Kingdom of Judah (640-609 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 17
@@ -26948,6 +27256,18 @@
 - **Spouses / Consorts (1):** High Priest Jehoiada (+ Princess Jehosheba; Protector of King Joash, 2 Kgs 11; 2 Chr 23) [pri2_jehoiada] (direct/spouse_of: 2 Chr 22:11: Marriage of Jehoiada & Princess Jehosheba)
 - **Primary Sources:** 2 Kings 11:2; 2 Chronicles 22:11; Comprehensive Tree PDF p.15
 - **Notes:** Hid infant nephew Joash in the Temple for six years with her husband High Priest Jehoiada to preserve the House of David.
+
+### [pro_elijah_elisha] Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 9th c. BCE (1-2 Kings) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 17
+- **Role / Title:** Prophet Opposing House of Ahab & Baal
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2)
+- **Parents (1):** 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) [kg_i3_omri_ahab] (expansion/parent_of: Elijah ministers during House of Ahab)
+- **Offspring (2):** Prophet Elisha ben Shaphat of Abel-meholah (1 Kgs 19:16; 2 Kgs 2–13) [pro2_elisha] (direct/parent_of: 2 Kgs 2: Spiritual succession Elijah -> Elisha) | Prophet Jonah ben Amittai (+ Widow's Son Tradition) [prp14_jonah_amittai] (expansion/parent_of: Zarephath / Galilean Prophetic Cycle)
+- **Allies, Rivals & Contemporaries (2):** Prophet Obadiah of Bethacharam near Shechem [prp14_obadiah_shechem] (expansion/contemporary_of: Carmel Disciple Tradition (SBLMS1)) | Court Prophets Nathan, Ahijah the Shilonite & Azariah ben Oded [prp14_nathan_ahijah_azariah] (expansion/contemporary_of: Earlier Monarchic Prophets (Lives Ch. 17-20))
+- **Primary Sources:** 1 Kings 17-22; 2 Kings 1-2; Adam2Jesus Chart
+- **Notes:** Confronted Ahab & Jezebel on Mt. Carmel and ascended in a whirlwind before Elisha.
 
 ### [isr_elah] 4. King Elah ben Baasha (886–885 BCE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27042,6 +27362,18 @@
 - **Primary Sources:** 2 Kings 12:1; 2 Chronicles 24:1
 - **Notes:** Wife of Ahaziah and mother of King Joash.
 
+### [bib16_deut_sarah_raguel] Sarah (Daughter of Raguel & Edna; Wife of Tobias, Tobit 3:7)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 7th c. BCE (Ecbatana — Tobit 3:7, 7:13) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Wife of Tobias
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Naphtali -> Raguel (+ Wife Edna; Kinsmen at Ecbatana, Tobit 7:2) -> Sarah (Daughter of Raguel & Edna; Wife of Tobias, Tobit 3:7)
+- **Parents (1):** Raguel (+ Wife Edna; Kinsmen at Ecbatana, Tobit 7:2) [bib16_deut_raguel_edna] (direct/parent_of: Raguel & Edna -> Sarah)
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** Tobias (Son of Tobit & Anna; Husband of Sarah bat Raguel, Tobit 6–8) [bib16_deut_tobias] (direct/spouse_of: Marriage of Tobias & Sarah bat Raguel (Tobit 7:13))
+- **Primary Sources:** Book of Tobit 3:7–17, 7:13
+- **Notes:** Daughter of Raguel and Edna who bore seven sons to Tobias.
+
 ### [bib16_deut_tobiel] Tobiel (Grandfather of Tobias, Tribe of Naphtali; Tobit 1:1)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 8th c. BCE (Thisbe in Galilee — Tobit 1:1) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -27052,6 +27384,19 @@
 - **Offspring (1):** Tobit (+ Wife Anna; Exiled to Nineveh Under Shalmaneser, Tobit 1) [bib16_deut_01_tobit_tobias_sarah_bat_rague] (direct/parent_of: Tobit 1:1: Tobiel -> Tobit)
 - **Primary Sources:** Tobit 1:1
 - **Notes:** Ancestor of Tobit in the Tribe of Naphtali (descended from Ananiel -> Aduel -> Gabael -> Raphael -> Raguel -> Asiel -> Jahzeel).
+
+### [kg_i4_jehu] 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** Northern Kingdom of Israel (841-814 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 18
+- **Role / Title:** Monarch of Northern Israel
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk)
+- **Parents (1):** 102. Shalmaneser III (35 yrs — Black Obelisk of Jehu & Battle of Qarqar!) [akl_102_shalmaneser3] (cognate/parent_of: Black Obelisk of Shalmaneser III (841 BCE) depicts King Jehu of Israel)
+- **Offspring (3):** Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) [pro_minor_prophets] (expansion/parent_of: Hosea ministers during Jeroboam II's era) | 11. King Jehoahaz ben Jehu (814–798 BCE) [isr_jehoahaz] (direct/parent_of: 2 Kgs 13:1: Jehu -> Jehoahaz) | Prophet Amos of Tekoa (760–750 BCE) [pro2_amos] (expansion/parent_of: Amos 1:1: Prophet Amos under Jeroboam II)
+- **Dynastic / Office Predecessors (1):** 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) [isr_ahab] (expansion/successor_of: Northern Israel dynastic succession (1-2 Kings))
+- **Allies, Rivals & Contemporaries (1):** Assyrian Eponym Canon Synchronisms (George Smith 1875): Shalmaneser III (↔ Ahab & Jehu), Tiglath-Pileser III (↔ Uzziah/Menahem/Ahaz) & Sargon II (722 BCE Samaria) [asm_smith_eponym_canon] (cognate/contemporary_of: Black Obelisk & Eponym Canon record tribute of Jehu ('Son of Omri') to Shalmaneser III)
+- **Primary Sources:** 1-2 Kings; Adam2Jesus Chart
+- **Notes:** Anointed by Elisha's prophet; bowed on Shalmaneser III's Black Obelisk ('Yaua son of Omri'); founded 5-king Jehu dynasty.
 
 ### [jud_rehoboam_josiah] Davidic Monarchs of Judah Hub (Solomon → Zerubbabel)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27075,6 +27420,17 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** 2 Kings 24:17–25:7; Jeremiah 39
 - **Notes:** Third son of Josiah (& Hamutal); blinded and deported when Nebuchadnezzar II destroyed Jerusalem in 586 BCE.
+
+### [pro2_elisha] Prophet Elisha ben Shaphat of Abel-meholah (1 Kgs 19:16; 2 Kgs 2–13)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 850–800 BCE (1 Kgs 19; 2 Kgs 2–13) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 18
+- **Role / Title:** Successor of Elijah
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) -> Prophet Elisha ben Shaphat of Abel-meholah (1 Kgs 19:16; 2 Kgs 2–13)
+- **Parents (1):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (direct/parent_of: 2 Kgs 2: Spiritual succession Elijah -> Elisha)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** 1 Kings 19:16; 2 Kings 2–13
+- **Notes:** Received Elijah's double portion; anointed Jehu of Israel and Hazael of Damascus.
 
 ### [bib16_deut_01_tobit_tobias_sarah_bat_rague] Tobit (+ Wife Anna; Exiled to Nineveh Under Shalmaneser, Tobit 1)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27320,20 +27676,6 @@
 - **Primary Sources:** 1 Kings 11:26, 16:31; Comprehensive Tree PDF p.15
 - **Notes:** Zeruah, mother of Israel's first northern king Jeroboam I, and Phoenician princess Jezebel, wife of Ahab.
 
-### [kg_i3_omri_ahab] 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Northern Kingdom of Israel (885-874 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 19
-- **Role / Title:** Monarch of Northern Israel
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE)
-- **Parents (1):** Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido [cls_tyre_royal_line] (direct/parent_of: Ethbaal I of Tyre is father of Queen Jezebel (wife of King Ahab, 1 Kgs 16:31))
-- **Offspring (3):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (expansion/parent_of: Elijah ministers during House of Ahab) | Queen Athaliah (Daughter of Ahab & Jezebel; Queen of Judah 841–835 BCE) [cb_q_athaliah] (direct/parent_of: 2 Kgs 8:26: daughter of Ahab & Jezebel) | 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) [isr_ahab] (direct/parent_of: 1 Kgs 16:29: Omri -> King Ahab)
-- **Dynastic / Office Predecessors (1):** 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) [isr_zimri] (expansion/successor_of: Northern Israel dynastic succession (1-2 Kings))
-- **Spouses / Consorts (1):** Zeruah (Widow Mother of Jeroboam I, 1 Kgs 11:26) & Queen Jezebel (Daughter of Ethbaal of Sidon; Wife of Ahab) [cb_q_zeruah_jezebel] (direct/spouse_of: 1 Kgs 16:31: Queen Jezebel wife of Ahab)
-- **Allies, Rivals & Contemporaries (2):** 102. Shalmaneser III (35 yrs — Black Obelisk of Jehu & Battle of Qarqar!) [akl_102_shalmaneser3] (cognate/foe_or_ally_of: Battle of Qarqar (853 BCE) — Kurkh Monolith names 'Ahab the Israelite') | Assyrian Eponym Canon Synchronisms (George Smith 1875): Shalmaneser III (↔ Ahab & Jehu), Tiglath-Pileser III (↔ Uzziah/Menahem/Ahaz) & Sargon II (722 BCE Samaria) [asm_smith_eponym_canon] (cognate/contemporary_of: Shalmaneser III Kurkh Monolith / Eponym Canon synchronizes 853 BCE Battle of Qarqar with Ahab of Israel)
-- **Primary Sources:** 1-2 Kings; Adam2Jesus Chart
-- **Notes:** Founder of Samaria ('Bit-Humria' in Assyrian records & Mesha Stele); father of King Ahab.
-
 ### [pro_daniel_nehemiah] Prophet Daniel / Belteshazzar (Babylon & Susa, Dan 1–12)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 6th c. BCE (Babylon & Persia) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 19
@@ -27345,6 +27687,17 @@
 - **Dynastic / Office Successors (1):** Prophets Haggai, Zechariah & Malachi (Restored Temple Trio) [prp14_haggai_zechariah_malachi] (expansion/successor_of: Post-Exilic Restoration Prophets)
 - **Primary Sources:** Book of Daniel; Adam2Jesus Chart
 - **Notes:** Exiled royal Judean youth who interpreted Nebuchadnezzar's and Belshazzar's visions and served into Cyrus's reign.
+
+### [isr_jehoahaz] 11. King Jehoahaz ben Jehu (814–798 BCE)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** Monarch / Royal of Northern Israel
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE)
+- **Parents (1):** 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) [kg_i4_jehu] (direct/parent_of: 2 Kgs 13:1: Jehu -> Jehoahaz)
+- **Offspring (1):** 12. King Jehoash / Joash of Israel (798–782 BCE) [isr_jehoash] (direct/parent_of: 2 Kgs 13:10: Jehoahaz -> Jehoash)
+- **Primary Sources:** 1–2 Kings
+- **Notes:** 11. King Jehoahaz ben Jehu (814–798 BCE).
 
 ### [kg_j2_abijah] Abijah / Abijam (2nd King of Judah)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27400,6 +27753,18 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Book of Habakkuk
 - **Notes:** Prophesied on the eve of the Neo-Babylonian rise.
+
+### [pro_minor_prophets] Prophet Hosea ben Beeri (+ Gomer, Hos 1:1)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 8th c. BCE (Northern Israel) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** First of the Twelve Minor Prophets
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> Prophet Hosea ben Beeri (+ Gomer, Hos 1:1)
+- **Parents (1):** 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) [kg_i4_jehu] (expansion/parent_of: Hosea ministers during Jeroboam II's era)
+- **Offspring (1):** Prophets' Families: Isaiah's Prophetess Wife (→ Shear-jashub & Maher-shalal-hash-baz); Hosea + Gomer bat Diblaim (→ Jezreel, Lo-ruhamah (F), Lo-ammi) [cb_isaiah_hosea_families] (direct/parent_of: Hos 1: Gomer -> Jezreel, Lo-ruhamah, Lo-ammi)
+- **Spouses / Consorts (1):** Gomer bat Diblaim (Wife of Prophet Hosea, Hos 1:3) [pro2_gomer] (direct/spouse_of: Hos 1:3: Marriage of Hosea & Gomer)
+- **Primary Sources:** Hosea 1–14; Adam2Jesus Chart
+- **Notes:** Prophesied during Jeroboam II's reign; married Gomer bat Diblaim.
 
 ### [qm_jecoliah] Queen Jecoliah of Jerusalem (Mother of King Uzziah, 2 Kgs 15:2)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27461,31 +27826,6 @@
 - **Primary Sources:** 1-2 Kings; 1-2 Chronicles; Adam2Jesus Chart
 - **Notes:** 52-year reign attested in Aramaic Uzziah tablet; father of King Jotham.
 
-### [isr_ahab] 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 20
-- **Role / Title:** Monarch / Royal of Northern Israel
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith)
-- **Parents (1):** 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) [kg_i3_omri_ahab] (direct/parent_of: 1 Kgs 16:29: Omri -> King Ahab)
-- **Offspring (3):** 8. King Ahaziah of Israel (Son of Ahab & Jezebel, 853–852 BCE) [isr_ahaziah] (direct/parent_of: 1 Kgs 22:51: Ahab -> Ahaziah) | 9. King Joram / Jehoram of Israel (Son of Ahab & Jezebel, 852–841 BCE) [isr_joram] (direct/parent_of: 2 Kgs 3:1: Ahab -> Joram) | Queen Athaliah (Daughter of Ahab & Jezebel; Queen of Judah 841–835 BCE) [cb_q_athaliah] (direct/parent_of: 2 Kgs 8:26: Father Ahab -> Queen Athaliah of Judah)
-- **Dynastic / Office Successors (1):** 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) [kg_i4_jehu] (expansion/successor_of: Northern Israel dynastic succession (1-2 Kings))
-- **Spouses / Consorts (1):** Queen Jezebel of Israel (Daughter of Ethbaal; Wife of Ahab, 1 Kgs 16:31) [isr_jezebel] (direct/spouse_of: 1 Kgs 16:31: Marriage of Ahab & Queen Jezebel)
-- **Primary Sources:** 1–2 Kings
-- **Notes:** 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith).
-
-### [pro_elijah_elisha] Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 9th c. BCE (1-2 Kings) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 20
-- **Role / Title:** Prophet Opposing House of Ahab & Baal
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2)
-- **Parents (1):** 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) [kg_i3_omri_ahab] (expansion/parent_of: Elijah ministers during House of Ahab)
-- **Offspring (2):** Prophet Elisha ben Shaphat of Abel-meholah (1 Kgs 19:16; 2 Kgs 2–13) [pro2_elisha] (direct/parent_of: 2 Kgs 2: Spiritual succession Elijah -> Elisha) | Prophet Jonah ben Amittai (+ Widow's Son Tradition) [prp14_jonah_amittai] (expansion/parent_of: Zarephath / Galilean Prophetic Cycle)
-- **Allies, Rivals & Contemporaries (2):** Prophet Obadiah of Bethacharam near Shechem [prp14_obadiah_shechem] (expansion/contemporary_of: Carmel Disciple Tradition (SBLMS1)) | Court Prophets Nathan, Ahijah the Shilonite & Azariah ben Oded [prp14_nathan_ahijah_azariah] (expansion/contemporary_of: Earlier Monarchic Prophets (Lives Ch. 17-20))
-- **Primary Sources:** 1 Kings 17-22; 2 Kings 1-2; Adam2Jesus Chart
-- **Notes:** Confronted Ahab & Jezebel on Mt. Carmel and ascended in a whirlwind before Elisha.
-
 ### [pro2_ezekiel] Prophet Ezekiel ben Buzi (Zadokite Priest Exiled to Tel-abib, Ezek 1:3)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 593–571 BCE (Babylon — Ezek 1:1–3) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 20
@@ -27521,6 +27861,17 @@
 - **Primary Sources:** The Lives of the Prophets (SBLMS1 / C.C. Torrey)
 - **Notes:** Lives of the Prophets places Haggai's burial near the priests, Zechariah ben Berechiah beside him, and Malachi at Sofa in Zebulun.
 
+### [isr_jehoash] 12. King Jehoash / Joash of Israel (798–782 BCE)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 20
+- **Role / Title:** Monarch / Royal of Northern Israel
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE)
+- **Parents (1):** 11. King Jehoahaz ben Jehu (814–798 BCE) [isr_jehoahaz] (direct/parent_of: 2 Kgs 13:10: Jehoahaz -> Jehoash)
+- **Offspring (1):** 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) [isr_jeroboam2] (direct/parent_of: 2 Kgs 14:23: Jehoash -> Jeroboam II)
+- **Primary Sources:** 1–2 Kings
+- **Notes:** 12. King Jehoash / Joash of Israel (798–782 BCE).
+
 ### [w2_abihail_esther] Abihail (Uncle of Mordecai & Father of Queen Esther, Esth 2:15)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 5th c. BCE (Esther 2:15, 9:29) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 20
@@ -27554,6 +27905,18 @@
 - **Offspring (1):** Ezra the Priest & Scribe (ben Seraiah, Ezra 7:1–5) [pri_ezra_jaddua] (direct/parent_of: Hilkiah -> Seraiah -> Jehozadak -> Jeshua)
 - **Primary Sources:** Dutripon Bibliorum Sacrorum Concordantiae (p. 23); 1 Chronicles 6:4-15; Josephus Antiquities X.8
 - **Notes:** Dutripon's Tabula Pontificum apud Judaeos harmonizes Chronicles, Josephus & Eusebius across all 34 pre-exilic High Priests, including Jehoiada (who sheltered young King Joash from Queen Athaliah) and Hilkiah (who discovered the Book of the Law under King Josiah).
+
+### [pro2_gomer] Gomer bat Diblaim (Wife of Prophet Hosea, Hos 1:3)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 8th c. BCE (Hosea 1:3) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 20
+- **Role / Title:** Wife of Hosea & Mother of Jezreel, Lo-ruhamah & Lo-ammi
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) -> Gomer bat Diblaim (Wife of Prophet Hosea, Hos 1:3)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) [pro_minor_prophets] (direct/spouse_of: Hos 1:3: Marriage of Hosea & Gomer)
+- **Primary Sources:** Hosea 1:2–9
+- **Notes:** Mother of three prophetic-sign children with Hosea.
 
 ### [kg2_jotham] King Jotham of Judah (11th King, 750–735 BCE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27590,6 +27953,18 @@
 - **Primary Sources:** 1 Chronicles 8:35–40, 9:41–44
 - **Notes:** Continues Jonathan's royal line through Ahaz -> Jehoaddah -> Alemeth/Azmaveth/Zimri -> Moza -> Binea -> Raphah -> Eleasah -> Azel -> Eshek -> Ulam.
 
+### [cb_isaiah_hosea_families] Prophets' Families: Isaiah's Prophetess Wife (→ Shear-jashub & Maher-shalal-hash-baz); Hosea + Gomer bat Diblaim (→ Jezreel, Lo-ruhamah (F), Lo-ammi)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 8th c. BCE (Isa 7–8; Hos 1) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 20
+- **Role / Title:** Named & Symbolic Households of OT Prophets
+- **Alt / Cognate Names:** Gomer bat Diblaim; Lo-ruhamah; Shear-jashub
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) -> Prophets' Families: Isaiah's Prophetess Wife (→ Shear-jashub & Maher-shalal-hash-baz); Hosea + Gomer bat Diblaim (→ Jezreel, Lo-ruhamah (F), Lo-ammi)
+- **Parents (1):** Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) [pro_minor_prophets] (direct/parent_of: Hos 1: Gomer -> Jezreel, Lo-ruhamah, Lo-ammi)
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** Prophet Isaiah ben Amoz (Royal Court Prophet, Isa 1, 7–8) [pro_isaiah_zephaniah] (direct/spouse_of: Isa 7:3, 8:3: Isaiah's wife & sons)
+- **Primary Sources:** Isaiah 7:3, 8:3; Hosea 1:2–9; Comprehensive Tree PDF p.16
+- **Notes:** Accounts for every member of Isaiah's and Hosea's prophetic households including daughter Lo-ruhamah.
+
 ### [qm_jerusha] Queen Jerusha bat Zadok (Mother of King Jotham, 2 Kgs 15:33)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 8th c. BCE (2 Kgs 15:33) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 20
@@ -27613,30 +27988,16 @@
 - **Primary Sources:** Moses Gaster The Samaritans (1925); O.T. Crane The Samaritan Chronicle / Book of Joshua (1890)
 - **Notes:** The Samaritan Tolidah ('Genealogy') and Arabic Book of Joshua preserve an unbroken High Priestly chain (Shalshaleth ha-Kohanim) descending from Phinehas -> Abisha -> Shisha -> Bahqi -> Uzzi down to the modern Samaritan priesthood at Nablus/Mt. Gerizim.
 
-### [bib16_deut_sarah_raguel] Sarah (Daughter of Raguel & Edna; Wife of Tobias, Tobit 3:7)
+### [isr_jeroboam2] 13. King Jeroboam II of Israel (793–753 BCE; Amos Era)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 7th c. BCE (Ecbatana — Tobit 3:7, 7:13) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 20
-- **Role / Title:** Wife of Tobias
+- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 21
+- **Role / Title:** Monarch / Royal of Northern Israel
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Asher -> Deuterocanonical & Vulgate Households (Dutripon pp. 10-15): Tobit & Tobias (+ Sarah bat Raguel), Judith of Bethulia, Susanna, Eleazar & 7 Maccabean Martyrs, Ben Sira & Prophetesses Huldah & Anna -> Tobiel (Grandfather of Tobias, Tribe of Naphtali; Tobit 1:1) -> Tobit (+ Wife Anna; Exiled to Nineveh Under Shalmaneser, Tobit 1) -> Tobias (Son of Tobit & Anna; Husband of Sarah bat Raguel, Tobit 6–8) -> Sarah (Daughter of Raguel & Edna; Wife of Tobias, Tobit 3:7)
-- **Parents (1):** Raguel (+ Wife Edna; Kinsmen at Ecbatana, Tobit 7:2) [bib16_deut_raguel_edna] (direct/parent_of: Raguel & Edna -> Sarah)
-- **Offspring (0):** None / Terminal Leaf
-- **Spouses / Consorts (1):** Tobias (Son of Tobit & Anna; Husband of Sarah bat Raguel, Tobit 6–8) [bib16_deut_tobias] (direct/spouse_of: Marriage of Tobias & Sarah bat Raguel (Tobit 7:13))
-- **Primary Sources:** Book of Tobit 3:7–17, 7:13
-- **Notes:** Daughter of Raguel and Edna who bore seven sons to Tobias.
-
-### [kg_i4_jehu] 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Northern Kingdom of Israel (841-814 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 21
-- **Role / Title:** Monarch of Northern Israel
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk)
-- **Parents (1):** 102. Shalmaneser III (35 yrs — Black Obelisk of Jehu & Battle of Qarqar!) [akl_102_shalmaneser3] (cognate/parent_of: Black Obelisk of Shalmaneser III (841 BCE) depicts King Jehu of Israel)
-- **Offspring (3):** Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) [pro_minor_prophets] (expansion/parent_of: Hosea ministers during Jeroboam II's era) | 11. King Jehoahaz ben Jehu (814–798 BCE) [isr_jehoahaz] (direct/parent_of: 2 Kgs 13:1: Jehu -> Jehoahaz) | Prophet Amos of Tekoa (760–750 BCE) [pro2_amos] (expansion/parent_of: Amos 1:1: Prophet Amos under Jeroboam II)
-- **Dynastic / Office Predecessors (1):** 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) [isr_ahab] (expansion/successor_of: Northern Israel dynastic succession (1-2 Kings))
-- **Allies, Rivals & Contemporaries (1):** Assyrian Eponym Canon Synchronisms (George Smith 1875): Shalmaneser III (↔ Ahab & Jehu), Tiglath-Pileser III (↔ Uzziah/Menahem/Ahaz) & Sargon II (722 BCE Samaria) [asm_smith_eponym_canon] (cognate/contemporary_of: Black Obelisk & Eponym Canon record tribute of Jehu ('Son of Omri') to Shalmaneser III)
-- **Primary Sources:** 1-2 Kings; Adam2Jesus Chart
-- **Notes:** Anointed by Elisha's prophet; bowed on Shalmaneser III's Black Obelisk ('Yaua son of Omri'); founded 5-king Jehu dynasty.
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era)
+- **Parents (1):** 12. King Jehoash / Joash of Israel (798–782 BCE) [isr_jehoash] (direct/parent_of: 2 Kgs 14:23: Jehoash -> Jeroboam II)
+- **Offspring (1):** 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) [isr_zechariah] (direct/parent_of: 2 Kgs 15:8: Jeroboam II -> Zechariah)
+- **Primary Sources:** 1–2 Kings
+- **Notes:** 13. King Jeroboam II of Israel (793–753 BCE; Amos Era).
 
 ### [pro2_baruch] Baruch ben Neriah (Scribe of Jeremiah; Brother of Seraiah, Jer 36, 51:59)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27662,17 +28023,6 @@
 - **Allies, Rivals & Contemporaries (2):** High Priest Zadok I (David & Solomon's High Priest, 1 Chr 6:8) [pri_eleazar_zadok] (expansion/contemporary_of: Zadokite priestly house -> Ezra the Scribe) | High Priest Seraiah ben Azariah (Slain at Riblah, 586 BCE; 2 Kgs 25:18; 1 Chr 6:14) [pri2_seraiah] (direct/contemporary_of: Ezra 7:1: Seraiah -> Ezra the Scribe)
 - **Primary Sources:** Ezra 7:1–10; Nehemiah 8
 - **Notes:** Direct son/descendant of First Temple High Priest Seraiah (Ezra 7:1); commissioned by Artaxerxes I to restore Torah law in Jerusalem.
-
-### [pro2_elisha] Prophet Elisha ben Shaphat of Abel-meholah (1 Kgs 19:16; 2 Kgs 2–13)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** c. 850–800 BCE (1 Kgs 19; 2 Kgs 2–13) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 21
-- **Role / Title:** Successor of Elijah
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) -> Prophet Elisha ben Shaphat of Abel-meholah (1 Kgs 19:16; 2 Kgs 2–13)
-- **Parents (1):** Prophet Elijah the Tishbite (of Gilead, 1 Kgs 17 – 2 Kgs 2) [pro_elijah_elisha] (direct/parent_of: 2 Kgs 2: Spiritual succession Elijah -> Elisha)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** 1 Kings 19:16; 2 Kings 2–13
-- **Notes:** Received Elijah's double portion; anointed Jehu of Israel and Hazael of Damascus.
 
 ### [cb_q_azubah_asa] Azubah (Daughter of Shilhi; Queen of King Asa; Mother of Jehoshaphat, 1 Kgs 22:42)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27731,16 +28081,16 @@
 - **Primary Sources:** Nehemiah 12:10-22; Josephus Antiquities XI.7-8
 - **Notes:** Restoration of the Zadokite High Priesthood at the Second Temple from Jeshua ben Jehozadak down to Jaddua.
 
-### [isr_jehoahaz] 11. King Jehoahaz ben Jehu (814–798 BCE)
+### [isr_zechariah] 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 22
 - **Role / Title:** Monarch / Royal of Northern Israel
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE)
-- **Parents (1):** 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) [kg_i4_jehu] (direct/parent_of: 2 Kgs 13:1: Jehu -> Jehoahaz)
-- **Offspring (1):** 12. King Jehoash / Joash of Israel (798–782 BCE) [isr_jehoash] (direct/parent_of: 2 Kgs 13:10: Jehoahaz -> Jehoash)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE)
+- **Parents (1):** 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) [isr_jeroboam2] (direct/parent_of: 2 Kgs 15:8: Jeroboam II -> Zechariah)
+- **Offspring (1):** 15. King Shallum ben Jabesh (752 BCE, 1 Month) [isr_shallum] (expansion/parent_of: 2 Kgs 15:13: Shallum slays Zechariah)
 - **Primary Sources:** 1–2 Kings
-- **Notes:** 11. King Jehoahaz ben Jehu (814–798 BCE).
+- **Notes:** 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE).
 
 ### [dav2_azariah_jehosh] Azariah (Son 2 of Jehoshaphat, 2 Chr 21:2)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27797,18 +28147,6 @@
 - **Primary Sources:** 2 Chronicles 21:2
 - **Notes:** Son of King Jehoshaphat.
 
-### [pro_minor_prophets] Prophet Hosea ben Beeri (+ Gomer, Hos 1:1)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 8th c. BCE (Northern Israel) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 22
-- **Role / Title:** First of the Twelve Minor Prophets
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> Prophet Hosea ben Beeri (+ Gomer, Hos 1:1)
-- **Parents (1):** 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) [kg_i4_jehu] (expansion/parent_of: Hosea ministers during Jeroboam II's era)
-- **Offspring (1):** Prophets' Families: Isaiah's Prophetess Wife (→ Shear-jashub & Maher-shalal-hash-baz); Hosea + Gomer bat Diblaim (→ Jezreel, Lo-ruhamah (F), Lo-ammi) [cb_isaiah_hosea_families] (direct/parent_of: Hos 1: Gomer -> Jezreel, Lo-ruhamah, Lo-ammi)
-- **Spouses / Consorts (1):** Gomer bat Diblaim (Wife of Prophet Hosea, Hos 1:3) [pro2_gomer] (direct/spouse_of: Hos 1:3: Marriage of Hosea & Gomer)
-- **Primary Sources:** Hosea 1–14; Adam2Jesus Chart
-- **Notes:** Prophesied during Jeroboam II's reign; married Gomer bat Diblaim.
-
 ### [qm_abi_abijah] Queen Abi / Abijah bat Zechariah (Mother of King Hezekiah, 2 Kgs 18:2)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 8th c. BCE (2 Kgs 18:2; 2 Chr 29:1) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 22
@@ -27854,51 +28192,27 @@
 - **Primary Sources:** Nehemiah 12:10; Ezra 3:2; Haggai 1:1; Josephus Ant. XI
 - **Notes:** Son of Jehozadak; returned from Babylon with Governor Zerubbabel and rebuilt the Second Temple in Jerusalem.
 
-### [isr_jehoash] 12. King Jehoash / Joash of Israel (798–782 BCE)
+### [isr_shallum] 15. King Shallum ben Jabesh (752 BCE, 1 Month)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 23
 - **Role / Title:** Monarch / Royal of Northern Israel
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE)
-- **Parents (1):** 11. King Jehoahaz ben Jehu (814–798 BCE) [isr_jehoahaz] (direct/parent_of: 2 Kgs 13:10: Jehoahaz -> Jehoash)
-- **Offspring (1):** 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) [isr_jeroboam2] (direct/parent_of: 2 Kgs 14:23: Jehoash -> Jeroboam II)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) -> 15. King Shallum ben Jabesh (752 BCE, 1 Month)
+- **Parents (1):** 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) [isr_zechariah] (expansion/parent_of: 2 Kgs 15:13: Shallum slays Zechariah)
+- **Offspring (1):** 16. King Menahem ben Gadi (752–742 BCE) [isr_menahem] (expansion/parent_of: 2 Kgs 15:14: Menahem succeeds Shallum)
 - **Primary Sources:** 1–2 Kings
-- **Notes:** 12. King Jehoash / Joash of Israel (798–782 BCE).
+- **Notes:** 15. King Shallum ben Jabesh (752 BCE, 1 Month).
 
-### [pro2_gomer] Gomer bat Diblaim (Wife of Prophet Hosea, Hos 1:3)
+### [isr_menahem] 16. King Menahem ben Gadi (752–742 BCE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 8th c. BCE (Hosea 1:3) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 23
-- **Role / Title:** Wife of Hosea & Mother of Jezreel, Lo-ruhamah & Lo-ammi
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) -> Gomer bat Diblaim (Wife of Prophet Hosea, Hos 1:3)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Spouses / Consorts (1):** Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) [pro_minor_prophets] (direct/spouse_of: Hos 1:3: Marriage of Hosea & Gomer)
-- **Primary Sources:** Hosea 1:2–9
-- **Notes:** Mother of three prophetic-sign children with Hosea.
-
-### [cb_isaiah_hosea_families] Prophets' Families: Isaiah's Prophetess Wife (→ Shear-jashub & Maher-shalal-hash-baz); Hosea + Gomer bat Diblaim (→ Jezreel, Lo-ruhamah (F), Lo-ammi)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 8th c. BCE (Isa 7–8; Hos 1) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 23
-- **Role / Title:** Named & Symbolic Households of OT Prophets
-- **Alt / Cognate Names:** Gomer bat Diblaim; Lo-ruhamah; Shear-jashub
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) -> Prophets' Families: Isaiah's Prophetess Wife (→ Shear-jashub & Maher-shalal-hash-baz); Hosea + Gomer bat Diblaim (→ Jezreel, Lo-ruhamah (F), Lo-ammi)
-- **Parents (1):** Prophet Hosea ben Beeri (+ Gomer, Hos 1:1) [pro_minor_prophets] (direct/parent_of: Hos 1: Gomer -> Jezreel, Lo-ruhamah, Lo-ammi)
-- **Offspring (0):** None / Terminal Leaf
-- **Spouses / Consorts (1):** Prophet Isaiah ben Amoz (Royal Court Prophet, Isa 1, 7–8) [pro_isaiah_zephaniah] (direct/spouse_of: Isa 7:3, 8:3: Isaiah's wife & sons)
-- **Primary Sources:** Isaiah 7:3, 8:3; Hosea 1:2–9; Comprehensive Tree PDF p.16
-- **Notes:** Accounts for every member of Isaiah's and Hosea's prophetic households including daughter Lo-ruhamah.
-
-### [isr_jeroboam2] 13. King Jeroboam II of Israel (793–753 BCE; Amos Era)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 24
+- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 24
 - **Role / Title:** Monarch / Royal of Northern Israel
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era)
-- **Parents (1):** 12. King Jehoash / Joash of Israel (798–782 BCE) [isr_jehoash] (direct/parent_of: 2 Kgs 14:23: Jehoash -> Jeroboam II)
-- **Offspring (1):** 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) [isr_zechariah] (direct/parent_of: 2 Kgs 15:8: Jeroboam II -> Zechariah)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) -> 15. King Shallum ben Jabesh (752 BCE, 1 Month) -> 16. King Menahem ben Gadi (752–742 BCE)
+- **Parents (1):** 15. King Shallum ben Jabesh (752 BCE, 1 Month) [isr_shallum] (expansion/parent_of: 2 Kgs 15:14: Menahem succeeds Shallum)
+- **Offspring (1):** 17. King Pekahiah ben Menahem (742–740 BCE) [isr_pekahiah] (direct/parent_of: 2 Kgs 15:23: Menahem -> Pekahiah)
 - **Primary Sources:** 1–2 Kings
-- **Notes:** 13. King Jeroboam II of Israel (793–753 BCE; Amos Era).
+- **Notes:** 16. King Menahem ben Gadi (752–742 BCE).
 
 ### [bib16_pri_02_high_priest_joiakim] High Priest Joiakim ben Jeshua (Neh 12:10, 12)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27935,16 +28249,16 @@
 - **Primary Sources:** 1 Chronicles 6:6–15; Dutripon p.23
 - **Notes:** High Priest Jehoiada (+ Princess Jehosheba; Protector of King Joash, 2 Kgs 11; 2 Chr 23).
 
-### [isr_zechariah] 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE)
+### [isr_pekahiah] 17. King Pekahiah ben Menahem (742–740 BCE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 25
 - **Role / Title:** Monarch / Royal of Northern Israel
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE)
-- **Parents (1):** 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) [isr_jeroboam2] (direct/parent_of: 2 Kgs 15:8: Jeroboam II -> Zechariah)
-- **Offspring (1):** 15. King Shallum ben Jabesh (752 BCE, 1 Month) [isr_shallum] (expansion/parent_of: 2 Kgs 15:13: Shallum slays Zechariah)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) -> 15. King Shallum ben Jabesh (752 BCE, 1 Month) -> 16. King Menahem ben Gadi (752–742 BCE) -> 17. King Pekahiah ben Menahem (742–740 BCE)
+- **Parents (1):** 16. King Menahem ben Gadi (752–742 BCE) [isr_menahem] (direct/parent_of: 2 Kgs 15:23: Menahem -> Pekahiah)
+- **Offspring (1):** 18. King Pekah ben Remaliah (740–732 BCE) [isr_pekah] (expansion/parent_of: 2 Kgs 15:25: Pekah slays Pekahiah)
 - **Primary Sources:** 1–2 Kings
-- **Notes:** 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE).
+- **Notes:** 17. King Pekahiah ben Menahem (742–740 BCE).
 
 ### [cb_pri_azariah2_hilkiah] Azariah II → Amariah II → Ahitub II → Zadok II → Shallum → Hilkiah → Azariah III → Seraiah → Jehozadak
 - **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27979,16 +28293,16 @@
 - **Primary Sources:** 1 Chronicles 6:6–15; Dutripon p.23
 - **Notes:** Prophet-Priest Zechariah ben Jehoiada (Martyred, 2 Chr 24:20–22).
 
-### [isr_shallum] 15. King Shallum ben Jabesh (752 BCE, 1 Month)
+### [isr_pekah] 18. King Pekah ben Remaliah (740–732 BCE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 26
 - **Role / Title:** Monarch / Royal of Northern Israel
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) -> 15. King Shallum ben Jabesh (752 BCE, 1 Month)
-- **Parents (1):** 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) [isr_zechariah] (expansion/parent_of: 2 Kgs 15:13: Shallum slays Zechariah)
-- **Offspring (1):** 16. King Menahem ben Gadi (752–742 BCE) [isr_menahem] (expansion/parent_of: 2 Kgs 15:14: Menahem succeeds Shallum)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) -> 15. King Shallum ben Jabesh (752 BCE, 1 Month) -> 16. King Menahem ben Gadi (752–742 BCE) -> 17. King Pekahiah ben Menahem (742–740 BCE) -> 18. King Pekah ben Remaliah (740–732 BCE)
+- **Parents (1):** 17. King Pekahiah ben Menahem (742–740 BCE) [isr_pekahiah] (expansion/parent_of: 2 Kgs 15:25: Pekah slays Pekahiah)
+- **Offspring (1):** 19. King Hoshea ben Elah (Final King of Israel, 732–722 BCE) [kg_i5_hoshea] (expansion/parent_of: 2 Kgs 15:30: Hoshea ben Elah succeeds Pekah)
 - **Primary Sources:** 1–2 Kings
-- **Notes:** 15. King Shallum ben Jabesh (752 BCE, 1 Month).
+- **Notes:** 18. King Pekah ben Remaliah (740–732 BCE).
 
 ### [bib16_pri_04_high_priest_joiada] High Priest Joiada ben Eliashib (Neh 12:10–11)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -28000,17 +28314,6 @@
 - **Offspring (1):** High Priest Johanan / Jonathan ben Joiada (Neh 12:11, 22; Elephantine Papyri!) [bib16_pri_05_high_priest_johanan] (direct/parent_of: Neh 12:11: Joiada -> Johanan)
 - **Primary Sources:** Nehemiah 12:10–11; Josephus Ant. XI.7
 - **Notes:** Son of Eliashib; grandfather of Manasseh of Gerizim and High Priest Jaddua.
-
-### [isr_menahem] 16. King Menahem ben Gadi (752–742 BCE)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 27
-- **Role / Title:** Monarch / Royal of Northern Israel
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) -> 15. King Shallum ben Jabesh (752 BCE, 1 Month) -> 16. King Menahem ben Gadi (752–742 BCE)
-- **Parents (1):** 15. King Shallum ben Jabesh (752 BCE, 1 Month) [isr_shallum] (expansion/parent_of: 2 Kgs 15:14: Menahem succeeds Shallum)
-- **Offspring (1):** 17. King Pekahiah ben Menahem (742–740 BCE) [isr_pekahiah] (direct/parent_of: 2 Kgs 15:23: Menahem -> Pekahiah)
-- **Primary Sources:** 1–2 Kings
-- **Notes:** 16. King Menahem ben Gadi (752–742 BCE).
 
 ### [bib16_pri_05_high_priest_johanan] High Priest Johanan / Jonathan ben Joiada (Neh 12:11, 22; Elephantine Papyri!)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -28035,17 +28338,6 @@
 - **Primary Sources:** 1 Chronicles 6:6–15; Dutripon p.23
 - **Notes:** High Priest Hilkiah (Found Book of the Law, 622 BCE; 2 Kgs 22:8; 1 Chr 6:13).
 
-### [isr_pekahiah] 17. King Pekahiah ben Menahem (742–740 BCE)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 28
-- **Role / Title:** Monarch / Royal of Northern Israel
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) -> 15. King Shallum ben Jabesh (752 BCE, 1 Month) -> 16. King Menahem ben Gadi (752–742 BCE) -> 17. King Pekahiah ben Menahem (742–740 BCE)
-- **Parents (1):** 16. King Menahem ben Gadi (752–742 BCE) [isr_menahem] (direct/parent_of: 2 Kgs 15:23: Menahem -> Pekahiah)
-- **Offspring (1):** 18. King Pekah ben Remaliah (740–732 BCE) [isr_pekah] (expansion/parent_of: 2 Kgs 15:25: Pekah slays Pekahiah)
-- **Primary Sources:** 1–2 Kings
-- **Notes:** 17. King Pekahiah ben Menahem (742–740 BCE).
-
 ### [pri2_azariah3] High Priest Azariah III ben Hilkiah (1 Chr 6:13–14)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 1 Chronicles 6:6–15 | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 29
@@ -28056,17 +28348,6 @@
 - **Offspring (1):** High Priest Seraiah ben Azariah (Slain at Riblah, 586 BCE; 2 Kgs 25:18; 1 Chr 6:14) [pri2_seraiah] (direct/parent_of: 1 Chr 6:6–15: Zadokite High Priestly father->son chain)
 - **Primary Sources:** 1 Chronicles 6:6–15; Dutripon p.23
 - **Notes:** High Priest Azariah III ben Hilkiah (1 Chr 6:13–14).
-
-### [isr_pekah] 18. King Pekah ben Remaliah (740–732 BCE)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** Northern Kingdom of Israel (931–722 BCE) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 29
-- **Role / Title:** Monarch / Royal of Northern Israel
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Issachar -> 3. Baasha ben Ahijah (3rd King of Israel, 909–886 BCE) -> 4. King Elah ben Baasha (886–885 BCE) -> 5. King Zimri (Reigned 7 Days in Tirzah, 885 BCE) -> 6. King Omri (Founder of House of Omri & Samaria, 885–874 BCE) -> 7. King Ahab ben Omri (874–853 BCE; Kurkh Monolith) -> 10. King Jehu ben Jehoshaphat (841–814 BCE; Black Obelisk) -> 11. King Jehoahaz ben Jehu (814–798 BCE) -> 12. King Jehoash / Joash of Israel (798–782 BCE) -> 13. King Jeroboam II of Israel (793–753 BCE; Amos Era) -> 14. King Zechariah ben Jeroboam II (Last of House of Jehu, 753 BCE) -> 15. King Shallum ben Jabesh (752 BCE, 1 Month) -> 16. King Menahem ben Gadi (752–742 BCE) -> 17. King Pekahiah ben Menahem (742–740 BCE) -> 18. King Pekah ben Remaliah (740–732 BCE)
-- **Parents (1):** 17. King Pekahiah ben Menahem (742–740 BCE) [isr_pekahiah] (expansion/parent_of: 2 Kgs 15:25: Pekah slays Pekahiah)
-- **Offspring (1):** 19. King Hoshea ben Elah (Final King of Israel, 732–722 BCE) [kg_i5_hoshea] (expansion/parent_of: 2 Kgs 15:30: Hoshea ben Elah succeeds Pekah)
-- **Primary Sources:** 1–2 Kings
-- **Notes:** 18. King Pekah ben Remaliah (740–732 BCE).
 
 ### [pri2_seraiah] High Priest Seraiah ben Azariah (Slain at Riblah, 586 BCE; 2 Kgs 25:18; 1 Chr 6:14)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -28090,17 +28371,6 @@
 - **Offspring (1):** High Priest Jeshua (Joshua) ben Jehozadak (c. 538–490 BCE) [bib16_pri_01_high_priest_jeshua_ben_jehoz] (direct/parent_of: 1 Chr 6:15 & Ezra 3:2: Jehozadak -> High Priest Jeshua)
 - **Primary Sources:** 1 Chronicles 6:6–15; Dutripon p.23
 - **Notes:** High Priest Jehozadak ben Seraiah (Exiled to Babylon, 1 Chr 6:14–15).
-
-### [bib16_deut_raguel_edna] Raguel (+ Wife Edna; Kinsmen at Ecbatana, Tobit 7:2)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 7th c. BCE (Ecbatana / Media — Tobit 7) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Parents of Sarah Wife of Tobias
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Sarah (Daughter of Raguel & Edna; Wife of Tobias, Tobit 3:7) [Bridged at Sarah (Daughter of Raguel & Edna; Wife of Tobias, Tobit 3:7) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Asher -> Deuterocanonical & Vulgate Households (Dutripon pp. 10-15): Tobit & Tobias (+ Sarah bat Raguel), Judith of Bethulia, Susanna, Eleazar & 7 Maccabean Martyrs, Ben Sira & Prophetesses Huldah & Anna -> Tobiel (Grandfather of Tobias, Tribe of Naphtali; Tobit 1:1) -> Tobit (+ Wife Anna; Exiled to Nineveh Under Shalmaneser, Tobit 1) -> Tobias (Son of Tobit & Anna; Husband of Sarah bat Raguel, Tobit 6–8) -> Sarah (Daughter of Raguel & Edna; Wife of Tobias, Tobit 3:7)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Sarah (Daughter of Raguel & Edna; Wife of Tobias, Tobit 3:7) [bib16_deut_sarah_raguel] (direct/parent_of: Raguel & Edna -> Sarah)
-- **Primary Sources:** Book of Tobit 7:2–14
-- **Notes:** Pious Naphtalite relatives of Tobit residing in Ecbatana.
 
 ### [w2_queen_esther] Queen Esther / Hadassah (Daughter of Abihail; Queen of Xerxes I, Esth 2–9)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -30249,6 +30519,29 @@
 - **Primary Sources:** Syriac Cave of Treasures (Budge 1927 pp. 208-209); Book of the Bee Ch. 39
 - **Notes:** Three kings: Hôrmîzdâdh of Mâkhôzdî (King of Kings of Persia), Îzgarad (Yazdegerd, King of Sâbhâ), and Perôzadh (King of Sheba). Book of the Bee expands to 12 named Magi with patronymics (Zarwândâd s/o Artabân, Gûshnâsâph s/o Gûndaphar [Indo-Parthian Gondophares!], Arshakh, Merôdâch, etc.)!
 
+### [nt_jonah_peter_andrew] Jonah / John of Bethsaida (Father of Simon Peter & Andrew)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 1st c. CE (Matt 16:17; John 1:40-44, 21:15) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Father of Chief Apostles Simon Peter & Andrew
+- **Alt / Cognate Names:** Jonah of Bethsaida; John (John 1:42)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Naphtali -> Jonah / John of Bethsaida (Father of Simon Peter & Andrew)
+- **Parents (1):** Naphtali [tri_naphtali] (expansion/parent_of: Galilean Bethsaida lineage (Naphtali/Galilee))
+- **Offspring (2):** Apostle Simon Peter / Cephas (Son of Jonah) [bib16_apo_01_apostle_simon_peter_cephas] (direct/parent_of: John 1:42: Jonah -> Simon Peter) | Apostle Andrew (Son of Jonah; Brother of Simon Peter) [bib16_apo_02_apostle_andrew_brother_of_pe] (direct/parent_of: John 1:40: Jonah -> Andrew)
+- **Primary Sources:** Matthew 16:17; John 1:42, 21:15; Gervais UsefulChart NT
+- **Notes:** Named in Matthew 16:17 (Bar-Jonah) and John 1:42 as father of Galilean fisherman brothers Simon Peter and Andrew.
+
+### [nt_zebedee_salome] Zebedee of Galilee (Father of James & John)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 1st c. CE (Matt 4:21, 27:56; Mark 15:40) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Galilean Fisherman & Father of the 'Sons of Thunder'
+- **Alt / Cognate Names:** Zebedee
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Zebulun -> Zebedee of Galilee (Father of James & John)
+- **Parents (1):** Zebulun [tri_zebulun] (expansion/parent_of: Galilean fishing house of Capernaum/Zebulun)
+- **Offspring (2):** Apostle James the Great (Son of Zebedee & Salome, d. 44 CE) [bib16_apo_03_apostle_james_the_great_son_] (direct/parent_of: Mark 1:19: Zebedee -> James the Great) | Apostle John the Evangelist (Son of Zebedee & Salome) [bib16_apo_04_apostle_john_the_evangelist_] (direct/parent_of: Mark 1:19: Zebedee -> John the Evangelist)
+- **Spouses / Consorts (1):** Salome (Wife of Zebedee; Mother of James & John, Matt 27:56; Mark 15:40) [bib16_apo_salome_zebedee] (direct/spouse_of: Marriage of Zebedee & Salome)
+- **Primary Sources:** Matthew 4:21; Mark 1:19-20; Gervais UsefulChart NT
+- **Notes:** Husband of Salome (Mark 15:40; Matt 27:56) and father of inner-circle Apostles James the Great and John the Evangelist.
+
 ### [nt_paul] Apostle Paul (Saul of Tarsus — Tribe of Benjamin)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** c. 5 – 67 CE (Tarsus / Cilicia → Rome) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -30260,6 +30553,51 @@
 - **Allies, Rivals & Contemporaries (3):** Luke the Physician & Evangelist (Author of Luke–Acts) [bib16_apo_20_luke_the_evangelist] (cognate/contemporary_of: Col 4:14: Companion of Paul) | Cradock's Apostolical History (1672): Global Missions of the Apostles — Paul's 5 Journeys to Rome, Peter, James, John, Thomas & the Early Churches [nt_cradock_apostolic_missions] (expansion/contemporary_of: Cradock 1672 Preface maps Paul's five apostolic journeys from Antioch to Rome (63 CE)) | New Testament Church Households & Women: Aquila & Priscilla (F), Ananias & Sapphira (F), Philip (+ 4 Prophesying Daughters), Simon of Cyrene (→ Alexander & Rufus), Mary of Jerusalem, Lois → Eunice → Timothy & Paul's Sister/Nephew [cb_nt_households_women] (direct/contemporary_of: Acts 23:16: Paul's sister & nephew; Timothy)
 - **Primary Sources:** Philippians 3:5; Acts 9-28; Adam2Jesus Chart
 - **Notes:** Born in Tarsus (Cilicia — cf. Cilix/Tarshish!) of the Tribe of Benjamin; carried the Judeo-Christian movement across Anatolia, Greece (Athens/Corinth), and Rome!
+
+### [nt_disciples_bethany] Mary of Jerusalem (Mother of John Mark; Cousin of Barnabas)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 1st c. CE (Acts 12:12; Col 4:10) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Matriarch of the Upper Room Church Household in Jerusalem
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah -> Mary of Jerusalem (Mother of John Mark; Cousin of Barnabas)
+- **Parents (1):** Judah [tri_judah] (expansion/parent_of: Jerusalem Judean household of Mary & John Mark)
+- **Offspring (2):** John Mark (Son of Mary of Jerusalem; Evangelist of Mark) [bib16_apo_john_mark] (direct/parent_of: Acts 12:12: Mary of Jerusalem -> John Mark) | New Testament Church Households & Women: Aquila & Priscilla (F), Ananias & Sapphira (F), Philip (+ 4 Prophesying Daughters), Simon of Cyrene (→ Alexander & Rufus), Mary of Jerusalem, Lois → Eunice → Timothy & Paul's Sister/Nephew [cb_nt_households_women] (direct/parent_of: NT Epistles & Acts: early church households & women)
+- **Primary Sources:** Acts 12:12; Colossians 4:10; Gervais UsefulChart NT
+- **Notes:** Hosted the Jerusalem church in her house (Acts 12:12); mother of Evangelist John Mark and kinswoman of Levite Barnabas of Cyprus.
+
+### [bib16_apo_03_apostle_james_the_great_son_] Apostle James the Great (Son of Zebedee & Salome, d. 44 CE)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** d. 44 CE (Acts 12:2) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 17
+- **Role / Title:** Inner-Circle Apostle Martyred by Herod Agrippa I
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Zebulun -> Zebedee of Galilee (Father of James & John) -> Apostle James the Great (Son of Zebedee & Salome, d. 44 CE)
+- **Parents (3):** Zebedee of Galilee (Father of James & John) [nt_zebedee_salome] (direct/parent_of: Mark 1:19: Zebedee -> James the Great) | Salome (Wife of Zebedee; Mother of James & John, Matt 27:56; Mark 15:40) [bib16_apo_salome_zebedee] (direct/parent_of: Matt 20:20 / 27:56: Salome -> James the Great) | Apostolic College of the Twelve & 1st-Century Church [nt_remaining_apostles] (direct/parent_of: Twelve Apostles (Matt 10:2))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Mark 3:17; Acts 12:2
+- **Notes:** Elder son of Zebedee and Salome; beheaded by King Herod Agrippa I.
+
+### [bib16_apo_04_apostle_john_the_evangelist_] Apostle John the Evangelist (Son of Zebedee & Salome)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 6–100 CE (Galilee → Ephesus/Patmos) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 17
+- **Role / Title:** Beloved Disciple & Evangelist
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Zebulun -> Zebedee of Galilee (Father of James & John) -> Apostle John the Evangelist (Son of Zebedee & Salome)
+- **Parents (3):** Zebedee of Galilee (Father of James & John) [nt_zebedee_salome] (direct/parent_of: Mark 1:19: Zebedee -> John the Evangelist) | Salome (Wife of Zebedee; Mother of James & John, Matt 27:56; Mark 15:40) [bib16_apo_salome_zebedee] (direct/parent_of: Matt 20:20 / 27:56: Salome -> John) | Apostolic College of the Twelve & 1st-Century Church [nt_remaining_apostles] (direct/parent_of: Twelve Apostles (Matt 10:2))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Mark 3:17; John 21:20–24
+- **Notes:** Younger son of Zebedee and Salome.
+
+### [bib16_apo_01_apostle_simon_peter_cephas] Apostle Simon Peter / Cephas (Son of Jonah)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** d. c. 64–67 CE (Bethsaida → Rome) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 17
+- **Role / Title:** Chief Apostle
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Naphtali -> Jonah / John of Bethsaida (Father of Simon Peter & Andrew) -> Apostle Simon Peter / Cephas (Son of Jonah)
+- **Parents (2):** Jonah / John of Bethsaida (Father of Simon Peter & Andrew) [nt_jonah_peter_andrew] (direct/parent_of: John 1:42: Jonah -> Simon Peter) | Apostolic College of the Twelve & 1st-Century Church [nt_remaining_apostles] (direct/parent_of: Twelve Apostles (Matt 10:2))
+- **Offspring (1):** St. Petronilla of Rome [apo12_petronilla_rome] (direct/parent_of: Petrine Household Tradition)
+- **Dynastic / Office Successors (2):** Pope Clement I of Rome & Abdias of Babylon [apo12_clement_rome_abdias] (expansion/successor_of: Roman Presbytery & Ordination) | Bishops Linus & Anacletus (Cletus) of Rome [apo12_linus_anacletus] (expansion/successor_of: Episcopal Succession of Rome)
+- **Primary Sources:** Matthew 16:17; John 1:42
+- **Notes:** Galilean fisherman of Bethsaida; brother of Andrew.
 
 ### [dut_herodian_nt_priests] Herodian & Roman-Era High Priests (Dutripon p. 23, #63–91): Ananelus → Simon ben Boethus → Annas (Ananus) → Joseph Caiaphas → Ananias ben Nebedeus → Ananus II → Phannias (70 CE)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -30284,6 +30622,17 @@
 - **Spouses / Consorts (2):** Princess Herodias (Daughter of Aristobulus IV & Berenice I; Matt 14:3) [bib16_her_12_princess_herodias_salome] (direct/spouse_of: 2nd marriage of Herodias to Herod Antipas (Matt 14)) | Princess Phasaelis of Nabataea (1st Wife of Tetrarch Herod Antipas; Josephus Ant. XVIII.5.1) [nab7_phasaelis] (expansion/spouse_of: Josephus Ant. XVIII.5.1: Royal Marriage of Princess Phasaelis & Tetrarch Herod Antipas)
 - **Primary Sources:** Mark 6:14–29; Luke 23:7–12; Josephus Antiquities XVIII.5
 - **Notes:** Son of Herod I & Malthace; wed Phasaelis (daughter of Aretas IV of Nabataea) and later niece-sister-in-law Herodias.
+
+### [bib16_apo_02_apostle_andrew_brother_of_pe] Apostle Andrew (Son of Jonah; Brother of Simon Peter)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 1st c. CE (Bethsaida → Byzantium/Patras) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** First-Called Apostle
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Naphtali -> Jonah / John of Bethsaida (Father of Simon Peter & Andrew) -> Apostle Andrew (Son of Jonah; Brother of Simon Peter)
+- **Parents (2):** Jonah / John of Bethsaida (Father of Simon Peter & Andrew) [nt_jonah_peter_andrew] (direct/parent_of: John 1:40: Jonah -> Andrew) | Apostolic College of the Twelve & 1st-Century Church [nt_remaining_apostles] (direct/parent_of: Twelve Apostles (Matt 10:2))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** John 1:40–42; Matthew 4:18
+- **Notes:** Brother of Simon Peter; first disciple called beside Jordan.
 
 ### [nt2_aquila] Aquila of Pontus (Tentmaker Co-Worker of Paul, Acts 18:2)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -30332,6 +30681,17 @@
 - **Primary Sources:** Matthew 2:22; Josephus Antiquities XVII.11–13
 - **Notes:** Inherited Judea, Samaria & Idumea under Augustus; deposed to Gaul in 6 CE.
 
+### [bib16_apo_john_mark] John Mark (Son of Mary of Jerusalem; Evangelist of Mark)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 1st c. CE (Acts 12:12, 25; Col 4:10; 1 Pet 5:13) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Author of Gospel of Mark & Founder of Alexandrian Church Tradition
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah -> Mary of Jerusalem (Mother of John Mark; Cousin of Barnabas) -> John Mark (Son of Mary of Jerusalem; Evangelist of Mark)
+- **Parents (2):** Mary of Jerusalem (Mother of John Mark; Cousin of Barnabas) [nt_disciples_bethany] (direct/parent_of: Acts 12:12: Mary of Jerusalem -> John Mark) | Barnabas / Joseph the Levite (Cyprus; Cousin of John Mark, Acts 4:36) [bib16_apo_19_barnabas_john_mark] (direct/parent_of: Col 4:10: Cousins Barnabas & John Mark)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Acts 12:12; Colossians 4:10; Eusebius HE II.16
+- **Notes:** Son of Mary of Jerusalem and cousin of Barnabas.
+
 ### [bib16_apo_20_luke_the_evangelist] Luke the Physician & Evangelist (Author of Luke–Acts)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 1st c. CE (Col 4:14; 2 Tim 4:11) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -30349,7 +30709,7 @@
 - **Era / Years:** 1st c. CE (Mark 15:21; Acts 5, 12, 18, 21, 23; 2 Tim 1:5) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
 - **Role / Title:** Complete Named NT Family Networks & Women Disciples
 - **Alt / Cognate Names:** Aquila & Priscilla; Lois & Eunice; Simon of Cyrene; Philip's 4 Daughters
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Benjamin -> Apostle Paul (Saul of Tarsus — Tribe of Benjamin) -> New Testament Church Households & Women: Aquila & Priscilla (F), Ananias & Sapphira (F), Philip (+ 4 Prophesying Daughters), Simon of Cyrene (→ Alexander & Rufus), Mary of Jerusalem, Lois → Eunice → Timothy & Paul's Sister/Nephew
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Judah -> Mary of Jerusalem (Mother of John Mark; Cousin of Barnabas) -> New Testament Church Households & Women: Aquila & Priscilla (F), Ananias & Sapphira (F), Philip (+ 4 Prophesying Daughters), Simon of Cyrene (→ Alexander & Rufus), Mary of Jerusalem, Lois → Eunice → Timothy & Paul's Sister/Nephew
 - **Parents (1):** Mary of Jerusalem (Mother of John Mark; Cousin of Barnabas) [nt_disciples_bethany] (direct/parent_of: NT Epistles & Acts: early church households & women)
 - **Offspring (0):** None / Terminal Leaf
 - **Allies, Rivals & Contemporaries (1):** Apostle Paul (Saul of Tarsus — Tribe of Benjamin) [nt_paul] (direct/contemporary_of: Acts 23:16: Paul's sister & nephew; Timothy)
@@ -30366,6 +30726,18 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Luke 2:36–38
 - **Notes:** Daughter of Phanuel of the Tribe of Asher who recognized infant Jesus in the Temple.
+
+### [bib16_apo_salome_zebedee] Salome (Wife of Zebedee; Mother of James & John, Matt 27:56; Mark 15:40)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 1st c. CE (Matt 27:56; Mark 15:40) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Galilean Disciple at the Cross & Empty Tomb
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Zebulun -> Zebedee of Galilee (Father of James & John) -> Salome (Wife of Zebedee; Mother of James & John, Matt 27:56; Mark 15:40)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (2):** Apostle James the Great (Son of Zebedee & Salome, d. 44 CE) [bib16_apo_03_apostle_james_the_great_son_] (direct/parent_of: Matt 20:20 / 27:56: Salome -> James the Great) | Apostle John the Evangelist (Son of Zebedee & Salome) [bib16_apo_04_apostle_john_the_evangelist_] (direct/parent_of: Matt 20:20 / 27:56: Salome -> John)
+- **Spouses / Consorts (1):** Zebedee of Galilee (Father of James & John) [nt_zebedee_salome] (direct/spouse_of: Marriage of Zebedee & Salome)
+- **Primary Sources:** Matthew 20:20, 27:56; Mark 15:40, 16:1
+- **Notes:** Wife of Zebedee and mother of Apostles James the Great and John the Evangelist.
 
 ### [bib16_her_09_tetrarch_philip_ii_salome] Tetrarch Philip II (Ruled Iturea & Trachonitis 4 BCE–34 CE; Builder of Caesarea Philippi)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -30397,7 +30769,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> King Herod I the Great (37-4 BCE) -> Prince Aristobulus IV (Son of Herod & Mariamne I, d. 7 BCE) -> King Herod Agrippa I (King of All Judea 41–44 CE, Acts 12)
 - **Parents (2):** Prince Aristobulus IV (Son of Herod & Mariamne I, d. 7 BCE) [bib16_her_05_prince_aristobulus_iv_bereni] (direct/parent_of: Father Aristobulus IV -> King Herod Agrippa I) | Berenice I (Daughter of Salome I; Wife of Aristobulus IV) [her_agrippa_herodias] (direct/parent_of: Mother Berenice I -> Herod Agrippa I)
-- **Offspring (4):** King Herod Agrippa II (Last Herodian King, c. 50–93/100 CE; Acts 25–26) [bib16_her_13_king_herod_agrippa_ii_acts_2] (direct/parent_of: Son King Herod Agrippa II) | Queen Berenice II (Daughter of Agrippa I; Consort of Chalcis, Pontus & Emperor Titus) [bib16_her_14_queen_berenice_ii_drusilla_f] (direct/parent_of: Eldest daughter Queen Berenice II) | Mariamne IV (Daughter of Herod Agrippa I; Mother of Berenice of Alexandria) [her2_mariamne4] (direct/parent_of: Daughter Mariamne IV) | Princess Drusilla (Daughter of Agrippa I; Wife of Azizus & Felix, Acts 24:24) [her2_drusilla] (direct/parent_of: Youngest daughter Drusilla (Acts 24:24))
+- **Offspring (5):** King Herod Agrippa II (Last Herodian King, c. 50–93/100 CE; Acts 25–26) [bib16_her_13_king_herod_agrippa_ii_acts_2] (direct/parent_of: Son King Herod Agrippa II) | Queen Berenice II (Daughter of Agrippa I; Consort of Chalcis, Pontus & Emperor Titus) [bib16_her_14_queen_berenice_ii_drusilla_f] (direct/parent_of: Eldest daughter Queen Berenice II) | Mariamne IV (Daughter of Herod Agrippa I; Mother of Berenice of Alexandria) [her2_mariamne4] (direct/parent_of: Daughter Mariamne IV) | Princess Drusilla (Daughter of Agrippa I; Wife of Azizus & Felix, Acts 24:24) [her2_drusilla] (direct/parent_of: Youngest daughter Drusilla (Acts 24:24)) | Queen Berenice II of Chalcis & Judea (Acts 25–26) [w2m60_queen_berenice2_judea] (direct/parent_of: father of Queen Berenice II (Acts 25-26))
 - **Allies, Rivals & Contemporaries (1):** Queen Helena of Adiabene (Royal Convert Buried in Jerusalem, Josephus Ant. XX.2–4) [jos_adiabene_helena_izates] (cognate/foe_or_ally_of: Royal converts Queen Helena & Izates allied with 1st-c. Jerusalem & Judean famine relief)
 - **Primary Sources:** Acts 12; Josephus Antiquities XVIII.6 – XIX.8
 - **Notes:** Son of Aristobulus IV & Berenice I; married cousin Cypros bat Salampsio and fathered Herod Agrippa II, Berenice II, Mariamne IV, and Drusilla.
@@ -30437,6 +30809,18 @@
 - **Primary Sources:** Josephus Antiquities XVIII.5.4
 - **Notes:** Younger brother of Herod Agrippa I; wed Princess Iotape of Emesa and fathered deaf-mute daughter Iotape.
 
+### [apo12_linus_anacletus] Bishops Linus & Anacletus (Cletus) of Rome
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 67 - 92 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Immediate Roman Episcopal Successors of Peter
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Naphtali -> Jonah / John of Bethsaida (Father of Simon Peter & Andrew) -> Apostle Simon Peter / Cephas (Son of Jonah) -> Bishops Linus & Anacletus (Cletus) of Rome
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Apostle Simon Peter / Cephas (Son of Jonah) [bib16_apo_01_apostle_simon_peter_cephas] (expansion/successor_of: Episcopal Succession of Rome)
+- **Primary Sources:** Abdias of Babylon, The Apostolical History
+- **Notes:** Early episcopal list linking Peter's Roman ministry to late first-century Rome.
+
 ### [bib16_apo_eunice] Eunice (Daughter of Lois; Mother of Timothy, Acts 16:1; 2 Tim 1:5)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 1st c. CE (Lystra — Acts 16:1; 2 Tim 1:5) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
@@ -30447,17 +30831,6 @@
 - **Offspring (1):** Timothy of Lystra (Son of Eunice; Co-Worker of Paul, Acts 16:1) [bib16_apo_21_timothy_eunice_lois] (direct/parent_of: Acts 16:1 & 2 Tim 1:5: Eunice -> Timothy)
 - **Primary Sources:** Acts 16:1; 2 Timothy 1:5
 - **Notes:** Married a Greek citizen of Lystra and raised Timothy in the Scriptures.
-
-### [bib16_apo_john_mark] John Mark (Son of Mary of Jerusalem; Evangelist of Mark)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 1st c. CE (Acts 12:12, 25; Col 4:10; 1 Pet 5:13) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Author of Gospel of Mark & Founder of Alexandrian Church Tradition
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Levi -> Kohath -> Barnabas / Joseph the Levite (Cyprus; Cousin of John Mark, Acts 4:36) -> John Mark (Son of Mary of Jerusalem; Evangelist of Mark)
-- **Parents (2):** Mary of Jerusalem (Mother of John Mark; Cousin of Barnabas) [nt_disciples_bethany] (direct/parent_of: Acts 12:12: Mary of Jerusalem -> John Mark) | Barnabas / Joseph the Levite (Cyprus; Cousin of John Mark, Acts 4:36) [bib16_apo_19_barnabas_john_mark] (direct/parent_of: Col 4:10: Cousins Barnabas & John Mark)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Acts 12:12; Colossians 4:10; Eusebius HE II.16
-- **Notes:** Son of Mary of Jerusalem and cousin of Barnabas.
 
 ### [her2_aristobulus_armenia_minor] King Aristobulus of Armenia Minor (Son of Herod of Chalcis; Husband of Salome, d. 92 CE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -30482,6 +30855,18 @@
 - **Spouses / Consorts (1):** Queen Berenice II (Daughter of Agrippa I; Consort of Chalcis, Pontus & Emperor Titus) [bib16_her_14_queen_berenice_ii_drusilla_f] (direct/spouse_of: Marriage of Berenice II & Herod of Chalcis)
 - **Primary Sources:** Josephus Antiquities XIX.5.1, XX.5.2
 - **Notes:** Son of Aristobulus IV & Berenice I; ruled Chalcis in Lebanon and married niece Queen Berenice II; fathered King Aristobulus of Armenia Minor.
+
+### [apo12_clement_rome_abdias] Pope Clement I of Rome & Abdias of Babylon
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 1st - 2nd Century CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Disciple of Peter & Compiler of Apostolic Acts
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Naphtali -> Jonah / John of Bethsaida (Father of Simon Peter & Andrew) -> Apostle Simon Peter / Cephas (Son of Jonah) -> Pope Clement I of Rome & Abdias of Babylon
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Apostle Simon Peter / Cephas (Son of Jonah) [bib16_apo_01_apostle_simon_peter_cephas] (expansion/successor_of: Roman Presbytery & Ordination)
+- **Primary Sources:** Abdias of Babylon, The Apostolical History
+- **Notes:** Abdias is styled bishop of Babylon appointed by Simon and Jude; Clement transmits early Roman succession.
 
 ### [jos_alexander2_herod] Prince Alexander II (Son of Alexander & Glaphyra, Josephus Ant. XVIII.5.4)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -30517,6 +30902,17 @@
 - **Spouses / Consorts (1):** Aquila of Pontus (Tentmaker Co-Worker of Paul, Acts 18:2) [nt2_aquila] (direct/spouse_of: Acts 18:2: Marriage of Aquila & Priscilla)
 - **Primary Sources:** Gospels, Acts & Epistles
 - **Notes:** Priscilla / Prisca (Teacher of Apollos, Acts 18:2, 26; Rom 16:3)
+
+### [apo12_petronilla_rome] St. Petronilla of Rome
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** 1st Century CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Spiritual / Traditional Daughter of Apostle Peter
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Naphtali -> Jonah / John of Bethsaida (Father of Simon Peter & Andrew) -> Apostle Simon Peter / Cephas (Son of Jonah) -> St. Petronilla of Rome
+- **Parents (1):** Apostle Simon Peter / Cephas (Son of Jonah) [bib16_apo_01_apostle_simon_peter_cephas] (direct/parent_of: Petrine Household Tradition)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Abdias of Babylon, The Apostolical History
+- **Notes:** Venerated in the Catacomb of Domitilla and profiled in Abdias's Petrine cycle.
 
 ### [sam13_baba_rabba_samaria] Baba Rabba (Great Father & Reformer of Samaria, 4th c. CE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -30914,40 +31310,6 @@
 - **Primary Sources:** Moses Gaster, The Samaritans: Their History, Doctrines and Literature; Samaritan Chronicle of Joshua
 - **Notes:** Flourished under Baba Rabba; composed foundational Aramaic hymns and Memar Marqah (Gaster).
 
-### [bib16_apo_03_apostle_james_the_great_son_] Apostle James the Great (Son of Zebedee & Salome, d. 44 CE)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** d. 44 CE (Acts 12:2) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 21
-- **Role / Title:** Inner-Circle Apostle Martyred by Herod Agrippa I
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle James the Great (Son of Zebedee & Salome, d. 44 CE)
-- **Parents (3):** Zebedee of Galilee (Father of James & John) [nt_zebedee_salome] (direct/parent_of: Mark 1:19: Zebedee -> James the Great) | Salome (Wife of Zebedee; Mother of James & John, Matt 27:56; Mark 15:40) [bib16_apo_salome_zebedee] (direct/parent_of: Matt 20:20 / 27:56: Salome -> James the Great) | Apostolic College of the Twelve & 1st-Century Church [nt_remaining_apostles] (direct/parent_of: Twelve Apostles (Matt 10:2))
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Mark 3:17; Acts 12:2
-- **Notes:** Elder son of Zebedee and Salome; beheaded by King Herod Agrippa I.
-
-### [bib16_apo_04_apostle_john_the_evangelist_] Apostle John the Evangelist (Son of Zebedee & Salome)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** c. 6–100 CE (Galilee → Ephesus/Patmos) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 21
-- **Role / Title:** Beloved Disciple & Evangelist
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle John the Evangelist (Son of Zebedee & Salome)
-- **Parents (3):** Zebedee of Galilee (Father of James & John) [nt_zebedee_salome] (direct/parent_of: Mark 1:19: Zebedee -> John the Evangelist) | Salome (Wife of Zebedee; Mother of James & John, Matt 27:56; Mark 15:40) [bib16_apo_salome_zebedee] (direct/parent_of: Matt 20:20 / 27:56: Salome -> John) | Apostolic College of the Twelve & 1st-Century Church [nt_remaining_apostles] (direct/parent_of: Twelve Apostles (Matt 10:2))
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Mark 3:17; John 21:20–24
-- **Notes:** Younger son of Zebedee and Salome.
-
-### [bib16_apo_01_apostle_simon_peter_cephas] Apostle Simon Peter / Cephas (Son of Jonah)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** d. c. 64–67 CE (Bethsaida → Rome) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 21
-- **Role / Title:** Chief Apostle
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle Simon Peter / Cephas (Son of Jonah)
-- **Parents (2):** Jonah / John of Bethsaida (Father of Simon Peter & Andrew) [nt_jonah_peter_andrew] (direct/parent_of: John 1:42: Jonah -> Simon Peter) | Apostolic College of the Twelve & 1st-Century Church [nt_remaining_apostles] (direct/parent_of: Twelve Apostles (Matt 10:2))
-- **Offspring (1):** St. Petronilla of Rome [apo12_petronilla_rome] (direct/parent_of: Petrine Household Tradition)
-- **Dynastic / Office Successors (2):** Pope Clement I of Rome & Abdias of Babylon [apo12_clement_rome_abdias] (expansion/successor_of: Roman Presbytery & Ordination) | Bishops Linus & Anacletus (Cletus) of Rome [apo12_linus_anacletus] (expansion/successor_of: Episcopal Succession of Rome)
-- **Primary Sources:** Matthew 16:17; John 1:42
-- **Notes:** Galilean fisherman of Bethsaida; brother of Andrew.
-
 ### [bib16_dutp_23_phannias_phanacius_last_high] High Priest Phannias / Phanacius ben Samuel (Last High Priest, 70 CE Siege)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 67–70 CE (Josephus Wars IV.3.8; Dutripon p. 23) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 21
@@ -30969,17 +31331,6 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Gospels, Acts & Epistles
 - **Notes:** Alexander (Son of Simon of Cyrene, Mark 15:21)
-
-### [bib16_apo_02_apostle_andrew_brother_of_pe] Apostle Andrew (Son of Jonah; Brother of Simon Peter)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 1st c. CE (Bethsaida → Byzantium/Patras) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 21
-- **Role / Title:** First-Called Apostle
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle Andrew (Son of Jonah; Brother of Simon Peter)
-- **Parents (2):** Jonah / John of Bethsaida (Father of Simon Peter & Andrew) [nt_jonah_peter_andrew] (direct/parent_of: John 1:40: Jonah -> Andrew) | Apostolic College of the Twelve & 1st-Century Church [nt_remaining_apostles] (direct/parent_of: Twelve Apostles (Matt 10:2))
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** John 1:40–42; Matthew 4:18
-- **Notes:** Brother of Simon Peter; first disciple called beside Jordan.
 
 ### [bib16_apo_06_apostle_bartholomew_nathanae] Apostle Bartholomew / Nathanael of Cana
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -31204,18 +31555,6 @@
 - **Primary Sources:** Ante-Nicene Fathers Vol. 6 (Julius Africanus, Gregory Thaumaturgus, Dionysius, Arnobius, Lactantius)
 - **Notes:** Preserved Origen's Hexapla and Julius Africanus's manuscripts for Eusebius of Caesarea.
 
-### [apo12_linus_anacletus] Bishops Linus & Anacletus (Cletus) of Rome
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** c. 67 - 92 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 22
-- **Role / Title:** Immediate Roman Episcopal Successors of Peter
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle Simon Peter / Cephas (Son of Jonah) -> Bishops Linus & Anacletus (Cletus) of Rome
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Apostle Simon Peter / Cephas (Son of Jonah) [bib16_apo_01_apostle_simon_peter_cephas] (expansion/successor_of: Episcopal Succession of Rome)
-- **Primary Sources:** Abdias of Babylon, The Apostolical History
-- **Notes:** Early episcopal list linking Peter's Roman ministry to late first-century Rome.
-
 ### [bib16_dutp_17_elioneus] High Priest Elioneus ben Cantheras (44–45 CE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 44–45 CE (Josephus Ant. XIX.8.1) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 22
@@ -31227,29 +31566,6 @@
 - **Dynastic / Office Successors (1):** High Priest Joseph ben Camydus / Cami (45–47 CE) [bib16_dutp_18_joseph_ben_camydus] (expansion/successor_of: Succession (45 CE))
 - **Primary Sources:** Josephus Antiquities XIX.8.1
 - **Notes:** Son of Simon Cantheras; appointed by Herod Agrippa I.
-
-### [apo12_clement_rome_abdias] Pope Clement I of Rome & Abdias of Babylon
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 1st - 2nd Century CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 22
-- **Role / Title:** Disciple of Peter & Compiler of Apostolic Acts
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle Simon Peter / Cephas (Son of Jonah) -> Pope Clement I of Rome & Abdias of Babylon
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Apostle Simon Peter / Cephas (Son of Jonah) [bib16_apo_01_apostle_simon_peter_cephas] (expansion/successor_of: Roman Presbytery & Ordination)
-- **Primary Sources:** Abdias of Babylon, The Apostolical History
-- **Notes:** Abdias is styled bishop of Babylon appointed by Simon and Jude; Clement transmits early Roman succession.
-
-### [apo12_petronilla_rome] St. Petronilla of Rome
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 1st Century CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 22
-- **Role / Title:** Spiritual / Traditional Daughter of Apostle Peter
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle Simon Peter / Cephas (Son of Jonah) -> St. Petronilla of Rome
-- **Parents (1):** Apostle Simon Peter / Cephas (Son of Jonah) [bib16_apo_01_apostle_simon_peter_cephas] (direct/parent_of: Petrine Household Tradition)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Abdias of Babylon, The Apostolical History
-- **Notes:** Venerated in the Catacomb of Domitilla and profiled in Abdias's Petrine cycle.
 
 ### [bib16_dutp_18_joseph_ben_camydus] High Priest Joseph ben Camydus / Cami (45–47 CE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -31286,52 +31602,6 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Eusebius Church History I.13; Syriac Chronicles
 - **Notes:** Early Syriac-Armenian ruler of Edessa linked to Adiabene & Armenia.
-
-### [nt_jonah_peter_andrew] Jonah / John of Bethsaida (Father of Simon Peter & Andrew)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 1st c. CE (Matt 16:17; John 1:40-44, 21:15) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Father of Chief Apostles Simon Peter & Andrew
-- **Alt / Cognate Names:** Jonah of Bethsaida; John (John 1:42)
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Apostle Simon Peter / Cephas (Son of Jonah) [Bridged at Apostle Simon Peter / Cephas (Son of Jonah) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle Simon Peter / Cephas (Son of Jonah)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (2):** Apostle Simon Peter / Cephas (Son of Jonah) [bib16_apo_01_apostle_simon_peter_cephas] (direct/parent_of: John 1:42: Jonah -> Simon Peter) | Apostle Andrew (Son of Jonah; Brother of Simon Peter) [bib16_apo_02_apostle_andrew_brother_of_pe] (direct/parent_of: John 1:40: Jonah -> Andrew)
-- **Primary Sources:** Matthew 16:17; John 1:42, 21:15; Gervais UsefulChart NT
-- **Notes:** Named in Matthew 16:17 (Bar-Jonah) and John 1:42 as father of Galilean fisherman brothers Simon Peter and Andrew.
-
-### [nt_zebedee_salome] Zebedee of Galilee (Father of James & John)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 1st c. CE (Matt 4:21, 27:56; Mark 15:40) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Galilean Fisherman & Father of the 'Sons of Thunder'
-- **Alt / Cognate Names:** Zebedee
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Apostle James the Great (Son of Zebedee & Salome, d. 44 CE) [Bridged at Apostle James the Great (Son of Zebedee & Salome, d. 44 CE) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle James the Great (Son of Zebedee & Salome, d. 44 CE)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (2):** Apostle James the Great (Son of Zebedee & Salome, d. 44 CE) [bib16_apo_03_apostle_james_the_great_son_] (direct/parent_of: Mark 1:19: Zebedee -> James the Great) | Apostle John the Evangelist (Son of Zebedee & Salome) [bib16_apo_04_apostle_john_the_evangelist_] (direct/parent_of: Mark 1:19: Zebedee -> John the Evangelist)
-- **Spouses / Consorts (1):** Salome (Wife of Zebedee; Mother of James & John, Matt 27:56; Mark 15:40) [bib16_apo_salome_zebedee] (direct/spouse_of: Marriage of Zebedee & Salome)
-- **Primary Sources:** Matthew 4:21; Mark 1:19-20; Gervais UsefulChart NT
-- **Notes:** Husband of Salome (Mark 15:40; Matt 27:56) and father of inner-circle Apostles James the Great and John the Evangelist.
-
-### [nt_disciples_bethany] Mary of Jerusalem (Mother of John Mark; Cousin of Barnabas)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 1st c. CE (Acts 12:12; Col 4:10) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Matriarch of the Upper Room Church Household in Jerusalem
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> John Mark (Son of Mary of Jerusalem; Evangelist of Mark) [Bridged at John Mark (Son of Mary of Jerusalem; Evangelist of Mark) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Jacob (Israel) -> Levi -> Kohath -> Barnabas / Joseph the Levite (Cyprus; Cousin of John Mark, Acts 4:36) -> John Mark (Son of Mary of Jerusalem; Evangelist of Mark)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (2):** John Mark (Son of Mary of Jerusalem; Evangelist of Mark) [bib16_apo_john_mark] (direct/parent_of: Acts 12:12: Mary of Jerusalem -> John Mark) | New Testament Church Households & Women: Aquila & Priscilla (F), Ananias & Sapphira (F), Philip (+ 4 Prophesying Daughters), Simon of Cyrene (→ Alexander & Rufus), Mary of Jerusalem, Lois → Eunice → Timothy & Paul's Sister/Nephew [cb_nt_households_women] (direct/parent_of: NT Epistles & Acts: early church households & women)
-- **Primary Sources:** Acts 12:12; Colossians 4:10; Gervais UsefulChart NT
-- **Notes:** Hosted the Jerusalem church in her house (Acts 12:12); mother of Evangelist John Mark and kinswoman of Levite Barnabas of Cyprus.
-
-### [bib16_apo_salome_zebedee] Salome (Wife of Zebedee; Mother of James & John, Matt 27:56; Mark 15:40)
-- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
-- **Era / Years:** 1st c. CE (Matt 27:56; Mark 15:40) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Galilean Disciple at the Cross & Empty Tomb
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Apostle James the Great (Son of Zebedee & Salome, d. 44 CE) [Bridged at Apostle James the Great (Son of Zebedee & Salome, d. 44 CE) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Rezon of Damascus (1 Kings 11:23–25; Solomon's Adversary) -> King Ben-Hadad I of Aram-Damascus (1 Kings 15:18) -> King Ben-Hadad II / Hadadezer (Battle of Qarqar 853 BCE vs Shalmaneser III; 1 Kgs 20) -> King Hazael of Aram-Damascus (Tel Dan Stele 'House of David', 2 Kgs 8:15, c. 842–796 BCE) -> King David -> King David's Jerusalem Nursery & Wives Registry (2 Sam 5:13; 1 Chr 3:5–9) -> Blessed Virgin Mary (Daughter of Heli/Joachim & Anne; Luke 1–3) -> Jesus of Nazareth ('The Christ', Matt 1; Luke 3) -> Apostolic College of the Twelve & 1st-Century Church -> Apostle James the Great (Son of Zebedee & Salome, d. 44 CE)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (2):** Apostle James the Great (Son of Zebedee & Salome, d. 44 CE) [bib16_apo_03_apostle_james_the_great_son_] (direct/parent_of: Matt 20:20 / 27:56: Salome -> James the Great) | Apostle John the Evangelist (Son of Zebedee & Salome) [bib16_apo_04_apostle_john_the_evangelist_] (direct/parent_of: Matt 20:20 / 27:56: Salome -> John)
-- **Spouses / Consorts (1):** Zebedee of Galilee (Father of James & John) [nt_zebedee_salome] (direct/spouse_of: Marriage of Zebedee & Salome)
-- **Primary Sources:** Matthew 20:20, 27:56; Mark 15:40, 16:1
-- **Notes:** Wife of Zebedee and mother of Apostles James the Great and John the Evangelist.
 
 ### [jos_gj_agrippa] Consul Gaius Julius Agrippa (Quaestor of Asia, fl. 109 CE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -31666,7 +31936,7 @@
 
 ---
 
-## 6. Arabian (Adnanite & Qahtanite) (`arabian` | Arabian Peninsula | 211 records)
+## 6. Arabian (Adnanite & Qahtanite) (`arabian` | Arabian Peninsula | 212 records)
 
 ### [tab_ad_thamud_hud_salih] 'Ad (Prophet Hud) & Thamud (Prophet Salih) — Ancient Arabian Tribes
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -32631,8 +32901,9 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Cush (Kush) -> Ityopis (Ethiopic, son of Cush) → Aksumawi -> Arwe (Serpent King) → Angabo → Gedur → Tawasya -> Queen Makeda (Queen of Sheba / Saba / Bilqis) -> Menelik I (Solomonic Dynasty of Ethiopia) -> Mukarrib Karib'il Watar of Saba (Contemporary of Sennacherib, c. 685 BCE) -> Sayf ibn Dhi Yazan (Restorer of Himyar against Aksum, c. 575 CE)
 - **Parents (1):** King Yusuf As'ar Dhu-Nuwas of Himyar (r. 517–525 CE; Clashed with King Kaleb of Aksum) [ar4_dhu_nuwas] (direct/parent_of: Qahtanite / Himyarite Succession)
-- **Offspring (1):** Kanem-Bornu Empire: King Dugu (Sefawa) → Mai Humai (c. 1075 CE) [unb_afr_kanem_dugu] (expansion/parent_of: Diwan / Girgam of Bornu: Sayfawa dynasty traces descent from Himyarite prince Sayf ibn Dhi Yazan)
+- **Offspring (2):** Kanem-Bornu Empire: King Dugu (Sefawa) → Mai Humai (c. 1075 CE) [unb_afr_kanem_dugu] (expansion/parent_of: Diwan / Girgam of Bornu: Sayfawa dynasty traces descent from Himyarite prince Sayf ibn Dhi Yazan) | Sayfawa Chronicle Bridge (Saif ibn Dhi Yazan -> Kanem-Bornu Diwan) [w2m60_sayfawa_kanem_bridge] (syncretic/parent_of: Kanem-Bornu Diwan & Ibn Khaldun Vol. 1: Sayf -> Lake Chad Sayfawa)
 - **Dynastic / Office Predecessors (1):** Mukarrib Karib'il Watar of Saba (Contemporary of Sennacherib, c. 685 BCE) [anc11_karibil_watar_saba] (expansion/successor_of: Ancient Sabaic -> Himyarite South Arabian royal continuity)
+- **Allies, Rivals & Contemporaries (1):** Abraha al-Ashram (Aksumite Viceroy of Saba & Yemen) [w2m60_abraha_yemen] (cognate/contemporary_of: Himyarite overthrow of Aksumite Yemenite viceroyalty)
 - **Primary Sources:** Al-Tabari Vol. 5; Al-Biruni Chronology; Caussin de Perceval
 - **Notes:** Reclaimed Yemen from Aksumite rule.
 
@@ -32924,7 +33195,7 @@
 - **Alt / Cognate Names:** Hasan al-Muthanna; Abdallah al-Kamil; Musa al-Jawn
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Hasan ibn Ali → Hasan al-Muthanna → Abdallah al-Kamil → Musa al-Jawn → Idris
 - **Parents (1):** Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids [ar_hashim_muhammad_caliphs] (direct/parent_of: Fatimah & Ali -> Imam Hasan ibn Ali -> Continuous Hashemite Line to 2026)
-- **Offspring (3):** Qatadah ibn Idris (1st Qatadid Sharif of Mecca, 1201) Anchor [mod_qatadah_sharifs] (direct/parent_of: Dynastic / Genealogical Succession) | 1. Qatadah ibn Idris (Emir of Mecca, 1201–1220 CE) [modr_has_01_1_qatadah_ibn_idris_emir_of_] (direct/parent_of: Idris -> son Qatadah ibn Idris (1st Qatadid Sharif)) | LIVING (2026): Alaouite Dynasty of Morocco — Hassan al-Dakhil (13th c.) → Moulay Ali Cherif (1631) → Mohammed V → Hassan II → King Mohammed VI (b. 1963) → Crown Prince Moulay Hassan (b. 2003) [mod_alaouite_morocco] (direct/parent_of: Hasan al-Muthanna -> Al-Nafs al-Zakiyya -> Hassan al-Dakhil -> Living King Mohammed VI)
+- **Offspring (4):** Qatadah ibn Idris (1st Qatadid Sharif of Mecca, 1201) Anchor [mod_qatadah_sharifs] (direct/parent_of: Dynastic / Genealogical Succession) | 1. Qatadah ibn Idris (Emir of Mecca, 1201–1220 CE) [modr_has_01_1_qatadah_ibn_idris_emir_of_] (direct/parent_of: Idris -> son Qatadah ibn Idris (1st Qatadid Sharif)) | LIVING (2026): Alaouite Dynasty of Morocco — Hassan al-Dakhil (13th c.) → Moulay Ali Cherif (1631) → Mohammed V → Hassan II → King Mohammed VI (b. 1963) → Crown Prince Moulay Hassan (b. 2003) [mod_alaouite_morocco] (direct/parent_of: Hasan al-Muthanna -> Al-Nafs al-Zakiyya -> Hassan al-Dakhil -> Living King Mohammed VI) | Idris I & Idris II of Morocco (Founders of Fez) [w2m60_idris1_idris2_morocco] (direct/parent_of: Hasanid Alid descent to Idris I of Fez)
 - **Primary Sources:** Hashemite Royal Registers; Meccan Sharifate Chronicles
 - **Notes:** Through Prophet Muhammad's daughter Fatimah & Ali ibn Abi Talib -> eldest grandson Imam Hasan ibn Ali -> Hasan al-Muthanna (married Fatimah bint al-Husayn, uniting BOTH grandsons of Muhammad!) -> Abdallah al-Kamil -> Musa al-Jawn -> Idris (father of Qatadah).
 
@@ -32936,10 +33207,23 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca
 - **Parents (2):** Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids [ar_hashim_muhammad_caliphs] (direct/parent_of: Lane-Poole Mohammadan Dynasties & Zambaur Manuel de Généalogie (1927): All major Quraysh/Ishmaelite dynasties) | Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids [ar_hashim_muhammad_caliphs] (direct/parent_of: Umayyad, Abbasid & Fatimid Caliphal anchor)
 - **Offspring (3):** Funj Sultanate of Sennar (1504–1821 CE — Umayyad / Nubian Pedigree) [sud_funj_sennar] (expansion/parent_of: Arkell History of Sudan & MacMichael: Funj royal pedigree claiming Umayyad descent via Abyssinia & Nubia) | Futuh Misr (Ibn 'Abd al-Hakam): 'Amr ibn al-'As (Egypt), Uqba ibn Nafi (Maghreb) & Tariq ibn Ziyad (Al-Andalus, 711 CE) [hak_futuh_misr_andalus] (expansion/parent_of: Ibn 'Abd al-Hakam Futuh Misr: Quraysh/Companions & Umayyad commanders across Egypt, Maghreb & Spain) | Islamic Caliphates: Cordoba Umayyads (Abd al-Rahman I → Abd al-Rahman III) & Abbasid Golden Age (Al-Mansur → Harun al-Rashid → Al-Ma'mun) [pc_islamic_abbasid_cordoba] (direct/parent_of: Cordoba Umayyads & Abbasid Caliphs Harun al-Rashid -> Al-Ma'mun)
-- **Dynastic / Office Successors (1):** Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) [mon_isl_abubakr] (expansion/successor_of: Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam: succession)
+- **Dynastic / Office Successors (2):** Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) [mon_isl_abubakr] (expansion/successor_of: Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam: succession) | Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo [w2m60_zengi_nur_ad_din] (expansion/successor_of: Seljuk-Abbasid Atabeg commission in Mosul & Aleppo)
 - **Allies, Rivals & Contemporaries (1):** Ja'aliyyin Confederation of Sudan (Descent from al-'Abbas b. 'Abd al-Muttalib → Ishmael) [sud_jaaliyyin_abbas] (expansion/contemporary_of: MacMichael Vol. 1 pp. xi, 131-195: Sudanese nisbas tracing the Ja'aliyyin & Danagla to al-'Abbas, uncle of Muhammad)
 - **Primary Sources:** Stanley Lane-Poole Mohammadan Dynasties (1894); E. de Zambaur Manuel de Généalogie (1927)
 - **Notes:** Complete comparative dynasties from Lane-Poole & Zambaur: 'Abd Manaf -> 'Abd Shams (Umayyad Caliphs of Damascus & Cordoba); Hashim -> al-'Abbas (Abbasid Caliphs of Baghdad); Ali & Fatimah -> Fatimids of Cairo, Idrisids of Morocco & Qatadid Sharifs of Mecca.
+
+### [w2m60_zengi_nur_ad_din] Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** 1085–1174 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 18
+- **Role / Title:** Zengid Atabegs of Mosul, Aleppo & Damascus; Patrons of the Ayyubids
+- **Alt / Cognate Names:** Imad ad-Din Zangi; Nur ad-Din Zangi
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca [isl_umayyad_abbasid_fatimid] (expansion/successor_of: Seljuk-Abbasid Atabeg commission in Mosul & Aleppo)
+- **Dynastic / Office Successors (1):** Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) [isl10_najm_ad_din_ayyub] (expansion/successor_of: Zengid command at Baalbek & Damascus -> Ayyubid house)
+- **Primary Sources:** William of Tyre (Books XVI-XX); Ibn al-Athir; Philip Hitti (History of the Arabs)
+- **Notes:** Unifiers of Syria and Mesopotamia whose service brought Najm ad-Din Ayyub and young Saladin to power.
 
 ### [mod_qatadah_sharifs] Qatadah ibn Idris (1st Qatadid Sharif of Mecca, 1201) Anchor
 - **Record Type:** `dynasty_cluster` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -33048,6 +33332,18 @@
 - **Primary Sources:** Biographical Dictionaries of Islam; Mevlevi Silsila
 - **Notes:** Baha ud-Din Walad -> Mevlana Jalal al-Din Rumi -> Sultan Walad (founder of the Mevlevi order in Seljuk Konya!), alongside Avicenna, Averroes, and Omar Khayyam.
 
+### [isl10_najm_ad_din_ayyub] Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE)
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** d. 1173 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** Ayyubid Founders
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo -> Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) [mon_isl_saladin] (direct/parent_of: Father of Sultan Saladin)
+- **Dynastic / Office Predecessors (1):** Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo [w2m60_zengi_nur_ad_din] (expansion/successor_of: Zengid command at Baalbek & Damascus -> Ayyubid house)
+- **Primary Sources:** Ibn Shaddad; Modern Universal History Vol. 2
+- **Notes:** Kurdish generals from Dvin (Armenia) who united Syria & Egypt; father & uncle of Saladin.
+
 ### [modr_has_03_3_abu_sa_d_al_hasan_ibn_ali] 3. Abu Sa'd al-Hasan ibn Ali
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
 - **Era / Years:** 1201-1999 CE (Banu Qatadah) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 20
@@ -33133,6 +33429,19 @@
 - **Primary Sources:** Primary Biographical & Chronicle Archives
 - **Notes:** Mevlana Jalal al-Din Rumi (1207–1273 CE; Mystical Poet of Balkh & Konya).
 
+### [mon_isl_saladin] Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193)
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** 1174–1193 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 20
+- **Role / Title:** Sovereign / Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo -> Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193)
+- **Parents (1):** Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) [isl10_najm_ad_din_ayyub] (direct/parent_of: Father of Sultan Saladin)
+- **Offspring (1):** Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) [isl10_al_adil1] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Dynastic / Office Predecessors (1):** Caliph Abd al-Rahman III of Cordoba (912–961) [mon_isl_abdarrahman3] (expansion/successor_of: Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam: succession)
+- **Dynastic / Office Successors (1):** Mamluk Sultan Baybars I (1260–1277) [mon_isl_baybars] (expansion/successor_of: Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam: succession)
+- **Primary Sources:** Al-Tabari; Modern Universal History Vols. 1-2; Ibn 'Abd al-Hakam
+- **Notes:** Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) (Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam).
+
 ### [modr_has_04_4_muhammad_abu_numayy_i_d_13] 4. Muhammad Abu Numayy I ibn Abi Sa'd (d. 1301 CE)
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
 - **Era / Years:** 1201-1999 CE (Banu Qatadah) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 21
@@ -33167,6 +33476,18 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Ibn Khaldun
 - **Notes:** Chief judge of Seville & Cordoba; famed commentator on Aristotle under Almohad Caliphs.
+
+### [isl10_al_adil1] Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218)
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** 1145–1218 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Ayyubid Sultan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo -> Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218)
+- **Parents (1):** Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) [mon_isl_saladin] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Offspring (1):** Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) [isl10_al_kamil] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Allies, Rivals & Contemporaries (1):** King Richard I the Lionheart (1189–1199) [mon_eng_richard1] (expansion/foe_or_ally_of: 1192 Treaty of Jaffa diplomatic exchanges between Al-Adil & Richard I)
+- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
+- **Notes:** Chronicle succession in Al-Maqrizi, Modern Universal History Vol. 2–3.
 
 ### [mon_isl_mahmud_ghazni] Sultan Mahmud of Ghazni (998–1030)
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -33252,6 +33573,18 @@
 - **Primary Sources:** Nuzhat al-Mushtaq
 - **Notes:** Created the world atlas Tabula Rogeriana at King Roger II's court in Sicily.
 
+### [isl10_al_kamil] Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238)
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** 1177–1238 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 22
+- **Role / Title:** Ayyubid Sultan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo -> Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238)
+- **Parents (1):** Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) [isl10_al_adil1] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Offspring (1):** Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) [isl10_shajar_al_durr] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Allies, Rivals & Contemporaries (1):** Emperor Frederick II Hohenstaufen (1220–1250 CE) [mon_hre_frederick2] (expansion/foe_or_ally_of: 1229 Treaty of Jaffa between Sultan al-Kamil & Emperor Frederick II)
+- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
+- **Notes:** Chronicle succession in Al-Maqrizi, Modern Universal History Vol. 2–3.
+
 ### [isl10_yusuf1_muhammad5_alhambra] Sultans Yusuf I & Muhammad V of Granada (Alhambra Palaces, 1333–1391 CE)
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
 - **Era / Years:** 1318–1391 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 22
@@ -33275,6 +33608,18 @@
 - **Offspring (1):** Caliphs Al-Aziz Billah & Al-Hakim bi-Amr Allah (975–1021 CE) [isl10_al_aziz_hakim] (direct/parent_of: Ibn al-Athir, Al-Maqrizi, Lane-Poole: succession)
 - **Primary Sources:** Ibn al-Athir; Al-Maqrizi; Lane-Poole
 - **Notes:** Conquered Egypt in 969 CE and founded Al-Qahirah (Cairo) & Al-Azhar Mosque.
+
+### [isl10_shajar_al_durr] Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate)
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** d. 1257 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 23
+- **Role / Title:** Sovereign Sultana of Egypt
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo -> Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) -> Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate)
+- **Parents (1):** Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) [isl10_al_kamil] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Offspring (1):** Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE) [isl10_qalawun] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Allies, Rivals & Contemporaries (1):** Mamluk Sultan Baybars I (1260–1277) [mon_isl_baybars] (expansion/foe_or_ally_of: Bahri Mamluk military coalition under Shajar al-Durr & Baybars)
+- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
+- **Notes:** Widow of al-Salih Ayyub who defeated Louis IX's crusade and wed Mamluk Sultan Aybak.
 
 ### [modr_has_06_6_ajlan_ibn_rumaithah] 6. Ajlan ibn Rumaithah
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -33390,6 +33735,17 @@
 - **Primary Sources:** Al-Tabari
 - **Notes:** Father of Ja'far al-Sadiq.
 
+### [isl10_qalawun] Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE)
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** c. 1222–1290 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 24
+- **Role / Title:** Bahri Mamluk Sultan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo -> Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) -> Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) -> Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE)
+- **Parents (1):** Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) [isl10_shajar_al_durr] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Offspring (1):** Sultan Al-Nasir Muhammad ibn Qalawun (Architectural Peak of Mamluk Cairo, d. 1341) [isl10_al_nasir_muhammad] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
+- **Notes:** Chronicle succession in Al-Maqrizi, Modern Universal History Vol. 2–3.
+
 ### [ar4_jafar_sadiq] Imam Ja'far al-Sadiq (702–765 CE; Jurist & 6th Husaynid Imam)
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
 - **Era / Years:** 702–765 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 25
@@ -33459,6 +33815,17 @@
 - **Dynastic / Office Successors (1):** Caliph Abd al-Rahman III of Cordoba (912–961) [mon_isl_abdarrahman3] (expansion/successor_of: Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam: succession)
 - **Primary Sources:** Al-Tabari; Modern Universal History Vols. 1-2; Ibn 'Abd al-Hakam
 - **Notes:** Emir Abd al-Rahman I of Cordoba (756–788) (Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam).
+
+### [isl10_al_nasir_muhammad] Sultan Al-Nasir Muhammad ibn Qalawun (Architectural Peak of Mamluk Cairo, d. 1341)
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** 1285–1341 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 25
+- **Role / Title:** Bahri Mamluk Sultan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo -> Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) -> Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) -> Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE) -> Sultan Al-Nasir Muhammad ibn Qalawun (Architectural Peak of Mamluk Cairo, d. 1341)
+- **Parents (1):** Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE) [isl10_qalawun] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Offspring (1):** Mamluk Sultan Al-Ashraf Qansuh al-Ghuri (Fell at Marj Dabiq 1516 vs Selim I) [isl10_qansuh_al_ghuri] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
+- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
+- **Notes:** Chronicle succession in Al-Maqrizi, Modern Universal History Vol. 2–3.
 
 ### [modr_has_09_9_barakat_i_ibn_hasan] 9. Barakat I ibn Hasan
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -33554,19 +33921,6 @@
 - **Primary Sources:** Muqaddimah; Histoire des Berbères
 - **Notes:** Authored the Muqaddimah & Berber/Arab universal histories; negotiated with Timur at Damascus.
 
-### [mon_isl_saladin] Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193)
-- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
-- **Era / Years:** 1174–1193 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 27
-- **Role / Title:** Sovereign / Monarch
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) -> Caliph Umar ibn al-Khattab (634–644 CE) -> Caliph Uthman ibn Affan (644–656 CE) -> Caliph Ali ibn Abi Talib (656–661 CE) -> Caliph Mu'awiya I (Umayyad Founder, 661–680) -> Caliph Abd al-Malik (Dome of the Rock, 685–705) -> Caliph Hisham ibn 'Abd al-Malik (r. 724–743 CE; Grandfather of 'Abd al-Rahman I) -> Emir Abd al-Rahman I of Cordoba (756–788) -> Caliph Abd al-Rahman III of Cordoba (912–961) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193)
-- **Parents (1):** Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) [isl10_najm_ad_din_ayyub] (direct/parent_of: Father of Sultan Saladin)
-- **Offspring (1):** Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) [isl10_al_adil1] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Dynastic / Office Predecessors (1):** Caliph Abd al-Rahman III of Cordoba (912–961) [mon_isl_abdarrahman3] (expansion/successor_of: Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam: succession)
-- **Dynastic / Office Successors (1):** Mamluk Sultan Baybars I (1260–1277) [mon_isl_baybars] (expansion/successor_of: Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam: succession)
-- **Primary Sources:** Al-Tabari; Modern Universal History Vols. 1-2; Ibn 'Abd al-Hakam
-- **Notes:** Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) (Al-Tabari, Modern Universal History Vols. 1-2, Ibn 'Abd al-Hakam).
-
 ### [modr_has_11_11_barakat_ii_ibn_muhammad] 11. Barakat II ibn Muhammad
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
 - **Era / Years:** 1201-1999 CE (Banu Qatadah) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 28
@@ -33578,18 +33932,6 @@
 - **Primary Sources:** Hashemite Royal Registers; Meccan Sharifate Chronicles
 - **Notes:** Banu Qatadah / Hashemite patrilineal succession: 11. Barakat II ibn Muhammad.
 
-### [isl10_al_adil1] Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218)
-- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
-- **Era / Years:** 1145–1218 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 28
-- **Role / Title:** Ayyubid Sultan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) -> Caliph Umar ibn al-Khattab (634–644 CE) -> Caliph Uthman ibn Affan (644–656 CE) -> Caliph Ali ibn Abi Talib (656–661 CE) -> Caliph Mu'awiya I (Umayyad Founder, 661–680) -> Caliph Abd al-Malik (Dome of the Rock, 685–705) -> Caliph Hisham ibn 'Abd al-Malik (r. 724–743 CE; Grandfather of 'Abd al-Rahman I) -> Emir Abd al-Rahman I of Cordoba (756–788) -> Caliph Abd al-Rahman III of Cordoba (912–961) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218)
-- **Parents (1):** Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) [mon_isl_saladin] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Offspring (1):** Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) [isl10_al_kamil] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Allies, Rivals & Contemporaries (1):** King Richard I the Lionheart (1189–1199) [mon_eng_richard1] (expansion/foe_or_ally_of: 1192 Treaty of Jaffa diplomatic exchanges between Al-Adil & Richard I)
-- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
-- **Notes:** Chronicle succession in Al-Maqrizi, Modern Universal History Vol. 2–3.
-
 ### [modr_has_12_12_muhammad_abu_numayy_ii_15] 12. Muhammad Abu Numayy II ibn Barakat (1525–1584)
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
 - **Era / Years:** 1201-1999 CE (Banu Qatadah) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 29
@@ -33600,30 +33942,6 @@
 - **Offspring (1):** 13. Hasan ibn Abu Numayy II [modr_has_13_13_hasan_ibn_abu_numayy_ii] (direct/parent_of: Father-to-son Hashemite royal succession)
 - **Primary Sources:** Hashemite Royal Registers; Meccan Sharifate Chronicles
 - **Notes:** Banu Qatadah / Hashemite patrilineal succession: 12. Muhammad Abu Numayy II ibn Barakat (1525–1584).
-
-### [isl10_al_kamil] Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238)
-- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
-- **Era / Years:** 1177–1238 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 29
-- **Role / Title:** Ayyubid Sultan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) -> Caliph Umar ibn al-Khattab (634–644 CE) -> Caliph Uthman ibn Affan (644–656 CE) -> Caliph Ali ibn Abi Talib (656–661 CE) -> Caliph Mu'awiya I (Umayyad Founder, 661–680) -> Caliph Abd al-Malik (Dome of the Rock, 685–705) -> Caliph Hisham ibn 'Abd al-Malik (r. 724–743 CE; Grandfather of 'Abd al-Rahman I) -> Emir Abd al-Rahman I of Cordoba (756–788) -> Caliph Abd al-Rahman III of Cordoba (912–961) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238)
-- **Parents (1):** Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) [isl10_al_adil1] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Offspring (1):** Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) [isl10_shajar_al_durr] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Allies, Rivals & Contemporaries (1):** Emperor Frederick II Hohenstaufen (1220–1250 CE) [mon_hre_frederick2] (expansion/foe_or_ally_of: 1229 Treaty of Jaffa between Sultan al-Kamil & Emperor Frederick II)
-- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
-- **Notes:** Chronicle succession in Al-Maqrizi, Modern Universal History Vol. 2–3.
-
-### [isl10_shajar_al_durr] Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate)
-- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
-- **Era / Years:** d. 1257 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 30
-- **Role / Title:** Sovereign Sultana of Egypt
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) -> Caliph Umar ibn al-Khattab (634–644 CE) -> Caliph Uthman ibn Affan (644–656 CE) -> Caliph Ali ibn Abi Talib (656–661 CE) -> Caliph Mu'awiya I (Umayyad Founder, 661–680) -> Caliph Abd al-Malik (Dome of the Rock, 685–705) -> Caliph Hisham ibn 'Abd al-Malik (r. 724–743 CE; Grandfather of 'Abd al-Rahman I) -> Emir Abd al-Rahman I of Cordoba (756–788) -> Caliph Abd al-Rahman III of Cordoba (912–961) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) -> Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate)
-- **Parents (1):** Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) [isl10_al_kamil] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Offspring (1):** Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE) [isl10_qalawun] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Allies, Rivals & Contemporaries (1):** Mamluk Sultan Baybars I (1260–1277) [mon_isl_baybars] (expansion/foe_or_ally_of: Bahri Mamluk military coalition under Shajar al-Durr & Baybars)
-- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
-- **Notes:** Widow of al-Salih Ayyub who defeated Louis IX's crusade and wed Mamluk Sultan Aybak.
 
 ### [modr_has_13_13_hasan_ibn_abu_numayy_ii] 13. Hasan ibn Abu Numayy II
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -33647,17 +33965,6 @@
 - **Primary Sources:** Hashemite Royal Registers; Meccan Sharifate Chronicles
 - **Notes:** Banu Qatadah / Hashemite patrilineal succession: 14. Abdullah ibn Hasan (Ancestor of Abadilah Clan).
 
-### [isl10_qalawun] Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE)
-- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
-- **Era / Years:** c. 1222–1290 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 31
-- **Role / Title:** Bahri Mamluk Sultan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) -> Caliph Umar ibn al-Khattab (634–644 CE) -> Caliph Uthman ibn Affan (644–656 CE) -> Caliph Ali ibn Abi Talib (656–661 CE) -> Caliph Mu'awiya I (Umayyad Founder, 661–680) -> Caliph Abd al-Malik (Dome of the Rock, 685–705) -> Caliph Hisham ibn 'Abd al-Malik (r. 724–743 CE; Grandfather of 'Abd al-Rahman I) -> Emir Abd al-Rahman I of Cordoba (756–788) -> Caliph Abd al-Rahman III of Cordoba (912–961) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) -> Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) -> Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE)
-- **Parents (1):** Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) [isl10_shajar_al_durr] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Offspring (1):** Sultan Al-Nasir Muhammad ibn Qalawun (Architectural Peak of Mamluk Cairo, d. 1341) [isl10_al_nasir_muhammad] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
-- **Notes:** Chronicle succession in Al-Maqrizi, Modern Universal History Vol. 2–3.
-
 ### [modr_has_15_15_hussein_16_abdullah_17_mu] 15. Hussein ibn Abdullah
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
 - **Era / Years:** 1201-1999 CE (Banu Qatadah) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 32
@@ -33668,17 +33975,6 @@
 - **Offspring (1):** 16. Abdullah ibn Hussein [modr_has_16_abdullah] (direct/parent_of: Father-to-son Hashemite royal succession)
 - **Primary Sources:** Hashemite Royal Registers; Meccan Sharifate Chronicles
 - **Notes:** Banu Qatadah / Hashemite patrilineal succession: 15. Hussein ibn Abdullah.
-
-### [isl10_al_nasir_muhammad] Sultan Al-Nasir Muhammad ibn Qalawun (Architectural Peak of Mamluk Cairo, d. 1341)
-- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
-- **Era / Years:** 1285–1341 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 32
-- **Role / Title:** Bahri Mamluk Sultan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) -> Caliph Umar ibn al-Khattab (634–644 CE) -> Caliph Uthman ibn Affan (644–656 CE) -> Caliph Ali ibn Abi Talib (656–661 CE) -> Caliph Mu'awiya I (Umayyad Founder, 661–680) -> Caliph Abd al-Malik (Dome of the Rock, 685–705) -> Caliph Hisham ibn 'Abd al-Malik (r. 724–743 CE; Grandfather of 'Abd al-Rahman I) -> Emir Abd al-Rahman I of Cordoba (756–788) -> Caliph Abd al-Rahman III of Cordoba (912–961) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) -> Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) -> Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE) -> Sultan Al-Nasir Muhammad ibn Qalawun (Architectural Peak of Mamluk Cairo, d. 1341)
-- **Parents (1):** Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE) [isl10_qalawun] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Offspring (1):** Mamluk Sultan Al-Ashraf Qansuh al-Ghuri (Fell at Marj Dabiq 1516 vs Selim I) [isl10_qansuh_al_ghuri] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
-- **Primary Sources:** Al-Maqrizi; Modern Universal History Vol. 2–3
-- **Notes:** Chronicle succession in Al-Maqrizi, Modern Universal History Vol. 2–3.
 
 ### [ar4_fatimah] Fatimah al-Zahra bint Muhammad (c. 605–632 CE; Wife of Caliph Ali)
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -33745,17 +34041,6 @@
 - **Offspring (1):** Caliph Abd al-Malik (Dome of the Rock, 685–705) [mon_isl_abd_al_malik] (direct/parent_of: Marwan I -> Caliph 'Abd al-Malik)
 - **Primary Sources:** Al-Tabari Vol. 20
 - **Notes:** Father of Caliph 'Abd al-Malik.
-
-### [isl10_najm_ad_din_ayyub] Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE)
-- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
-- **Era / Years:** d. 1173 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Ayyubid Founders
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) [Bridged at Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) -> Caliph Umar ibn al-Khattab (634–644 CE) -> Caliph Uthman ibn Affan (644–656 CE) -> Caliph Ali ibn Abi Talib (656–661 CE) -> Caliph Mu'awiya I (Umayyad Founder, 661–680) -> Caliph Abd al-Malik (Dome of the Rock, 685–705) -> Caliph Hisham ibn 'Abd al-Malik (r. 724–743 CE; Grandfather of 'Abd al-Rahman I) -> Emir Abd al-Rahman I of Cordoba (756–788) -> Caliph Abd al-Rahman III of Cordoba (912–961) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) [mon_isl_saladin] (direct/parent_of: Father of Sultan Saladin)
-- **Primary Sources:** Ibn Shaddad; Modern Universal History Vol. 2
-- **Notes:** Kurdish generals from Dvin (Armenia) who united Syria & Egypt; father & uncle of Saladin.
 
 ### [ara11_muhammad_ibn_saud] Imam Muhammad ibn Saud (Founder of First Saudi State at Diriyah, 1744–1765 CE)
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -33888,10 +34173,10 @@
 
 ### [isl10_qansuh_al_ghuri] Mamluk Sultan Al-Ashraf Qansuh al-Ghuri (Fell at Marj Dabiq 1516 vs Selim I)
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
-- **Era / Years:** c. 1441–1516 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 33
+- **Era / Years:** c. 1441–1516 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 26
 - **Role / Title:** Penultimate Burji Mamluk Sultan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Caliph Abu Bakr al-Siddiq (1st Rashidun Caliph, 632–634) -> Caliph Umar ibn al-Khattab (634–644 CE) -> Caliph Uthman ibn Affan (644–656 CE) -> Caliph Ali ibn Abi Talib (656–661 CE) -> Caliph Mu'awiya I (Umayyad Founder, 661–680) -> Caliph Abd al-Malik (Dome of the Rock, 685–705) -> Caliph Hisham ibn 'Abd al-Malik (r. 724–743 CE; Grandfather of 'Abd al-Rahman I) -> Emir Abd al-Rahman I of Cordoba (756–788) -> Caliph Abd al-Rahman III of Cordoba (912–961) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) -> Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) -> Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE) -> Sultan Al-Nasir Muhammad ibn Qalawun (Architectural Peak of Mamluk Cairo, d. 1341) -> Mamluk Sultan Al-Ashraf Qansuh al-Ghuri (Fell at Marj Dabiq 1516 vs Selim I)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Qusayy → Hashim → Abd al-Muttalib → Prophet Muhammad (570–632 CE) → Fatimah & Ali, Umayyads & Abbasids -> Major Islamic Caliphal Houses (Lane-Poole & Zambaur): Umayyads ('Abd Shams), Abbasids (al-'Abbas), Fatimids (Isma'il), Idrisids (Morocco) & Sharifs of Mecca -> Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo -> Najm ad-Din Ayyub & Asad ad-Din Shirkuh (Patriarchs of the Ayyubid Dynasty, d. 1173 CE) -> Sultan Saladin (Salah ad-Din al-Ayyubi, 1174–1193) -> Sultan Al-Adil I (Saphadin; Brother of Saladin, Negotiated with Richard I, 1200–1218) -> Sultan Al-Kamil of Egypt (1229 Treaty of Jaffa with Emperor Frederick II, 1218–1238) -> Sultana Shajar al-Durr of Egypt (1250 CE; Transition to Mamluk Sultanate) -> Mamluk Sultan Al-Mansur Qalawun (Qalawunid Dynasty Founder, 1279–1290 CE) -> Sultan Al-Nasir Muhammad ibn Qalawun (Architectural Peak of Mamluk Cairo, d. 1341) -> Mamluk Sultan Al-Ashraf Qansuh al-Ghuri (Fell at Marj Dabiq 1516 vs Selim I)
 - **Parents (1):** Sultan Al-Nasir Muhammad ibn Qalawun (Architectural Peak of Mamluk Cairo, d. 1341) [isl10_al_nasir_muhammad] (direct/parent_of: Al-Maqrizi, Modern Universal History Vol. 2–3: succession)
 - **Offspring (0):** None / Terminal Leaf
 - **Allies, Rivals & Contemporaries (1):** Sultan Selim I Yavuz (1512–1520) [mon_ott_selim1] (expansion/foe_or_ally_of: 1516 Battle of Marj Dabiq: Ottoman Selim I annexed Mamluk Levant & Egypt)
@@ -41508,7 +41793,7 @@
 - **Alt / Cognate Names:** Shraddhadeva; Matsya Flood Survivor
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu)
 - **Parents (2):** Vivasvan (Surya — Solar Progenitor) [ved_vivasvan] (direct/parent_of: Son (Shatapatha Brahmana)) | Noah (Noach) & Emzara / Naamah [bib_noah] (syncretic/parent_of: Great Flood survivor Vaivasvata Manu (Shatapatha Brahmana / Matsya Purana) — classic Noahic cognate)
-- **Offspring (6):** Nabhaga (→ Ambarisha), Sharyati (→ Sukanya), Karusha & 5 Brothers [ved_manu_other_sons] (direct/parent_of: 8 sons of Vaivasvata Manu (Vishnu Purana IV.1)) | Ikshvaku (Okkaka — Founder of Solar Dynasty) [ved_ikshvaku] (direct/parent_of: Eldest son (Vishnu Purana IV.2)) | Atri → Soma (Chandra) → Budha + Ila (Child of Manu) [ved_atri_soma] (direct/parent_of: Child Ila marries Budha (uniting Solar & Lunar lines!)) | Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones [eur_tuisto_mannus] (cognate/parent_of: Proto-Indo-European linguistic cognate: Germanic progenitor Mannus (Tacitus) = Vedic Manu!) | King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem [ind_mahasammata_okkaka] (cognate/parent_of: Mahavamsa Ch. II p. 80 & Glass Palace Chronicle: Buddhist royal stem from first king Mahāsammata -> Okkaka (Ikshvaku) -> Śākya clan) | Harivamsha & Matsya Purana: Vaivasvata Manu's Flood Ship & Complete Yadava-Vrishni House (Ugrasena, Kamsa, Akrura, Pradyumna, Aniruddha & Samba) [ind_harivamsha_matsya] (direct/parent_of: Matsya Purana I–II: Great Flood Ship of Vaivasvata Manu)
+- **Offspring (7):** Nabhaga (→ Ambarisha), Sharyati (→ Sukanya), Karusha & 5 Brothers [ved_manu_other_sons] (direct/parent_of: 8 sons of Vaivasvata Manu (Vishnu Purana IV.1)) | Ikshvaku (Okkaka — Founder of Solar Dynasty) [ved_ikshvaku] (direct/parent_of: Eldest son (Vishnu Purana IV.2)) | Atri → Soma (Chandra) → Budha + Ila (Child of Manu) [ved_atri_soma] (direct/parent_of: Child Ila marries Budha (uniting Solar & Lunar lines!)) | Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones [eur_tuisto_mannus] (cognate/parent_of: Proto-Indo-European linguistic cognate: Germanic progenitor Mannus (Tacitus) = Vedic Manu!) | King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem [ind_mahasammata_okkaka] (cognate/parent_of: Mahavamsa Ch. II p. 80 & Glass Palace Chronicle: Buddhist royal stem from first king Mahāsammata -> Okkaka (Ikshvaku) -> Śākya clan) | Harivamsha & Matsya Purana: Vaivasvata Manu's Flood Ship & Complete Yadava-Vrishni House (Ugrasena, Kamsa, Akrura, Pradyumna, Aniruddha & Samba) [ind_harivamsha_matsya] (direct/parent_of: Matsya Purana I–II: Great Flood Ship of Vaivasvata Manu) | Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) [ind9_vijayalaya_aditya] (expansion/parent_of: Imperial Chola Solar Suryavansha epigraphic lineage)
 - **Allies, Rivals & Contemporaries (1):** Hind & Sind (Progenitors of India & Sindh in Tabari & Mas'udi) [ind_hind_sind_noah] (syncretic/contemporary_of: Chronicler bridge linking Noahic Hind/Sind to India's Great Flood survivor Vaivasvata Manu)
 - **Archetypal / Motif Parallels (1):** Hindug (Indians in Bundahishn) [ir_bund_hindug] (parallel/motif_parallel: Zoroastrian Bundahishn ethnographic link to India)
 - **Primary Sources:** Shatapatha Brahmana 1.8.1; Mahabharata Vana Parva 185; Matsya Purana
@@ -44116,6 +44401,17 @@
 - **Primary Sources:** Kalhana's Rajatarangini (M.A. Stein 1900)
 - **Notes:** Chronicle succession in Kalhana's Rajatarangini (M.A. Stein 1900).
 
+### [ind9_vijayalaya_aditya] Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE)
+- **Record Type:** `dynasty_cluster` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 848–955 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 11
+- **Role / Title:** Chola Emperors
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE)
+- **Parents (1):** Vaivasvata Manu (Shraddhadeva — 7th Manu) [ved_vaivasvata_manu] (expansion/parent_of: Imperial Chola Solar Suryavansha epigraphic lineage)
+- **Offspring (1):** Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) [mon_ind_rajaraja1] (direct/parent_of: Imperial Chola grandfather-to-grandson line)
+- **Primary Sources:** Rickmers Chronology of India; Chola Copper Plates
+- **Notes:** Ancestors of Rajaraja Chola I.
+
 ### [pc_india_gupta_chola_maratha] Classical & Early Modern Indian Empires: Chandragupta I → Samudragupta → Chandragupta II (Guptas); Rajaraja Chola I → Rajendra Chola I (Cholas!); Krishnadevaraya; Chhatrapati Shivaji Maharaj → Sambhaji
 - **Record Type:** `dynasty_cluster` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 320–1700 CE (Allahabad Pillar; Tiruvalangadu Plates; Maratha Bakhar) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 12
@@ -44171,7 +44467,7 @@
 - **Alt / Cognate Names:** Nyi-ma-mgon; Lhachen Palgyigon
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala
 - **Parents (1):** Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo [tib_nyatri_songtsen] (direct/parent_of: Chronicles of Ladakh: Yarlung royal house -> Skyid-lde Nyi-ma-mgon (Ngari/Ladakh))
-- **Offspring (4):** King Bhagan (Namgyal Dynasty) → Jamyang Namgyal → King Sengge Namgyal ('Lion King' of Leh Palace, 1616–1642) [tib_ladakh_sengge_namgyal] (direct/parent_of: Chronicles of Ladakh: Lhachen Palgyigon -> Namgyal Dynasty -> Sengge Namgyal) | King Lhachen Palgyigon (1st Independent King of Ladakh / Maryul, c. 930 CE) [chr6_lhachen_palgyigon] (direct/parent_of: Nyi-ma-mgon -> eldest son Lhachen Palgyigon) | King Lha Lama Yeshe-O of Guge (Founder of Tholing, c. 966 - 1036 CE) [tib14_yeshe_o_guge] (direct/parent_of: Western Tibet / Guge Lineage (Francke)) | King Detsugon of Zanskar & Spiti (Son of Nyima-Gon) [tib14_detsugon_zanskar_purang] (direct/parent_of: Third Son Awarded Zanskar & Spiti)
+- **Offspring (5):** King Bhagan (Namgyal Dynasty) → Jamyang Namgyal → King Sengge Namgyal ('Lion King' of Leh Palace, 1616–1642) [tib_ladakh_sengge_namgyal] (direct/parent_of: Chronicles of Ladakh: Lhachen Palgyigon -> Namgyal Dynasty -> Sengge Namgyal) | King Lhachen Palgyigon (1st Independent King of Ladakh / Maryul, c. 930 CE) [chr6_lhachen_palgyigon] (direct/parent_of: Nyi-ma-mgon -> eldest son Lhachen Palgyigon) | King Lha Lama Yeshe-O of Guge (Founder of Tholing, c. 966 - 1036 CE) [tib14_yeshe_o_guge] (direct/parent_of: Western Tibet / Guge Lineage (Francke)) | King Detsugon of Zanskar & Spiti (Son of Nyima-Gon) [tib14_detsugon_zanskar_purang] (direct/parent_of: Third Son Awarded Zanskar & Spiti) | Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE) [tib14_baltistan_ali_sher_khan] (expansion/parent_of: Himalayan Ladakh-Baltistan royal chronicle (Francke))
 - **Primary Sources:** A.H. Francke Antiquities of Indian Tibet Part II: Chronicles of Ladakh (1926 pp.71–100)
 - **Notes:** Descendant of Tibetan Emperor Langdarma (Yarlung line traced to Okkaka/Śākya); migrated west c. 900 CE to divide Ngari among his three sons, with eldest Lhachen Palgyigon ruling Maryul/Ladakh.
 
@@ -44320,7 +44616,7 @@
 - **Alt / Cognate Names:** Bappa Rawal; Maharana Pratap; Mewar Sisodias
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Nimi → Mithi → King Janaka of Videha (Father of Sita!) -> Rama (+ Sita), Bharata, Lakshmana & Shatrughna -> Lava (Lahore) & Kusha (Kushavati) → Brihadbala -> Sisodia / Guhila Rajputs of Mewar (Solar via Lava): Guhaditya → Bappa Rawal (734 CE) → Rana Kumbha → Rana Sanga → Maharana Pratap (1576)
 - **Parents (1):** Lava (Lahore) & Kusha (Kushavati) → Brihadbala [ved_lava_kusha] (expansion/parent_of: Tod Annals of Rajasthan: Lava -> Vallabhi -> Guhaditya -> Bappa Rawal -> Maharana Pratap)
-- **Offspring (2):** Classical & Early Modern Indian Empires: Chandragupta I → Samudragupta → Chandragupta II (Guptas); Rajaraja Chola I → Rajendra Chola I (Cholas!); Krishnadevaraya; Chhatrapati Shivaji Maharaj → Sambhaji [pc_india_gupta_chola_maratha] (expansion/parent_of: Shivaji Maharaj's Bhonsle house traced to Sisodia Rajputs of Mewar) | Bappa Rawal / Kalbhoja (Founder of Mewar Sovereignty, 734 CE) [chr6_bappa_rawal] (direct/parent_of: Mewar Suryavamshi Rajput Succession)
+- **Offspring (3):** Classical & Early Modern Indian Empires: Chandragupta I → Samudragupta → Chandragupta II (Guptas); Rajaraja Chola I → Rajendra Chola I (Cholas!); Krishnadevaraya; Chhatrapati Shivaji Maharaj → Sambhaji [pc_india_gupta_chola_maratha] (expansion/parent_of: Shivaji Maharaj's Bhonsle house traced to Sisodia Rajputs of Mewar) | Bappa Rawal / Kalbhoja (Founder of Mewar Sovereignty, 734 CE) [chr6_bappa_rawal] (direct/parent_of: Mewar Suryavamshi Rajput Succession) | Raja Shahaji Bhonsle & Rajmata Jijabai (Parents of Chhatrapati Shivaji) [ind9_jijabai_shahaji] (expansion/parent_of: Maratha Bhonsle tradition claiming Sisodia Mewar Solar ancestry)
 - **Dynastic / Office Successors (1):** King Prithvi Narayan Shah (Unifier of Kingdom of Nepal, 1743–1775 CE) [asi11_prithvi_narayan_nepal] (expansion/successor_of: Nepalese Royal Chronicles (Mewar Sisodia Descent): succession)
 - **Primary Sources:** James Tod Annals and Antiquities of Rajasthan Vols. 1–2 (1829–1832)
 - **Notes:** James Tod preserves the Udaipur/Mewar bardic chronicles tracing the Guhilot/Sisodia Ranas from Ayodhya's Rama -> Lava through Vallabhi -> Guhaditya -> Bappa Rawal (defended western India 734 CE) to Rana Kumbha, Rana Sanga, and Maharana Pratap.
@@ -44537,16 +44833,18 @@
 - **Primary Sources:** Abdias of Babylon, The Apostolical History
 - **Notes:** Abdias Book IX places St. Thomas's final royal ministry in the household of King Misdaeus and Vizan.
 
-### [ind9_vijayalaya_aditya] Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE)
-- **Record Type:** `dynasty_cluster` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 848–955 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Chola Emperors
+### [mon_ind_rajaraja1] Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 985–1014 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 12
+- **Role / Title:** Sovereign / Monarch
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) [Bridged at Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) via Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) [mon_ind_rajaraja1] (direct/parent_of: Imperial Chola grandfather-to-grandson line)
-- **Primary Sources:** Rickmers Chronology of India; Chola Copper Plates
-- **Notes:** Ancestors of Rajaraja Chola I.
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014)
+- **Parents (1):** Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) [ind9_vijayalaya_aditya] (direct/parent_of: Imperial Chola grandfather-to-grandson line)
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Emperor Harshavardhana of Kannauj (606–647 CE) [mon_ind_harsha] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
+- **Dynastic / Office Successors (1):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
+- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
+- **Notes:** Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) (Indian Royal Chronicles, Modern Universal History Vol. 3).
 
 ### [ind5_trisong_detsen] Emperor Trisong Detsen (r. 755–797 CE; Founded Samye Monastery with Padmasambhava)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -44571,6 +44869,20 @@
 - **Primary Sources:** Primary Biographical & Chronicle Archives
 - **Notes:** Adi Shankaracharya (c. 8th c. CE; Unifier of Advaita Vedanta & Four Mathas).
 
+### [mon_ind_rajendra1] Rajendra Chola I (1014–1044)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1014–1044 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 13
+- **Role / Title:** Sovereign / Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044)
+- **Parents (1):** King Vijayabahu I (Drove Out Cholas; Restored Polonnaruwa, 1055–1110 CE) [lka8_vijayabahu1] (expansion/parent_of: 11th c. Chola–Sinhalese conflicts & Kalinga royal marriages)
+- **Offspring (2):** Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE) [ind9_kulottunga1] (direct/parent_of: Grandson of Rajendra Chola I via daughter Ammangadevi) | Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE) [ind9_sundara_pandya] (expansion/parent_of: Chola–Pandya South Indian sovereignty)
+- **Dynastic / Office Predecessors (1):** Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) [mon_ind_rajaraja1] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
+- **Dynastic / Office Successors (1):** Emperor Krishnadevaraya of Vijayanagara (1509–1529) [mon_ind_krishnadevaraya] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
+- **Allies, Rivals & Contemporaries (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (expansion/foe_or_ally_of: 1025 CE Chola Naval Expedition across Srivijaya & Malay Peninsula)
+- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
+- **Notes:** Rajendra Chola I (1014–1044) (Indian Royal Chronicles, Modern Universal History Vol. 3).
+
 ### [ind5_songtsen_gampo] Emperor Songtsen Gampo (33rd Yarlung King, 617–650 CE; Unifier of Tibetan Empire)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 617–650 CE (Old Tibetan Annals; Blue Annals) | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 14
@@ -44583,6 +44895,17 @@
 - **Primary Sources:** The Blue Annals; Old Tibetan Annals
 - **Notes:** Married Nepalese princess Bhrikuti and Tang Chinese princess Wencheng.
 
+### [ind9_kulottunga1] Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1029–1122 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** Chalukya-Chola Emperor
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE)
+- **Parents (1):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (direct/parent_of: Grandson of Rajendra Chola I via daughter Ammangadevi)
+- **Offspring (1):** King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III [ind9_vishnuvardhana_hoysala] (expansion/parent_of: 12th c. Karnataka–Tamil royal contemporaries)
+- **Primary Sources:** Rickmers Chronology of India
+- **Notes:** Grandson of Rajendra Chola I via his daughter Ammangadevi.
+
 ### [ind5_ralpacan] Emperor Ralpacan (r. 815–838 CE; Grandson of Trisong Detsen)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 802–838 CE (Blue Annals) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 14
@@ -44594,6 +44917,29 @@
 - **Primary Sources:** The Blue Annals; Old Tibetan Annals
 - **Notes:** Expanded Buddhist translations and signed 821 CE treaty with Tang China.
 
+### [ind9_sundara_pandya] Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** r. 1251–1268 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** Pandyan Emperor
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE)
+- **Parents (1):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (expansion/parent_of: Chola–Pandya South Indian sovereignty)
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Rani Rudrama Devi of Warangal (Kakatiya Queen Regnant, r. 1262–1289 CE) [ind9_rudrama_devi] (expansion/contemporary_of: 13th c. Deccan–South India contemporary sovereigns)
+- **Primary Sources:** Rickmers Chronology of India; Marco Polo
+- **Notes:** Expanded Pandyan sovereignty from Madurai across Sri Lanka & South India.
+
+### [tib14_baltistan_ali_sher_khan] Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** c. 1590 - 1625 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** Unifier of Baltistan & Father-in-Law of Sengge Namgyal
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE)
+- **Parents (1):** Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala [tib_ladakh_nyimagon] (expansion/parent_of: Himalayan Ladakh-Baltistan royal chronicle (Francke))
+- **Offspring (1):** King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) [chr6_sengge_namgyal] (direct/parent_of: Maternal Grandfather via Gyal Khatun)
+- **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
+- **Notes:** Married his daughter Gyal Khatun to Jamyang Namgyal, bearing Ladakh's 'Lion King' Sengge Namgyal.
+
 ### [ind_raj_chauhan_bhati] Prithviraj Chauhan of Ajmer & Delhi (1178–1192) & Bhati Yadavas of Jaisalmer (Rawal Jaisal, 1156)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 12th c. CE (Tod Annals of Rajasthan Vols. 1–2) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 14
@@ -44604,19 +44950,6 @@
 - **Offspring (2):** Samrat Prithviraj Chauhan III of Ajmer & Delhi (r. 1178–1192 CE) [chr6_prithviraj_chauhan] (direct/parent_of: Chauhan anchor -> Prithviraj Chauhan) | Rawal Jaisal of Jaisalmer (Founded Jaisalmer Fort, 1156 CE) [chr6_rawal_jaisal] (direct/parent_of: Bhati Yadava anchor -> Rawal Jaisal)
 - **Primary Sources:** James Tod Annals and Antiquities of Rajasthan Vols. 1–2
 - **Notes:** Chahamanas/Chauhans culminating in Prithviraj Chauhan III, alongside the Lunar Yadava Bhatis traced from Krishna/Dvaraka to Rawal Jaisal (founder of Jaisalmer, 1156 CE).
-
-### [mon_ind_rajaraja1] Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 985–1014 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 14
-- **Role / Title:** Sovereign / Monarch
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014)
-- **Parents (1):** Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) [ind9_vijayalaya_aditya] (direct/parent_of: Imperial Chola grandfather-to-grandson line)
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Emperor Harshavardhana of Kannauj (606–647 CE) [mon_ind_harsha] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
-- **Dynastic / Office Successors (1):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
-- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
-- **Notes:** Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) (Indian Royal Chronicles, Modern Universal History Vol. 3).
 
 ### [bib59_kyanzittha_pagan] King Kyanzittha of Pagan (Builder of Ananda Temple)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -44665,6 +44998,17 @@
 - **Primary Sources:** C. Mabel Duff (Rickmers), Chronology of India; James Tod, Annals and Antiquities of Rajasthan Vols. 1-2
 - **Notes:** Longest-reigning Western Chalukya emperor, governing from Kalyani across Maharashtra and Karnataka.
 
+### [ind9_vishnuvardhana_hoysala] King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III
+- **Record Type:** `dynasty_cluster` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1108–1343 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Hoysala Kings
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE) -> King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III
+- **Parents (1):** Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE) [ind9_kulottunga1] (expansion/parent_of: 12th c. Karnataka–Tamil royal contemporaries)
+- **Offspring (1):** Harihara I & Bukka Raya I (Sangama Founders of Vijayanagara Empire, 1336 CE) [ind9_harihara_bukka] (expansion/parent_of: Hoysala twilight -> Sangama founding of Vijayanagara (1336))
+- **Primary Sources:** Rickmers Chronology of India
+- **Notes:** Built Chennakesava Temple; bridged Karnataka power to Vijayanagara.
+
 ### [stk13_vidyadhara_chandela] Kings Dhanga & Vidyadhara Chandela of Jejakabhukti
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** r. 950 - 1035 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
@@ -44687,19 +45031,17 @@
 - **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
 - **Notes:** Francke Vol. 1 traces the Nono house of Kyuling safeguarding Tabo's millennium-old frescoes.
 
-### [mon_ind_rajendra1] Rajendra Chola I (1014–1044)
+### [ind9_rudrama_devi] Rani Rudrama Devi of Warangal (Kakatiya Queen Regnant, r. 1262–1289 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1014–1044 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
-- **Role / Title:** Sovereign / Monarch
+- **Era / Years:** r. 1262–1289 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Kakatiya Sovereign Queen
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044)
-- **Parents (1):** King Vijayabahu I (Drove Out Cholas; Restored Polonnaruwa, 1055–1110 CE) [lka8_vijayabahu1] (expansion/parent_of: 11th c. Chola–Sinhalese conflicts & Kalinga royal marriages)
-- **Offspring (2):** Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE) [ind9_kulottunga1] (direct/parent_of: Grandson of Rajendra Chola I via daughter Ammangadevi) | Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE) [ind9_sundara_pandya] (expansion/parent_of: Chola–Pandya South Indian sovereignty)
-- **Dynastic / Office Predecessors (1):** Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) [mon_ind_rajaraja1] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
-- **Dynastic / Office Successors (1):** Emperor Krishnadevaraya of Vijayanagara (1509–1529) [mon_ind_krishnadevaraya] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
-- **Allies, Rivals & Contemporaries (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (expansion/foe_or_ally_of: 1025 CE Chola Naval Expedition across Srivijaya & Malay Peninsula)
-- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
-- **Notes:** Rajendra Chola I (1014–1044) (Indian Royal Chronicles, Modern Universal History Vol. 3).
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE) -> Rani Rudrama Devi of Warangal (Kakatiya Queen Regnant, r. 1262–1289 CE)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE) [ind9_sundara_pandya] (expansion/contemporary_of: 13th c. Deccan–South India contemporary sovereigns)
+- **Primary Sources:** Marco Polo; Rickmers Chronology of India
+- **Notes:** One of India's few sovereign queens regnant; praised in Marco Polo's travels.
 
 ### [ind_raj_marwar_amber] Rathores of Marwar (Rao Siha → Rao Jodha of Jodhpur) & Kachwahas of Amber/Jaipur (Solar via Kusha: Raja Man Singh I → Sawai Jai Singh II)
 - **Record Type:** `dynasty_cluster` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -44758,28 +45100,16 @@
 - **Primary Sources:** James Tod Annals of Rajasthan Vols. 1-2
 - **Notes:** Tradition traces from Lava -> Guhaditya -> Bappa Rawal.
 
-### [ind9_kulottunga1] Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE)
+### [ind9_harihara_bukka] Harihara I & Bukka Raya I (Sangama Founders of Vijayanagara Empire, 1336 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1029–1122 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 16
-- **Role / Title:** Chalukya-Chola Emperor
+- **Era / Years:** 1336–1377 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Founders of Vijayanagara
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE)
-- **Parents (1):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (direct/parent_of: Grandson of Rajendra Chola I via daughter Ammangadevi)
-- **Offspring (1):** King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III [ind9_vishnuvardhana_hoysala] (expansion/parent_of: 12th c. Karnataka–Tamil royal contemporaries)
-- **Primary Sources:** Rickmers Chronology of India
-- **Notes:** Grandson of Rajendra Chola I via his daughter Ammangadevi.
-
-### [ind9_sundara_pandya] Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** r. 1251–1268 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 16
-- **Role / Title:** Pandyan Emperor
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE)
-- **Parents (1):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (expansion/parent_of: Chola–Pandya South Indian sovereignty)
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** Rani Rudrama Devi of Warangal (Kakatiya Queen Regnant, r. 1262–1289 CE) [ind9_rudrama_devi] (expansion/contemporary_of: 13th c. Deccan–South India contemporary sovereigns)
-- **Primary Sources:** Rickmers Chronology of India; Marco Polo
-- **Notes:** Expanded Pandyan sovereignty from Madurai across Sri Lanka & South India.
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE) -> King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III -> Harihara I & Bukka Raya I (Sangama Founders of Vijayanagara Empire, 1336 CE)
+- **Parents (1):** King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III [ind9_vishnuvardhana_hoysala] (expansion/parent_of: Hoysala twilight -> Sangama founding of Vijayanagara (1336))
+- **Offspring (1):** Emperor Krishnadevaraya of Vijayanagara (1509–1529) [mon_ind_krishnadevaraya] (direct/parent_of: Vijayanagara imperial succession (Sangama -> Saluva -> Tuluva))
+- **Primary Sources:** Rickmers Chronology; Portuguese Asia
+- **Notes:** Former Hoysala/Kakatiya commanders who founded Vijayanagara at Hampi.
 
 ### [tib8_marpa_milarepa] Marpa Lotsawa & Jetsun Milarepa (Kagyu Lineage in Blue Annals Book VIII)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -44815,29 +45145,6 @@
 - **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
 - **Notes:** Built Namgyal Tsemo monastery above Leh after repelling Central Asian horsemen.
 
-### [ind9_vishnuvardhana_hoysala] King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III
-- **Record Type:** `dynasty_cluster` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1108–1343 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Hoysala Kings
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE) -> King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III
-- **Parents (1):** Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE) [ind9_kulottunga1] (expansion/parent_of: 12th c. Karnataka–Tamil royal contemporaries)
-- **Offspring (1):** Harihara I & Bukka Raya I (Sangama Founders of Vijayanagara Empire, 1336 CE) [ind9_harihara_bukka] (expansion/parent_of: Hoysala twilight -> Sangama founding of Vijayanagara (1336))
-- **Primary Sources:** Rickmers Chronology of India
-- **Notes:** Built Chennakesava Temple; bridged Karnataka power to Vijayanagara.
-
-### [ind9_rudrama_devi] Rani Rudrama Devi of Warangal (Kakatiya Queen Regnant, r. 1262–1289 CE)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** r. 1262–1289 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Kakatiya Sovereign Queen
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE) -> Rani Rudrama Devi of Warangal (Kakatiya Queen Regnant, r. 1262–1289 CE)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** Jatavarman Sundara Pandyan I (Second Pandyan Empire, r. 1251–1268 CE) [ind9_sundara_pandya] (expansion/contemporary_of: 13th c. Deccan–South India contemporary sovereigns)
-- **Primary Sources:** Marco Polo; Rickmers Chronology of India
-- **Notes:** One of India's few sovereign queens regnant; praised in Marco Polo's travels.
-
 ### [tib8_sakya_pandita] Sakya Pandita Kunga Gyaltsen & Drogön Chögyal Phagpa (Yuan Imperial Preceptors)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 1182–1280 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -44849,17 +45156,6 @@
 - **Allies, Rivals & Contemporaries (1):** Qubilai Qa'an / Kublai Khan (Son of Tolui & Sorqaqtani; Yuan Emperor) [mngr_imp_10_qubilai_qa_an_kublai_khan_fo] (expansion/foe_or_ally_of: 1260 CE Patron-Priest Alliance: Drogön Phagpa named Imperial Preceptor (Guoshi) by Kublai Khan)
 - **Primary Sources:** The Blue Annals (George N. Roerich)
 - **Notes:** Chronicle succession in The Blue Annals (George N. Roerich).
-
-### [ind9_harihara_bukka] Harihara I & Bukka Raya I (Sangama Founders of Vijayanagara Empire, 1336 CE)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1336–1377 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Founders of Vijayanagara
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Kulottunga Chola I (Eastern Chalukya–Chola Union, r. 1070–1122 CE) -> King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III -> Harihara I & Bukka Raya I (Sangama Founders of Vijayanagara Empire, 1336 CE)
-- **Parents (1):** King Vishnuvardhana of Hoysala (Belur & Halebidu, r. 1108–1152 CE) → Ballala III [ind9_vishnuvardhana_hoysala] (expansion/parent_of: Hoysala twilight -> Sangama founding of Vijayanagara (1336))
-- **Offspring (1):** Emperor Krishnadevaraya of Vijayanagara (1509–1529) [mon_ind_krishnadevaraya] (direct/parent_of: Vijayanagara imperial succession (Sangama -> Saluva -> Tuluva))
-- **Primary Sources:** Rickmers Chronology; Portuguese Asia
-- **Notes:** Former Hoysala/Kakatiya commanders who founded Vijayanagara at Hampi.
 
 ### [tib8_tsongkhapa] Je Tsongkhapa (Founder of Gelug School & Ganden, 1357–1419 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45014,17 +45310,6 @@
 - **Primary Sources:** Ferishta History of Hindostan; Ibn Battuta
 - **Notes:** Chronicle succession in Ferishta History of Hindostan, Ibn Battuta.
 
-### [tib14_baltistan_ali_sher_khan] Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** c. 1590 - 1625 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Unifier of Baltistan & Father-in-Law of Sengge Namgyal
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) [Bridged at King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> King Bhagan (Namgyal Dynasty) → Jamyang Namgyal → King Sengge Namgyal ('Lion King' of Leh Palace, 1616–1642) -> King Lhachen Bhagan (Founder of Namgyal Dynasty of Ladakh, c. 1460 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) [chr6_sengge_namgyal] (direct/parent_of: Maternal Grandfather via Gyal Khatun)
-- **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
-- **Notes:** Married his daughter Gyal Khatun to Jamyang Namgyal, bearing Ladakh's 'Lion King' Sengge Namgyal.
-
 ### [mug_babur_humayun] Mughal Empire of Hindustan: Zahir-ud-din Babur (1526, Timurid-Genghisid Line) → Emperor Humayun
 - **Record Type:** `dynasty_cluster` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 1526–1556 CE (Abulghazi p. 296; Mod. Univ. Hist. Vol. 3) | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 13
@@ -45048,6 +45333,19 @@
 - **Primary Sources:** Modern Universal History Vol. 3 (History of Hindustan)
 - **Notes:** Continuous Mughal imperial succession in Modern Universal History Vol. 3 from Akbar the Great through Jahangir, Shah Jahan, and Aurangzeb.
 
+### [mon_ind_krishnadevaraya] Emperor Krishnadevaraya of Vijayanagara (1509–1529)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1509–1529 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** Sovereign / Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529)
+- **Parents (1):** Harihara I & Bukka Raya I (Sangama Founders of Vijayanagara Empire, 1336 CE) [ind9_harihara_bukka] (direct/parent_of: Vijayanagara imperial succession (Sangama -> Saluva -> Tuluva))
+- **Offspring (1):** Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) [ind9_rama_raya_talikota] (direct/parent_of: Son-in-law Aliya Rama Raya)
+- **Dynastic / Office Predecessors (1):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
+- **Dynastic / Office Successors (1):** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) [mon_ind_shivaji] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
+- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
+- **Notes:** Emperor Krishnadevaraya of Vijayanagara (1509–1529) (Indian Royal Chronicles, Modern Universal History Vol. 3).
+
 ### [tib_ladakh_sengge_namgyal] King Bhagan (Namgyal Dynasty) → Jamyang Namgyal → King Sengge Namgyal ('Lion King' of Leh Palace, 1616–1642)
 - **Record Type:** `dynasty_cluster` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** c. 1460–1642 CE (Chronicles of Ladakh Ch. VI–VIII) | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 14
@@ -45058,6 +45356,31 @@
 - **Offspring (1):** King Lhachen Bhagan (Founder of Namgyal Dynasty of Ladakh, c. 1460 CE) [chr6_king_bhagan] (direct/parent_of: Ladakh Namgyal anchor -> King Bhagan)
 - **Primary Sources:** A.H. Francke Chronicles of Ladakh (1926 pp.101–135)
 - **Notes:** Lha-chen Bhagan founded the Namgyal Dynasty; Jamyang Namgyal wed Balti princess Gyal Khatun, fathering great builder-king Sengge Namgyal (builder of Leh Palace & Hemis Monastery).
+
+### [ind9_rama_raya_talikota] Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1542–1614 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Vijayanagara Regents & Aravidu Kings
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565)
+- **Parents (1):** Emperor Krishnadevaraya of Vijayanagara (1509–1529) [mon_ind_krishnadevaraya] (direct/parent_of: Son-in-law Aliya Rama Raya)
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE) [ind9_chand_bibi] (expansion/foe_or_ally_of: 1565 Deccan Sultanate coalition)
+- **Primary Sources:** Faria y Sousa Portuguese Asia
+- **Notes:** Son-in-law of Krishnadevaraya; fell at Talikota (1565).
+
+### [mon_ind_shivaji] Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1630–1680 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Sovereign / Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674)
+- **Parents (1):** Raja Shahaji Bhonsle & Rajmata Jijabai (Parents of Chhatrapati Shivaji) [ind9_jijabai_shahaji] (direct/parent_of: Parents of Chhatrapati Shivaji)
+- **Offspring (1):** Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb) [ind9_sambhaji_rajaram] (direct/parent_of: Sons Sambhaji & Rajaram and Regent Tarabai)
+- **Dynastic / Office Predecessors (1):** Emperor Krishnadevaraya of Vijayanagara (1509–1529) [mon_ind_krishnadevaraya] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
+- **Dynastic / Office Successors (1):** Maharaja Ranjit Singh (Founder of Sikh Empire, 1799–1839) [mon_ind_ranjit_singh] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
+- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
+- **Notes:** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) (Indian Royal Chronicles, Modern Universal History Vol. 3).
 
 ### [mon_mug_babur_ind] Emperor Babur (1526–1530, Panipat)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45092,6 +45415,28 @@
 - **Primary Sources:** Francke Chronicles of Ladakh
 - **Notes:** Inaugurated the Namgyal line.
 
+### [chr6_sengge_namgyal] King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** c. 1570–1642 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Greatest Namgyal King of Ladakh
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace)
+- **Parents (2):** King Lhachen Bhagan (Founder of Namgyal Dynasty of Ladakh, c. 1460 CE) [chr6_king_bhagan] (direct/parent_of: Bhagan -> Jamyang -> Sengge Namgyal) | Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE) [tib14_baltistan_ali_sher_khan] (direct/parent_of: Maternal Grandfather via Gyal Khatun)
+- **Offspring (1):** King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) [tib14_deldan_namgyal_leh] (direct/parent_of: Son of Sengge Namgyal)
+- **Primary Sources:** Francke Chronicles of Ladakh
+- **Notes:** Built nine-story Leh Palace & Hemis Monastery.
+
+### [ind9_sambhaji_rajaram] Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1657–1761 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Maratha Chhatrapatis & Regent Queen
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) -> Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb)
+- **Parents (1):** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) [mon_ind_shivaji] (direct/parent_of: Sons Sambhaji & Rajaram and Regent Tarabai)
+- **Offspring (1):** Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE) [ind9_shahu_baji_rao1] (direct/parent_of: Son of Sambhaji & Peshwa Baji Rao I)
+- **Primary Sources:** Maratha Chronicles
+- **Notes:** Sons & daughter-in-law of Shivaji who preserved Maratha sovereignty.
+
 ### [mon_mug_humayun_ind] Emperor Humayun (1530–1556)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 1530–1556 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -45103,19 +45448,6 @@
 - **Primary Sources:** Modern Universal History Vol. 3; Abulghazi
 - **Notes:** Emperor Humayun (1530–1556) (Modern Universal History Vol. 3, Abulghazi).
 
-### [mon_ind_krishnadevaraya] Emperor Krishnadevaraya of Vijayanagara (1509–1529)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1509–1529 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
-- **Role / Title:** Sovereign / Monarch
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529)
-- **Parents (1):** Harihara I & Bukka Raya I (Sangama Founders of Vijayanagara Empire, 1336 CE) [ind9_harihara_bukka] (direct/parent_of: Vijayanagara imperial succession (Sangama -> Saluva -> Tuluva))
-- **Offspring (1):** Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) [ind9_rama_raya_talikota] (direct/parent_of: Son-in-law Aliya Rama Raya)
-- **Dynastic / Office Predecessors (1):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
-- **Dynastic / Office Successors (1):** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) [mon_ind_shivaji] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
-- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
-- **Notes:** Emperor Krishnadevaraya of Vijayanagara (1509–1529) (Indian Royal Chronicles, Modern Universal History Vol. 3).
-
 ### [chr6_guru_nanak] Guru Nanak Dev Ji (1469–1539; Founder of Sikhism, Bedi Khatri Tradition)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 1469–1539 CE (Janamsakhis; Bachittar Natak) | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -45126,6 +45458,18 @@
 - **Offspring (1):** Guru Gobind Singh Ji (1666–1708; 10th Guru & Founder of Khalsa, Author of Bachittar Natak) [chr6_guru_gobind_singh] (expansion/parent_of: Line of Ten Sikh Gurus -> Guru Gobind Singh Ji)
 - **Primary Sources:** Janamsakhis; Bachittar Natak
 - **Notes:** Founder of Sikhism.
+
+### [tib14_deldan_namgyal_leh] King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** r. 1642 - 1694 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Eldest Son of Sengge Namgyal & Builder of Shey Chorten
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) -> King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694)
+- **Parents (1):** King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) [chr6_sengge_namgyal] (direct/parent_of: Son of Sengge Namgyal)
+- **Offspring (1):** King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729) [tib14_nyima_namgyal_ladakh] (direct/parent_of: Ladakh Namgyal Patriline)
+- **Allies, Rivals & Contemporaries (1):** Rajas Kehri Singh & Shamsher Singh of Bashahr (Kinnaur, 1684 Treaty) [tib14_bushahr_kinnaur_rajas] (expansion/foe_or_ally_of: 1684 Sutlej Alliance)
+- **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
+- **Notes:** Maintained Leh sovereignty during the 1679-1684 Tibet-Ladakh-Mughal treaty at Tingmosgang.
 
 ### [asi11_prithvi_narayan_nepal] King Prithvi Narayan Shah (Unifier of Kingdom of Nepal, 1743–1775 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45140,17 +45484,6 @@
 - **Primary Sources:** Nepalese Royal Chronicles (Mewar Sisodia Descent)
 - **Notes:** Chronicle succession in Nepalese Royal Chronicles (Mewar Sisodia Descent).
 
-### [chr6_sengge_namgyal] King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** c. 1570–1642 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
-- **Role / Title:** Greatest Namgyal King of Ladakh
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> King Bhagan (Namgyal Dynasty) → Jamyang Namgyal → King Sengge Namgyal ('Lion King' of Leh Palace, 1616–1642) -> King Lhachen Bhagan (Founder of Namgyal Dynasty of Ladakh, c. 1460 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace)
-- **Parents (2):** King Lhachen Bhagan (Founder of Namgyal Dynasty of Ladakh, c. 1460 CE) [chr6_king_bhagan] (direct/parent_of: Bhagan -> Jamyang -> Sengge Namgyal) | Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE) [tib14_baltistan_ali_sher_khan] (direct/parent_of: Maternal Grandfather via Gyal Khatun)
-- **Offspring (1):** King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) [tib14_deldan_namgyal_leh] (direct/parent_of: Son of Sengge Namgyal)
-- **Primary Sources:** Francke Chronicles of Ladakh
-- **Notes:** Built nine-story Leh Palace & Hemis Monastery.
-
 ### [bib59_tabinshwehti_toungoo] King Tabinshwehti of Toungoo Burma
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** r. 1530–1550 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -45164,6 +45497,18 @@
 - **Primary Sources:** G.E. Harvey (History of Burma, 1925)
 - **Notes:** Reunified Lower and Upper Burma from Toungoo-Pegu, setting the imperial stage for Emperor Bayinnaung.
 
+### [mon_ind_ranjit_singh] Maharaja Ranjit Singh (Founder of Sikh Empire, 1799–1839)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1780–1839 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Sovereign / Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) -> Maharaja Ranjit Singh (Founder of Sikh Empire, 1799–1839)
+- **Parents (1):** Guru Gobind Singh Ji (1666–1708; 10th Guru & Founder of Khalsa, Author of Bachittar Natak) [chr6_guru_gobind_singh] (expansion/parent_of: Khalsa confederacy -> Maharaja Ranjit Singh)
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) [mon_ind_shivaji] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
+- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
+- **Notes:** Maharaja Ranjit Singh (Founder of Sikh Empire, 1799–1839) (Indian Royal Chronicles, Modern Universal History Vol. 3).
+
 ### [chr6_sawai_jai_singh2] Maharaja Sawai Jai Singh II of Amber/Jaipur (r. 1699–1743; Jantar Mantar Founder)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 1688–1743 CE (Tod Vol. 2) | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -45174,6 +45519,17 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Tod Rajasthan Vol. 2
 - **Notes:** Kachwaha Suryavamshi king descended from Kusha.
+
+### [ind9_jijabai_shahaji] Raja Shahaji Bhonsle & Rajmata Jijabai (Parents of Chhatrapati Shivaji)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1594–1674 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Maratha Founders' Parents
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Nimi → Mithi → King Janaka of Videha (Father of Sita!) -> Rama (+ Sita), Bharata, Lakshmana & Shatrughna -> Lava (Lahore) & Kusha (Kushavati) → Brihadbala -> Sisodia / Guhila Rajputs of Mewar (Solar via Lava): Guhaditya → Bappa Rawal (734 CE) → Rana Kumbha → Rana Sanga → Maharana Pratap (1576) -> Raja Shahaji Bhonsle & Rajmata Jijabai (Parents of Chhatrapati Shivaji)
+- **Parents (1):** Sisodia / Guhila Rajputs of Mewar (Solar via Lava): Guhaditya → Bappa Rawal (734 CE) → Rana Kumbha → Rana Sanga → Maharana Pratap (1576) [ind_raj_mewar_sisodia] (expansion/parent_of: Maratha Bhonsle tradition claiming Sisodia Mewar Solar ancestry)
+- **Offspring (1):** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) [mon_ind_shivaji] (direct/parent_of: Parents of Chhatrapati Shivaji)
+- **Primary Sources:** Maratha Bakhar Chronicles
+- **Notes:** Shahaji served Deccan sultanates; Jijabai (of Yadava Devagiri descent) raised Shivaji.
 
 ### [chr6_rao_jodha] Rao Jodha of Marwar (Founded Jodhpur & Mehrangarh Fort, 1459 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45186,30 +45542,28 @@
 - **Primary Sources:** Tod Rajasthan Vol. 2
 - **Notes:** Solar Rathore founder of Jodhpur.
 
-### [ind9_rama_raya_talikota] Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565)
+### [ind9_chand_bibi] Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1542–1614 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Vijayanagara Regents & Aravidu Kings
+- **Era / Years:** 1550–1599 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Deccan Sovereign Warrior Queen
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565)
-- **Parents (1):** Emperor Krishnadevaraya of Vijayanagara (1509–1529) [mon_ind_krishnadevaraya] (direct/parent_of: Son-in-law Aliya Rama Raya)
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) -> Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE)
+- **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE) [ind9_chand_bibi] (expansion/foe_or_ally_of: 1565 Deccan Sultanate coalition)
-- **Primary Sources:** Faria y Sousa Portuguese Asia
-- **Notes:** Son-in-law of Krishnadevaraya; fell at Talikota (1565).
+- **Allies, Rivals & Contemporaries (3):** Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) [ind9_rama_raya_talikota] (expansion/foe_or_ally_of: 1565 Deccan Sultanate coalition) | Emperor Akbar the Great (1556–1605) [mon_mug_akbar_ind] (expansion/foe_or_ally_of: 1596 Siege of Ahmadnagar: Chand Bibi vs Mughal Empire under Akbar) | Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE) [ind9_ibrahim_adil_shah2] (direct/contemporary_of: Aunt & regent of Sultan Ibrahim Adil Shah II)
+- **Primary Sources:** Faria y Sousa; Mughal Akbarnama
+- **Notes:** Regent of both Bijapur and Ahmadnagar; famously defended Ahmadnagar against Akbar's forces.
 
-### [mon_ind_shivaji] Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674)
+### [ind9_shahu_baji_rao1] Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1630–1680 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Sovereign / Monarch
+- **Era / Years:** 1682–1740 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Maratha Sovereign & Peshwa
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674)
-- **Parents (1):** Raja Shahaji Bhonsle & Rajmata Jijabai (Parents of Chhatrapati Shivaji) [ind9_jijabai_shahaji] (direct/parent_of: Parents of Chhatrapati Shivaji)
-- **Offspring (1):** Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb) [ind9_sambhaji_rajaram] (direct/parent_of: Sons Sambhaji & Rajaram and Regent Tarabai)
-- **Dynastic / Office Predecessors (1):** Emperor Krishnadevaraya of Vijayanagara (1509–1529) [mon_ind_krishnadevaraya] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
-- **Dynastic / Office Successors (1):** Maharaja Ranjit Singh (Founder of Sikh Empire, 1799–1839) [mon_ind_ranjit_singh] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
-- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
-- **Notes:** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) (Indian Royal Chronicles, Modern Universal History Vol. 3).
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) -> Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb) -> Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE)
+- **Parents (1):** Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb) [ind9_sambhaji_rajaram] (direct/parent_of: Son of Sambhaji & Peshwa Baji Rao I)
+- **Offspring (1):** Maharani Lakshmibai of Jhansi (Queen of Jhansi, 1828–1858 CE) [asi11_rani_lakshmibai] (expansion/parent_of: Maratha Bithoor/Peshwa court lineage & Jhansi sovereignty)
+- **Primary Sources:** Maratha Chronicles
+- **Notes:** Expanded Maratha rule across Central & Northern India.
 
 ### [mon_mug_akbar_ind] Emperor Akbar the Great (1556–1605)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45234,17 +45588,16 @@
 - **Primary Sources:** Bachittar Natak
 - **Notes:** Founded the Khalsa (1699) and composed Bachittar Natak linking Sodhi/Bedi houses to Kusha/Lava.
 
-### [tib14_deldan_namgyal_leh] King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694)
+### [tib14_nyima_namgyal_ladakh] King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** r. 1642 - 1694 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Eldest Son of Sengge Namgyal & Builder of Shey Chorten
+- **Era / Years:** r. 1694 - 1729 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Scholar-King & Patron of Leh Printing Blocks
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> King Bhagan (Namgyal Dynasty) → Jamyang Namgyal → King Sengge Namgyal ('Lion King' of Leh Palace, 1616–1642) -> King Lhachen Bhagan (Founder of Namgyal Dynasty of Ladakh, c. 1460 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) -> King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694)
-- **Parents (1):** King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) [chr6_sengge_namgyal] (direct/parent_of: Son of Sengge Namgyal)
-- **Offspring (1):** King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729) [tib14_nyima_namgyal_ladakh] (direct/parent_of: Ladakh Namgyal Patriline)
-- **Allies, Rivals & Contemporaries (1):** Rajas Kehri Singh & Shamsher Singh of Bashahr (Kinnaur, 1684 Treaty) [tib14_bushahr_kinnaur_rajas] (expansion/foe_or_ally_of: 1684 Sutlej Alliance)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) -> King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) -> King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729)
+- **Parents (1):** King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) [tib14_deldan_namgyal_leh] (direct/parent_of: Ladakh Namgyal Patriline)
+- **Offspring (1):** King Tsepal Tondup Namgyal (Last Independent Gyalpo of Ladakh, r. 1802 - 1834) [tib14_tsepal_tondup_namgyal] (direct/parent_of: Late Namgyal Sovereigns of Stok)
 - **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
-- **Notes:** Maintained Leh sovereignty during the 1679-1684 Tibet-Ladakh-Mughal treaty at Tingmosgang.
+- **Notes:** Issued copper charters preserved and translated across Francke Vol. 2.
 
 ### [asi11_tribhuvan_birendra_nepal] Kings Tribhuvan, Mahendra, Birendra & Gyanendra of Nepal (Shah Dynasty, 1911–2008 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45258,6 +45611,18 @@
 - **Primary Sources:** Nepalese Royal Chronicles (Mewar Sisodia Descent)
 - **Notes:** Chronicle succession in Nepalese Royal Chronicles (Mewar Sisodia Descent).
 
+### [tib14_bushahr_kinnaur_rajas] Rajas Kehri Singh & Shamsher Singh of Bashahr (Kinnaur, 1684 Treaty)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 17th - 19th Century CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Highland Rajput-Himalayan Kings of Rampur Bashahr
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) -> King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) -> Rajas Kehri Singh & Shamsher Singh of Bashahr (Kinnaur, 1684 Treaty)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) [tib14_deldan_namgyal_leh] (expansion/foe_or_ally_of: 1684 Sutlej Alliance)
+- **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
+- **Notes:** Allied with Ladakh and Lhasa in the 1684 Sutlej trade treaty recorded in Francke Vol. 1 & 2.
+
 ### [chr6_rana_kumbha] Rana Kumbha of Mewar (r. 1433–1468; Builder of Vijay Stambh & Kumbhalgarh)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 1417–1468 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -45269,16 +45634,17 @@
 - **Primary Sources:** James Tod Annals of Rajasthan Vols. 1-2
 - **Notes:** Repelled Malwa and Gujarat sultanates.
 
-### [ind9_sambhaji_rajaram] Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb)
+### [ind9_ibrahim_adil_shah2] Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1657–1761 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Maratha Chhatrapatis & Regent Queen
+- **Era / Years:** 1556–1627 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Sultan of Bijapur
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) -> Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb)
-- **Parents (1):** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) [mon_ind_shivaji] (direct/parent_of: Sons Sambhaji & Rajaram and Regent Tarabai)
-- **Offspring (1):** Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE) [ind9_shahu_baji_rao1] (direct/parent_of: Son of Sambhaji & Peshwa Baji Rao I)
-- **Primary Sources:** Maratha Chronicles
-- **Notes:** Sons & daughter-in-law of Shivaji who preserved Maratha sovereignty.
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) -> Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE) -> Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (2):** Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE) [ind9_chand_bibi] (direct/contemporary_of: Aunt & regent of Sultan Ibrahim Adil Shah II) | Sultan Muhammad Quli Qutb Shah (Founder of Hyderabad & Charminar, 1580–1612 CE) [ind9_muhammad_quli_qutb] (expansion/foe_or_ally_of: Deccan Sultanate alliance of Bijapur & Golconda-Hyderabad)
+- **Primary Sources:** Mughal & Deccan Chronicles
+- **Notes:** Nephew of Chand Bibi; patron of Deccan music & architecture.
 
 ### [mon_mug_jahangir_ind] Emperor Jahangir (1605–1627)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45291,40 +45657,27 @@
 - **Primary Sources:** Modern Universal History Vol. 3; Abulghazi
 - **Notes:** Emperor Jahangir (1605–1627) (Modern Universal History Vol. 3, Abulghazi).
 
-### [tib14_nyima_namgyal_ladakh] King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729)
+### [tib14_tsepal_tondup_namgyal] King Tsepal Tondup Namgyal (Last Independent Gyalpo of Ladakh, r. 1802 - 1834)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** r. 1694 - 1729 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Scholar-King & Patron of Leh Printing Blocks
+- **Era / Years:** d. 1841 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Final Namgyal Sovereign Before Dogra General Zorawar Singh
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> King Bhagan (Namgyal Dynasty) → Jamyang Namgyal → King Sengge Namgyal ('Lion King' of Leh Palace, 1616–1642) -> King Lhachen Bhagan (Founder of Namgyal Dynasty of Ladakh, c. 1460 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) -> King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) -> King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729)
-- **Parents (1):** King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) [tib14_deldan_namgyal_leh] (direct/parent_of: Ladakh Namgyal Patriline)
-- **Offspring (1):** King Tsepal Tondup Namgyal (Last Independent Gyalpo of Ladakh, r. 1802 - 1834) [tib14_tsepal_tondup_namgyal] (direct/parent_of: Late Namgyal Sovereigns of Stok)
-- **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
-- **Notes:** Issued copper charters preserved and translated across Francke Vol. 2.
-
-### [mon_ind_ranjit_singh] Maharaja Ranjit Singh (Founder of Sikh Empire, 1799–1839)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1780–1839 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Sovereign / Monarch
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Nimi → Mithi → King Janaka of Videha (Father of Sita!) -> Rama (+ Sita), Bharata, Lakshmana & Shatrughna -> Lava (Lahore) & Kusha (Kushavati) → Brihadbala -> Guru Nanak Dev Ji (1469–1539, Bedi Khatri Solar Rajput Line via Kusha) → Siri Chand & Lakhmi Das → Ten Sikh Gurus → Maharaja Ranjit Singh -> Guru Nanak Dev Ji (1469–1539; Founder of Sikhism, Bedi Khatri Tradition) -> Guru Gobind Singh Ji (1666–1708; 10th Guru & Founder of Khalsa, Author of Bachittar Natak) -> Maharaja Ranjit Singh (Founder of Sikh Empire, 1799–1839)
-- **Parents (1):** Guru Gobind Singh Ji (1666–1708; 10th Guru & Founder of Khalsa, Author of Bachittar Natak) [chr6_guru_gobind_singh] (expansion/parent_of: Khalsa confederacy -> Maharaja Ranjit Singh)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> Makpon Ali Sher Khan Anchan of Skardu (Baltistan, c. 1590 - 1625 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) -> King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) -> King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729) -> King Tsepal Tondup Namgyal (Last Independent Gyalpo of Ladakh, r. 1802 - 1834)
+- **Parents (1):** King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729) [tib14_nyima_namgyal_ladakh] (direct/parent_of: Late Namgyal Sovereigns of Stok)
 - **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) [mon_ind_shivaji] (expansion/successor_of: Indian Royal Chronicles, Modern Universal History Vol. 3: succession)
-- **Primary Sources:** Indian Royal Chronicles; Modern Universal History Vol. 3
-- **Notes:** Maharaja Ranjit Singh (Founder of Sikh Empire, 1799–1839) (Indian Royal Chronicles, Modern Universal History Vol. 3).
-
-### [tib14_bushahr_kinnaur_rajas] Rajas Kehri Singh & Shamsher Singh of Bashahr (Kinnaur, 1684 Treaty)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 17th - 19th Century CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Highland Rajput-Himalayan Kings of Rampur Bashahr
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> King Bhagan (Namgyal Dynasty) → Jamyang Namgyal → King Sengge Namgyal ('Lion King' of Leh Palace, 1616–1642) -> King Lhachen Bhagan (Founder of Namgyal Dynasty of Ladakh, c. 1460 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) -> King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) -> Rajas Kehri Singh & Shamsher Singh of Bashahr (Kinnaur, 1684 Treaty)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) [tib14_deldan_namgyal_leh] (expansion/foe_or_ally_of: 1684 Sutlej Alliance)
 - **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
-- **Notes:** Allied with Ladakh and Lhasa in the 1684 Sutlej trade treaty recorded in Francke Vol. 1 & 2.
+- **Notes:** Built Stok Palace as royal residence of the Namgyal house; descendants retain Stok title into modern times.
+
+### [asi11_rani_lakshmibai] Maharani Lakshmibai of Jhansi (Queen of Jhansi, 1828–1858 CE)
+- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
+- **Era / Years:** 1828–1858 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Rani of Jhansi
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) -> Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb) -> Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE) -> Maharani Lakshmibai of Jhansi (Queen of Jhansi, 1828–1858 CE)
+- **Parents (1):** Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE) [ind9_shahu_baji_rao1] (expansion/parent_of: Maratha Bithoor/Peshwa court lineage & Jhansi sovereignty)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Indian Chronicles
+- **Notes:** Born Manikarnika Tambe in a Maratha Peshwa court family; central heroine of 1857.
 
 ### [chr6_rana_sanga] Rana Sanga / Sangram Singh (r. 1508–1528; Adversary of Babur at Khanwa)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45348,17 +45701,17 @@
 - **Primary Sources:** Portuguese Asia; Calicut Chronicles
 - **Notes:** Matrilineal Nediyiruppu Swaroopam ruler of the Malabar spice trade.
 
-### [ind9_chand_bibi] Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE)
+### [ind9_muhammad_quli_qutb] Sultan Muhammad Quli Qutb Shah (Founder of Hyderabad & Charminar, 1580–1612 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1550–1599 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Deccan Sovereign Warrior Queen
+- **Era / Years:** 1565–1612 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Qutb Shahi Sultan of Golconda
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) -> Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE)
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) -> Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE) -> Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE) -> Sultan Muhammad Quli Qutb Shah (Founder of Hyderabad & Charminar, 1580–1612 CE)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (3):** Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) [ind9_rama_raya_talikota] (expansion/foe_or_ally_of: 1565 Deccan Sultanate coalition) | Emperor Akbar the Great (1556–1605) [mon_mug_akbar_ind] (expansion/foe_or_ally_of: 1596 Siege of Ahmadnagar: Chand Bibi vs Mughal Empire under Akbar) | Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE) [ind9_ibrahim_adil_shah2] (direct/contemporary_of: Aunt & regent of Sultan Ibrahim Adil Shah II)
-- **Primary Sources:** Faria y Sousa; Mughal Akbarnama
-- **Notes:** Regent of both Bijapur and Ahmadnagar; famously defended Ahmadnagar against Akbar's forces.
+- **Allies, Rivals & Contemporaries (1):** Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE) [ind9_ibrahim_adil_shah2] (expansion/foe_or_ally_of: Deccan Sultanate alliance of Bijapur & Golconda-Hyderabad)
+- **Primary Sources:** Deccan Chronicles
+- **Notes:** Founded the city of Hyderabad in 1591 CE.
 
 ### [tib8_fifth_dalai_lama] 5th Dalai Lama Ngawang Lobsang Gyatso (Reunified Tibet & Built Potala, 1617–1682 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45383,17 +45736,6 @@
 - **Primary Sources:** James Tod Annals of Rajasthan Vols. 1-2
 - **Notes:** Grandson of Rana Sanga; resisted Mughal Akbar from Kumbhalgarh & Chavand.
 
-### [ind9_shahu_baji_rao1] Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1682–1740 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 19
-- **Role / Title:** Maratha Sovereign & Peshwa
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) -> Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb) -> Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE)
-- **Parents (1):** Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb) [ind9_sambhaji_rajaram] (direct/parent_of: Son of Sambhaji & Peshwa Baji Rao I)
-- **Offspring (1):** Maharani Lakshmibai of Jhansi (Queen of Jhansi, 1828–1858 CE) [asi11_rani_lakshmibai] (expansion/parent_of: Maratha Bithoor/Peshwa court lineage & Jhansi sovereignty)
-- **Primary Sources:** Maratha Chronicles
-- **Notes:** Expanded Maratha rule across Central & Northern India.
-
 ### [mon_mug_shahjahan_ind] Emperor Shah Jahan (Taj Mahal, 1628–1658)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
 - **Era / Years:** 1628–1658 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 19
@@ -45404,29 +45746,6 @@
 - **Offspring (1):** Emperor Aurangzeb Alamgir (1658–1707) [mon_mug_aurangzeb_ind] (direct/parent_of: Modern Universal History Vol. 3, Abulghazi: succession)
 - **Primary Sources:** Modern Universal History Vol. 3; Abulghazi
 - **Notes:** Emperor Shah Jahan (Taj Mahal, 1628–1658) (Modern Universal History Vol. 3, Abulghazi).
-
-### [tib14_tsepal_tondup_namgyal] King Tsepal Tondup Namgyal (Last Independent Gyalpo of Ladakh, r. 1802 - 1834)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** d. 1841 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 19
-- **Role / Title:** Final Namgyal Sovereign Before Dogra General Zorawar Singh
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> King Mahāsammata (= Manu) → Okkaka (= Ikshvaku) → Śākya Royal Stem -> Tibet (The Blue Annals): Nyatri Tsenpo (1st Yarlung King, Śākya/Licchavi Stem) → Songtsen Gampo -> Skyid-lde Nyi-ma-mgon (Founder of Kingdom of Ladakh/Ngari, c. 900 CE) → Lhachen Palgyigon → Utpala -> King Bhagan (Namgyal Dynasty) → Jamyang Namgyal → King Sengge Namgyal ('Lion King' of Leh Palace, 1616–1642) -> King Lhachen Bhagan (Founder of Namgyal Dynasty of Ladakh, c. 1460 CE) -> King Sengge Namgyal ('Lion King' of Ladakh, r. 1616–1642; Built Leh Palace) -> King Deldan Namgyal of Ladakh (+ Queen Kalzang Dolma, r. 1642 - 1694) -> King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729) -> King Tsepal Tondup Namgyal (Last Independent Gyalpo of Ladakh, r. 1802 - 1834)
-- **Parents (1):** King Nyima Namgyal of Ladakh (Printer of Kanjur, r. 1694 - 1729) [tib14_nyima_namgyal_ladakh] (direct/parent_of: Late Namgyal Sovereigns of Stok)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** A.H. Francke, Antiquities of Indian Tibet Vols. 1-2 (ASI New Imperial Series)
-- **Notes:** Built Stok Palace as royal residence of the Namgyal house; descendants retain Stok title into modern times.
-
-### [ind9_ibrahim_adil_shah2] Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1556–1627 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 19
-- **Role / Title:** Sultan of Bijapur
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) -> Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE) -> Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (2):** Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE) [ind9_chand_bibi] (direct/contemporary_of: Aunt & regent of Sultan Ibrahim Adil Shah II) | Sultan Muhammad Quli Qutb Shah (Founder of Hyderabad & Charminar, 1580–1612 CE) [ind9_muhammad_quli_qutb] (expansion/foe_or_ally_of: Deccan Sultanate alliance of Bijapur & Golconda-Hyderabad)
-- **Primary Sources:** Mughal & Deccan Chronicles
-- **Notes:** Nephew of Chand Bibi; patron of Deccan music & architecture.
 
 ### [asi11_ugyen_wangchuck_bhutan] Druk Gyalpo Ugyen Wangchuck (1st Hereditary King of Bhutan, r. 1907–1926 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45452,29 +45771,6 @@
 - **Dynastic / Office Successors (1):** Nizam-ul-Mulk Asaf Jah I (Founder of Hyderabad Nizams, 1724–1748 CE) [asi11_nizam_asaf_jah1] (expansion/successor_of: Mughal Deccan Viceroy appointed under Aurangzeb)
 - **Primary Sources:** Modern Universal History Vol. 3; Abulghazi
 - **Notes:** Emperor Aurangzeb Alamgir (1658–1707) (Modern Universal History Vol. 3, Abulghazi).
-
-### [asi11_rani_lakshmibai] Maharani Lakshmibai of Jhansi (Queen of Jhansi, 1828–1858 CE)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1828–1858 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 20
-- **Role / Title:** Rani of Jhansi
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) -> Chhatrapati Sambhaji, Rajaram I & Maharani Tarabai (Maratha Resistance vs Aurangzeb) -> Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE) -> Maharani Lakshmibai of Jhansi (Queen of Jhansi, 1828–1858 CE)
-- **Parents (1):** Chhatrapati Shahu I & Peshwa Baji Rao I (Pan-Indian Maratha Confederacy, 1707–1740 CE) [ind9_shahu_baji_rao1] (expansion/parent_of: Maratha Bithoor/Peshwa court lineage & Jhansi sovereignty)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Indian Chronicles
-- **Notes:** Born Manikarnika Tambe in a Maratha Peshwa court family; central heroine of 1857.
-
-### [ind9_muhammad_quli_qutb] Sultan Muhammad Quli Qutb Shah (Founder of Hyderabad & Charminar, 1580–1612 CE)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1565–1612 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 20
-- **Role / Title:** Qutb Shahi Sultan of Golconda
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Aliya Rama Raya & Venkatapati Deva Raya (Aravidu Dynasty after 1565) -> Sultana Chand Bibi of Bijapur & Ahmadnagar (Defended Deccan vs Akbar, 1550–1599 CE) -> Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE) -> Sultan Muhammad Quli Qutb Shah (Founder of Hyderabad & Charminar, 1580–1612 CE)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** Sultan Ibrahim Adil Shah II of Bijapur (Author of Kitab-i-Nauras, 1580–1627 CE) [ind9_ibrahim_adil_shah2] (expansion/foe_or_ally_of: Deccan Sultanate alliance of Bijapur & Golconda-Hyderabad)
-- **Primary Sources:** Deccan Chronicles
-- **Notes:** Founded the city of Hyderabad in 1591 CE.
 
 ### [asi11_nizam_asaf_jah1] Nizam-ul-Mulk Asaf Jah I (Founder of Hyderabad Nizams, 1724–1748 CE)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45521,17 +45817,6 @@
 - **Dynastic / Office Predecessors (1):** Sultan Muhammad bin Tughluq (Appointed Ibn Battuta Chief Qadi of Delhi, r. 1325–1351 CE) [asi11_tughluq_ibn_battuta] (expansion/successor_of: Ferishta History of Hindostan, Ibn Battuta: succession)
 - **Primary Sources:** Ferishta History of Hindostan; Ibn Battuta
 - **Notes:** Defeated Humayun and reorganized North Indian administration & currency.
-
-### [ind9_jijabai_shahaji] Raja Shahaji Bhonsle & Rajmata Jijabai (Parents of Chhatrapati Shivaji)
-- **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
-- **Era / Years:** 1594–1674 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Maratha Founders' Parents
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) [Bridged at Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) via Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Emperor Krishnadevaraya of Vijayanagara (1509–1529) -> Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674)]
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Chhatrapati Shivaji Bhonsle (Founder of Maratha Empire, 1674) [mon_ind_shivaji] (direct/parent_of: Parents of Chhatrapati Shivaji)
-- **Primary Sources:** Maratha Bakhar Chronicles
-- **Notes:** Shahaji served Deccan sultanates; Jijabai (of Yadava Devagiri descent) raised Shivaji.
 
 ### [asi11_bhutan_jigme_khesar_2026] LIVING (2026): King Jigme Khesar Namgyel Wangchuck of Bhutan (5th Druk Gyalpo)
 - **Record Type:** `person` | **Tradition:** India, Kashmir, Ceylon, Burma & Tibet (`vedic`, South Asia & Himalayas)
@@ -45603,7 +45888,7 @@
 - **Parents (4):** Japheth (Yefet) & Adataneses [bib_japheth] (syncretic/parent_of: Rashid al-Din (1307): Yafith (Japheth) -> Turk -> Oghuz Khagan) | Tarki (Turks) [jas_tog_tarki] (syncretic/parent_of: Book of Jasher 10:10 Tarki (son of Togarmah) <-> Turkic lineage) | Tur (Ruler of Turan / Central Asia) [ir_tur] (syncretic/parent_of: Tur (Turan) equated in Persian/Turkic lore with Turkic Steppe) | Twin Sons of Alanja: Tatar Khan (7 Gens → Siuntz) & Mogul (Mung'l) Khan → Kara Khan [abg_tatar_mogul_twins] (cognate/parent_of: Same Japheth -> Turk -> Tatar/Mogul -> Oghuz Khan patrilineage in Abulghazi & Rashid al-Din)
 - **Offspring (1):** 6 Sons of Oghuz: Gün (Sun), Ay (Moon), Yildiz, Gök, Dağ & Deniz [stp_oghuz_six] (direct/parent_of: 6 sons -> 24 Oghuz Turkic tribes (Oghuzname))
 - **Dynastic / Office Predecessors (1):** Chunwei (Xia Prince) → Touman → Modu Chanyu (Xiongnu) [stp_xiongnu] (expansion/successor_of: Steppe continuity: Modu Chanyu's biography parallels Oghuz Khagan legend)
-- **Dynastic / Office Successors (1):** Oghuz Khan's Monotheistic Restoration & Steppe Nations (Uighurs, Kanglis, Kipchaks, Karluks & 24 Oghuz Tribes) [abg_oghuz_tribes] (cognate/successor_of: Abulghazi Shajara-i Turk expansion of Oghuz Khan's restoration & 24 Oghuz tribes)
+- **Dynastic / Office Successors (2):** Oghuz Khan's Monotheistic Restoration & Steppe Nations (Uighurs, Kanglis, Kipchaks, Karluks & 24 Oghuz Tribes) [abg_oghuz_tribes] (cognate/successor_of: Abulghazi Shajara-i Turk expansion of Oghuz Khan's restoration & 24 Oghuz tribes) | Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE) [roy11_khan_asparukh_boris1] (expansion/successor_of: Eurasian Steppe Bulgar Dulo Clan (Kubrat -> Khan Asparukh 681 CE))
 - **Primary Sources:** Oghuzname; Rashid al-Din Jami al-Tawarikh (1307); Abulghazi Shajara-i Tarakima
 - **Notes:** Rashid al-Din & Abulghazi explicitly graft Turkic/Mongol ancestry onto Biblical Japheth (Yafith -> Oljai -> Alinja -> Tatar & Mongol -> Kara Khan -> Oghuz Khagan) and Iranian Turan!
 
@@ -47069,7 +47354,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns)
 - **Parents (4):** Pangu (Cosmic Creator) [chn_pangu] (expansion/parent_of: Chinese mythic chronology: Pangu -> Three Sovereigns) | Noah (Noach) & Emzara / Naamah [bib_noah] (syncretic/parent_of: 17th-c. Figurists (Bouvet) compared Noah to Fuxi) | Yonton / Jonitus (Yônṭôn — 4th Son of Noah) [syr_yonton_4th_son] (syncretic/parent_of: Cave of Treasures p. 143: Noah sent 4th son Yonton (Jonitus) to the Far East ('Land of the Rising Sun')) | Noah (Noach) & Emzara / Naamah [bib_noah] (syncretic/parent_of: John Jackson 1752 Chronological Antiquities & James Anderson 1732: 18th-c. universal chronography identifying Chinese sovereign Fo-hi (Fuxi) with Noah)
 - **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Successors (1):** Shaodian & Youqiao (Guoyu) [chn_shaodian] (expansion/successor_of: Three Sovereigns succession)
+- **Dynastic / Office Successors (2):** Shaodian & Youqiao (Guoyu) [chn_shaodian] (expansion/successor_of: Three Sovereigns succession) | Ame-no-Minakanushi, Takamimusubi & Kamimusubi [jpn_kotoamatsukami] (syncretic/successor_of: Takahashi & Kojiki-Nihongi: East Asian primal cosmogony succession)
 - **Allies, Rivals & Contemporaries (1):** 'Abur (Amur) b. Japheth → Yarej → Na'ur → Lotsatis (1st King of China at Anku) [chn_masudi_abur_lotsatis] (syncretic/contemporary_of: Cross-cultural chronicler synchronization of China's Noahic founding era)
 - **Primary Sources:** Shan Hai Jing; Huainanzi; Fengsu Tongyi; Yijing
 - **Notes:** Serpent-tailed sovereigns holding compass and square. Fuxi invents the Eight Trigrams (Bagua), fishing nets, and music; Nüwa repairs the shattered sky after Gonggong's flood and molds humanity from yellow clay. Preserved in SW Chinese Miao/Yao lore as Great Flood survivors!
@@ -49185,25 +49470,26 @@
 
 ---
 
-## 12. Ancient Japanese & Korean (`japan_korea` | East Asia / Archipelago | 85 records)
+## 12. Ancient Japanese & Korean (`japan_korea` | East Asia / Archipelago | 90 records)
 
 ### [jpn_kotoamatsukami] Ame-no-Minakanushi, Takamimusubi & Kamimusubi
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Creation of Takamagahara (Kojiki Book I) | **Generation Tier:** 1 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
+- **Era / Years:** Creation of Takamagahara (Kojiki Book I) | **Generation Tier:** 1 | **Major Landmark:** No | **Steps From Adam:** 11
 - **Role / Title:** Primordial Creator Kami (Kotoamatsukami)
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [Bridged at Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku]
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (2):** Izanagi & Izanami (Creators of the Japanese Islands) [jk_izanagi_amaterasu] (expansion/parent_of: Seven Divine Generations -> Izanagi & Izanami) | Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) [jpn_oshihomimi] (direct/parent_of: Takamimusubi's daughter marries Ame-no-Oshihomimi)
+- **Dynastic / Office Predecessors (1):** Fuxi & Nüwa (Three Sovereigns) [chn_fuxi_nuwa] (syncretic/successor_of: Takahashi & Kojiki-Nihongi: East Asian primal cosmogony succession)
 - **Primary Sources:** Kojiki (712 CE); Nihon Shoki (720 CE)
 - **Notes:** Three primordial creation deities appearing at the dawn of Heaven and Earth; Takamimusubi is the maternal grandfather of Ninigi!
 
 ### [jk_izanagi_amaterasu] Izanagi & Izanami (Creators of the Japanese Islands)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Seven Divine Generations (Kamiyonanayo) | **Generation Tier:** 2 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
+- **Era / Years:** Seven Divine Generations (Kamiyonanayo) | **Generation Tier:** 2 | **Major Landmark:** Yes | **Steps From Adam:** 12
 - **Role / Title:** Primordial Creator Couple of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Amaterasu-Omikami (Sun Goddess) & Tsukuyomi (Moon) -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [Bridged at Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku]
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Izanagi & Izanami (Creators of the Japanese Islands)
 - **Parents (1):** Ame-no-Minakanushi, Takamimusubi & Kamimusubi [jpn_kotoamatsukami] (expansion/parent_of: Seven Divine Generations -> Izanagi & Izanami)
 - **Offspring (4):** Amaterasu-Omikami (Sun Goddess) & Tsukuyomi (Moon) [jpn_amaterasu] (direct/parent_of: Born from Izanagi's purification (Kojiki I)) | Susanoo-no-Mikoto (+ Kushinadahime) → Okuninushi (Izumo) [jpn_susanoo] (direct/parent_of: Born from Izanagi's nose (Kojiki I)) | Nihongi Kami Generations: 7 Heavenly Generations & 5 Earthly Generations to Jimmu [jpn_nihongi_7heaven_5earth] (direct/parent_of: Complete 7 Heavenly & 5 Earthly Kami Generations (Aston Nihongi)) | Kojiki (Chamberlain 1932): Ame-no-Minakanushi → Izanagi & Izanami → Susanoo (→ Okuninushi) & Ninigi (+ Konohanasakuya-hime) → Yamato Takeru & Nintoku [jpn_kojiki_chamberlain] (direct/parent_of: Kojiki (Chamberlain 1932): full Shinto/Izumo kami lineages)
 - **Primary Sources:** Kojiki Book I; Nihon Shoki Book I
@@ -49222,10 +49508,10 @@
 
 ### [jpn_amaterasu] Amaterasu-Omikami (Sun Goddess) & Tsukuyomi (Moon)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Age of the Gods (Takamagahara) | **Generation Tier:** 3 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
+- **Era / Years:** Age of the Gods (Takamagahara) | **Generation Tier:** 3 | **Major Landmark:** Yes | **Steps From Adam:** 13
 - **Role / Title:** Supreme Sun Goddess / Ancestress of Japan's Emperors
 - **Alt / Cognate Names:** Sun Goddess
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [Bridged at Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku]
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Izanagi & Izanami (Creators of the Japanese Islands) -> Amaterasu-Omikami (Sun Goddess) & Tsukuyomi (Moon)
 - **Parents (1):** Izanagi & Izanami (Creators of the Japanese Islands) [jk_izanagi_amaterasu] (direct/parent_of: Born from Izanagi's purification (Kojiki I))
 - **Offspring (1):** Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) [jpn_oshihomimi] (direct/parent_of: Amaterasu -> Ame-no-Oshihomimi -> Ninigi)
 - **Primary Sources:** Kojiki Book I; Nihon Shoki
@@ -49233,10 +49519,10 @@
 
 ### [jpn_susanoo] Susanoo-no-Mikoto (+ Kushinadahime) → Okuninushi (Izumo)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Age of the Gods (Izumo Cycle) | **Generation Tier:** 3 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
+- **Era / Years:** Age of the Gods (Izumo Cycle) | **Generation Tier:** 3 | **Major Landmark:** Yes | **Steps From Adam:** 13
 - **Role / Title:** Storm God & Slayer of Yamata-no-Orochi
 - **Alt / Cognate Names:** Okuninushi of Izumo
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [Bridged at Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku]
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Izanagi & Izanami (Creators of the Japanese Islands) -> Susanoo-no-Mikoto (+ Kushinadahime) → Okuninushi (Izumo)
 - **Parents (1):** Izanagi & Izanami (Creators of the Japanese Islands) [jk_izanagi_amaterasu] (direct/parent_of: Born from Izanagi's nose (Kojiki I))
 - **Offspring (1):** Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) [jpn_oshihomimi] (expansion/parent_of: Okuninushi (descendant of Susanoo) cedes terrestrial rule to Ninigi (Kuni-yuzuri))
 - **Primary Sources:** Kojiki Book I; Nihon Shoki
@@ -49244,10 +49530,10 @@
 
 ### [jpn_nihongi_7heaven_5earth] Nihongi Kami Generations: 7 Heavenly Generations & 5 Earthly Generations to Jimmu
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Age of the Gods (Nihongi Books I-II, Aston pp. 3-108) | **Generation Tier:** 3 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Age of the Gods (Nihongi Books I-II, Aston pp. 3-108) | **Generation Tier:** 3 | **Major Landmark:** No | **Steps From Adam:** 13
 - **Role / Title:** Complete Imperial Shinto Divine Pedigree Leading to Emperor Jimmu
 - **Alt / Cognate Names:** Kuni-toko-tachi; Taka-mi-musubi; Kono-hana-saku-ya-hime; Ugayafukiaezu
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Izanagi & Izanami (Creators of the Japanese Islands) -> Nihongi Kami Generations: 7 Heavenly Generations & 5 Earthly Generations to Jimmu
 - **Parents (1):** Izanagi & Izanami (Creators of the Japanese Islands) [jk_izanagi_amaterasu] (direct/parent_of: Complete 7 Heavenly & 5 Earthly Kami Generations (Aston Nihongi))
 - **Offspring (1):** Ancient Japanese Noble Clans (Nihongi): Nakatomi/Fujiwara, Imibe, Mononobe, Ohotomo & Soga [jpn_ancestral_clans_nihongi] (direct/parent_of: Heavenly Kami ancestors of Nakatomi, Imibe, Mononobe & Ohotomo clans)
 - **Primary Sources:** Nihongi Vol. I Books I-II (Aston pp. 3-108)
@@ -49255,10 +49541,10 @@
 
 ### [jpn_oshihomimi] Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Heavenly Descent (Tenson Korin) | **Generation Tier:** 4 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
+- **Era / Years:** Heavenly Descent (Tenson Korin) | **Generation Tier:** 4 | **Major Landmark:** Yes | **Steps From Adam:** 12
 - **Role / Title:** Grandson of Amaterasu Bearing the Three Imperial Regalia
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [Bridged at Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku]
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime)
 - **Parents (3):** Amaterasu-Omikami (Sun Goddess) & Tsukuyomi (Moon) [jpn_amaterasu] (direct/parent_of: Amaterasu -> Ame-no-Oshihomimi -> Ninigi) | Ame-no-Minakanushi, Takamimusubi & Kamimusubi [jpn_kotoamatsukami] (direct/parent_of: Takamimusubi's daughter marries Ame-no-Oshihomimi) | Susanoo-no-Mikoto (+ Kushinadahime) → Okuninushi (Izumo) [jpn_susanoo] (expansion/parent_of: Okuninushi (descendant of Susanoo) cedes terrestrial rule to Ninigi (Kuni-yuzuri))
 - **Offspring (1):** Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu [jpn_hoori] (direct/parent_of: Ninigi + Konohanasakuya-hime -> Hoderi & Hoori -> Ugayafukiaezu)
 - **Primary Sources:** Kojiki Book I; Nihon Shoki Book II
@@ -49278,10 +49564,10 @@
 
 ### [jpn_hoori] Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu
 - **Record Type:** `dynasty_cluster` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Kyushu Mythic Horizon | **Generation Tier:** 5 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
+- **Era / Years:** Kyushu Mythic Horizon | **Generation Tier:** 5 | **Major Landmark:** No | **Steps From Adam:** 13
 - **Role / Title:** Grandfather & Father of Emperor Jimmu
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [Bridged at Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku]
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu
 - **Parents (1):** Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) [jpn_oshihomimi] (direct/parent_of: Ninigi + Konohanasakuya-hime -> Hoderi & Hoori -> Ugayafukiaezu)
 - **Offspring (1):** Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) [jk_jimmu] (direct/parent_of: Ugayafukiaezu + Tamayori-hime -> Emperor Jimmu)
 - **Primary Sources:** Kojiki Book I
@@ -49289,10 +49575,10 @@
 
 ### [jpn_kojiki_chamberlain] Kojiki (Chamberlain 1932): Ame-no-Minakanushi → Izanagi & Izanami → Susanoo (→ Okuninushi) & Ninigi (+ Konohanasakuya-hime) → Yamato Takeru & Nintoku
 - **Record Type:** `dynasty_cluster` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 712 CE Text (Kojiki Sections I–CXXX) | **Generation Tier:** 5 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** 712 CE Text (Kojiki Sections I–CXXX) | **Generation Tier:** 5 | **Major Landmark:** No | **Steps From Adam:** 13
 - **Role / Title:** Earliest Complete Japanese Imperial & Izumo Kami Genealogy
 - **Alt / Cognate Names:** Kojiki Chamberlain 1932; Okuninushi; Yamato Takeru
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Izanagi & Izanami (Creators of the Japanese Islands) -> Kojiki (Chamberlain 1932): Ame-no-Minakanushi → Izanagi & Izanami → Susanoo (→ Okuninushi) & Ninigi (+ Konohanasakuya-hime) → Yamato Takeru & Nintoku
 - **Parents (2):** Izanagi & Izanami (Creators of the Japanese Islands) [jk_izanagi_amaterasu] (direct/parent_of: Kojiki (Chamberlain 1932): full Shinto/Izumo kami lineages) | Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) [jk_jimmu] (direct/parent_of: Kojiki: Yamato Takeru & Emperor Nintoku)
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Basil Hall Chamberlain Translation of Ko-ji-ki (2nd ed. 1932)
@@ -49300,10 +49586,10 @@
 
 ### [jk_jimmu] Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 660 BCE trad. (Kojiki Book II) | **Generation Tier:** 6 | **Major Landmark:** Yes | **Steps From Adam:** collateral_predecessor
+- **Era / Years:** 660 BCE trad. (Kojiki Book II) | **Generation Tier:** 6 | **Major Landmark:** Yes | **Steps From Adam:** 14
 - **Role / Title:** Founder of the Imperial House of Japan (Yamato)
 - **Alt / Cognate Names:** 1st Emperor of Japan
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [Bridged at Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku]
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor)
 - **Parents (1):** Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu [jpn_hoori] (direct/parent_of: Ugayafukiaezu + Tamayori-hime -> Emperor Jimmu)
 - **Offspring (5):** Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru [jpn_sujin_yamato] (direct/parent_of: Yamato Imperial Line -> Sujin -> Keiko -> Yamato Takeru) | 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) [jpnr_emp_01_2_suizei_tenno_son_of_jimmu_] (direct/parent_of: Emperor Jimmu -> 2. Suizei Tenno) | Complete Nihongi Vol. I Imperial Line Anchor (1st Jimmu to 25th Buretsu + Empress Jingo) [jpn_nihongi_emperors_1_25] (direct/parent_of: Complete 1st–25th Emperors of Japan in Nihongi Vol. I) | Kojiki (Chamberlain 1932): Ame-no-Minakanushi → Izanagi & Izanami → Susanoo (→ Okuninushi) & Ninigi (+ Konohanasakuya-hime) → Yamato Takeru & Nintoku [jpn_kojiki_chamberlain] (direct/parent_of: Kojiki: Yamato Takeru & Emperor Nintoku) | Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo [pc_japan_nara_heian] (direct/parent_of: Emperor Tenji (+ Fujiwara) -> Emperor Kammu -> Lady Murasaki Shikibu -> Go-Daigo)
 - **Primary Sources:** Kojiki Book II; Nihon Shoki Book III
@@ -49334,10 +49620,10 @@
 
 ### [jpn_sujin_yamato] Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru
 - **Record Type:** `dynasty_cluster` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Yayoi → Early Kofun Horizon | **Generation Tier:** 9 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
+- **Era / Years:** Yayoi → Early Kofun Horizon | **Generation Tier:** 9 | **Major Landmark:** No | **Steps From Adam:** 15
 - **Role / Title:** First Historical Yamato Anchor & Heroic Prince
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [Bridged at Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku]
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru
 - **Parents (1):** Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) [jk_jimmu] (direct/parent_of: Yamato Imperial Line -> Sujin -> Keiko -> Yamato Takeru)
 - **Offspring (1):** Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [jpn_jingu_ojin] (direct/parent_of: Yamato Takeru -> Chuai (+ Empress Jingu) -> Ojin -> Nintoku -> Prince Shotoku)
 - **Primary Sources:** Kojiki Book II; Nihon Shoki Books V-VII
@@ -49373,15 +49659,16 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku
 - **Parents (5):** Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) [ved_buddha] (cognate/parent_of: Buddhism spreads from India through China & Baekje Korea to Prince Shotoku's Japan!) | Emperor Sujin (10th) → Emperor Keiko → Prince Yamato Takeru [jpn_sujin_yamato] (direct/parent_of: Yamato Takeru -> Chuai (+ Empress Jingu) -> Ojin -> Nintoku -> Prince Shotoku) | Soseono → Onjo (Founder of Baekje) → King Geunchogo [kor_onjo_baekje] (cognate/parent_of: Baekje Korea transmits Chinese script, Analects (Wani) & Buddhism to Yamato Japan (Emperor Ojin & Prince Shotoku)!) | Weizi Qi (Duke of Song) → Kong He → Confucius (Kong Qiu) [chn_weizi_confucius] (cognate/parent_of: Confucius's Analects transmitted via Baekje to Emperor Ojin's court in Japan (Kojiki/Nihon Shoki)) | Rama (+ Sita), Bharata, Lakshmana & Shatrughna [ved_surya_vamsha] (cognate/parent_of: Buddhist tradition (Siddhartha Gautama, Shakya/Ikshvaku line) enters Japan via Baekje & Prince Shotoku!)
 - **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** Empress Suiko & Empress Jito of Asuka Japan [w2m60_empress_suiko_jito] (expansion/successor_of: Yamato Asuka imperial succession)
 - **Primary Sources:** Kojiki Book III; Nihon Shoki; 17-Article Constitution
 - **Notes:** Emperor Ojin (deified as Hachiman) welcomed Baekje Korean scholar Wani (bringing Chinese characters and Confucius's Analects to Japan!); Prince Shotoku (574-622 CE) established Buddhism and Japan's 17-Article Constitution!
 
 ### [jpn_ancestral_clans_nihongi] Ancient Japanese Noble Clans (Nihongi): Nakatomi/Fujiwara, Imibe, Mononobe, Ohotomo & Soga
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Yamato Period (Nihongi Books I-XIV, Aston) | **Generation Tier:** 16 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Yamato Period (Nihongi Books I-XIV, Aston) | **Generation Tier:** 16 | **Major Landmark:** No | **Steps From Adam:** 14
 - **Role / Title:** Founding Aristocratic Houses of the Imperial Yamato Court
 - **Alt / Cognate Names:** Ame-no-Koyane (Nakatomi/Fujiwara); Nigi-haya-hi (Mononobe); Takechi no Sukune (Soga)
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Izanagi & Izanami (Creators of the Japanese Islands) -> Nihongi Kami Generations: 7 Heavenly Generations & 5 Earthly Generations to Jimmu -> Ancient Japanese Noble Clans (Nihongi): Nakatomi/Fujiwara, Imibe, Mononobe, Ohotomo & Soga
 - **Parents (1):** Nihongi Kami Generations: 7 Heavenly Generations & 5 Earthly Generations to Jimmu [jpn_nihongi_7heaven_5earth] (direct/parent_of: Heavenly Kami ancestors of Nakatomi, Imibe, Mononobe & Ohotomo clans)
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 42, 128, 148, 190, 306)
@@ -49389,208 +49676,32 @@
 
 ### [jpn_nihongi_emperors_1_25] Complete Nihongi Vol. I Imperial Line Anchor (1st Jimmu to 25th Buretsu + Empress Jingo)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 660 BCE – 506 CE Trad. (Nihongi Books III-XV, Aston pp. 109-407) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** collateral_other
+- **Era / Years:** 660 BCE – 506 CE Trad. (Nihongi Books III-XV, Aston pp. 109-407) | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 15
 - **Role / Title:** First 25 Emperors of Japan Anchor
 - **Alt / Cognate Names:** Nintoku Tenno; Yuryaku Tenno; Empress Jingo; Yamato-dake
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Complete Nihongi Vol. I Imperial Line Anchor (1st Jimmu to 25th Buretsu + Empress Jingo)
 - **Parents (1):** Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) [jk_jimmu] (direct/parent_of: Complete 1st–25th Emperors of Japan in Nihongi Vol. I)
 - **Offspring (1):** 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) [jpnr_emp_01_2_suizei_tenno_son_of_jimmu_] (direct/parent_of: Nihongi emperors anchor -> Suizei Tenno)
 - **Primary Sources:** Nihongi Vol. I Books III-XV (Aston pp. 109-407)
 - **Notes:** Anchor for Emperors Jimmu through 25th Buretsu, chained individually below.
 
-### [jpnr_emp_09_10_sujin_tenno_first_histori] 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 9. Emperor Kaika Tenno (Son of Kogen) [jpnr_emp_08_9_kaika_tenno_son_of_kogen] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 11. Emperor Suinin Tenno (Son of Sujin) [jpnr_emp_10_11_suinin_tenno_son_of_sujin] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King).
-
-### [jpnr_emp_10_11_suinin_tenno_son_of_sujin] 11. Emperor Suinin Tenno (Son of Sujin)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) [jpnr_emp_09_10_sujin_tenno_first_histori] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) [jpnr_emp_11_12_keiko_tenno_father_of_yam] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 11. Emperor Suinin Tenno (Son of Sujin).
-
-### [jpnr_emp_11_12_keiko_tenno_father_of_yam] 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 11. Emperor Suinin Tenno (Son of Sujin) [jpnr_emp_10_11_suinin_tenno_son_of_sujin] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) [jpnr_emp_yamato_takeru] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru).
-
-### [jpnr_emp_12_13_seimu_tenno_son_of_keiko] 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) [jpnr_emp_yamato_takeru] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 14. Emperor Chuai Tenno (Son of Yamato Takeru) [jpnr_emp_13_14_chuai_tenno_son_of_yamato] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai).
-
-### [jpnr_emp_13_14_chuai_tenno_son_of_yamato] 14. Emperor Chuai Tenno (Son of Yamato Takeru)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) [jpnr_emp_12_13_seimu_tenno_son_of_keiko] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) [jpnr_emp_14_empress_jingo_regent_great_g] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 14. Emperor Chuai Tenno (Son of Yamato Takeru).
-
-### [jpnr_emp_15_15_ojin_tenno_son_of_chuai_e] 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) [jpnr_emp_14_empress_jingo_regent_great_g] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) [jpnr_emp_16_16_nintoku_tenno_son_of_ojin] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo).
-
-### [jpnr_emp_16_16_nintoku_tenno_son_of_ojin] 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) [jpnr_emp_15_15_ojin_tenno_son_of_chuai_e] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 17. Emperor Richu Tenno (Eldest Son of Nintoku) [jpnr_emp_17_17_richu_tenno_eldest_son_of] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun).
-
-### [jpnr_emp_17_17_richu_tenno_eldest_son_of] 17. Emperor Richu Tenno (Eldest Son of Nintoku)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) [jpnr_emp_16_16_nintoku_tenno_son_of_ojin] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 18. Emperor Hanzei Tenno (Brother of Richu) [jpnr_emp_18_18_hanzei_tenno_brother_of_r] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 17. Emperor Richu Tenno (Eldest Son of Nintoku).
-
-### [jpnr_emp_18_18_hanzei_tenno_brother_of_r] 18. Emperor Hanzei Tenno (Brother of Richu)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 17. Emperor Richu Tenno (Eldest Son of Nintoku) [jpnr_emp_17_17_richu_tenno_eldest_son_of] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 19. Emperor Ingyo Tenno (Brother of Hanzei) [jpnr_emp_19_19_ingyo_tenno_brother_of_ha] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 18. Emperor Hanzei Tenno (Brother of Richu).
-
-### [jpnr_emp_19_19_ingyo_tenno_brother_of_ha] 19. Emperor Ingyo Tenno (Brother of Hanzei)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 18. Emperor Hanzei Tenno (Brother of Richu) [jpnr_emp_18_18_hanzei_tenno_brother_of_r] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 20. Emperor Anko Tenno (Son of Ingyo) [jpnr_emp_20_20_anko_tenno_son_of_ingyo] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 19. Emperor Ingyo Tenno (Brother of Hanzei).
-
 ### [jpnr_emp_01_2_suizei_tenno_son_of_jimmu_] 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 15
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu)
 - **Parents (2):** Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) [jk_jimmu] (direct/parent_of: Emperor Jimmu -> 2. Suizei Tenno) | Complete Nihongi Vol. I Imperial Line Anchor (1st Jimmu to 25th Buretsu + Empress Jingo) [jpn_nihongi_emperors_1_25] (direct/parent_of: Nihongi emperors anchor -> Suizei Tenno)
 - **Offspring (1):** 3. Emperor Annei Tenno (Son of Suizei) [jpnr_emp_02_3_annei_tenno_son_of_suizei] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
 - **Notes:** Imperial Yamato lineage: 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu).
 
-### [jpnr_emp_20_20_anko_tenno_son_of_ingyo] 20. Emperor Anko Tenno (Son of Ingyo)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 19. Emperor Ingyo Tenno (Brother of Hanzei) [jpnr_emp_19_19_ingyo_tenno_brother_of_ha] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 21. Emperor Yuryaku Tenno (5th Child of Ingyo) [jpnr_emp_21_21_yuryaku_tenno_5th_child_o] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 20. Emperor Anko Tenno (Son of Ingyo).
-
-### [jpnr_emp_21_21_yuryaku_tenno_5th_child_o] 21. Emperor Yuryaku Tenno (5th Child of Ingyo)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 20. Emperor Anko Tenno (Son of Ingyo) [jpnr_emp_20_20_anko_tenno_son_of_ingyo] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 22. Emperor Seinei Tenno (Son of Yuryaku) [jpnr_emp_22_22_seinei_tenno_son_of_yurya] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 21. Emperor Yuryaku Tenno (5th Child of Ingyo).
-
-### [jpnr_emp_22_22_seinei_tenno_son_of_yurya] 22. Emperor Seinei Tenno (Son of Yuryaku)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 21. Emperor Yuryaku Tenno (5th Child of Ingyo) [jpnr_emp_21_21_yuryaku_tenno_5th_child_o] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 23. Emperor Kenzo Tenno (Grandson of Richu) [jpnr_emp_23_23_kenzo_tenno_grandson_of_r] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 22. Emperor Seinei Tenno (Son of Yuryaku).
-
-### [jpnr_emp_23_23_kenzo_tenno_grandson_of_r] 23. Emperor Kenzo Tenno (Grandson of Richu)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 22. Emperor Seinei Tenno (Son of Yuryaku) [jpnr_emp_22_22_seinei_tenno_son_of_yurya] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 24. Emperor Ninken Tenno (Brother of Kenzo) [jpnr_emp_24_24_ninken_tenno_brother_of_k] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 23. Emperor Kenzo Tenno (Grandson of Richu).
-
-### [jpnr_emp_24_24_ninken_tenno_brother_of_k] 24. Emperor Ninken Tenno (Brother of Kenzo)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 23. Emperor Kenzo Tenno (Grandson of Richu) [jpnr_emp_23_23_kenzo_tenno_grandson_of_r] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 25. Emperor Buretsu / Muretsu Tenno (Son of Ninken, End of Nihongi Vol. I) [jpnr_emp_25_25_buretsu_muretsu_tenno_son] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 24. Emperor Ninken Tenno (Brother of Kenzo).
-
-### [jpnr_emp_25_25_buretsu_muretsu_tenno_son] 25. Emperor Buretsu / Muretsu Tenno (Son of Ninken, End of Nihongi Vol. I)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Emperor / Prince of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 24. Emperor Ninken Tenno (Brother of Kenzo) [jpnr_emp_24_24_ninken_tenno_brother_of_k] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: 25. Emperor Buretsu / Muretsu Tenno (Son of Ninken, End of Nihongi Vol. I).
-
 ### [jpnr_emp_02_3_annei_tenno_son_of_suizei] 3. Emperor Annei Tenno (Son of Suizei)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 16
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei)
 - **Parents (1):** 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) [jpnr_emp_01_2_suizei_tenno_son_of_jimmu_] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Offspring (1):** 4. Emperor Itoku Tenno (Son of Annei) [jpnr_emp_03_4_itoku_tenno_son_of_annei] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
@@ -49598,10 +49709,10 @@
 
 ### [jpnr_emp_03_4_itoku_tenno_son_of_annei] 4. Emperor Itoku Tenno (Son of Annei)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 17
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei)
 - **Parents (1):** 3. Emperor Annei Tenno (Son of Suizei) [jpnr_emp_02_3_annei_tenno_son_of_suizei] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Offspring (1):** 5. Emperor Kosho Tenno (Son of Itoku) [jpnr_emp_04_5_kosho_tenno_son_of_itoku] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
@@ -49609,10 +49720,10 @@
 
 ### [jpnr_emp_04_5_kosho_tenno_son_of_itoku] 5. Emperor Kosho Tenno (Son of Itoku)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 18
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku)
 - **Parents (1):** 4. Emperor Itoku Tenno (Son of Annei) [jpnr_emp_03_4_itoku_tenno_son_of_annei] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Offspring (1):** 6. Emperor Koan Tenno (Son of Kosho) [jpnr_emp_05_6_koan_tenno_son_of_kosho] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
@@ -49620,10 +49731,10 @@
 
 ### [jpnr_emp_05_6_koan_tenno_son_of_kosho] 6. Emperor Koan Tenno (Son of Kosho)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 19
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho)
 - **Parents (1):** 5. Emperor Kosho Tenno (Son of Itoku) [jpnr_emp_04_5_kosho_tenno_son_of_itoku] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Offspring (1):** 7. Emperor Korei Tenno (Son of Koan) [jpnr_emp_06_7_korei_tenno_son_of_koan] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
@@ -49631,10 +49742,10 @@
 
 ### [jpnr_emp_06_7_korei_tenno_son_of_koan] 7. Emperor Korei Tenno (Son of Koan)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 20
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan)
 - **Parents (1):** 6. Emperor Koan Tenno (Son of Kosho) [jpnr_emp_05_6_koan_tenno_son_of_kosho] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Offspring (1):** 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) [jpnr_emp_07_8_kogen_tenno_ancestor_of_so] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
@@ -49642,10 +49753,10 @@
 
 ### [jpnr_emp_07_8_kogen_tenno_ancestor_of_so] 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 21
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans)
 - **Parents (1):** 7. Emperor Korei Tenno (Son of Koan) [jpnr_emp_06_7_korei_tenno_son_of_koan] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Offspring (1):** 9. Emperor Kaika Tenno (Son of Kogen) [jpnr_emp_08_9_kaika_tenno_son_of_kogen] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
@@ -49653,36 +49764,212 @@
 
 ### [jpnr_emp_08_9_kaika_tenno_son_of_kogen] 9. Emperor Kaika Tenno (Son of Kogen)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 22
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen)
 - **Parents (1):** 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) [jpnr_emp_07_8_kogen_tenno_ancestor_of_so] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Offspring (1):** 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) [jpnr_emp_09_10_sujin_tenno_first_histori] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
 - **Notes:** Imperial Yamato lineage: 9. Emperor Kaika Tenno (Son of Kogen).
 
-### [jpnr_emp_14_empress_jingo_regent_great_g] Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin)
+### [jpnr_emp_09_10_sujin_tenno_first_histori] 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 23
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King)
+- **Parents (1):** 9. Emperor Kaika Tenno (Son of Kogen) [jpnr_emp_08_9_kaika_tenno_son_of_kogen] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 11. Emperor Suinin Tenno (Son of Sujin) [jpnr_emp_10_11_suinin_tenno_son_of_sujin] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King).
+
+### [jpnr_emp_10_11_suinin_tenno_son_of_sujin] 11. Emperor Suinin Tenno (Son of Sujin)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 24
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin)
+- **Parents (1):** 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) [jpnr_emp_09_10_sujin_tenno_first_histori] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) [jpnr_emp_11_12_keiko_tenno_father_of_yam] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 11. Emperor Suinin Tenno (Son of Sujin).
+
+### [jpnr_emp_11_12_keiko_tenno_father_of_yam] 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 25
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru)
+- **Parents (1):** 11. Emperor Suinin Tenno (Son of Sujin) [jpnr_emp_10_11_suinin_tenno_son_of_sujin] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) [jpnr_emp_yamato_takeru] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru).
+
+### [jpnr_emp_yamato_takeru] Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 26
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai)
+- **Parents (1):** 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) [jpnr_emp_11_12_keiko_tenno_father_of_yam] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) [jpnr_emp_12_13_seimu_tenno_son_of_keiko] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai).
+
+### [jpnr_emp_12_13_seimu_tenno_son_of_keiko] 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 27
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai)
+- **Parents (1):** Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) [jpnr_emp_yamato_takeru] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 14. Emperor Chuai Tenno (Son of Yamato Takeru) [jpnr_emp_13_14_chuai_tenno_son_of_yamato] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai).
+
+### [jpnr_emp_13_14_chuai_tenno_son_of_yamato] 14. Emperor Chuai Tenno (Son of Yamato Takeru)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 28
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru)
+- **Parents (1):** 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) [jpnr_emp_12_13_seimu_tenno_son_of_keiko] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) [jpnr_emp_14_empress_jingo_regent_great_g] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 14. Emperor Chuai Tenno (Son of Yamato Takeru).
+
+### [jpnr_emp_14_empress_jingo_regent_great_g] Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 29
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin)
 - **Parents (1):** 14. Emperor Chuai Tenno (Son of Yamato Takeru) [jpnr_emp_13_14_chuai_tenno_son_of_yamato] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Offspring (1):** 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) [jpnr_emp_15_15_ojin_tenno_son_of_chuai_e] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
 - **Notes:** Imperial Yamato lineage: Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin).
 
-### [jpnr_emp_yamato_takeru] Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai)
+### [jpnr_emp_15_15_ojin_tenno_son_of_chuai_e] 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 30
 - **Role / Title:** Emperor / Prince of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) [jpnr_emp_11_12_keiko_tenno_father_of_yam] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
-- **Offspring (1):** 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) [jpnr_emp_12_13_seimu_tenno_son_of_keiko] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo)
+- **Parents (1):** Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) [jpnr_emp_14_empress_jingo_regent_great_g] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) [jpnr_emp_16_16_nintoku_tenno_son_of_ojin] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
 - **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
-- **Notes:** Imperial Yamato lineage: Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai).
+- **Notes:** Imperial Yamato lineage: 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo).
+
+### [jpnr_emp_16_16_nintoku_tenno_son_of_ojin] 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 31
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun)
+- **Parents (1):** 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) [jpnr_emp_15_15_ojin_tenno_son_of_chuai_e] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 17. Emperor Richu Tenno (Eldest Son of Nintoku) [jpnr_emp_17_17_richu_tenno_eldest_son_of] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun).
+
+### [jpnr_emp_17_17_richu_tenno_eldest_son_of] 17. Emperor Richu Tenno (Eldest Son of Nintoku)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 32
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) -> 17. Emperor Richu Tenno (Eldest Son of Nintoku)
+- **Parents (1):** 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) [jpnr_emp_16_16_nintoku_tenno_son_of_ojin] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 18. Emperor Hanzei Tenno (Brother of Richu) [jpnr_emp_18_18_hanzei_tenno_brother_of_r] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 17. Emperor Richu Tenno (Eldest Son of Nintoku).
+
+### [jpnr_emp_18_18_hanzei_tenno_brother_of_r] 18. Emperor Hanzei Tenno (Brother of Richu)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 33
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) -> 17. Emperor Richu Tenno (Eldest Son of Nintoku) -> 18. Emperor Hanzei Tenno (Brother of Richu)
+- **Parents (1):** 17. Emperor Richu Tenno (Eldest Son of Nintoku) [jpnr_emp_17_17_richu_tenno_eldest_son_of] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 19. Emperor Ingyo Tenno (Brother of Hanzei) [jpnr_emp_19_19_ingyo_tenno_brother_of_ha] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 18. Emperor Hanzei Tenno (Brother of Richu).
+
+### [jpnr_emp_19_19_ingyo_tenno_brother_of_ha] 19. Emperor Ingyo Tenno (Brother of Hanzei)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 34
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) -> 17. Emperor Richu Tenno (Eldest Son of Nintoku) -> 18. Emperor Hanzei Tenno (Brother of Richu) -> 19. Emperor Ingyo Tenno (Brother of Hanzei)
+- **Parents (1):** 18. Emperor Hanzei Tenno (Brother of Richu) [jpnr_emp_18_18_hanzei_tenno_brother_of_r] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 20. Emperor Anko Tenno (Son of Ingyo) [jpnr_emp_20_20_anko_tenno_son_of_ingyo] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 19. Emperor Ingyo Tenno (Brother of Hanzei).
+
+### [jpnr_emp_20_20_anko_tenno_son_of_ingyo] 20. Emperor Anko Tenno (Son of Ingyo)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 35
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) -> 17. Emperor Richu Tenno (Eldest Son of Nintoku) -> 18. Emperor Hanzei Tenno (Brother of Richu) -> 19. Emperor Ingyo Tenno (Brother of Hanzei) -> 20. Emperor Anko Tenno (Son of Ingyo)
+- **Parents (1):** 19. Emperor Ingyo Tenno (Brother of Hanzei) [jpnr_emp_19_19_ingyo_tenno_brother_of_ha] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 21. Emperor Yuryaku Tenno (5th Child of Ingyo) [jpnr_emp_21_21_yuryaku_tenno_5th_child_o] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 20. Emperor Anko Tenno (Son of Ingyo).
+
+### [jpnr_emp_21_21_yuryaku_tenno_5th_child_o] 21. Emperor Yuryaku Tenno (5th Child of Ingyo)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 36
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) -> 17. Emperor Richu Tenno (Eldest Son of Nintoku) -> 18. Emperor Hanzei Tenno (Brother of Richu) -> 19. Emperor Ingyo Tenno (Brother of Hanzei) -> 20. Emperor Anko Tenno (Son of Ingyo) -> 21. Emperor Yuryaku Tenno (5th Child of Ingyo)
+- **Parents (1):** 20. Emperor Anko Tenno (Son of Ingyo) [jpnr_emp_20_20_anko_tenno_son_of_ingyo] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 22. Emperor Seinei Tenno (Son of Yuryaku) [jpnr_emp_22_22_seinei_tenno_son_of_yurya] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 21. Emperor Yuryaku Tenno (5th Child of Ingyo).
+
+### [jpnr_emp_22_22_seinei_tenno_son_of_yurya] 22. Emperor Seinei Tenno (Son of Yuryaku)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 37
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) -> 17. Emperor Richu Tenno (Eldest Son of Nintoku) -> 18. Emperor Hanzei Tenno (Brother of Richu) -> 19. Emperor Ingyo Tenno (Brother of Hanzei) -> 20. Emperor Anko Tenno (Son of Ingyo) -> 21. Emperor Yuryaku Tenno (5th Child of Ingyo) -> 22. Emperor Seinei Tenno (Son of Yuryaku)
+- **Parents (1):** 21. Emperor Yuryaku Tenno (5th Child of Ingyo) [jpnr_emp_21_21_yuryaku_tenno_5th_child_o] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 23. Emperor Kenzo Tenno (Grandson of Richu) [jpnr_emp_23_23_kenzo_tenno_grandson_of_r] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 22. Emperor Seinei Tenno (Son of Yuryaku).
+
+### [jpnr_emp_23_23_kenzo_tenno_grandson_of_r] 23. Emperor Kenzo Tenno (Grandson of Richu)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 38
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) -> 17. Emperor Richu Tenno (Eldest Son of Nintoku) -> 18. Emperor Hanzei Tenno (Brother of Richu) -> 19. Emperor Ingyo Tenno (Brother of Hanzei) -> 20. Emperor Anko Tenno (Son of Ingyo) -> 21. Emperor Yuryaku Tenno (5th Child of Ingyo) -> 22. Emperor Seinei Tenno (Son of Yuryaku) -> 23. Emperor Kenzo Tenno (Grandson of Richu)
+- **Parents (1):** 22. Emperor Seinei Tenno (Son of Yuryaku) [jpnr_emp_22_22_seinei_tenno_son_of_yurya] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 24. Emperor Ninken Tenno (Brother of Kenzo) [jpnr_emp_24_24_ninken_tenno_brother_of_k] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 23. Emperor Kenzo Tenno (Grandson of Richu).
+
+### [jpnr_emp_24_24_ninken_tenno_brother_of_k] 24. Emperor Ninken Tenno (Brother of Kenzo)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 39
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) -> 17. Emperor Richu Tenno (Eldest Son of Nintoku) -> 18. Emperor Hanzei Tenno (Brother of Richu) -> 19. Emperor Ingyo Tenno (Brother of Hanzei) -> 20. Emperor Anko Tenno (Son of Ingyo) -> 21. Emperor Yuryaku Tenno (5th Child of Ingyo) -> 22. Emperor Seinei Tenno (Son of Yuryaku) -> 23. Emperor Kenzo Tenno (Grandson of Richu) -> 24. Emperor Ninken Tenno (Brother of Kenzo)
+- **Parents (1):** 23. Emperor Kenzo Tenno (Grandson of Richu) [jpnr_emp_23_23_kenzo_tenno_grandson_of_r] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (1):** 25. Emperor Buretsu / Muretsu Tenno (Son of Ninken, End of Nihongi Vol. I) [jpnr_emp_25_25_buretsu_muretsu_tenno_son] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 24. Emperor Ninken Tenno (Brother of Kenzo).
+
+### [jpnr_emp_25_25_buretsu_muretsu_tenno_son] 25. Emperor Buretsu / Muretsu Tenno (Son of Ninken, End of Nihongi Vol. I)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** Nihongi Books III-XV (Aston) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 40
+- **Role / Title:** Emperor / Prince of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> 2. Emperor Suizei Tenno (Son of Jimmu & Hime-tatara-Isuzu) -> 3. Emperor Annei Tenno (Son of Suizei) -> 4. Emperor Itoku Tenno (Son of Annei) -> 5. Emperor Kosho Tenno (Son of Itoku) -> 6. Emperor Koan Tenno (Son of Kosho) -> 7. Emperor Korei Tenno (Son of Koan) -> 8. Emperor Kogen Tenno (Son of Korei; Ancestor of Soga & Abe Clans) -> 9. Emperor Kaika Tenno (Son of Kogen) -> 10. Emperor Sujin Tenno (Son of Kaika; First Historically Attested Yamato King) -> 11. Emperor Suinin Tenno (Son of Sujin) -> 12. Emperor Keiko Tenno (Son of Suinin; Father of Yamato Takeru) -> Prince Yamato Takeru / Ousu (Son of Emperor Keiko; Father of Chuai) -> 13. Emperor Seimu Tenno (Son of Keiko; Uncle of Chuai) -> 14. Emperor Chuai Tenno (Son of Yamato Takeru) -> Empress Jingo (Regent; Great-Grandchild of Kaika; Mother of Ojin) -> 15. Emperor Ojin Tenno (Son of Chuai & Empress Jingo) -> 16. Emperor Nintoku Tenno (Son of Ojin — Daisen Kofun) -> 17. Emperor Richu Tenno (Eldest Son of Nintoku) -> 18. Emperor Hanzei Tenno (Brother of Richu) -> 19. Emperor Ingyo Tenno (Brother of Hanzei) -> 20. Emperor Anko Tenno (Son of Ingyo) -> 21. Emperor Yuryaku Tenno (5th Child of Ingyo) -> 22. Emperor Seinei Tenno (Son of Yuryaku) -> 23. Emperor Kenzo Tenno (Grandson of Richu) -> 24. Emperor Ninken Tenno (Brother of Kenzo) -> 25. Emperor Buretsu / Muretsu Tenno (Son of Ninken, End of Nihongi Vol. I)
+- **Parents (1):** 24. Emperor Ninken Tenno (Brother of Kenzo) [jpnr_emp_24_24_ninken_tenno_brother_of_k] (direct/parent_of: Imperial Yamato succession (Nihongi Vol. I))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Nihongi Vol. I (Aston pp. 109-407)
+- **Notes:** Imperial Yamato lineage: 25. Emperor Buretsu / Muretsu Tenno (Son of Ninken, End of Nihongi Vol. I).
 
 ### [kor_hulbert_three_kingdoms] Hulbert's History of Korea (Vols. 1–2): Goguryeo (Gwanggaeto the Great), Baekje (King Onjo), Kaya (Kim Suro) & Silla (Queen Seondeok & Kim Yu-sin)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
@@ -49695,6 +49982,18 @@
 - **Primary Sources:** Homer B. Hulbert The History of Korea Vols. 1–2 (1905)
 - **Notes:** Synchronizes Goguryeo (Jumong -> Gwanggaeto), Baekje (Onjo), Gaya (Suro), and Silla (Queen Seondeok, General Kim Yu-sin & King Muyeol unifying the peninsula in 668 CE).
 
+### [w2m60_empress_suiko_jito] Empress Suiko & Empress Jito of Asuka Japan
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 554–703 CE | **Generation Tier:** 18 | **Major Landmark:** Yes | **Steps From Adam:** 14
+- **Role / Title:** Pioneering Empresses Regnant of Classical Asuka Imperial Japan
+- **Alt / Cognate Names:** Suiko Tenno; Jito Tenno
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Ikshvaku (Okkaka — Founder of Solar Dynasty) -> Shakya Clan (Okkaka) → King Shuddhodana (+ Maya) → Siddhartha Gautama (The Buddha) -> Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku -> Empress Suiko & Empress Jito of Asuka Japan
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Empress Jingu → Emperor Ojin (Hachiman) → Emperor Nintoku → Prince Shotoku [jpn_jingu_ojin] (expansion/successor_of: Yamato Asuka imperial succession)
+- **Primary Sources:** E. Papinot (Historical & Geographical Dictionary of Japan Vol. 2, 1910); Nihon Shoki
+- **Notes:** Empress Suiko (patron of Prince Shotoku) and Empress Jito anchored early imperial law codes and Fujiwara-kyo.
+
 ### [eas5_gwanggaeto] King Gwanggaeto the Great of Goguryeo (r. 391–413 CE; Hulbert Vol. 1)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
 - **Era / Years:** 374–413 CE (Samguk Sagi; Gwanggaeto Stele) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 13
@@ -49705,6 +50004,39 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Samguk Sagi; Hulbert History of Korea
 - **Notes:** Expanded Goguryeo across Manchuria and the Korean Peninsula.
+
+### [pc_japan_nara_heian] Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo
+- **Record Type:** `dynasty_cluster` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 626–1339 CE (Nihon Shoki; Shoku Nihongi) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Heian Golden Age Court & Fujiwara Clan Lineage
+- **Alt / Cognate Names:** Emperor Kammu; Murasaki Shikibu; Fujiwara no Kamatari
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo
+- **Parents (1):** Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) [jk_jimmu] (direct/parent_of: Emperor Tenji (+ Fujiwara) -> Emperor Kammu -> Lady Murasaki Shikibu -> Go-Daigo)
+- **Offspring (4):** Fujiwara no Kamatari (614–669 CE; Co-Architect of Taika Reforms & Founder of Fujiwara) [chr6_fujiwara_kamatari] (direct/parent_of: Heian court anchor -> Fujiwara no Kamatari) | Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) [jpn7_emperor_seiwa] (direct/parent_of: 56th Emperor Seiwa (Heian Imperial House descended from Emperor Jimmu)) | Emperor Meiji (Meiji Restoration, 1868) [unb_jpn_emperor_meiji] (direct/parent_of: Unbroken Japanese Imperial House succession from Emperor Jimmu to 122nd Emperor Meiji) | Fujiwara no Michinaga (Mido Kanpaku) [w2m60_fujiwara_michinaga] (expansion/parent_of: Fujiwara no Kamatari -> Michinaga Heian regency)
+- **Primary Sources:** Nihongi; Chamberlain Kojiki
+- **Notes:** Fujiwara no Kamatari (allied with Emperor Tenji) founded the Fujiwara regent house that produced Lady Murasaki Shikibu (author of The Tale of Genji, world's first novel!) and intermarried with every Heian Emperor.
+
+### [jpn7_emperor_seiwa] Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 850–881 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** 56th Emperor of Japan & Ancestor of Shoguns
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor)
+- **Parents (1):** Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo [pc_japan_nara_heian] (direct/parent_of: 56th Emperor Seiwa (Heian Imperial House descended from Emperor Jimmu))
+- **Offspring (1):** Minamoto no Yoritomo (1st Kamakura Shogun, 1192) [unb_jpn_yoritomo] (direct/parent_of: Seiwa Genji imperial patriline (Minamoto, Ashikaga & Tokugawa shogunal houses))
+- **Primary Sources:** Nihon Sandai Jitsuroku; Azuma Kagami
+- **Notes:** Direct imperial descendant of Emperor Jimmu & Emperor Kammu; progenitor of the Seiwa Genji clans (Minamoto, Ashikaga, Tokugawa).
+
+### [chr6_fujiwara_kamatari] Fujiwara no Kamatari (614–669 CE; Co-Architect of Taika Reforms & Founder of Fujiwara)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 614–669 CE (Nihon Shoki) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Founder of Fujiwara Regent Clan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Fujiwara no Kamatari (614–669 CE; Co-Architect of Taika Reforms & Founder of Fujiwara)
+- **Parents (1):** Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo [pc_japan_nara_heian] (direct/parent_of: Heian court anchor -> Fujiwara no Kamatari)
+- **Offspring (1):** Lady Murasaki Shikibu (c. 973–1014 CE; Heian Court Author of The Tale of Genji) [chr6_murasaki_shikibu] (direct/parent_of: Fujiwara lineage -> Lady Murasaki Shikibu)
+- **Primary Sources:** Nihongi
+- **Notes:** Descendant of Nakatomi/Ame-no-Koyane.
 
 ### [unb_kor_gwangjong] King Gwangjong of Goryeo
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
@@ -49718,39 +50050,6 @@
 - **Dynastic / Office Successors (1):** King Taejo Yi Seong-gye (Founder of Joseon Dynasty, r. 1392–1398 CE) [eas5_taejo_joseon] (expansion/successor_of: Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2: succession)
 - **Primary Sources:** Goryeosa; Veritable Records of the Joseon Dynasty; Homer Hulbert History of Korea Vols. 1–2
 - **Notes:** Chronicle succession in Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2.
-
-### [jpn7_emperor_seiwa] Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 850–881 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** 56th Emperor of Japan & Ancestor of Shoguns
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo [pc_japan_nara_heian] (direct/parent_of: 56th Emperor Seiwa (Heian Imperial House descended from Emperor Jimmu))
-- **Offspring (1):** Minamoto no Yoritomo (1st Kamakura Shogun, 1192) [unb_jpn_yoritomo] (direct/parent_of: Seiwa Genji imperial patriline (Minamoto, Ashikaga & Tokugawa shogunal houses))
-- **Primary Sources:** Nihon Sandai Jitsuroku; Azuma Kagami
-- **Notes:** Direct imperial descendant of Emperor Jimmu & Emperor Kammu; progenitor of the Seiwa Genji clans (Minamoto, Ashikaga, Tokugawa).
-
-### [chr6_fujiwara_kamatari] Fujiwara no Kamatari (614–669 CE; Co-Architect of Taika Reforms & Founder of Fujiwara)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 614–669 CE (Nihon Shoki) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Founder of Fujiwara Regent Clan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo [pc_japan_nara_heian] (direct/parent_of: Heian court anchor -> Fujiwara no Kamatari)
-- **Offspring (1):** Lady Murasaki Shikibu (c. 973–1014 CE; Heian Court Author of The Tale of Genji) [chr6_murasaki_shikibu] (direct/parent_of: Fujiwara lineage -> Lady Murasaki Shikibu)
-- **Primary Sources:** Nihongi
-- **Notes:** Descendant of Nakatomi/Ame-no-Koyane.
-
-### [pc_japan_nara_heian] Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo
-- **Record Type:** `dynasty_cluster` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 626–1339 CE (Nihon Shoki; Shoku Nihongi) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Heian Golden Age Court & Fujiwara Clan Lineage
-- **Alt / Cognate Names:** Emperor Kammu; Murasaki Shikibu; Fujiwara no Kamatari
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) [jk_jimmu] (direct/parent_of: Emperor Tenji (+ Fujiwara) -> Emperor Kammu -> Lady Murasaki Shikibu -> Go-Daigo)
-- **Offspring (3):** Fujiwara no Kamatari (614–669 CE; Co-Architect of Taika Reforms & Founder of Fujiwara) [chr6_fujiwara_kamatari] (direct/parent_of: Heian court anchor -> Fujiwara no Kamatari) | Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) [jpn7_emperor_seiwa] (direct/parent_of: 56th Emperor Seiwa (Heian Imperial House descended from Emperor Jimmu)) | Emperor Meiji (Meiji Restoration, 1868) [unb_jpn_emperor_meiji] (direct/parent_of: Unbroken Japanese Imperial House succession from Emperor Jimmu to 122nd Emperor Meiji)
-- **Primary Sources:** Nihongi; Chamberlain Kojiki
-- **Notes:** Fujiwara no Kamatari (allied with Emperor Tenji) founded the Fujiwara regent house that produced Lady Murasaki Shikibu (author of The Tale of Genji, world's first novel!) and intermarried with every Heian Emperor.
 
 ### [eas5_queen_seondeok] Queen Seondeok of Silla (r. 632–647 CE; Cheomseongdae Observatory)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
@@ -49788,6 +50087,30 @@
 - **Primary Sources:** Samguk Sagi; Goryeosa; Joseon Annals; Veritable Records of the Joseon Dynasty; Homer Hulbert History of Korea Vols. 1–2
 - **Notes:** United Later Three Kingdoms in 936 CE. | Goryeosa & Joseon Wangjo Sillok; wed Silla royal princesses.
 
+### [w2m60_fujiwara_michinaga] Fujiwara no Michinaga (Mido Kanpaku)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 966–1028 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** Sessho Regent & Apex Patriarch of Heian-era Fujiwara Aristocracy
+- **Alt / Cognate Names:** Michinaga
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Fujiwara no Michinaga (Mido Kanpaku)
+- **Parents (1):** Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo [pc_japan_nara_heian] (expansion/parent_of: Fujiwara no Kamatari -> Michinaga Heian regency)
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** Taira no Kiyomori (Dajodaijin of the Heike) [w2m60_taira_kiyomori] (expansion/successor_of: late Heian court dominance transition)
+- **Primary Sources:** E. Papinot (Dictionary of Japan Vol. 2, 1910); The Tale of Genji Court
+- **Notes:** Father of four empresses and grandfather of three emperors during the cultural pinnacle of Heian-kyo.
+
+### [unb_jpn_yoritomo] Minamoto no Yoritomo (1st Kamakura Shogun, 1192)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1147–1199 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 17
+- **Role / Title:** 1st Shogun of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192)
+- **Parents (1):** Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) [jpn7_emperor_seiwa] (direct/parent_of: Seiwa Genji imperial patriline (Minamoto, Ashikaga & Tokugawa shogunal houses))
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune [unb_jpn_hojo_masako_yoshitsune] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
+- **Notes:** Seiwa Genji leader; Mod. Univ. Hist. Vol. 5 & Azuma Kagami.
+
 ### [unb_kor_taejong] King Taejong of Joseon (Yi Bang-won)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
 - **Era / Years:** 1367–1422 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -49800,6 +50123,42 @@
 - **Dynastic / Office Successors (1):** King Sejong the Great (Hangul Alphabet, 1418–1450) [unb_kor_sejong_great] (expansion/successor_of: Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2: succession)
 - **Primary Sources:** Goryeosa; Veritable Records of the Joseon Dynasty; Homer Hulbert History of Korea Vols. 1–2
 - **Notes:** Chronicle succession in Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2.
+
+### [chr6_murasaki_shikibu] Lady Murasaki Shikibu (c. 973–1014 CE; Heian Court Author of The Tale of Genji)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** c. 973–1014 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Fujiwara Author at Empress Shōshi's Court
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Fujiwara no Kamatari (614–669 CE; Co-Architect of Taika Reforms & Founder of Fujiwara) -> Lady Murasaki Shikibu (c. 973–1014 CE; Heian Court Author of The Tale of Genji)
+- **Parents (1):** Fujiwara no Kamatari (614–669 CE; Co-Architect of Taika Reforms & Founder of Fujiwara) [chr6_fujiwara_kamatari] (direct/parent_of: Fujiwara lineage -> Lady Murasaki Shikibu)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Heian Literary Annals
+- **Notes:** Descendant of Fujiwara no Yoshifusa.
+
+### [w2m60_taira_kiyomori] Taira no Kiyomori (Dajodaijin of the Heike)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1118–1181 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Imperial Kanmu-Heike Chieftain Who Preceded Minamoto Kamakura Rule
+- **Alt / Cognate Names:** Taira Kiyomori
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Fujiwara no Michinaga (Mido Kanpaku) -> Taira no Kiyomori (Dajodaijin of the Heike)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Fujiwara no Michinaga (Mido Kanpaku) [w2m60_fujiwara_michinaga] (expansion/successor_of: late Heian court dominance transition)
+- **Primary Sources:** E. Papinot (Dictionary of Japan Vol. 2, 1910); Heike Monogatari
+- **Notes:** First warrior clan leader to hold highest court office (Daijo-daijin), shaping the Genpei transition.
+
+### [unb_jpn_hojo_masako_yoshitsune] Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1156–1225 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Kamakura Leaders
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Minamoto no Yoritomo (1st Kamakura Shogun, 1192) [unb_jpn_yoritomo] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Dynastic / Office Successors (1):** Hojo Tokimasa (Shikken Regency of Kamakura) [unb_jpn_hojo_tokimasa] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
+- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
 
 ### [unb_kor_sejong_great] King Sejong the Great (Hangul Alphabet, 1418–1450)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
@@ -49814,6 +50173,19 @@
 - **Primary Sources:** Goryeosa; Veritable Records of the Joseon Dynasty; Homer Hulbert History of Korea Vols. 1–2
 - **Notes:** Chronicle succession in Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2.
 
+### [unb_jpn_hojo_tokimasa] Hojo Tokimasa (Shikken Regency of Kamakura)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1138–1215 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** 1st Kamakura Shikken
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Hojo Tokimune (8th Kamakura Shikken Regent) [w2m60_hojo_tokimune] (direct/parent_of: Hojo Shikken regent descent to Tokimune)
+- **Dynastic / Office Predecessors (1):** Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune [unb_jpn_hojo_masako_yoshitsune] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Dynastic / Office Successors (1):** Ashikaga Takauji (1st Muromachi Shogun, 1338) [unb_jpn_ashikaga_takauji] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
+- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
+
 ### [unb_kor_sejo] King Sejo of Joseon
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
 - **Era / Years:** 1417–1468 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 19
@@ -49827,36 +50199,12 @@
 - **Primary Sources:** Goryeosa; Veritable Records of the Joseon Dynasty; Homer Hulbert History of Korea Vols. 1–2
 - **Notes:** Chronicle succession in Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2.
 
-### [stk13_sho_hashi_ryukyu] King Sho Hashi of Ryukyu (Unifier of Three Kingdoms, 1429 CE)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1371 - 1439 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** collateral_other
-- **Role / Title:** Founder of the Unified Kingdom of Ryukyu (Okinawa)
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Kings Sho Shin & Final King Sho Tai of Ryukyu [stk13_sho_shin_sho_tai_ryukyu] (direct/parent_of: Shuri Royal Dynasty Succession)
-- **Dynastic / Office Predecessors (1):** Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) [unb_jpn_tokugawa_ieyasu] (expansion/successor_of: Ryukyu Kingdom & Japan Diplomatic Sphere)
-- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
-- **Notes:** United Hokuzan, Chuzan, and Nanzan at Shuri Castle, opening Ryukyu's maritime trade across East and SE Asia.
-
-### [unb_jpn_yoritomo] Minamoto no Yoritomo (1st Kamakura Shogun, 1192)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1147–1199 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** collateral_other
-- **Role / Title:** 1st Shogun of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) [jpn7_emperor_seiwa] (direct/parent_of: Seiwa Genji imperial patriline (Minamoto, Ashikaga & Tokugawa shogunal houses))
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Successors (1):** Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune [unb_jpn_hojo_masako_yoshitsune] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
-- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
-- **Notes:** Seiwa Genji leader; Mod. Univ. Hist. Vol. 5 & Azuma Kagami.
-
 ### [unb_jpn_ashikaga_takauji] Ashikaga Takauji (1st Muromachi Shogun, 1338)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1305–1358 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** 1305–1358 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 20
 - **Role / Title:** 1st Ashikaga Shogun
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Hojo Tokimasa (Shikken Regency of Kamakura) [unb_jpn_hojo_tokimasa] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
@@ -49866,10 +50214,10 @@
 
 ### [unb_jpn_ashikaga_yoshimitsu] Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1358–1408 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** 1358–1408 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 21
 - **Role / Title:** 3rd Ashikaga Shogun
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Ashikaga Takauji (1st Muromachi Shogun, 1338) [unb_jpn_ashikaga_takauji] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
@@ -49877,42 +50225,29 @@
 - **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
 - **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
 
-### [unb_jpn_hojo_masako_yoshitsune] Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune
+### [stk13_sho_hashi_ryukyu] King Sho Hashi of Ryukyu (Unifier of Three Kingdoms, 1429 CE)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1156–1225 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Kamakura Leaders
+- **Era / Years:** 1371 - 1439 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 25
+- **Role / Title:** Founder of the Unified Kingdom of Ryukyu (Okinawa)
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan) -> Toyotomi Hideyoshi (2nd Great Unifier) -> Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) -> King Sho Hashi of Ryukyu (Unifier of Three Kingdoms, 1429 CE)
 - **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Minamoto no Yoritomo (1st Kamakura Shogun, 1192) [unb_jpn_yoritomo] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
-- **Dynastic / Office Successors (1):** Hojo Tokimasa (Shikken Regency of Kamakura) [unb_jpn_hojo_tokimasa] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
-- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
-- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
+- **Offspring (1):** Kings Sho Shin & Final King Sho Tai of Ryukyu [stk13_sho_shin_sho_tai_ryukyu] (direct/parent_of: Shuri Royal Dynasty Succession)
+- **Dynastic / Office Predecessors (1):** Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) [unb_jpn_tokugawa_ieyasu] (expansion/successor_of: Ryukyu Kingdom & Japan Diplomatic Sphere)
+- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
+- **Notes:** United Hokuzan, Chuzan, and Nanzan at Shuri Castle, opening Ryukyu's maritime trade across East and SE Asia.
 
-### [unb_jpn_hojo_tokimasa] Hojo Tokimasa (Shikken Regency of Kamakura)
+### [unb_jpn_emperor_meiji] Emperor Meiji (Meiji Restoration, 1868)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1138–1215 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** 1st Kamakura Shikken
+- **Era / Years:** 1852–1912 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** 122nd Emperor of Japan
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune [unb_jpn_hojo_masako_yoshitsune] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
-- **Dynastic / Office Successors (1):** Ashikaga Takauji (1st Muromachi Shogun, 1338) [unb_jpn_ashikaga_takauji] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Meiji (Meiji Restoration, 1868)
+- **Parents (1):** Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo [pc_japan_nara_heian] (direct/parent_of: Unbroken Japanese Imperial House succession from Emperor Jimmu to 122nd Emperor Meiji)
+- **Offspring (1):** Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926) [jpn7_emperor_taisho] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Dynastic / Office Predecessors (1):** Tokugawa Yoshinobu (15th & Final Tokugawa Shogun) [unb_jpn_tokugawa_yoshinobu] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
 - **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
-- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
-
-### [chr6_murasaki_shikibu] Lady Murasaki Shikibu (c. 973–1014 CE; Heian Court Author of The Tale of Genji)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** c. 973–1014 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Fujiwara Author at Empress Shōshi's Court
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Fujiwara no Kamatari (614–669 CE; Co-Architect of Taika Reforms & Founder of Fujiwara) [chr6_fujiwara_kamatari] (direct/parent_of: Fujiwara lineage -> Lady Murasaki Shikibu)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Heian Literary Annals
-- **Notes:** Descendant of Fujiwara no Yoshifusa.
+- **Notes:** Direct imperial line from Emperor Jimmu; presided over Meiji Restoration.
 
 ### [eas5_taejo_joseon] King Taejo Yi Seong-gye (Founder of Joseon Dynasty, r. 1392–1398 CE)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
@@ -49937,6 +50272,61 @@
 - **Offspring (1):** King Sejong the Great (Hangul Alphabet, 1418–1450) [unb_kor_sejong_great] (cognate/parent_of: Same monarch across Wave 5 & Graduated Chronicle cards)
 - **Primary Sources:** Samguk Sagi; Goryeosa; Joseon Annals
 - **Notes:** Grandson of Taejo; promulgated Hunminjeongeum (Hangul) in 1446 CE.
+
+### [jpn7_emperor_taisho] Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1879–1926 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** 123rd Emperor of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Meiji (Meiji Restoration, 1868) -> Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926)
+- **Parents (1):** Emperor Meiji (Meiji Restoration, 1868) [unb_jpn_emperor_meiji] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Offspring (1):** Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989) [jpn7_emperor_showa] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Primary Sources:** Imperial Household Agency of Japan
+- **Notes:** Chronicle succession in Imperial Household Agency of Japan.
+
+### [jpn7_emperor_showa] Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1901–1989 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** 124th Emperor of Japan
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Meiji (Meiji Restoration, 1868) -> Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926) -> Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989)
+- **Parents (1):** Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926) [jpn7_emperor_taisho] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Offspring (1):** Emperor Emeritus Akihito (125th Emperor of Japan, r. 1989–2019; Living 2026) [jpn7_emperor_akihito] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Primary Sources:** Imperial Household Agency of Japan
+- **Notes:** Chronicle succession in Imperial Household Agency of Japan.
+
+### [jpn7_emperor_akihito] Emperor Emeritus Akihito (125th Emperor of Japan, r. 1989–2019; Living 2026)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1933–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** 125th Emperor Emeritus (Living 2026)
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Meiji (Meiji Restoration, 1868) -> Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926) -> Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989) -> Emperor Emeritus Akihito (125th Emperor of Japan, r. 1989–2019; Living 2026)
+- **Parents (1):** Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989) [jpn7_emperor_showa] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Offspring (1):** Emperor Naruhito of Japan (126th Emperor, r. 2019–Present; Living 2026) [jpn7_emperor_naruhito] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Primary Sources:** Imperial Household Agency of Japan
+- **Notes:** Chronicle succession in Imperial Household Agency of Japan.
+
+### [jpn7_emperor_naruhito] Emperor Naruhito of Japan (126th Emperor, r. 2019–Present; Living 2026)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1960–Present CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 20
+- **Role / Title:** 126th Emperor of Japan (Living 2026)
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Meiji (Meiji Restoration, 1868) -> Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926) -> Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989) -> Emperor Emeritus Akihito (125th Emperor of Japan, r. 1989–2019; Living 2026) -> Emperor Naruhito of Japan (126th Emperor, r. 2019–Present; Living 2026)
+- **Parents (1):** Emperor Emeritus Akihito (125th Emperor of Japan, r. 1989–2019; Living 2026) [jpn7_emperor_akihito] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Offspring (1):** Princess Aiko, Crown Prince Akishino & Prince Hisahito (Living 2026 Imperial Heirs) [jpn7_princess_aiko] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Primary Sources:** Imperial Household Agency of Japan
+- **Notes:** Present-day reigning head of the Imperial House of Japan, descended in unbroken traditional succession from Emperor Jimmu.
+
+### [w2m60_hojo_tokimune] Hojo Tokimune (8th Kamakura Shikken Regent)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1251–1284 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 20
+- **Role / Title:** Zen-Guided Shikken Regent Who Repelled Both Mongol Invasions (1274 & 1281)
+- **Alt / Cognate Names:** Tokimune
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Hojo Tokimune (8th Kamakura Shikken Regent)
+- **Parents (1):** Hojo Tokimasa (Shikken Regency of Kamakura) [unb_jpn_hojo_tokimasa] (direct/parent_of: Hojo Shikken regent descent to Tokimune)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** E. Papinot (Dictionary of Japan Vol. 2, 1910)
+- **Notes:** Descendant of Hojo Tokimasa defending Japan at Hakata Bay against Kublai Khan's Yuan armadas.
 
 ### [unb_kor_yi_sunsin] Admiral Yi Sun-sin (Joseon Naval Hero)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
@@ -49964,6 +50354,17 @@
 - **Primary Sources:** Goryeosa; Veritable Records of the Joseon Dynasty; Homer Hulbert History of Korea Vols. 1–2
 - **Notes:** Chronicle succession in Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2.
 
+### [jpn7_princess_aiko] Princess Aiko, Crown Prince Akishino & Prince Hisahito (Living 2026 Imperial Heirs)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1965–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 21
+- **Role / Title:** Living 2026 Japanese Imperial Family
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Meiji (Meiji Restoration, 1868) -> Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926) -> Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989) -> Emperor Emeritus Akihito (125th Emperor of Japan, r. 1989–2019; Living 2026) -> Emperor Naruhito of Japan (126th Emperor, r. 2019–Present; Living 2026) -> Princess Aiko, Crown Prince Akishino & Prince Hisahito (Living 2026 Imperial Heirs)
+- **Parents (1):** Emperor Naruhito of Japan (126th Emperor, r. 2019–Present; Living 2026) [jpn7_emperor_naruhito] (direct/parent_of: Imperial Household Agency of Japan: succession)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Imperial Household Agency of Japan
+- **Notes:** Chronicle succession in Imperial Household Agency of Japan.
+
 ### [unb_kor_gojong] Emperor Gojong (Final Joseon Monarch / Korean Empire)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
 - **Era / Years:** 1852–1919 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 22
@@ -49976,6 +50377,19 @@
 - **Dynastic / Office Successors (1):** King Injo & King Sukjong of Joseon (17th–18th c.) [unb_kor_injo_sukjong] (expansion/successor_of: Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2: succession)
 - **Primary Sources:** Goryeosa; Veritable Records of the Joseon Dynasty; Homer Hulbert History of Korea Vols. 1–2
 - **Notes:** Chronicle succession in Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2.
+
+### [unb_jpn_oda_nobunaga] Oda Nobunaga (1st Great Unifier of Sengoku Japan)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1534–1582 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 22
+- **Role / Title:** 1st Sengoku Unifier
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) [unb_jpn_ashikaga_yoshimitsu] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Dynastic / Office Successors (2):** Toyotomi Hideyoshi (2nd Great Unifier) [unb_jpn_hideyoshi] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession) | Toyotomi Hideyoshi (Taiko, 2nd Great Unifier of Japan) [w2m60_toyotomi_hideyoshi] (expansion/successor_of: Sengoku unifier succession)
+- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
+- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
 
 ### [unb_kor_injo_sukjong] King Injo & King Sukjong of Joseon (17th–18th c.)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
@@ -49990,6 +50404,19 @@
 - **Primary Sources:** Goryeosa; Veritable Records of the Joseon Dynasty; Homer Hulbert History of Korea Vols. 1–2
 - **Notes:** Chronicle succession in Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2.
 
+### [unb_jpn_hideyoshi] Toyotomi Hideyoshi (2nd Great Unifier)
+- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
+- **Era / Years:** 1537–1598 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 23
+- **Role / Title:** Kampaku Unifier
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan) -> Toyotomi Hideyoshi (2nd Great Unifier)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Oda Nobunaga (1st Great Unifier of Sengoku Japan) [unb_jpn_oda_nobunaga] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Dynastic / Office Successors (1):** Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) [unb_jpn_tokugawa_ieyasu] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
+- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
+
 ### [unb_kor_daewongun_myeongseong] Heungseon Daewongun & Empress Myeongseong (Queen Min)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
 - **Era / Years:** 1820–1895 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 24
@@ -50002,35 +50429,25 @@
 - **Primary Sources:** Goryeosa; Veritable Records of the Joseon Dynasty; Homer Hulbert History of Korea Vols. 1–2
 - **Notes:** Chronicle succession in Goryeosa, Veritable Records of the Joseon Dynasty, Homer Hulbert History of Korea Vols. 1–2.
 
-### [unb_jpn_emperor_meiji] Emperor Meiji (Meiji Restoration, 1868)
+### [unb_jpn_tokugawa_ieyasu] Tokugawa Ieyasu (Founder of Edo Shogunate, 1603)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1852–1912 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** collateral_other
-- **Role / Title:** 122nd Emperor of Japan
+- **Era / Years:** 1543–1616 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 24
+- **Role / Title:** 1st Tokugawa Shogun
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo [pc_japan_nara_heian] (direct/parent_of: Unbroken Japanese Imperial House succession from Emperor Jimmu to 122nd Emperor Meiji)
-- **Offspring (1):** Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926) [jpn7_emperor_taisho] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Dynastic / Office Predecessors (1):** Tokugawa Yoshinobu (15th & Final Tokugawa Shogun) [unb_jpn_tokugawa_yoshinobu] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan) -> Toyotomi Hideyoshi (2nd Great Unifier) -> Tokugawa Ieyasu (Founder of Edo Shogunate, 1603)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (2):** Toyotomi Hideyoshi (2nd Great Unifier) [unb_jpn_hideyoshi] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession) | Toyotomi Hideyoshi (Taiko, 2nd Great Unifier of Japan) [w2m60_toyotomi_hideyoshi] (expansion/successor_of: Toyotomi -> Tokugawa Edo Shogunate succession)
+- **Dynastic / Office Successors (2):** Date Masamune ('One-Eyed Dragon' of Sendai, Hasekura Tsunenaga Mission) [unb_jpn_date_masamune] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession) | King Sho Hashi of Ryukyu (Unifier of Three Kingdoms, 1429 CE) [stk13_sho_hashi_ryukyu] (expansion/successor_of: Ryukyu Kingdom & Japan Diplomatic Sphere)
 - **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
-- **Notes:** Direct imperial line from Emperor Jimmu; presided over Meiji Restoration.
-
-### [jpn7_emperor_naruhito] Emperor Naruhito of Japan (126th Emperor, r. 2019–Present; Living 2026)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1960–Present CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** collateral_other
-- **Role / Title:** 126th Emperor of Japan (Living 2026)
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Emperor Emeritus Akihito (125th Emperor of Japan, r. 1989–2019; Living 2026) [jpn7_emperor_akihito] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Offspring (1):** Princess Aiko, Crown Prince Akishino & Prince Hisahito (Living 2026 Imperial Heirs) [jpn7_princess_aiko] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Primary Sources:** Imperial Household Agency of Japan
-- **Notes:** Present-day reigning head of the Imperial House of Japan, descended in unbroken traditional succession from Emperor Jimmu.
+- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
 
 ### [unb_jpn_date_masamune] Date Masamune ('One-Eyed Dragon' of Sendai, Hasekura Tsunenaga Mission)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1567–1636 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** 1567–1636 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 25
 - **Role / Title:** Daimyo of Sendai
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan) -> Toyotomi Hideyoshi (2nd Great Unifier) -> Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) -> Date Masamune ('One-Eyed Dragon' of Sendai, Hasekura Tsunenaga Mission)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) [unb_jpn_tokugawa_ieyasu] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
@@ -50038,80 +50455,23 @@
 - **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
 - **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
 
-### [jpn7_emperor_akihito] Emperor Emeritus Akihito (125th Emperor of Japan, r. 1989–2019; Living 2026)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1933–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** 125th Emperor Emeritus (Living 2026)
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989) [jpn7_emperor_showa] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Offspring (1):** Emperor Naruhito of Japan (126th Emperor, r. 2019–Present; Living 2026) [jpn7_emperor_naruhito] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Primary Sources:** Imperial Household Agency of Japan
-- **Notes:** Chronicle succession in Imperial Household Agency of Japan.
-
-### [jpn7_emperor_showa] Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1901–1989 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** 124th Emperor of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926) [jpn7_emperor_taisho] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Offspring (1):** Emperor Emeritus Akihito (125th Emperor of Japan, r. 1989–2019; Living 2026) [jpn7_emperor_akihito] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Primary Sources:** Imperial Household Agency of Japan
-- **Notes:** Chronicle succession in Imperial Household Agency of Japan.
-
-### [jpn7_emperor_taisho] Emperor Taishō / Yoshihito (123rd Emperor of Japan, r. 1912–1926)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1879–1926 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** 123rd Emperor of Japan
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Emperor Meiji (Meiji Restoration, 1868) [unb_jpn_emperor_meiji] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Offspring (1):** Emperor Shōwa / Hirohito (124th Emperor of Japan, r. 1926–1989) [jpn7_emperor_showa] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Primary Sources:** Imperial Household Agency of Japan
-- **Notes:** Chronicle succession in Imperial Household Agency of Japan.
-
 ### [stk13_sho_shin_sho_tai_ryukyu] Kings Sho Shin & Final King Sho Tai of Ryukyu
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1465 - 1901 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** 1465 - 1901 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 26
 - **Role / Title:** Second Sho Dynasty Sovereigns of Shuri Castle
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan) -> Toyotomi Hideyoshi (2nd Great Unifier) -> Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) -> King Sho Hashi of Ryukyu (Unifier of Three Kingdoms, 1429 CE) -> Kings Sho Shin & Final King Sho Tai of Ryukyu
 - **Parents (1):** King Sho Hashi of Ryukyu (Unifier of Three Kingdoms, 1429 CE) [stk13_sho_hashi_ryukyu] (direct/parent_of: Shuri Royal Dynasty Succession)
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
 - **Notes:** Sho Shin centralized Ryukyuan nobility; Sho Tai remained king until the 1879 Meiji transition.
 
-### [unb_jpn_oda_nobunaga] Oda Nobunaga (1st Great Unifier of Sengoku Japan)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1534–1582 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** 1st Sengoku Unifier
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) [unb_jpn_ashikaga_yoshimitsu] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
-- **Dynastic / Office Successors (1):** Toyotomi Hideyoshi (2nd Great Unifier) [unb_jpn_hideyoshi] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
-- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
-- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
-
-### [jpn7_princess_aiko] Princess Aiko, Crown Prince Akishino & Prince Hisahito (Living 2026 Imperial Heirs)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1965–Present CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Living 2026 Japanese Imperial Family
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (1):** Emperor Naruhito of Japan (126th Emperor, r. 2019–Present; Living 2026) [jpn7_emperor_naruhito] (direct/parent_of: Imperial Household Agency of Japan: succession)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Imperial Household Agency of Japan
-- **Notes:** Chronicle succession in Imperial Household Agency of Japan.
-
 ### [unb_jpn_tokugawa_hidetada] Tokugawa Hidetada (2nd Tokugawa Shogun)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1579–1632 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** 1579–1632 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 26
 - **Role / Title:** 2nd Tokugawa Shogun
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan) -> Toyotomi Hideyoshi (2nd Great Unifier) -> Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) -> Date Masamune ('One-Eyed Dragon' of Sendai, Hasekura Tsunenaga Mission) -> Tokugawa Hidetada (2nd Tokugawa Shogun)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Date Masamune ('One-Eyed Dragon' of Sendai, Hasekura Tsunenaga Mission) [unb_jpn_date_masamune] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
@@ -50121,10 +50481,10 @@
 
 ### [unb_jpn_tokugawa_iemitsu] Tokugawa Iemitsu (3rd Tokugawa Shogun)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1604–1651 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** 1604–1651 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 27
 - **Role / Title:** 3rd Tokugawa Shogun
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan) -> Toyotomi Hideyoshi (2nd Great Unifier) -> Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) -> Date Masamune ('One-Eyed Dragon' of Sendai, Hasekura Tsunenaga Mission) -> Tokugawa Hidetada (2nd Tokugawa Shogun) -> Tokugawa Iemitsu (3rd Tokugawa Shogun)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Tokugawa Hidetada (2nd Tokugawa Shogun) [unb_jpn_tokugawa_hidetada] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
@@ -50132,25 +50492,12 @@
 - **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
 - **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
 
-### [unb_jpn_tokugawa_ieyasu] Tokugawa Ieyasu (Founder of Edo Shogunate, 1603)
-- **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1543–1616 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** 1st Tokugawa Shogun
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Toyotomi Hideyoshi (2nd Great Unifier) [unb_jpn_hideyoshi] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
-- **Dynastic / Office Successors (2):** Date Masamune ('One-Eyed Dragon' of Sendai, Hasekura Tsunenaga Mission) [unb_jpn_date_masamune] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession) | King Sho Hashi of Ryukyu (Unifier of Three Kingdoms, 1429 CE) [stk13_sho_hashi_ryukyu] (expansion/successor_of: Ryukyu Kingdom & Japan Diplomatic Sphere)
-- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
-- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
-
 ### [unb_jpn_tokugawa_yoshinobu] Tokugawa Yoshinobu (15th & Final Tokugawa Shogun)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1837–1913 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
+- **Era / Years:** 1837–1913 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 28
 - **Role / Title:** 15th Tokugawa Shogun
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan) -> Toyotomi Hideyoshi (2nd Great Unifier) -> Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) -> Date Masamune ('One-Eyed Dragon' of Sendai, Hasekura Tsunenaga Mission) -> Tokugawa Hidetada (2nd Tokugawa Shogun) -> Tokugawa Iemitsu (3rd Tokugawa Shogun) -> Tokugawa Yoshinobu (15th & Final Tokugawa Shogun)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Tokugawa Iemitsu (3rd Tokugawa Shogun) [unb_jpn_tokugawa_iemitsu] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
@@ -50158,18 +50505,18 @@
 - **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
 - **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
 
-### [unb_jpn_hideyoshi] Toyotomi Hideyoshi (2nd Great Unifier)
+### [w2m60_toyotomi_hideyoshi] Toyotomi Hideyoshi (Taiko, 2nd Great Unifier of Japan)
 - **Record Type:** `person` | **Tradition:** Ancient Japanese & Korean (`japan_korea`, East Asia / Archipelago)
-- **Era / Years:** 1537–1598 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** collateral_other
-- **Role / Title:** Kampaku Unifier
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_other):** Historical / Cross-Reference Connection within Biblical Network
+- **Era / Years:** 1537–1598 CE | **Generation Tier:** 22 | **Major Landmark:** Yes | **Steps From Adam:** 23
+- **Role / Title:** Kanpaku & Taiko Linking Oda Nobunaga to Tokugawa Ieyasu
+- **Alt / Cognate Names:** Hashiba Hideyoshi; Taiko Hideyoshi
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Fuxi & Nüwa (Three Sovereigns) -> Ame-no-Minakanushi, Takamimusubi & Kamimusubi -> Ame-no-Oshihomimi & Ninigi-no-Mikoto (+ Konohanasakuya-hime) -> Hoderi & Hoori (+ Toyotama-hime) → Ugayafukiaezu -> Emperor Jimmu (Kamu-yamato Iware-biko, 1st Emperor) -> Nara & Heian Imperial Court: Emperor Tenji & Fujiwara no Kamatari → Emperor Kammu → Lady Murasaki Shikibu (Tale of Genji) & Emperor Go-Daigo -> Emperor Seiwa (56th Emperor of Japan, r. 858–876 CE; Seiwa Genji Progenitor) -> Minamoto no Yoritomo (1st Kamakura Shogun, 1192) -> Hojo Masako ('Nun Shogun') & General Minamoto no Yoshitsune -> Hojo Tokimasa (Shikken Regency of Kamakura) -> Ashikaga Takauji (1st Muromachi Shogun, 1338) -> Ashikaga Yoshimitsu (Golden Pavilion Kinkaku-ji) -> Oda Nobunaga (1st Great Unifier of Sengoku Japan) -> Toyotomi Hideyoshi (Taiko, 2nd Great Unifier of Japan)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Oda Nobunaga (1st Great Unifier of Sengoku Japan) [unb_jpn_oda_nobunaga] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
-- **Dynastic / Office Successors (1):** Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) [unb_jpn_tokugawa_ieyasu] (expansion/successor_of: Modern Universal History Vol. 5, Japanese Chronicles: succession)
-- **Primary Sources:** Modern Universal History Vol. 5; Japanese Chronicles
-- **Notes:** Chronicle succession in Modern Universal History Vol. 5, Japanese Chronicles.
+- **Dynastic / Office Predecessors (1):** Oda Nobunaga (1st Great Unifier of Sengoku Japan) [unb_jpn_oda_nobunaga] (expansion/successor_of: Sengoku unifier succession)
+- **Dynastic / Office Successors (1):** Tokugawa Ieyasu (Founder of Edo Shogunate, 1603) [unb_jpn_tokugawa_ieyasu] (expansion/successor_of: Toyotomi -> Tokugawa Edo Shogunate succession)
+- **Primary Sources:** E. Papinot (Dictionary of Japan Vol. 2, 1910)
+- **Notes:** Completed the Sengoku reunification after Oda Nobunaga prior to Tokugawa Ieyasu's Edo Shogunate.
 
 ---
 
@@ -50233,6 +50580,40 @@
 - **Primary Sources:** Sejarah Melayu / Malay Annals (John Leyden 1821 pp.10–24)
 - **Notes:** Descendant of Raja Secander via Aristun Shah -> Aftus -> Raja Shulan; campaigned across Perak (Gangga Nagara) and married Princess Onang Kiu before descending to the sea-kingdom and fathering three royal brothers.
 
+### [stk13_sailendra_samaratungga] King Samaratungga & Princess Pramodhawardhani (Sailendra)
+- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** c. 812 - 850 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 15
+- **Role / Title:** Sailendra Monarchs of Java & Completers of Borobudur
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> King Samaratungga & Princess Pramodhawardhani (Sailendra)
+- **Parents (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (direct/parent_of: Sailendra Central Java Inheritance)
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** King Airlangga of Kahuripan (East Java) [stk13_airlangga_kahuripan] (expansion/successor_of: Mataram -> Kahuripan Continuity)
+- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
+- **Notes:** United Sailendra Buddhist builders of Borobudur with Sanjaya Mataram via marriage to Rakai Pikatan (Stokvis).
+
+### [unb_sea_balaputradewa] Balaputradewa of Srivijaya (Shailendra Dynasty)
+- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** 9th c. CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Javanese/Sumatran Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Balaputradewa of Srivijaya (Shailendra Dynasty)
+- **Parents (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (expansion/parent_of: Archipelagic Indonesian lineage)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Pararaton; Nalanda Inscription
+- **Notes:** Balaputradewa of Srivijaya (Shailendra Dynasty).
+
+### [unb_sea_ken_arok] Ken Arok & King Kertanegara of Singhasari
+- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** 1222–1292 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Javanese/Sumatran Monarch
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Ken Arok & King Kertanegara of Singhasari
+- **Parents (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (expansion/parent_of: Archipelagic Indonesian lineage)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** Pararaton; Nalanda Inscription
+- **Notes:** Ken Arok & King Kertanegara of Singhasari.
+
 ### [unb_sea_trung_sisters] Trung Sisters (Trung Trac & Trung Nhi, 40–43 CE)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
 - **Era / Years:** 40–43 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 15
@@ -50271,6 +50652,19 @@
 - **Primary Sources:** Sejarah Melayu / Malay Annals Ch. 2–3
 - **Notes:** Son of Raja Suran and descended from Raja Secander; appeared on Bukit Seguntang (Palembang, Sumatra), wed Wan Sendari daughter of Demang Lebar Daun, and inaugurated the Malay Sriwijaya royal covenant.
 
+### [stk13_airlangga_kahuripan] King Airlangga of Kahuripan (East Java)
+- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** 990 - 1049 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Balinese-Javanese Restorer of Medang (r. 1019 - 1045 CE)
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> King Samaratungga & Princess Pramodhawardhani (Sailendra) -> King Airlangga of Kahuripan (East Java)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** King Samaratungga & Princess Pramodhawardhani (Sailendra) [stk13_sailendra_samaratungga] (expansion/successor_of: Mataram -> Kahuripan Continuity)
+- **Dynastic / Office Successors (1):** Kings Ken Arok & Kertanegara of Singhasari [stk13_ken_arok_kertanegara] (expansion/successor_of: Kediri -> Singhasari Succession)
+- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
+- **Notes:** Son of Udayana of Bali; partitioned his kingdom into Janggala and Kediri for his sons.
+
 ### [unb_sea_ngo_quyen] Ngo Quyen (Bach Dang Victory & Independence, 938 CE)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
 - **Era / Years:** 938–944 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -50284,18 +50678,6 @@
 - **Primary Sources:** Dai Viet Su Ky Toan Thu
 - **Notes:** Chronicle succession in Dai Viet Su Ky Toan Thu.
 
-### [stk13_sailendra_samaratungga] King Samaratungga & Princess Pramodhawardhani (Sailendra)
-- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
-- **Era / Years:** c. 812 - 850 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 17
-- **Role / Title:** Sailendra Monarchs of Java & Completers of Borobudur
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> King Samaratungga & Princess Pramodhawardhani (Sailendra)
-- **Parents (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (direct/parent_of: Sailendra Central Java Inheritance)
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Successors (1):** King Airlangga of Kahuripan (East Java) [stk13_airlangga_kahuripan] (expansion/successor_of: Mataram -> Kahuripan Continuity)
-- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
-- **Notes:** United Sailendra Buddhist builders of Borobudur with Sanjaya Mataram via marriage to Rakai Pikatan (Stokvis).
-
 ### [mal_sang_nila_utama] Sang Nila Utama (Founder of Kingdom of Singapura, 1299 CE)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
 - **Era / Years:** 1299–1347 CE (Sejarah Melayu Ch. 3) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 17
@@ -50306,17 +50688,6 @@
 - **Offspring (1):** Parameswara / Sultan Iskandar Shah (Founder of Malacca Sultanate, 1400 CE — Bridged via Malay Annals!) [mal_parameswara_iskandar] (direct/parent_of: Malay Annals Ch. 10: Singapura royal line -> Parameswara / Sultan Iskandar Shah of Malacca)
 - **Primary Sources:** Sejarah Melayu / Malay Annals Ch. 3–6
 - **Notes:** Son of Sang Sapurba who sighted a lion-beast at Temasek, named it Singapura ('Lion City'), and founded the five-king Singapura royal line leading to Iskandar Shah.
-
-### [unb_sea_balaputradewa] Balaputradewa of Srivijaya (Shailendra Dynasty)
-- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
-- **Era / Years:** 9th c. CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Javanese/Sumatran Monarch
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Balaputradewa of Srivijaya (Shailendra Dynasty)
-- **Parents (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (expansion/parent_of: Archipelagic Indonesian lineage)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Pararaton; Nalanda Inscription
-- **Notes:** Balaputradewa of Srivijaya (Shailendra Dynasty).
 
 ### [unb_sea_dinh_bo_linh] Dinh Bo Linh (Emperor of Dai Co Viet, 968 CE)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
@@ -50343,30 +50714,6 @@
 - **Dynastic / Office Successors (1):** Yasovarman I (Founder of Yasodharapura / Angkor) [unb_sea_yasovarman1] (expansion/successor_of: Khmer Inscriptions, Zhou Daguan: succession)
 - **Primary Sources:** Khmer Inscriptions; Zhou Daguan
 - **Notes:** Chronicle succession in Khmer Inscriptions, Zhou Daguan.
-
-### [unb_sea_ken_arok] Ken Arok & King Kertanegara of Singhasari
-- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
-- **Era / Years:** 1222–1292 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Javanese/Sumatran Monarch
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Ken Arok & King Kertanegara of Singhasari
-- **Parents (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (expansion/parent_of: Archipelagic Indonesian lineage)
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** Pararaton; Nalanda Inscription
-- **Notes:** Ken Arok & King Kertanegara of Singhasari.
-
-### [stk13_airlangga_kahuripan] King Airlangga of Kahuripan (East Java)
-- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
-- **Era / Years:** 990 - 1049 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Balinese-Javanese Restorer of Medang (r. 1019 - 1045 CE)
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> King Samaratungga & Princess Pramodhawardhani (Sailendra) -> King Airlangga of Kahuripan (East Java)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** King Samaratungga & Princess Pramodhawardhani (Sailendra) [stk13_sailendra_samaratungga] (expansion/successor_of: Mataram -> Kahuripan Continuity)
-- **Dynastic / Office Successors (1):** Kings Ken Arok & Kertanegara of Singhasari [stk13_ken_arok_kertanegara] (expansion/successor_of: Kediri -> Singhasari Succession)
-- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
-- **Notes:** Son of Udayana of Bali; partitioned his kingdom into Janggala and Kediri for his sons.
 
 ### [unb_sea_yasovarman1] Yasovarman I (Founder of Yasodharapura / Angkor)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
@@ -50404,6 +50751,20 @@
 - **Primary Sources:** Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin)
 - **Notes:** Established Theravada Buddhism and unified Myanmar from Pagan.
 
+### [sea_java_raden_wijaya] Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** 671–1309 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 14
+- **Role / Title:** Maritime Indonesian Founders
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293)
+- **Parents (1):** Kertanegara (Last King of Singhasari) [gap58_kertanegara_singhasari] (direct/parent_of: father-in-law & predecessor of Raden Wijaya)
+- **Offspring (3):** Balaputradewa of Srivijaya (Shailendra Dynasty) [unb_sea_balaputradewa] (expansion/parent_of: Archipelagic Indonesian lineage) | Ken Arok & King Kertanegara of Singhasari [unb_sea_ken_arok] (expansion/parent_of: Archipelagic Indonesian lineage) | King Samaratungga & Princess Pramodhawardhani (Sailendra) [stk13_sailendra_samaratungga] (direct/parent_of: Sailendra Central Java Inheritance)
+- **Dynastic / Office Predecessors (1):** Sang Sapurba / Sri Tri Buana (Bukit Seguntang, Palembang / Srivijaya) [mal_sang_sapurba] (expansion/successor_of: Srivijaya-Palembang & Javanese royal continuity (Pararaton / Sejarah Melayu))
+- **Dynastic / Office Successors (1):** Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350) [unb_sea_tribhuwana] (expansion/successor_of: Nagarakretagama, Pararaton, Sejarah Melayu: succession)
+- **Allies, Rivals & Contemporaries (2):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (expansion/foe_or_ally_of: 1025 CE Chola Naval Expedition across Srivijaya & Malay Peninsula) | Merah Silu / Sultan Malik al-Saleh of Samudera Pasai [bib59_merah_silu_pasai] (cognate/contemporary_of: Samudera Pasai-Majapahit maritime diplomacy)
+- **Primary Sources:** Nagarakretagama; Pararaton; Sejarah Melayu
+- **Notes:** Srivijaya, Mataram, Singhasari & Majapahit founders.
+
 ### [bur8_kyansittha] King Kyansittha of Pagan (Built Ananda Temple; Envoy to China, 1084–1112 CE)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
 - **Era / Years:** r. 1084–1112 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
@@ -50415,19 +50776,31 @@
 - **Primary Sources:** Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin)
 - **Notes:** Chronicle succession in Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin).
 
-### [sea_java_raden_wijaya] Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
-- **Era / Years:** 671–1309 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 16
-- **Role / Title:** Maritime Indonesian Founders
+### [unb_sea_tribhuwana] Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350)
+- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** 1328–1350 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Queen Regnant of Majapahit
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293)
-- **Parents (1):** Kertanegara (Last King of Singhasari) [gap58_kertanegara_singhasari] (direct/parent_of: father-in-law & predecessor of Raden Wijaya)
-- **Offspring (3):** Balaputradewa of Srivijaya (Shailendra Dynasty) [unb_sea_balaputradewa] (expansion/parent_of: Archipelagic Indonesian lineage) | Ken Arok & King Kertanegara of Singhasari [unb_sea_ken_arok] (expansion/parent_of: Archipelagic Indonesian lineage) | King Samaratungga & Princess Pramodhawardhani (Sailendra) [stk13_sailendra_samaratungga] (direct/parent_of: Sailendra Central Java Inheritance)
-- **Dynastic / Office Predecessors (1):** Sang Sapurba / Sri Tri Buana (Bukit Seguntang, Palembang / Srivijaya) [mal_sang_sapurba] (expansion/successor_of: Srivijaya-Palembang & Javanese royal continuity (Pararaton / Sejarah Melayu))
-- **Dynastic / Office Successors (1):** Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350) [unb_sea_tribhuwana] (expansion/successor_of: Nagarakretagama, Pararaton, Sejarah Melayu: succession)
-- **Allies, Rivals & Contemporaries (2):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (expansion/foe_or_ally_of: 1025 CE Chola Naval Expedition across Srivijaya & Malay Peninsula) | Merah Silu / Sultan Malik al-Saleh of Samudera Pasai [bib59_merah_silu_pasai] (cognate/contemporary_of: Samudera Pasai-Majapahit maritime diplomacy)
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (expansion/successor_of: Nagarakretagama, Pararaton, Sejarah Melayu: succession)
+- **Dynastic / Office Successors (1):** Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389) [unb_sea_hayam_wuruk] (expansion/successor_of: Nagarakretagama, Pararaton, Sejarah Melayu: succession)
 - **Primary Sources:** Nagarakretagama; Pararaton; Sejarah Melayu
-- **Notes:** Srivijaya, Mataram, Singhasari & Majapahit founders.
+- **Notes:** Chronicle succession in Nagarakretagama, Pararaton, Sejarah Melayu.
+
+### [unb_sea_hayam_wuruk] Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389)
+- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** 1350–1389 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Maharaja of Majapahit
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350) -> Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389)
+- **Parents (1):** Kings Ken Arok & Kertanegara of Singhasari [stk13_ken_arok_kertanegara] (direct/parent_of: Singhasari Heritage in Majapahit)
+- **Offspring (1):** Sultan Agung Adi Prabu Hanyakrakusuma of Mataram [stk13_sultan_agung_mataram] (expansion/parent_of: Javanese Royal Sovereignty (Majapahit -> Mataram))
+- **Dynastic / Office Predecessors (1):** Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350) [unb_sea_tribhuwana] (expansion/successor_of: Nagarakretagama, Pararaton, Sejarah Melayu: succession)
+- **Spouses / Consorts (1):** Sultan Mansur Shah of Malacca (r. 1459–1477; Golden Age of Malacca) [chr6_sultan_mansur_shah] (expansion/spouse_of: Sejarah Melayu: Malacca-Majapahit royal marriage to Princess Raden Galoh Candra Kirana)
+- **Primary Sources:** Nagarakretagama; Pararaton; Sejarah Melayu
+- **Notes:** Chronicle succession in Nagarakretagama, Pararaton, Sejarah Melayu.
 
 ### [gap58_ken_aurok_singhasari] Ken Arok (Sri Rajasa of Singhasari)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
@@ -50474,18 +50847,17 @@
 - **Primary Sources:** Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin)
 - **Notes:** Chronicle succession in Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin).
 
-### [unb_sea_tribhuwana] Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350)
+### [stk13_ken_arok_kertanegara] Kings Ken Arok & Kertanegara of Singhasari
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
-- **Era / Years:** 1328–1350 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Queen Regnant of Majapahit
+- **Era / Years:** r. 1222 - 1292 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Founder & Final Sovereign of Singhasari; Ancestor of Majapahit
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350)
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> King Samaratungga & Princess Pramodhawardhani (Sailendra) -> King Airlangga of Kahuripan (East Java) -> Kings Ken Arok & Kertanegara of Singhasari
 - **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Predecessors (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (expansion/successor_of: Nagarakretagama, Pararaton, Sejarah Melayu: succession)
-- **Dynastic / Office Successors (1):** Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389) [unb_sea_hayam_wuruk] (expansion/successor_of: Nagarakretagama, Pararaton, Sejarah Melayu: succession)
-- **Primary Sources:** Nagarakretagama; Pararaton; Sejarah Melayu
-- **Notes:** Chronicle succession in Nagarakretagama, Pararaton, Sejarah Melayu.
+- **Offspring (1):** Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389) [unb_sea_hayam_wuruk] (direct/parent_of: Singhasari Heritage in Majapahit)
+- **Dynastic / Office Predecessors (1):** King Airlangga of Kahuripan (East Java) [stk13_airlangga_kahuripan] (expansion/successor_of: Kediri -> Singhasari Succession)
+- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
+- **Notes:** Kertanegara projected Pamalayu power across Sumatra and defied Kublai Khan ahead of Raden Wijaya.
 
 ### [unb_sea_sri_indraditya] Sri Indraditya (Founder of Sukhothai Kingdom, 1238)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
@@ -50511,19 +50883,6 @@
 - **Allies, Rivals & Contemporaries (1):** Merah Silu / Sultan Malik al-Saleh of Samudera Pasai [bib59_merah_silu_pasai] (cognate/contemporary_of: Malacca Strait Malay-Pasai royal chronicle horizon)
 - **Primary Sources:** Sejarah Melayu / Malay Annals Ch. 10–11; Ming Shi-lu
 - **Notes:** Formerly Pending Bridge in v16.0: graduated into Biblically Connected via Sejarah Melayu's explicit continuous descent from Sang Nila Utama -> Sang Sapurba -> Raja Suran -> Raja Aristun Shah -> Raja Secander (Iskandar Zulkarnain)!
-
-### [unb_sea_hayam_wuruk] Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389)
-- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
-- **Era / Years:** 1350–1389 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Maharaja of Majapahit
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350) -> Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389)
-- **Parents (1):** Kings Ken Arok & Kertanegara of Singhasari [stk13_ken_arok_kertanegara] (direct/parent_of: Singhasari Heritage in Majapahit)
-- **Offspring (1):** Sultan Agung Adi Prabu Hanyakrakusuma of Mataram [stk13_sultan_agung_mataram] (expansion/parent_of: Javanese Royal Sovereignty (Majapahit -> Mataram))
-- **Dynastic / Office Predecessors (1):** Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350) [unb_sea_tribhuwana] (expansion/successor_of: Nagarakretagama, Pararaton, Sejarah Melayu: succession)
-- **Spouses / Consorts (1):** Sultan Mansur Shah of Malacca (r. 1459–1477; Golden Age of Malacca) [chr6_sultan_mansur_shah] (expansion/spouse_of: Sejarah Melayu: Malacca-Majapahit royal marriage to Princess Raden Galoh Candra Kirana)
-- **Primary Sources:** Nagarakretagama; Pararaton; Sejarah Melayu
-- **Notes:** Chronicle succession in Nagarakretagama, Pararaton, Sejarah Melayu.
 
 ### [unb_sea_ram_khamhaeng] King Ram Khamhaeng the Great (Thai Alphabet, 1279–1298)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
@@ -50575,18 +50934,6 @@
 - **Dynastic / Office Successors (1):** King Borommatrailokkanat / Trailok (1448–1488) [unb_sea_trailok] (expansion/successor_of: Royal Chronicles of Ayutthaya & Siam: succession)
 - **Primary Sources:** Royal Chronicles of Ayutthaya & Siam
 - **Notes:** Chronicle succession in Royal Chronicles of Ayutthaya & Siam.
-
-### [stk13_ken_arok_kertanegara] Kings Ken Arok & Kertanegara of Singhasari
-- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
-- **Era / Years:** r. 1222 - 1292 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 19
-- **Role / Title:** Founder & Final Sovereign of Singhasari; Ancestor of Majapahit
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> King Samaratungga & Princess Pramodhawardhani (Sailendra) -> King Airlangga of Kahuripan (East Java) -> Kings Ken Arok & Kertanegara of Singhasari
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (1):** Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389) [unb_sea_hayam_wuruk] (direct/parent_of: Singhasari Heritage in Majapahit)
-- **Dynastic / Office Predecessors (1):** King Airlangga of Kahuripan (East Java) [stk13_airlangga_kahuripan] (expansion/successor_of: Kediri -> Singhasari Succession)
-- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
-- **Notes:** Kertanegara projected Pamalayu power across Sumatra and defied Kublai Khan ahead of Raden Wijaya.
 
 ### [mal_mansur_mahmud] Sultan Mansur Shah (1459–1477) → Sultan Mahmud Shah (1488–1511) → Johor-Riau Sultans
 - **Record Type:** `dynasty_cluster` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
@@ -50725,6 +51072,17 @@
 - **Primary Sources:** Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin)
 - **Notes:** Built the largest empire in Southeast Asian history across Burma, Shan States, Lan Na & Ayutthaya.
 
+### [stk13_sultan_agung_mataram] Sultan Agung Adi Prabu Hanyakrakusuma of Mataram
+- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** 1593 - 1645 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 17
+- **Role / Title:** Great Susuhunan / Sultan of Islamic Mataram (Java)
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Vijayalaya Chola → Aditya I → Parantaka I (Imperial Chola Founders, 848–955 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350) -> Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389) -> Sultan Agung Adi Prabu Hanyakrakusuma of Mataram
+- **Parents (1):** Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389) [unb_sea_hayam_wuruk] (expansion/parent_of: Javanese Royal Sovereignty (Majapahit -> Mataram))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
+- **Notes:** Grandson of Panembahan Senapati; unified central and eastern Java and struck the Dutch at Batavia (1628-1629).
+
 ### [bur8_alaungpaya] King Alaungpaya (Founder of Konbaung Dynasty, 1752–1760 CE)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
 - **Era / Years:** 1714–1760 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 18
@@ -50760,17 +51118,6 @@
 - **Offspring (1):** Emperor Bayinnaung Kyawhtin Nawrahta (Largest SE Asian Empire, 1550–1581 CE) [bur8_bayinnaung] (direct/parent_of: Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin): succession)
 - **Primary Sources:** Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin)
 - **Notes:** Chronicle succession in Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin).
-
-### [stk13_sultan_agung_mataram] Sultan Agung Adi Prabu Hanyakrakusuma of Mataram
-- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
-- **Era / Years:** 1593 - 1645 CE | **Generation Tier:** 21 | **Major Landmark:** Yes | **Steps From Adam:** 19
-- **Role / Title:** Great Susuhunan / Sultan of Islamic Mataram (Java)
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) -> Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350) -> Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389) -> Sultan Agung Adi Prabu Hanyakrakusuma of Mataram
-- **Parents (1):** Hayam Wuruk & Prime Minister Gajah Mada (Majapahit Peak, 1350–1389) [unb_sea_hayam_wuruk] (expansion/parent_of: Javanese Royal Sovereignty (Majapahit -> Mataram))
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** A.M.H.J. Stokvis, Manuel d'Histoire, de Genealogie et de Chronologie
-- **Notes:** Grandson of Panembahan Senapati; unified central and eastern Java and struck the Dutch at Batavia (1628-1629).
 
 ### [bur8_mindon_min] King Mindon Min (Founded Mandalay; 5th Buddhist Council, 1853–1878 CE)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)

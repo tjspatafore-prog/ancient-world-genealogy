@@ -1,0 +1,804 @@
+{
+  "module": "60_unmined_books_wave2",
+  "title": "Wave 2 Deep Mine of Unmined Harvested Chronicles & Collateral-to-Directed Upgrades (v35.2)",
+  "nodes": [
+    {
+      "id": "w2m60_eustace_ida_boulogne",
+      "name": "Count Eustace II of Boulogne & St. Ida of Lorraine",
+      "altNames": [
+        "Eustace II of Boulogne",
+        "Ida of Boulogne"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "c. 1015–1113 CE",
+      "role": "Carolingian Noble House of Boulogne; Parents of Godfrey of Bouillon & Baldwin I",
+      "sources": [
+        "William of Tyre (History of Deeds Done Beyond the Sea, IX.5)",
+        "Vita Beatae Idae"
+      ],
+      "notes": "Bridges Carolingian royal descent directly to Godfrey of Bouillon and Baldwin I of Jerusalem.",
+      "major": true
+    },
+    {
+      "id": "w2m60_bohemond1_antioch",
+      "name": "Prince Bohemond I of Taranto & Antioch",
+      "altNames": [
+        "Bohemond of Taranto",
+        "Bohemond I"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "c. 1054–1111 CE",
+      "role": "Norman Crusader Leader & 1st Prince of Antioch; Eldest Son of Robert Guiscard",
+      "sources": [
+        "William of Tyre (Book II-XI)",
+        "Anna Komnene (Alexiad)"
+      ],
+      "notes": "Son of Hauteville conqueror Robert Guiscard who established the Norman Principality of Antioch.",
+      "major": true
+    },
+    {
+      "id": "w2m60_tancred_galilee_antioch",
+      "name": "Prince Tancred of Galilee & Regent of Antioch",
+      "altNames": [
+        "Tancred de Hauteville"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "1075–1112 CE",
+      "role": "Norman Crusader Prince of Galilee & Edessa; Nephew of Bohemond I",
+      "sources": [
+        "William of Tyre (Books VIII-XI)",
+        "Ralph of Caen (Gesta Tancredi)"
+      ],
+      "notes": "Hauteville kinsman of Bohemond I ruling Galilee and governing Antioch during Bohemond's captivity.",
+      "major": false
+    },
+    {
+      "id": "w2m60_raymond4_toulouse_tripoli",
+      "name": "Count Raymond IV of Toulouse (Raymond de Saint-Gilles)",
+      "altNames": [
+        "Raymond of Saint-Gilles"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "c. 1041–1105 CE",
+      "role": "Count of Toulouse, Marquis of Provence & Founder of County of Tripoli",
+      "sources": [
+        "William of Tyre (Books I-X)",
+        "Raymond of Aguilers"
+      ],
+      "notes": "Occitan Carolingian magnate who led the Provençal Crusader host to Jerusalem and Tripoli.",
+      "major": false
+    },
+    {
+      "id": "w2m60_zengi_nur_ad_din",
+      "name": "Imad al-Din Zengi & Nur al-Din Mahmud of Aleppo",
+      "altNames": [
+        "Imad ad-Din Zangi",
+        "Nur ad-Din Zangi"
+      ],
+      "tradition": "arabian",
+      "tier": 20,
+      "era": "1085–1174 CE",
+      "role": "Zengid Atabegs of Mosul, Aleppo & Damascus; Patrons of the Ayyubids",
+      "sources": [
+        "William of Tyre (Books XVI-XX)",
+        "Ibn al-Athir",
+        "Philip Hitti (History of the Arabs)"
+      ],
+      "notes": "Unifiers of Syria and Mesopotamia whose service brought Najm ad-Din Ayyub and young Saladin to power.",
+      "major": true
+    },
+    {
+      "id": "w2m60_emperor_zeno_isaurian",
+      "name": "Emperor Zeno the Isaurian (Tarasicodissa)",
+      "altNames": [
+        "Flavius Zeno Augustus"
+      ],
+      "tradition": "europe_norse",
+      "tier": 18,
+      "era": "r. 474–491 CE",
+      "role": "Eastern Roman Emperor Who Commissioned Theoderic the Ostrogoth to Italy",
+      "sources": [
+        "Chronicle of Michael the Great (Book IX)",
+        "Evagrius Scholasticus",
+        "Jordanes (Getica)"
+      ],
+      "notes": "Eastern Roman sovereign bridging 5th-century Constantinople with Theoderic the Great's Italian kingdom.",
+      "major": false
+    },
+    {
+      "id": "w2m60_emperor_anastasius1",
+      "name": "Emperor Anastasius I Dicorus (Silentiarius)",
+      "altNames": [
+        "Anastasius I Dicorus"
+      ],
+      "tradition": "europe_norse",
+      "tier": 18,
+      "era": "r. 491–518 CE",
+      "role": "Eastern Roman Emperor Who Reformed Imperial Finance Before Justin I & Justinian I",
+      "sources": [
+        "Chronicle of Michael the Great (Book IX)",
+        "John Malalas (Chronicon Paschale)"
+      ],
+      "notes": "Direct Eastern Roman imperial bridge between Zeno and the Justinianic Dynasty.",
+      "major": false
+    },
+    {
+      "id": "w2m60_emperor_phocas",
+      "name": "Emperor Phocas of Byzantium",
+      "altNames": [
+        "Flavius Phocas Augustus"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "r. 602–610 CE",
+      "role": "Byzantine Emperor Between Maurice and the Heraclian Restoration",
+      "sources": [
+        "Chronicle of Michael the Great (Book X)",
+        "Theophanes Confessor"
+      ],
+      "notes": "Interregnum emperor whose reign separates Maurice from Emperor Heraclius's Sassanian war and restoration.",
+      "major": false
+    },
+    {
+      "id": "w2m60_tsar_samuel_bulgaria",
+      "name": "Tsar Samuel of Bulgaria (Cometopuli Dynasty)",
+      "altNames": [
+        "Samuil of Bulgaria"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "r. 997–1014 CE",
+      "role": "Tsar of the First Bulgarian Empire in Ohrid; Rival of Emperor Basil II",
+      "sources": [
+        "Chronicle of Michael the Great",
+        "John Skylitzes",
+        "De Administrando Imperio Tradition"
+      ],
+      "notes": "Led Bulgaria's heroic Ohrid resistance after Tsar Simeon I and Boris II prior to Basil II's conquest.",
+      "major": true
+    },
+    {
+      "id": "w2m60_phoroneus_argos",
+      "name": "King Phoroneus of Argos (Lawgiver of Peloponnese)",
+      "altNames": [
+        "Phoroneus"
+      ],
+      "tradition": "greek",
+      "tier": 10,
+      "era": "c. 1800 BCE Trad.",
+      "role": "Son of Inachus; First Mortal Lawgiver of Argos in Eusebius",
+      "sources": [
+        "Eusebius (Chronicon, Peloponnesian Tables)",
+        "Pausanias II.15"
+      ],
+      "notes": "Cited by Eusebius as contemporary with ancient Egyptian/Phoenician foundations, anchoring Peloponnesian chronology.",
+      "major": false
+    },
+    {
+      "id": "w2m60_codrus_athens",
+      "name": "King Codrus of Athens (Melanthid Last King)",
+      "altNames": [
+        "Kodros of Athens"
+      ],
+      "tradition": "greek",
+      "tier": 12,
+      "era": "c. 1089–1068 BCE Trad.",
+      "role": "Last Heroic King of Athens; Sacrificed Himself to Save Attica",
+      "sources": [
+        "Eusebius (Chronicon, Athenian King List)",
+        "Herodotus",
+        "Pausanias"
+      ],
+      "notes": "Eusebian terminus of Athenian kingship, ancestor of the Archons for Life and Ionian city founders.",
+      "major": true
+    },
+    {
+      "id": "w2m60_medon_neleus_ionia",
+      "name": "Archon Medon of Athens & Neleus of Miletus",
+      "altNames": [
+        "Medon",
+        "Neileus of Miletus"
+      ],
+      "tradition": "greek",
+      "tier": 12,
+      "era": "c. 1068–1048 BCE Trad.",
+      "role": "Sons of King Codrus; First Life Archon of Athens & Founder of Ionian Miletus",
+      "sources": [
+        "Eusebius (Chronicon, Ionian Migration Synchronism)",
+        "Pausanias VII.2"
+      ],
+      "notes": "Synchronizes the end of Attic kingship with the Ionian colonization of western Anatolia.",
+      "major": false
+    },
+    {
+      "id": "w2m60_empress_suiko_jito",
+      "name": "Empress Suiko & Empress Jito of Asuka Japan",
+      "altNames": [
+        "Suiko Tenno",
+        "Jito Tenno"
+      ],
+      "tradition": "japan_korea",
+      "tier": 18,
+      "era": "554–703 CE",
+      "role": "Pioneering Empresses Regnant of Classical Asuka Imperial Japan",
+      "sources": [
+        "E. Papinot (Historical & Geographical Dictionary of Japan Vol. 2, 1910)",
+        "Nihon Shoki"
+      ],
+      "notes": "Empress Suiko (patron of Prince Shotoku) and Empress Jito anchored early imperial law codes and Fujiwara-kyo.",
+      "major": true
+    },
+    {
+      "id": "w2m60_fujiwara_michinaga",
+      "name": "Fujiwara no Michinaga (Mido Kanpaku)",
+      "altNames": [
+        "Michinaga"
+      ],
+      "tradition": "japan_korea",
+      "tier": 20,
+      "era": "966–1028 CE",
+      "role": "Sessho Regent & Apex Patriarch of Heian-era Fujiwara Aristocracy",
+      "sources": [
+        "E. Papinot (Dictionary of Japan Vol. 2, 1910)",
+        "The Tale of Genji Court"
+      ],
+      "notes": "Father of four empresses and grandfather of three emperors during the cultural pinnacle of Heian-kyo.",
+      "major": true
+    },
+    {
+      "id": "w2m60_taira_kiyomori",
+      "name": "Taira no Kiyomori (Dajodaijin of the Heike)",
+      "altNames": [
+        "Taira Kiyomori"
+      ],
+      "tradition": "japan_korea",
+      "tier": 20,
+      "era": "1118–1181 CE",
+      "role": "Imperial Kanmu-Heike Chieftain Who Preceded Minamoto Kamakura Rule",
+      "sources": [
+        "E. Papinot (Dictionary of Japan Vol. 2, 1910)",
+        "Heike Monogatari"
+      ],
+      "notes": "First warrior clan leader to hold highest court office (Daijo-daijin), shaping the Genpei transition.",
+      "major": false
+    },
+    {
+      "id": "w2m60_hojo_tokimune",
+      "name": "Hojo Tokimune (8th Kamakura Shikken Regent)",
+      "altNames": [
+        "Tokimune"
+      ],
+      "tradition": "japan_korea",
+      "tier": 21,
+      "era": "1251–1284 CE",
+      "role": "Zen-Guided Shikken Regent Who Repelled Both Mongol Invasions (1274 & 1281)",
+      "sources": [
+        "E. Papinot (Dictionary of Japan Vol. 2, 1910)"
+      ],
+      "notes": "Descendant of Hojo Tokimasa defending Japan at Hakata Bay against Kublai Khan's Yuan armadas.",
+      "major": true
+    },
+    {
+      "id": "w2m60_toyotomi_hideyoshi",
+      "name": "Toyotomi Hideyoshi (Taiko, 2nd Great Unifier of Japan)",
+      "altNames": [
+        "Hashiba Hideyoshi",
+        "Taiko Hideyoshi"
+      ],
+      "tradition": "japan_korea",
+      "tier": 22,
+      "era": "1537–1598 CE",
+      "role": "Kanpaku & Taiko Linking Oda Nobunaga to Tokugawa Ieyasu",
+      "sources": [
+        "E. Papinot (Dictionary of Japan Vol. 2, 1910)"
+      ],
+      "notes": "Completed the Sengoku reunification after Oda Nobunaga prior to Tokugawa Ieyasu's Edo Shogunate.",
+      "major": true
+    },
+    {
+      "id": "w2m60_idris1_idris2_morocco",
+      "name": "Idris I & Idris II of Morocco (Founders of Fez)",
+      "altNames": [
+        "Moulay Idris I",
+        "Idris II of Fez"
+      ],
+      "tradition": "african",
+      "tier": 19,
+      "era": "745–828 CE",
+      "role": "Hasanid Descendants Allied with Amazigh Awraba; Founders of Moroccan State",
+      "sources": [
+        "Ibn Khaldun (Histoire des Berbères Vol. 1-2)",
+        "al-Bakri"
+      ],
+      "notes": "Escaped Abbasid Iraq to ally with Berber Awraba tribes, founding the Idrisid Kingdom and city of Fez.",
+      "major": true
+    },
+    {
+      "id": "w2m60_buluggin_zirid",
+      "name": "Buluggin ibn Ziri (Founder of the Zirid Dynasty)",
+      "altNames": [
+        "Bologhine ibn Ziri"
+      ],
+      "tradition": "african",
+      "tier": 19,
+      "era": "r. 972–984 CE",
+      "role": "Sanhaja Amazigh Viceroy & Founder of Algiers, Miliana & Zirid Ifriqiya",
+      "sources": [
+        "Ibn Khaldun (Histoire des Berbères Vol. 2)"
+      ],
+      "notes": "Led the Sanhaja Talkata federation in Maghreb and Tunisia before the Almohad era.",
+      "major": false
+    },
+    {
+      "id": "w2m60_abu_zakariya_hafsid",
+      "name": "Abu Zakariya Yahya I & Caliph Al-Mustansir (Hafsids)",
+      "altNames": [
+        "Abu Zakariya al-Hafsi"
+      ],
+      "tradition": "african",
+      "tier": 21,
+      "era": "1203–1277 CE",
+      "role": "Founders of the Hafsid Caliphate of Tunis (Ifriqiya)",
+      "sources": [
+        "Ibn Khaldun (Histoire des Berbères Vols. 1-2)"
+      ],
+      "notes": "Masmuda Hintata successors to Almohad Caliph Abd al-Mu'min ruling Tunis for three centuries.",
+      "major": true
+    },
+    {
+      "id": "w2m60_abu_yusuf_marinid",
+      "name": "Sultan Abu Yusuf Yaqub ibn Abd al-Haqq (Marinids)",
+      "altNames": [
+        "Abu Yusuf Yaqub al-Marini"
+      ],
+      "tradition": "african",
+      "tier": 21,
+      "era": "r. 1258–1286 CE",
+      "role": "Zenata Berber Sultan of Fez; Founder of Fes Jdid",
+      "sources": [
+        "Ibn Khaldun (Histoire des Berbères Vols. 1-4)"
+      ],
+      "notes": "Rose from Zenata Zanata/Marinid nomads after the Almohad collapse to rule Morocco and campaign in Granada.",
+      "major": false
+    },
+    {
+      "id": "w2m60_king_edwin_oswald_northumbria",
+      "name": "King Edwin & St. Oswald of Northumbria",
+      "altNames": [
+        "Edwin of Deira",
+        "St. Oswald of Northumbria"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "r. 616–642 CE",
+      "role": "Bretwalda Rulers of Deira & Bernicia Who Christianized Northern England",
+      "sources": [
+        "Giles (Six Old English Chronicles, 1848)",
+        "Bede (Historia Ecclesiastica II-III)"
+      ],
+      "notes": "Anglo-Saxon Heptarchy Bretwaldas traced via Bede from Woden, bridging pagan Northumbria to Lindisfarne.",
+      "major": true
+    },
+    {
+      "id": "w2m60_king_oswiu_northumbria",
+      "name": "King Oswiu of Northumbria (Synod of Whitby 664)",
+      "altNames": [
+        "Oswy of Northumbria"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "r. 642–670 CE",
+      "role": "7th Bretwalda; Brother & Successor of St. Oswald",
+      "sources": [
+        "Giles (Six Old English Chronicles)",
+        "Bede HE III.24-25"
+      ],
+      "notes": "Slayer of Penda at Winwaed and convener of the Synod of Whitby uniting Anglo-Saxon church chronology.",
+      "major": false
+    },
+    {
+      "id": "w2m60_king_offa_mercia",
+      "name": "King Offa of Mercia (Rex Anglorum)",
+      "altNames": [
+        "Offa of Mercia"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "r. 757–796 CE",
+      "role": "Overlord of Southern Britain & Correspondent of Charlemagne",
+      "sources": [
+        "Giles (Six Old English Chronicles)",
+        "Asser's Life of Alfred"
+      ],
+      "notes": "Iclingas descendant of Penda whose daughter Eadburh wed Beorhtric of Wessex, equal peer to Charlemagne.",
+      "major": true
+    },
+    {
+      "id": "w2m60_abraha_yemen",
+      "name": "Abraha al-Ashram (Aksumite Viceroy of Saba & Yemen)",
+      "altNames": [
+        "Abraha of Sanaa"
+      ],
+      "tradition": "african",
+      "tier": 18,
+      "era": "r. c. 535–570 CE",
+      "role": "Christian Ethiopian Viceroy in South Arabia & Year of the Elephant Ruler",
+      "sources": [
+        "Philip K. Hitti (History of the Arabs)",
+        "Sabaic Murayghan Inscription (CIH 541)",
+        "al-Tabari"
+      ],
+      "notes": "Appointed under Aksumite King Kaleb after the Himyar campaign, governing Yemen prior to Sayf ibn Dhi Yazan.",
+      "major": false
+    },
+    {
+      "id": "w2m60_tobiads_joseph_hyrcanus",
+      "name": "Joseph ben Tobiah & Hyrcanus the Tobiad (Iraq al-Amir)",
+      "altNames": [
+        "Tobiads",
+        "Hyrcanus of Tyrus"
+      ],
+      "tradition": "biblical",
+      "tier": 16,
+      "era": "c. 240–175 BCE",
+      "role": "Ptolemaic Tax-Farmers of Coele-Syria Allied with High Priest Onias II & Simon II",
+      "sources": [
+        "Judea from Cyrus to Titus (1899)",
+        "Josephus Ant. XII.4",
+        "Zenon Papyri"
+      ],
+      "notes": "Transjordanian aristocratic family intertwined with Second Temple high priesthood before the Maccabean Revolt.",
+      "major": false
+    },
+    {
+      "id": "w2m60_queen_berenice2_judea",
+      "name": "Queen Berenice II of Chalcis & Judea (Acts 25–26)",
+      "altNames": [
+        "Julia Berenice",
+        "Queen Berenice"
+      ],
+      "tradition": "biblical",
+      "tier": 16,
+      "era": "c. 28–post 81 CE",
+      "role": "Herodian Princess; Daughter of King Herod Agrippa I & Sister of Agrippa II",
+      "sources": [
+        "Judea from Cyrus to Titus (1899)",
+        "Acts 25:13, 23",
+        "Josephus Ant. XIX-XX & Tacitus"
+      ],
+      "notes": "Bridges the late Herodian monarchy (Chalcis, Cilicia) and Roman Flavian court history.",
+      "major": false
+    },
+    {
+      "id": "w2m60_sayfawa_kanem_bridge",
+      "name": "Sayfawa Chronicle Bridge (Saif ibn Dhi Yazan -> Kanem-Bornu Diwan)",
+      "altNames": [
+        "Sefawa of Kanem",
+        "Diwan of Bornu"
+      ],
+      "tradition": "african",
+      "tier": 19,
+      "era": "c. 7th–9th c. CE Trad.",
+      "role": "Girgam / Diwan Chronicle Tracing Kanem-Bornu Sayfawa Mais to Yemeni Sayf ibn Dhi Yazan",
+      "sources": [
+        "Ibn Khaldun (Vol. 1: Bornu/Kanem)",
+        "Diwan of the Sultans of Bornu",
+        "Hitti"
+      ],
+      "notes": "Trans-Saharan historical chronicle connecting Lake Chad's Duguwa/Sayfawa Mai rulers to pre-Islamic Himyarite heritage.",
+      "major": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "chn_fuxi_nuwa",
+      "to": "jpn_kotoamatsukami",
+      "type": "syncretic",
+      "label": "Takahashi & Kojiki-Nihongi: East Asian primal cosmogony succession"
+    },
+    {
+      "from": "mon_fra_charlemagne",
+      "to": "eur9_william_silent",
+      "type": "expansion",
+      "label": "Carolingian-Ottonian-Nassau descent to William I the Silent of Orange"
+    },
+    {
+      "from": "stp_oghuz",
+      "to": "roy11_khan_asparukh_boris1",
+      "type": "expansion",
+      "label": "Eurasian Steppe Bulgar Dulo Clan (Kubrat -> Khan Asparukh 681 CE)"
+    },
+    {
+      "from": "tri_judah",
+      "to": "w2_ahithophel",
+      "type": "expansion",
+      "label": "Judahite clan of Giloh (Josh 15:51; 2 Sam 23:34)"
+    },
+    {
+      "from": "tri_judah",
+      "to": "chr_elimelech_naomi",
+      "type": "expansion",
+      "label": "Ephrathite family of Bethlehem-Judah (Ruth 1:1-2)"
+    },
+    {
+      "from": "tri_naphtali",
+      "to": "bib16_deut_raguel_edna",
+      "type": "expansion",
+      "label": "Tribe of Naphtali exiles at Ecbatana (Tobit 1:1, 7:2)"
+    },
+    {
+      "from": "tri_naphtali",
+      "to": "nt_jonah_peter_andrew",
+      "type": "expansion",
+      "label": "Galilean Bethsaida lineage (Naphtali/Galilee)"
+    },
+    {
+      "from": "tri_zebulun",
+      "to": "nt_zebedee_salome",
+      "type": "expansion",
+      "label": "Galilean fishing house of Capernaum/Zebulun"
+    },
+    {
+      "from": "tri_judah",
+      "to": "nt_disciples_bethany",
+      "type": "expansion",
+      "label": "Jerusalem Judean household of Mary & John Mark"
+    },
+    {
+      "from": "gap58_itthobaal_ahiram_son",
+      "to": "cls_tyre_royal_line",
+      "type": "expansion",
+      "label": "Phoenician Byblos-Tyre coastal royal succession"
+    },
+    {
+      "from": "eg_ramesses2",
+      "to": "eur5_scota",
+      "type": "syncretic",
+      "label": "Lebor Gabala / O'Hart: Pharaoh Cingris -> Princess Scota"
+    },
+    {
+      "from": "ved_vaivasvata_manu",
+      "to": "ind9_vijayalaya_aditya",
+      "type": "expansion",
+      "label": "Imperial Chola Solar Suryavansha epigraphic lineage"
+    },
+    {
+      "from": "ind_raj_mewar_sisodia",
+      "to": "ind9_jijabai_shahaji",
+      "type": "expansion",
+      "label": "Maratha Bhonsle tradition claiming Sisodia Mewar Solar ancestry"
+    },
+    {
+      "from": "tib_ladakh_nyimagon",
+      "to": "tib14_baltistan_ali_sher_khan",
+      "type": "expansion",
+      "label": "Himalayan Ladakh-Baltistan royal chronicle (Francke)"
+    },
+    {
+      "from": "mon_fra_charlemagne",
+      "to": "w2m60_eustace_ida_boulogne",
+      "type": "expansion",
+      "label": "Carolingian Ardennes-Boulogne noble descent"
+    },
+    {
+      "from": "w2m60_eustace_ida_boulogne",
+      "to": "eur9_godfrey_bouillon",
+      "type": "direct",
+      "label": "parents of Godfrey of Bouillon & Baldwin I (William of Tyre)"
+    },
+    {
+      "from": "eur9_robert_guiscard",
+      "to": "w2m60_bohemond1_antioch",
+      "type": "direct",
+      "label": "father of Prince Bohemond I of Antioch"
+    },
+    {
+      "from": "w2m60_bohemond1_antioch",
+      "to": "w2m60_tancred_galilee_antioch",
+      "type": "expansion",
+      "label": "uncle & predecessor of Prince Tancred"
+    },
+    {
+      "from": "mon_fra_charlemagne",
+      "to": "w2m60_raymond4_toulouse_tripoli",
+      "type": "expansion",
+      "label": "Occitan Carolingian aristocratic heritage"
+    },
+    {
+      "from": "isl_umayyad_abbasid_fatimid",
+      "to": "w2m60_zengi_nur_ad_din",
+      "type": "expansion",
+      "label": "Seljuk-Abbasid Atabeg commission in Mosul & Aleppo"
+    },
+    {
+      "from": "w2m60_zengi_nur_ad_din",
+      "to": "isl10_najm_ad_din_ayyub",
+      "type": "expansion",
+      "label": "Zengid command at Baalbek & Damascus -> Ayyubid house"
+    },
+    {
+      "from": "rom3_augustus",
+      "to": "w2m60_emperor_zeno_isaurian",
+      "type": "expansion",
+      "label": "Eastern Roman imperial office succession"
+    },
+    {
+      "from": "w2m60_emperor_zeno_isaurian",
+      "to": "w2m60_emperor_anastasius1",
+      "type": "expansion",
+      "label": "imperial successor at Constantinople"
+    },
+    {
+      "from": "w2m60_emperor_anastasius1",
+      "to": "mon_rom_justinian1",
+      "type": "expansion",
+      "label": "Eastern Roman imperial bridge to Justinian I"
+    },
+    {
+      "from": "w2m60_emperor_zeno_isaurian",
+      "to": "got8_theodoric_great",
+      "type": "cognate",
+      "label": "commissioned Theoderic's Italian campaign (488 CE)"
+    },
+    {
+      "from": "byz8_justin2_maurice",
+      "to": "w2m60_emperor_phocas",
+      "type": "expansion",
+      "label": "Byzantine imperial successor after Maurice"
+    },
+    {
+      "from": "w2m60_emperor_phocas",
+      "to": "mon_rom_heraclius",
+      "type": "expansion",
+      "label": "overthrown predecessor of Emperor Heraclius"
+    },
+    {
+      "from": "roy11_tsar_simeon1_bulgaria",
+      "to": "w2m60_tsar_samuel_bulgaria",
+      "type": "expansion",
+      "label": "First Bulgarian Empire succession (Cometopuli)"
+    },
+    {
+      "from": "grk_inachus_io",
+      "to": "w2m60_phoroneus_argos",
+      "type": "direct",
+      "label": "son of Inachus (Eusebius Chronicon Peloponnesian table)"
+    },
+    {
+      "from": "grk_athens_cecrops_theseus",
+      "to": "w2m60_codrus_athens",
+      "type": "expansion",
+      "label": "Attic royal succession to last king Codrus"
+    },
+    {
+      "from": "w2m60_codrus_athens",
+      "to": "w2m60_medon_neleus_ionia",
+      "type": "direct",
+      "label": "father of Archon Medon & Neleus of Miletus"
+    },
+    {
+      "from": "jpn_jingu_ojin",
+      "to": "w2m60_empress_suiko_jito",
+      "type": "expansion",
+      "label": "Yamato Asuka imperial succession"
+    },
+    {
+      "from": "pc_japan_nara_heian",
+      "to": "w2m60_fujiwara_michinaga",
+      "type": "expansion",
+      "label": "Fujiwara no Kamatari -> Michinaga Heian regency"
+    },
+    {
+      "from": "w2m60_fujiwara_michinaga",
+      "to": "w2m60_taira_kiyomori",
+      "type": "expansion",
+      "label": "late Heian court dominance transition"
+    },
+    {
+      "from": "unb_jpn_hojo_tokimasa",
+      "to": "w2m60_hojo_tokimune",
+      "type": "direct",
+      "label": "Hojo Shikken regent descent to Tokimune"
+    },
+    {
+      "from": "unb_jpn_oda_nobunaga",
+      "to": "w2m60_toyotomi_hideyoshi",
+      "type": "expansion",
+      "label": "Sengoku unifier succession"
+    },
+    {
+      "from": "w2m60_toyotomi_hideyoshi",
+      "to": "unb_jpn_tokugawa_ieyasu",
+      "type": "expansion",
+      "label": "Toyotomi -> Tokugawa Edo Shogunate succession"
+    },
+    {
+      "from": "mod_hasan_muthanna",
+      "to": "w2m60_idris1_idris2_morocco",
+      "type": "direct",
+      "label": "Hasanid Alid descent to Idris I of Fez"
+    },
+    {
+      "from": "ber_branes_botr",
+      "to": "w2m60_idris1_idris2_morocco",
+      "type": "cognate",
+      "label": "Awraba Amazigh alliance crowning Idris I"
+    },
+    {
+      "from": "ber_branes_botr",
+      "to": "w2m60_buluggin_zirid",
+      "type": "expansion",
+      "label": "Sanhaja Talkata Zirid dynasty (Ibn Khaldun Vol. 2)"
+    },
+    {
+      "from": "bib59_abd_al_mumin_almohad",
+      "to": "w2m60_abu_zakariya_hafsid",
+      "type": "expansion",
+      "label": "Almohad -> Hafsid Caliphate of Tunis"
+    },
+    {
+      "from": "bib59_abd_al_mumin_almohad",
+      "to": "w2m60_abu_yusuf_marinid",
+      "type": "expansion",
+      "label": "Almohad -> Marinid Sultanate of Fez"
+    },
+    {
+      "from": "bri_bede_heptarchy_woden",
+      "to": "w2m60_king_edwin_oswald_northumbria",
+      "type": "expansion",
+      "label": "Northumbrian Idingas/Bretwalda lines (Bede HE)"
+    },
+    {
+      "from": "w2m60_king_edwin_oswald_northumbria",
+      "to": "w2m60_king_oswiu_northumbria",
+      "type": "expansion",
+      "label": "brother/successor of St. Oswald at Bamburgh"
+    },
+    {
+      "from": "cel13_penda_mercia",
+      "to": "w2m60_king_offa_mercia",
+      "type": "expansion",
+      "label": "Mercian Iclingas royal succession to King Offa"
+    },
+    {
+      "from": "mon_eth_kaleb",
+      "to": "w2m60_abraha_yemen",
+      "type": "expansion",
+      "label": "Aksumite viceroy of Saba & Yemen under Kaleb"
+    },
+    {
+      "from": "w2m60_abraha_yemen",
+      "to": "ar4_sayf_ibn_dhi_yazan",
+      "type": "cognate",
+      "label": "Himyarite overthrow of Aksumite Yemenite viceroyalty"
+    },
+    {
+      "from": "bib59_simon_the_just",
+      "to": "w2m60_tobiads_joseph_hyrcanus",
+      "type": "cognate",
+      "label": "Oniad-Tobiad Second Temple kinship & tax-farm alliance"
+    },
+    {
+      "from": "bib16_her_10_king_herod_agrippa_i_acts_12",
+      "to": "w2m60_queen_berenice2_judea",
+      "type": "direct",
+      "label": "father of Queen Berenice II (Acts 25-26)"
+    },
+    {
+      "from": "ar4_sayf_ibn_dhi_yazan",
+      "to": "w2m60_sayfawa_kanem_bridge",
+      "type": "syncretic",
+      "label": "Kanem-Bornu Diwan & Ibn Khaldun Vol. 1: Sayf -> Lake Chad Sayfawa"
+    },
+    {
+      "from": "w2m60_sayfawa_kanem_bridge",
+      "to": "unb_afr_kanem_dugu",
+      "type": "expansion",
+      "label": "Duguwa / Sayfawa Mai dynasty of Kanem-Bornu"
+    }
+  ]
+}

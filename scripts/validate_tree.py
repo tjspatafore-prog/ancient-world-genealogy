@@ -95,8 +95,8 @@ def main():
         arc_refs = re.findall(r'from:"(pin_[^"]+)",\s*to:"(pin_[^"]+)"', js)
         bad_arcs = [(a, b) for a, b in arc_refs if a not in pin_ids or b not in pin_ids]
         assert not bad_arcs, f"Broken World Map arc pin IDs: {bad_arcs}"
-        assert len(pins) >= 78, f"Expected >= 78 World Map pins in v35.1, found {len(pins)}"
-        assert len(arc_refs) >= 94, f"Expected >= 94 World Map arcs in v35.1, found {len(arc_refs)}"
+        assert len(pins) >= 84, f"Expected >= 84 World Map pins in v35.2, found {len(pins)}"
+        assert len(arc_refs) >= 104, f"Expected >= 104 World Map arcs in v35.2, found {len(arc_refs)}"
         for req_id in ("view-spatafore", "spataforeContainer", "view-research", "researchContainer", "view-bibresearch", "bibresearchContainer"):
             assert req_id in html, f"Missing v35 UI container/tab id in index.html: {req_id}"
         print(f"\nUI VERIFIED OK: JS syntax valid + all {len(pins)} World Map pins & {len(arc_refs)} arcs + Spatafore-Montenegro, Surname Research & Biblical Research tabs resolve cleanly")
@@ -276,12 +276,19 @@ def main():
         ("bib_noah", "bib59_mansa_sulayman_mali", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Berbers -> Ghana -> Sundiata -> Mansa Uli & Abubakari II -> Mansa Sulayman"),
         ("bib_noah", "bib59_malik_al_zahir_pasai", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Malay Annals -> Merah Silu / Malik al-Saleh -> Malik al-Zahir of Samudera Pasai"),
         ("bib_noah", "amp_poly_kumulipo", {"direct", "expansion", "cognate", "syncretic", "parallel"}, "Noah -> Nu'u (Fornander Polynesian Flood) -> Wakea & Papa (Kumulipo Parallel)"),
+        ("bib_noah", "w2m60_bohemond1_antioch", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Hauteville Robert Guiscard -> Prince Bohemond I of Antioch (William of Tyre)"),
+        ("bib_noah", "w2m60_tsar_samuel_bulgaria", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Oghuz/Bulgar Dulo -> Asparukh -> Simeon I -> Tsar Samuel of Bulgaria"),
+        ("bib_noah", "w2m60_codrus_athens", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Javan -> Cecrops -> King Codrus of Athens (Eusebius Chronicon)"),
+        ("bib_noah", "w2m60_hojo_tokimune", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Fuxi -> Kotoamatsukami -> Jimmu -> Hojo Tokimasa -> Hojo Tokimune (Papinot)"),
+        ("bib_noah", "w2m60_idris1_idris2_morocco", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Abraham -> Hasan -> Idris I & Idris II of Fez (Ibn Khaldun)"),
+        ("bib_noah", "w2m60_king_offa_mercia", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Woden -> Penda -> King Offa of Mercia (Giles Chronicles)"),
+        ("bib_noah", "w2m60_sayfawa_kanem_bridge", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Saba -> Sayf ibn Dhi Yazan -> Sayfawa Kanem-Bornu Diwan"),
     ]
 
     print("\nSample Cross-Tradition Ancestry Paths:")
     for s, t, allowed, title in tests:
         path = find_path(nodes_by_id, edges, s, t, allowed)
-        if t.startswith("gap58_") or t.startswith("bib59_") or t == "amp_poly_kumulipo":
+        if t.startswith("gap58_") or t.startswith("bib59_") or t.startswith("w2m60_") or t == "amp_poly_kumulipo":
             assert path, f"Missing expected v35 gap-fill/harvest-mined path {s} -> {t}"
         print(f"\n[{title}]")
         if not path:
@@ -451,10 +458,23 @@ def main():
         assert "bib59_tabinshwehti_toungoo" in {p["id"] for p in rec_by_id["bur8_bayinnaung"]["predecessors"]}, "Tabinshwehti missing from Bayinnaung predecessors!"
         assert "bib59_merah_silu_pasai" not in {p["id"] for p in rec_by_id["sea_java_raden_wijaya"]["parents"]}, "Merah Silu leaked into Raden Wijaya parents!"
 
+        # v35.2 Wave 2 Unmined-Books Harvest & Collateral Upgrade Assertions
+        for upg_id in (
+            "eur9_godfrey_bouillon",
+            "liv10_willem_alexander_2026",
+            "jk_jimmu",
+            "w2_ahithophel",
+            "cls_tyre_royal_line",
+            "isl10_najm_ad_din_ayyub",
+            "roy11_tsar_simeon1_bulgaria",
+        ):
+            mode = rec_by_id[upg_id].get("adam_path_mode")
+            assert mode in {"directed_lineage", "directed_historical"}, f"Expected directed upgrade on {upg_id}, got {mode}: {rec_by_id[upg_id].get('lineage_path_from_adam')}"
+
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
             f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}), "
-            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.1 REGRESSION SUITE OK"
+            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.2 REGRESSION SUITE OK"
         )
 
 
