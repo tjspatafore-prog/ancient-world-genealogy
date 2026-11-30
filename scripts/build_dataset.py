@@ -55,6 +55,7 @@ from modules import (
     mod56_wave14_prophets_bochart_thucydides_polybius_caesar_mascou_francke,
     mod57_spatafore_montenegro_five_surnames,
     mod58_biblical_bridges_and_gap_fill,
+    mod59_harvest_mined_bridges,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -264,6 +265,26 @@ EXPLICIT_EDGE_RELATIONS = {
     ("gap58_tunka_manin_ghana", "af_sundiata"): "successor_of",
     ("af_hausa_kano", "gap58_muhammad_rumfa_kano"): "successor_of",
     ("ind_rishis_vasishtha_agastya", "gap58_ken_aurok_singhasari"): "successor_of",
+    ("pri_jeshua_eliashib", "bib59_sanballat_horonite"): "contemporary_of",
+    ("bib59_simon_the_just", "bib59_onias_iii_iv_leontopolis"): "successor_of",
+    ("anc11_tabnit_eshmunazar2_sidon", "bib59_bodashtart_sidon"): "successor_of",
+    ("gap58_ahiram_byblos", "bib59_yehawmilk_byblos"): "successor_of",
+    ("eth_menelik", "bib59_zoskales_aksum"): "successor_of",
+    ("bib59_zoskales_aksum", "bib59_endubis_aksum"): "successor_of",
+    ("bib59_gebre_mesqel_aksum", "eth_lalibela"): "successor_of",
+    ("gap58_yasir_yuhanim_himyar", "bib59_hujr_kindah"): "successor_of",
+    ("bir_himyar_lakhmid_ghassan", "bib59_harith_ghassanid"): "successor_of",
+    ("bib59_harith_ghassanid", "ar4_imru_al_qays_lakhmid"): "contemporary_of",
+    ("bib59_gagik_i_ani", "bib59_ruben_lewon_cilicia"): "successor_of",
+    ("bib59_ruben_lewon_cilicia", "bib59_hethum_i_cilicia"): "successor_of",
+    ("eur_wal_cunedda", "bib59_vortigern_ambrosius"): "contemporary_of",
+    ("isl10_yusuf_ibn_tashfin", "bib59_abd_al_mumin_almohad"): "successor_of",
+    ("bib59_mansa_uli_abubakari2", "bib59_mansa_sulayman_mali"): "successor_of",
+    ("bur8_anawrahta", "bib59_kyanzittha_pagan"): "successor_of",
+    ("bib59_kyanzittha_pagan", "bib59_tabinshwehti_toungoo"): "successor_of",
+    ("bib59_tabinshwehti_toungoo", "bur8_bayinnaung"): "successor_of",
+    ("mal_parameswara_iskandar", "bib59_merah_silu_pasai"): "contemporary_of",
+    ("bib59_merah_silu_pasai", "sea_java_raden_wijaya"): "contemporary_of",
 }
 
 
@@ -1569,6 +1590,7 @@ def main():
         mod56_wave14_prophets_bochart_thucydides_polybius_caesar_mascou_francke.build_module(),
         mod57_spatafore_montenegro_five_surnames.build_module(),
         mod58_biblical_bridges_and_gap_fill.build_module(),
+        mod59_harvest_mined_bridges.build_module(),
     ]
 
     for mod in modules:
@@ -1696,8 +1718,8 @@ def main():
 
     compiled = {
         "metadata": {
-            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Biblical Gap-Bridge Compendium (v35.0)",
-            "version": "35.0.0",
+            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Harvest-Mined Biblical Compendium (v35.1)",
+            "version": "35.1.0",
             "counts": {
                 "total": len(all_nodes),
                 "biblicalConnected": bib_count,

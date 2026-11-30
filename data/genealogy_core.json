@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Biblical Gap-Bridge Compendium (v35.0)",
-    "version": "35.0.0",
+    "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Harvest-Mined Biblical Compendium (v35.1)",
+    "version": "35.1.0",
     "counts": {
-      "total": 4536,
-      "biblicalConnected": 4409,
+      "total": 4568,
+      "biblicalConnected": 4441,
       "pendingBridge": 110,
       "dna": 17
     },
@@ -356,6 +356,12 @@
         "title": "Biblical Bridges & Chronological Gap-Fill (v35.0)",
         "nodes": 23,
         "edges": 39
+      },
+      {
+        "file": "59_harvest_mined_biblical_bridges",
+        "title": "250-Doc Harvest-Mined Biblical, Chronicler & Trans-Oceanic Bridges (v35.1)",
+        "nodes": 32,
+        "edges": 44
       }
     ],
     "linkTypes": {
@@ -78797,6 +78803,635 @@
       "major": true,
       "node_type": "person",
       "biblicalConnected": true
+    },
+    {
+      "id": "bib59_sanballat_horonite",
+      "name": "Sanballat the Horonite (Governor of Samaria)",
+      "altNames": [
+        "Sanballat I"
+      ],
+      "tradition": "levant_egypt",
+      "tier": 14,
+      "era": "c. 445–408 BCE",
+      "role": "Achaemenid Governor of Samaria; Contemporary of Nehemiah & Eliashib",
+      "sources": [
+        "Nehemiah 2:10, 13:28",
+        "Humphrey Prideaux (Connection of the Old & New Testaments Vol. 1, 1858)",
+        "Elephantine Papyri"
+      ],
+      "notes": "Persian-era governor of Samaria whose daughter Nicaso married Manasseh of the Jerusalem High Priestly family.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_simon_the_just",
+      "name": "High Priest Simon I the Just (Shimon ha-Tzaddik)",
+      "altNames": [
+        "Simon the Just",
+        "Shimon ha-Tzaddik"
+      ],
+      "tradition": "biblical",
+      "tier": 15,
+      "era": "c. 300–270 BCE",
+      "role": "High Priest of Jerusalem; Son of Onias I & Last of the Great Assembly",
+      "sources": [
+        "Sirach 50:1-24",
+        "Pirkei Avot 1:2",
+        "Prideaux (Vol. 1, 1858)",
+        "Josephus Ant. XII.2.5"
+      ],
+      "notes": "Renowned Second Temple High Priest bridging Onias I into the late Hellenistic Oniad priesthood.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_onias_iii_iv_leontopolis",
+      "name": "High Priests Onias III & Onias IV (Temple of Leontopolis)",
+      "altNames": [
+        "Onias III",
+        "Onias IV"
+      ],
+      "tradition": "biblical",
+      "tier": 16,
+      "era": "c. 185–145 BCE",
+      "role": "Legitimate Zadokite-Oniad High Priests; Founder of the Oniad Temple in Heliopolis/Egypt",
+      "sources": [
+        "2 Maccabees 3-4",
+        "Josephus Ant. XII-XIII & War VII",
+        "Prideaux (Vol. 2, 1858)"
+      ],
+      "notes": "Descendant line of Simon the Just establishing the Second Temple diaspora sanctuary at Leontopolis under Ptolemy VI.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_bodashtart_sidon",
+      "name": "King Bodashtart of Sidon (Temple of Eshmun)",
+      "altNames": [
+        "Bodashtart"
+      ],
+      "tradition": "levant_egypt",
+      "tier": 14,
+      "era": "c. 525–515 BCE",
+      "role": "Sidonian Monarch; Grandson of Eshmunazar I",
+      "sources": [
+        "G.A. Cooke (Text-book of North-Semitic Inscriptions, 1903)",
+        "KAI 15-16 (Sidon Inscriptions)"
+      ],
+      "notes": "Documented in Sidonian marble temple inscriptions bridging the Eshmunazarid dynasty under Achaemenid suzerainty.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_yehawmilk_byblos",
+      "name": "King Yehawmilk of Byblos (Persian-Era Stele)",
+      "altNames": [
+        "Yehawmilk of Gebal"
+      ],
+      "tradition": "levant_egypt",
+      "tier": 14,
+      "era": "c. 450 BCE",
+      "role": "King of Gebal/Byblos Under Achaemenid Rule",
+      "sources": [
+        "G.A. Cooke (Text-book of North-Semitic Inscriptions, 1903)",
+        "KAI 10 (Yehawmilk Stele)"
+      ],
+      "notes": "Son of Yeharbaal and grandson of Urimilk, continuing native Byblian kingship centuries after Ahiram.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_panamuwa_samal",
+      "name": "Kings Panamuwa I & II of Sam'al (Ya'udi)",
+      "altNames": [
+        "Panammu I",
+        "Panammu II"
+      ],
+      "tradition": "levant_egypt",
+      "tier": 13,
+      "era": "c. 790–732 BCE",
+      "role": "Aramaean Kings of Bit-Gabbari / Zinjirli (Northern Levant)",
+      "sources": [
+        "G.A. Cooke (North-Semitic Inscriptions, 1903)",
+        "KAI 214-215 (Hadad & Panamuwa Stelae)"
+      ],
+      "notes": "Syro-Aramaean sovereigns descended in biblical Aram tradition whose inscriptions trace the Sam'al succession.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_bar_rakib_samal",
+      "name": "King Bar-Rakib of Sam'al (Zinjirli)",
+      "altNames": [
+        "Bar-Rekub"
+      ],
+      "tradition": "levant_egypt",
+      "tier": 13,
+      "era": "r. c. 732–713 BCE",
+      "role": "Aramaean King of Ya'udi; Son of Panamuwa II & Vassal of Tiglath-Pileser III",
+      "sources": [
+        "G.A. Cooke (North-Semitic Inscriptions, 1903)",
+        "KAI 216-221"
+      ],
+      "notes": "Explicitly names himself son of Panamuwa and servant of Tiglath-Pileser III, synchronizing Aram with Assyria.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_zoskales_aksum",
+      "name": "King Zoskales of Aksum (Periplus of the Erythraean Sea)",
+      "altNames": [
+        "Zoskales"
+      ],
+      "tradition": "african",
+      "tier": 16,
+      "era": "c. 100 CE",
+      "role": "Earliest Externally Attested Ruler of Aksum & Adulis",
+      "sources": [
+        "Sergew Hable Sellassie (Ancient and Medieval Ethiopian History to 1270)",
+        "Periplus Maris Erythraei §4-5"
+      ],
+      "notes": "Red Sea sovereign praised in Greek geographical sources for Greek letters, linking Saba-Aksumite heritage to Imperial Aksum.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_endubis_aksum",
+      "name": "Kings Endubis & Ousanas of Aksum",
+      "altNames": [
+        "Endubis",
+        "Ousanas",
+        "Ella Amida"
+      ],
+      "tradition": "african",
+      "tier": 17,
+      "era": "c. 270–320 CE",
+      "role": "First Coin-Minting Aksumite Emperors Before Ezana",
+      "sources": [
+        "Sergew Hable Sellassie (Ancient & Medieval Ethiopian History to 1270)",
+        "Aksumite Coinage"
+      ],
+      "notes": "Endubis inaugurated Aksumite gold coinage and Ousanas (Ella Amida) preceded Emperor Ezana.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_gebre_mesqel_aksum",
+      "name": "Emperor Gebre Mesqel of Aksum",
+      "altNames": [
+        "Gabra Masqal"
+      ],
+      "tradition": "african",
+      "tier": 18,
+      "era": "r. c. 534–548 CE",
+      "role": "Aksumite Emperor; Son of Kaleb & Patron of St. Yared",
+      "sources": [
+        "Sergew Hable Sellassie (Ancient & Medieval Ethiopian History to 1270)",
+        "Kebra Nagast / Ethiopian Synaxarium"
+      ],
+      "notes": "Son and successor of Emperor Kaleb bridging golden-age Christian Aksum toward the medieval Zagwe transition.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_hujr_kindah",
+      "name": "King Hujr Akil al-Murar (Founder of Kingdom of Kindah)",
+      "altNames": [
+        "Hujr Akil al-Murar"
+      ],
+      "tradition": "arabian",
+      "tier": 18,
+      "era": "c. 450–480 CE",
+      "role": "Himyarite-Backed Sovereign of Central Arabia (Najd)",
+      "sources": [
+        "Philip K. Hitti (History of the Arabs)",
+        "al-Tabari",
+        "Ibn al-Kalbi"
+      ],
+      "notes": "Established the central Arabian tribal confederation of Kindah under Himyarite suzerainty, ancestors of poet Imru' al-Qays.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_harith_ghassanid",
+      "name": "King Al-Harith V ibn Jabalah (Arethas of Ghassan)",
+      "altNames": [
+        "Arethas the Ghassanid",
+        "Al-Harith ibn Jabalah"
+      ],
+      "tradition": "arabian",
+      "tier": 18,
+      "era": "r. 528–569 CE",
+      "role": "Patrikios & Phylarch of the Christian Ghassanid Arabs",
+      "sources": [
+        "Philip K. Hitti (History of the Arabs)",
+        "Procopius (Wars)",
+        "Michael the Syrian"
+      ],
+      "notes": "Leading Azd-Kahlanite Arab monarch allied with Justinian I against Al-Mundhir III of the Lakhmids.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_ashot_i_bagratuni",
+      "name": "King Ashot I the Great of Bagratid Armenia",
+      "altNames": [
+        "Ashot I the Great"
+      ],
+      "tradition": "iranian",
+      "tier": 19,
+      "era": "r. 884–890 CE",
+      "role": "Prince of Princes & Restorer of the Kingdom of Armenia",
+      "sources": [
+        "John Katholikos (History of Armenia)",
+        "Matthew of Edessa",
+        "Stepanos Asoghik"
+      ],
+      "notes": "Crowned King of Armenia in 884 CE, restoring autonomous Armenian royalty recognized by Baghdad and Byzantium.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_smbat_i_armenia",
+      "name": "King Smbat I the Martyr of Armenia",
+      "altNames": [
+        "Smbat Tierezarakal"
+      ],
+      "tradition": "iranian",
+      "tier": 19,
+      "era": "r. 890–914 CE",
+      "role": "2nd Bagratuni King of Armenia; Son of Ashot I",
+      "sources": [
+        "John Katholikos (History of Armenia)",
+        "Matthew of Edessa"
+      ],
+      "notes": "Extended Armenian royal authority across Dvin and Vaspurakan during late Abbasid Sajid conflicts.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_gagik_i_ani",
+      "name": "King Gagik I of Ani (Golden Age of Bagratid Armenia)",
+      "altNames": [
+        "Gagik I Bagratuni"
+      ],
+      "tradition": "iranian",
+      "tier": 20,
+      "era": "r. 989–1020 CE",
+      "role": "King of Kings (Shahanshah) of Armenia at Ani",
+      "sources": [
+        "John Katholikos Continuation",
+        "Matthew of Edessa",
+        "Smbat Sparapet"
+      ],
+      "notes": "Presided over the architectural zenith of Ani with Trdat the Architect before the Seljuk-Byzantine annexation.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_ruben_lewon_cilicia",
+      "name": "Prince Ruben I & King Lewon I the Magnificent (Cilician Armenia)",
+      "altNames": [
+        "Roupen I",
+        "Leo I of Armenia",
+        "Lewon II"
+      ],
+      "tradition": "iranian",
+      "tier": 20,
+      "era": "1080–1219 CE",
+      "role": "Founders of the Roupenid Kingdom of Cilician Armenia",
+      "sources": [
+        "Smbat Sparapet's Chronicle",
+        "Matthew of Edessa"
+      ],
+      "notes": "Transferred Armenian sovereignty to Taurus/Cilicia; Lewon I received the royal crown in 1198 CE.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_hethum_i_cilicia",
+      "name": "King Hethum I & Queen Zabel of Cilician Armenia",
+      "altNames": [
+        "Hetoum I",
+        "Zabel of Armenia"
+      ],
+      "tradition": "iranian",
+      "tier": 21,
+      "era": "r. 1226–1270 CE",
+      "role": "Hethumid-Roupenid Royal Couple of Sis; Diplomatic Envoy to Karakorum",
+      "sources": [
+        "Smbat Sparapet's Chronicle",
+        "Kirakos Gandzaketsi"
+      ],
+      "notes": "United the Roupenid and Hethumid houses and forged the Armenian-Mongol treaty at Möngke Khan's court.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_bagrat_iii_georgia",
+      "name": "King Bagrat III of Unified Georgia",
+      "altNames": [
+        "Bagrat III Unifier"
+      ],
+      "tradition": "iranian",
+      "tier": 20,
+      "era": "r. 978/1008–1014 CE",
+      "role": "First Sovereign of the Unified Kingdom of Georgia (Abkhazia, Kartli & Kakheti)",
+      "sources": [
+        "Kartlis Tskhovreba",
+        "Iberia between Chosroid and Bagratid Rule"
+      ],
+      "notes": "Heir of both Bagrationi Iberians and Abkhazian kingship who founded the golden-age Georgian monarchy.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_vinitharius_vandalarius",
+      "name": "Vinitharius & Vandalarius (Amali Ostrogoths)",
+      "altNames": [
+        "Vinitharius",
+        "Vandalarius"
+      ],
+      "tradition": "europe_norse",
+      "tier": 18,
+      "era": "c. 375–420 CE",
+      "role": "Amali Princes Bridging Ermanaric's Realm to Valamir & Thiudimer",
+      "sources": [
+        "Jordanes (Getica XIV.79-81, 1915 Mierow trans.)"
+      ],
+      "notes": "Middle Amali Gothic generations in Jordanes connecting earlier Danube-Pontic kings to the 5th-century Ostrogothic brothers.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_thiudimer_ostrogoths",
+      "name": "King Thiudimer & Erelieva of the Ostrogoths",
+      "altNames": [
+        "Theodemir",
+        "Erelieva"
+      ],
+      "tradition": "europe_norse",
+      "tier": 18,
+      "era": "d. 474 CE",
+      "role": "Ostrogothic King of Pannonia; Father of Theoderic the Great",
+      "sources": [
+        "Jordanes (Getica XIV, LII-LVI)",
+        "Cassiodorus / Anonymus Valesianus"
+      ],
+      "notes": "Direct paternal step in Jordanes linking the Amali lineage (Vandalarius -> Thiudimer) to Theoderic the Great.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_sceaf_ethelwerd",
+      "name": "Sceaf (Son Born in Noah's Ark — Ethelwerd's Chronicle)",
+      "altNames": [
+        "Sceaf",
+        "Scef"
+      ],
+      "tradition": "europe_norse",
+      "tier": 16,
+      "era": "Mythic / Ark Horizon",
+      "role": "Anglo-Saxon Noahic Patriarch Who Landed in Scani; Ancestor of Scyld & Wessex",
+      "sources": [
+        "Giles (Six Old English Chronicles: Ethelwerd Book III, 1848)",
+        "Anglo-Saxon Chronicle (Parker MS 855 CE)"
+      ],
+      "notes": "9th/10th-century English royal pedigree tracing King Æthelwulf of Wessex through Scyld and Sceaf back to Noah in the Ark.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_vortigern_ambrosius",
+      "name": "Vortigern & Ambrosius Aurelianus (Sub-Roman Britain)",
+      "altNames": [
+        "Guorthigirn",
+        "Emrys Wledig"
+      ],
+      "tradition": "europe_norse",
+      "tier": 18,
+      "era": "c. 425–480 CE",
+      "role": "Brittonic High Ruler & Romano-British Defender",
+      "sources": [
+        "Nennius (Historia Brittonum / Leabhar Breathnach)",
+        "Giles (Six Old English Chronicles)",
+        "Geoffrey of Monmouth"
+      ],
+      "notes": "Sub-Roman British sovereigns bridging Roman provincial withdrawal into post-Roman Welsh/Brythonic kingdoms.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_abd_al_mumin_almohad",
+      "name": "Caliph Abd al-Mu'min ibn Ali (Almohad Founder)",
+      "altNames": [
+        "Abd al-Mu'min"
+      ],
+      "tradition": "african",
+      "tier": 20,
+      "era": "r. 1133–1163 CE",
+      "role": "1st Almohad Caliph Unifying Morocco, Ifriqiya & Al-Andalus",
+      "sources": [
+        "Ibn Khaldun (Histoire des Berbères Vol. 2, 1852)"
+      ],
+      "notes": "Zenata/Kumiya Berber disciple of Ibn Tumart who unified the entire Maghreb and Islamic Spain from Marrakesh.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_mansa_uli_abubakari2",
+      "name": "Mansa Uli I & Mansa Abubakari II of Mali",
+      "altNames": [
+        "Mansa Wali Keita",
+        "Abu Bakr II"
+      ],
+      "tradition": "african",
+      "tier": 21,
+      "era": "c. 1255–1312 CE",
+      "role": "Keita Emperors of Mali Between Sundiata & Mansa Musa",
+      "sources": [
+        "Ibn Khaldun (Histoire des Berbères)",
+        "The Mali Empire",
+        "Rudolph Windsor (From Babylon to Timbuktu)"
+      ],
+      "notes": "Mansa Uli consolidated Songhai/Takrur after Sundiata; Abubakari II launched the famous 1311 Atlantic expedition before Mansa Musa.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_mansa_sulayman_mali",
+      "name": "Mansa Sulayman of Mali (Ibn Battuta Witness)",
+      "altNames": [
+        "Mansa Suleyman"
+      ],
+      "tradition": "african",
+      "tier": 21,
+      "era": "r. 1341–1360 CE",
+      "role": "Brother & Successor of Mansa Musa; Keita Emperor of Niani",
+      "sources": [
+        "Ibn Khaldun (Histoire des Berbères Vol. 2)",
+        "Ibn Battuta (Rihla 1352)",
+        "The Mali Empire"
+      ],
+      "notes": "Witnessed personally by Ibn Battuta in 1352–1353 CE, bridging Mansa Musa into the late 14th-century Mali-Songhai transition.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_jayapida_kashmir",
+      "name": "King Jayapida Vinayaditya of Kashmir (Karkota Dynasty)",
+      "altNames": [
+        "Jayapida"
+      ],
+      "tradition": "vedic",
+      "tier": 19,
+      "era": "r. c. 779–813 CE",
+      "role": "Karkota Emperor of Kashmir; Grandson of Lalitaditya Muktapida",
+      "sources": [
+        "Kalhana (Rajatarangini Book IV, M.A. Stein ed.)"
+      ],
+      "notes": "Heroic Karkota king bridging Lalitaditya's Pan-Indian empire toward the Utpala restoration of Avantivarman.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_kyanzittha_pagan",
+      "name": "King Kyanzittha of Pagan (Builder of Ananda Temple)",
+      "altNames": [
+        "Htilaing Min"
+      ],
+      "tradition": "vedic",
+      "tier": 20,
+      "era": "r. 1084–1113 CE",
+      "role": "3rd Emperor of Pagan; Unifier of Pyu, Burman & Mon Traditions",
+      "sources": [
+        "G.E. Harvey (History of Burma, 1925)",
+        "Glass Palace Chronicle"
+      ],
+      "notes": "Great classical Pagan monarch following Anawrahta whose inscriptions in Mon, Pali, and Pyu define early Burmese kingship.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_tabinshwehti_toungoo",
+      "name": "King Tabinshwehti of Toungoo Burma",
+      "altNames": [
+        "Tabinshwehti"
+      ],
+      "tradition": "vedic",
+      "tier": 21,
+      "era": "r. 1530–1550 CE",
+      "role": "Founder of the First Toungoo Empire; Brother-in-Law of Bayinnaung",
+      "sources": [
+        "G.E. Harvey (History of Burma, 1925)"
+      ],
+      "notes": "Reunified Lower and Upper Burma from Toungoo-Pegu, setting the imperial stage for Emperor Bayinnaung.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_merah_silu_pasai",
+      "name": "Merah Silu / Sultan Malik al-Saleh of Samudera Pasai",
+      "altNames": [
+        "Malik al-Saleh",
+        "Meurah Silu"
+      ],
+      "tradition": "southeast_asia",
+      "tier": 20,
+      "era": "d. 1297 CE",
+      "role": "Founder of Samudera Pasai (North Sumatra) & First Recorded Nusantara Sultan",
+      "sources": [
+        "Hikayat Raja-Raja Pasai (Malay-Indonesian Chronicle)",
+        "Marco Polo (1292 CE)"
+      ],
+      "notes": "Acehnese-Sumatran sovereign in Hikayat Raja-Raja Pasai connecting maritime Malay-Sumatran kingdoms to Majapahit.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_malik_al_zahir_pasai",
+      "name": "Sultan Malik al-Zahir of Samudera Pasai",
+      "altNames": [
+        "Sultan Mahmud Malik az-Zahir"
+      ],
+      "tradition": "southeast_asia",
+      "tier": 21,
+      "era": "r. 1297–1326 CE",
+      "role": "2nd Sultan of Samudera Pasai; Patron Host of Ibn Battuta",
+      "sources": [
+        "Hikayat Raja-Raja Pasai",
+        "Ibn Battuta (Rihla)"
+      ],
+      "notes": "Son of Sultan Malik al-Saleh anchoring Pasai's diplomatic exchanges with Delhi, Malacca, and Java.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_kumuhonua_polynesia",
+      "name": "Kumuhonua & Laka (Fornander Comparative Noahic–Hawaiian Tradition)",
+      "altNames": [
+        "Kumu-honua"
+      ],
+      "tradition": "biblical",
+      "tier": 5,
+      "era": "Mythic / Primal Horizon",
+      "role": "First-Man & 13-Generation Antediluvian Patriarch in Fornander's Kumuhonua Legend",
+      "sources": [
+        "Abraham Fornander (An Account of the Polynesian Race Vol. 1, 1878, Ch. III-IV)"
+      ],
+      "notes": "19th-century comparative ethnological collection preserving pre-European Hawaiian chants of creation and 13 generations before the Deluge.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "bib59_nuu_polynesian_flood",
+      "name": "Nu'u / Kahinali'i (Fornander Comparative Noahic–Polynesian Flood)",
+      "altNames": [
+        "Nuu",
+        "Kahinalii"
+      ],
+      "tradition": "biblical",
+      "tier": 6,
+      "era": "Deluge / Dispersal Horizon",
+      "role": "Builder of the Wa'a-Halau-Ali'i-o-ka-Moku Canoe Who Escaped the Kai-a-Kahinalii Deluge",
+      "sources": [
+        "Abraham Fornander (An Account of the Polynesian Race Vol. 1, 1878, pp. 88-96, 224)"
+      ],
+      "notes": "Explicitly identified by Fornander (1878) as an Indo-Cushite/Semitic Noahic deluge cognate bridging Hawaiian Kumulipo & Maori-Polynesian Rangi/Papa legends.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
     }
   ],
   "edges": [
@@ -118846,6 +119481,314 @@
       "type": "direct",
       "label": "father-in-law & predecessor of Raden Wijaya",
       "relation_type": "parent_of"
+    },
+    {
+      "from": "pri_jeshua_eliashib",
+      "to": "bib59_sanballat_horonite",
+      "type": "cognate",
+      "label": "Achaemenid-era Samaritan-Judean political synchronism (Neh 13:28)",
+      "relation_type": "contemporary_of"
+    },
+    {
+      "from": "bib59_sanballat_horonite",
+      "to": "bib16_pri_nicaso_sanballat",
+      "type": "direct",
+      "label": "father of Nicaso (Josephus Ant. XI.7.2)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib16_pri_07_high_priest_onias_i",
+      "to": "bib59_simon_the_just",
+      "type": "direct",
+      "label": "father of Simon I the Just (Prideaux Vol. 1)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_simon_the_just",
+      "to": "bib59_onias_iii_iv_leontopolis",
+      "type": "expansion",
+      "label": "Zadokite-Oniad high priestly succession to Leontopolis",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "anc11_tabnit_eshmunazar2_sidon",
+      "to": "bib59_bodashtart_sidon",
+      "type": "expansion",
+      "label": "Eshmunazarid royal house of Sidon (KAI 15-16)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "gap58_ahiram_byblos",
+      "to": "bib59_yehawmilk_byblos",
+      "type": "expansion",
+      "label": "long-durée kingship of Byblos/Gebal (KAI 10)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib_aram",
+      "to": "bib59_panamuwa_samal",
+      "type": "expansion",
+      "label": "Aramaean royal house of Sam'al (Ya'udi / Zinjirli)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_panamuwa_samal",
+      "to": "bib59_bar_rakib_samal",
+      "type": "direct",
+      "label": "father of Bar-Rakib (KAI 216)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "eth_menelik",
+      "to": "bib59_zoskales_aksum",
+      "type": "expansion",
+      "label": "Aksumite Red Sea kingdom continuity (Periplus §4-5)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib59_zoskales_aksum",
+      "to": "bib59_endubis_aksum",
+      "type": "expansion",
+      "label": "early Aksum -> first coinage emperors",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib59_endubis_aksum",
+      "to": "eth_ezana",
+      "type": "direct",
+      "label": "immediate Aksumite royal predecessor/father of Ezana",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "mon_eth_kaleb",
+      "to": "bib59_gebre_mesqel_aksum",
+      "type": "direct",
+      "label": "father of Emperor Gebre Mesqel (Sellassie)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_gebre_mesqel_aksum",
+      "to": "eth_lalibela",
+      "type": "expansion",
+      "label": "Christian Aksum -> Zagwe royal continuity",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "gap58_yasir_yuhanim_himyar",
+      "to": "bib59_hujr_kindah",
+      "type": "expansion",
+      "label": "Himyarite creation of Central Arabian Kindah kingdom",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bir_himyar_lakhmid_ghassan",
+      "to": "bib59_harith_ghassanid",
+      "type": "expansion",
+      "label": "Azd-Kahlan Ghassanid phylarchate",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib59_harith_ghassanid",
+      "to": "ar4_imru_al_qays_lakhmid",
+      "type": "cognate",
+      "label": "Ghassanid-Lakhmid Arab frontier horizon (Hitti)",
+      "relation_type": "contemporary_of"
+    },
+    {
+      "from": "arm_hayk_pat",
+      "to": "bib59_ashot_i_bagratuni",
+      "type": "expansion",
+      "label": "Armenian Bagratuni royal restoration (884 CE)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib59_ashot_i_bagratuni",
+      "to": "bib59_smbat_i_armenia",
+      "type": "direct",
+      "label": "father of King Smbat I (John Katholikos)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_smbat_i_armenia",
+      "to": "bib59_gagik_i_ani",
+      "type": "expansion",
+      "label": "Bagratid royal succession to Gagik I of Ani",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib59_gagik_i_ani",
+      "to": "bib59_ruben_lewon_cilicia",
+      "type": "expansion",
+      "label": "Bagratid -> Roupenid Kingdom of Cilician Armenia",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib59_ruben_lewon_cilicia",
+      "to": "bib59_hethum_i_cilicia",
+      "type": "direct",
+      "label": "Lewon I father-in-law of King Hethum I (Smbat Sparapet)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "geor_bag_05_bagrat_i_david_i_kuropalates",
+      "to": "bib59_bagrat_iii_georgia",
+      "type": "expansion",
+      "label": "Bagrationi unification of Kartli & Abkhazia",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "got8_ostrogotha",
+      "to": "bib59_vinitharius_vandalarius",
+      "type": "expansion",
+      "label": "Amali Gothic descent in Jordanes Getica XIV",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_vinitharius_vandalarius",
+      "to": "bib59_thiudimer_ostrogoths",
+      "type": "direct",
+      "label": "Vandalarius father of King Thiudimer",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_thiudimer_ostrogoths",
+      "to": "got8_theodoric_great",
+      "type": "direct",
+      "label": "father of Theoderic the Great (Jordanes Getica LII)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib_noah",
+      "to": "bib59_sceaf_ethelwerd",
+      "type": "syncretic",
+      "label": "Ethelwerd Book III / Anglo-Saxon Ark pedigree (Sceaf born in Ark)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_sceaf_ethelwerd",
+      "to": "eur5_skjoldr",
+      "type": "expansion",
+      "label": "Sceaf -> Scyld Scefing / Skjöldr",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "eur_wal_cunedda",
+      "to": "bib59_vortigern_ambrosius",
+      "type": "cognate",
+      "label": "Sub-Roman British defense frontier (Nennius)",
+      "relation_type": "contemporary_of"
+    },
+    {
+      "from": "ber_branes_botr",
+      "to": "bib59_abd_al_mumin_almohad",
+      "type": "expansion",
+      "label": "Zenata/Kumiya Amazigh Almohad state (Ibn Khaldun Vol. 2)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "isl10_yusuf_ibn_tashfin",
+      "to": "bib59_abd_al_mumin_almohad",
+      "type": "expansion",
+      "label": "Almoravid -> Almohad Maghreb succession",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "af_sundiata",
+      "to": "bib59_mansa_uli_abubakari2",
+      "type": "direct",
+      "label": "Keita imperial heirs of Sundiata (Mansa Uli & Abubakari II)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_mansa_uli_abubakari2",
+      "to": "bib59_mansa_sulayman_mali",
+      "type": "expansion",
+      "label": "Keita imperial succession to Mansa Sulayman",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "kas8_lalitaditya",
+      "to": "bib59_jayapida_kashmir",
+      "type": "direct",
+      "label": "grandfather of King Jayapida (Kalhana Rajatarangini IV)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bur8_anawrahta",
+      "to": "bib59_kyanzittha_pagan",
+      "type": "expansion",
+      "label": "Pagan imperial succession (Harvey 1925)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib59_kyanzittha_pagan",
+      "to": "bib59_tabinshwehti_toungoo",
+      "type": "expansion",
+      "label": "Pagan -> Toungoo Burmese kingship",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib59_tabinshwehti_toungoo",
+      "to": "bur8_bayinnaung",
+      "type": "expansion",
+      "label": "predecessor & brother-in-law of Bayinnaung",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "mal_parameswara_iskandar",
+      "to": "bib59_merah_silu_pasai",
+      "type": "cognate",
+      "label": "Malacca Strait Malay-Pasai royal chronicle horizon",
+      "relation_type": "contemporary_of"
+    },
+    {
+      "from": "bib59_merah_silu_pasai",
+      "to": "sea_java_raden_wijaya",
+      "type": "cognate",
+      "label": "Samudera Pasai-Majapahit maritime diplomacy",
+      "relation_type": "contemporary_of"
+    },
+    {
+      "from": "bib59_merah_silu_pasai",
+      "to": "bib59_malik_al_zahir_pasai",
+      "type": "direct",
+      "label": "father of Sultan Malik al-Zahir (Hikayat Raja-Raja Pasai)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib_noah",
+      "to": "bib59_kumuhonua_polynesia",
+      "type": "syncretic",
+      "label": "Fornander Vol. 1: comparative Semitic/Cushite-Hawaiian Kumuhonua tradition",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib_noah",
+      "to": "bib59_nuu_polynesian_flood",
+      "type": "syncretic",
+      "label": "Fornander Vol. 1 pp. 88-96: Nu'u (Kai-a-Kahinalii Deluge) equated with Noah's Ark tradition",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_kumuhonua_polynesia",
+      "to": "bib59_nuu_polynesian_flood",
+      "type": "expansion",
+      "label": "Hawaiian Kumuhonua -> Nu'u 13-generation Flood chant",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "bib59_nuu_polynesian_flood",
+      "to": "amp_poly_kumulipo",
+      "type": "parallel",
+      "label": "Fornander Vol. 1: comparative deluge & Kumulipo / Wakea-Papa parallel",
+      "relation_type": "motif_parallel"
+    },
+    {
+      "from": "bib59_nuu_polynesian_flood",
+      "to": "amp_poly_rangi_papa",
+      "type": "parallel",
+      "label": "Pan-Polynesian Hawaiki deluge & sky-earth cosmogonic parallel",
+      "relation_type": "motif_parallel"
     },
     {
       "from": "bib_noah",

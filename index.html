@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ancient World Genealogy Atlas — Universal Biblical &amp; Noahic Lineages</title>
-  <meta name="description" content="Universal World Genealogy Atlas (v35.0 Canonical Directed Graph &amp; Biblical Gap-Bridge Compendium): Automated 125-Doc Surname + 250-Doc Biblical Research Harvesters, Spatafore-Montenegro Lineages &amp; Downloadable Reports." />
+  <meta name="description" content="Universal World Genealogy Atlas (v35.1 Canonical Directed Graph &amp; Harvest-Mined Biblical Compendium): 125-Doc Surname + 250-Doc Biblical Research Harvesters, 78 World Map Pins, 94 Migration Arcs &amp; Downloadable Reports." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -69,7 +69,7 @@
           <h1 class="text-xs sm:text-sm font-semibold leading-tight truncate">Ancient World Genealogy Atlas</h1>
           <span id="versionBadge" class="text-[10px] sm:text-[11px] px-1.5 py-0.5 rounded bg-[var(--accent)] text-[var(--muted-foreground)] font-mono shrink-0">Loading…</span>
         </div>
-        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Biblical Gap-Bridge &amp; Surname Research Compendium (v35.0) &bull; 125-Doc Surname + 250-Doc Biblical Harvesters</p>
+        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Harvest-Mined Biblical Gap-Bridge Atlas (v35.1) &bull; 125 Surname + 250 Biblical Research Docs</p>
       </div>
     </div>
 
@@ -645,8 +645,8 @@ const MAP_PINS = [
   { id:"pin_tenochtitlan", label:"Tenochtitlan (Aztec Empire)", lat:19.4, lon:-99.1, nodeId:"amp_aztec_tenochtitlan", trad:"americas_pacific", desc:"Pending Bridge: Ometeotl -> Acamapichtli -> Moctezuma I -> Moctezuma II -> Cuauhtemoc (Mod. Univ. Hist. Vol. 14)" },
   { id:"pin_cusco", label:"Cusco (Inca Empire)", lat:-13.5, lon:-71.9, nodeId:"amp_inca_manco", trad:"americas_pacific", desc:"Pending Bridge: Viracocha -> Manco Capac -> Pachacuti -> Huayna Capac -> Atahualpa -> Tupac Amaru" },
   { id:"pin_tikal", label:"Tikal & Palenque (Maya)", lat:17.2, lon:-89.6, nodeId:"amp_maya_four_men", trad:"americas_pacific", desc:"Pending Bridge: Popol Vuh Four Maize Ancestors -> Yax Ehb Xook, Pakal the Great & Lady Six Sky" },
-  { id:"pin_hawaii", label:"Hawai'i (Kumulipo Ali'i)", lat:20.8, lon:-156.3, nodeId:"amp_poly_kumulipo", trad:"americas_pacific", desc:"Pending Bridge: Wakea & Papa -> Haloa -> King Kamehameha I -> Queen Lili'uokalani" },
-  { id:"pin_aotearoa", label:"Aotearoa / Polynesia (Kupe)", lat:-41.3, lon:174.8, nodeId:"amp_poly_kupe_tonga", trad:"americas_pacific", desc:"Pending Bridge: Kupe (Aotearoa), Tu'i Tonga 'Aho'eitu & Queen Salamasina (Samoa)" },
+  { id:"pin_hawaii", label:"Hawai'i (Kumulipo & Nu'u Flood)", lat:20.8, lon:-156.3, nodeId:"bib59_nuu_polynesian_flood", trad:"americas_pacific", desc:"Fornander 1878 Vol. 1: Kumuhonua -> Nu'u (Kai-a-Kahinalii Deluge equated with Noah) -> Wakea & Papa -> Kamehameha I" },
+  { id:"pin_aotearoa", label:"Aotearoa / Polynesia (Kupe)", lat:-41.3, lon:174.8, nodeId:"amp_poly_kupe_tonga", trad:"americas_pacific", desc:"Fornander 1878 & Polynesian Voyaging: Hawaiki / Nu'u Flood parallel -> Kupe (Aotearoa), Tu'i Tonga 'Aho'eitu & Queen Salamasina" },
   { id:"pin_angkor", label:"Angkor & Ayutthaya (Khmer / Siam)", lat:13.4, lon:103.9, nodeId:"sea_khmer_jayavarman2", trad:"southeast_asia", desc:"Graduated Bridge (Wave 7): Kaundinya I (Vasishtha gotra) + Queen Soma -> Jayavarman II -> Jayavarman VII -> Sukhothai & Chakri" },
   { id:"pin_majapahit", label:"Java (Srivijaya & Majapahit)", lat:-7.5, lon:112.4, nodeId:"sea_java_raden_wijaya", trad:"southeast_asia", desc:"Graduated Bridge (Wave 7): Srivijaya (Sang Sapurba) -> Raden Wijaya -> Hayam Wuruk -> Malacca Sultan Mansur Shah" },
   { id:"pin_malacca", label:"Malacca & Singapura (Malay Annals)", lat:2.2, lon:102.2, nodeId:"mal_parameswara_iskandar", trad:"southeast_asia", desc:"Sejarah Melayu Bridge: Raja Secander (Alexander) -> Raja Suran -> Sang Nila Utama -> Parameswara -> Mansur Shah" },
@@ -658,7 +658,22 @@ const MAP_PINS = [
   { id:"pin_kongo", label:"Mbanza-Kongo (Kingdom of Kongo)", lat:-6.3, lon:14.2, nodeId:"afr_kongo_lukeni", trad:"african", desc:"Pending Bridge: Lukeni lua Nimi -> Afonso I -> Queen Nzinga Mbande (Mod. Univ. Hist. Vols. 6-7)" },
   { id:"pin_zimbabwe", label:"Great Zimbabwe & Mutapa", lat:-20.3, lon:30.9, nodeId:"afr_zimbabwe_mutota", trad:"african", desc:"Pending Bridge: Nyatsimba Mutota -> Nyanhewe Matope & Zulu Kingdom (Shaka)" },
   { id:"pin_warsaw", label:"Poland, Hungary, Bohemia & Baltics", lat:52.2, lon:21.0, nodeId:"eur_poland_mieszko", trad:"europe_norse", desc:"Bridged via Yaroslav & Capetians: Piasts, Arpads, Premyslids, Jadwiga & Jagiello (Lithuania), Habsburgs" },
-  { id:"pin_sparta", label:"Sparta (Abraham Fraternity Charter)", lat:37.1, lon:22.4, nodeId:"jos_sparta_areus_abraham", trad:"greek", desc:"1 Macc 12:21 & Josephus Ant. XII.4.10: King Areus I declares Spartans brethren from Abraham (Lycurgus & Leonidas I)" }
+  { id:"pin_sparta", label:"Sparta (Abraham Fraternity Charter)", lat:37.1, lon:22.4, nodeId:"jos_sparta_areus_abraham", trad:"greek", desc:"1 Macc 12:21 & Josephus Ant. XII.4.10: King Areus I declares Spartans brethren from Abraham (Lycurgus & Leonidas I)" },
+  // v35.0 & v35.1 Gap-Fill & 250-Doc Harvest-Mined Pins (+14)
+  { id:"pin_byblos", label:"Byblos / Gebal (Ahiram & Yehawmilk)", lat:34.1, lon:35.6, nodeId:"gap58_ahiram_byblos", trad:"levant_egypt", desc:"mod58/59 (KAI 1 & Cooke 1903): Ahiram of Byblos -> Ithobaal -> Persian-era King Yehawmilk (KAI 10) & Sidon Bodashtart" },
+  { id:"pin_moab", label:"Dhiban / Moab (Mesha Stele)", lat:31.5, lon:35.8, nodeId:"gap58_mesha_moab", trad:"levant_egypt", desc:"mod58 (2 Kings 3 & KAI 181): Moabite royal line of Lot anchored by the Dhiban Mesha Stele naming the House of David" },
+  { id:"pin_mahoza", label:"Mahoza / Babylon (Mar Zutra II Exilarchs)", lat:33.1, lon:44.5, nodeId:"gap58_mar_zutra_ii", trad:"biblical", desc:"mod58 (Seder Olam Zutta & Sherira Gaon): Zerubbabel -> Hananiah -> Mar Huna -> Mar Zutra II -> Bostanai" },
+  { id:"pin_carchemish", label:"Carchemish & Sam'al (Kuzi-Teshub / Bar-Rakib)", lat:36.8, lon:38.0, nodeId:"gap58_kuzi_teshub_carchemish", trad:"mesopotamian", desc:"mod58/59 (Luwian Seals & Cooke 1903 Zinjirli): Kuzi-Teshub after Hattusa -> Aramaean Panamuwa & Bar-Rakib of Sam'al" },
+  { id:"pin_phrygia", label:"Gordium / Phrygia (Mita of Mushki / Midas)", lat:39.6, lon:31.9, nodeId:"gap58_mita_mushki_midas", trad:"greek", desc:"mod58: Japhetic Meshech (Mushki) synchronized with King Midas / Mita in Sargon II Assyrian Annals" },
+  { id:"pin_himyar", label:"Zafar / Himyar & Kindah (Yasir Yuhan'im)", lat:14.2, lon:44.4, nodeId:"gap58_yasir_yuhanim_himyar", trad:"arabian", desc:"mod58/59 (Sabaic Musnad & Hitti): Karib'il Watar -> Yasir Yuhan'im & Shammar Yahri'sh -> Hujr of Kindah & Al-Harith V Ghassan" },
+  { id:"pin_cilicia", label:"Sis / Cilician Armenia (Ruben, Lewon & Hethum I)", lat:37.4, lon:35.8, nodeId:"bib59_ruben_lewon_cilicia", trad:"iranian", desc:"mod59 (John Katholikos & Smbat Sparapet): Bagratid Ani (Ashot I, Smbat I, Gagik I) -> Roupenid Cilicia -> King Hethum I" },
+  { id:"pin_worms", label:"Worms / Burgundy (Gundahar & Ostrogoths)", lat:49.6, lon:8.4, nodeId:"gap58_gundahar_burgundy", trad:"europe_norse", desc:"mod58/59 (Prosper, Olympiodorus & Jordanes): Gundahar of Burgundy (d. 436) & Amali Vinitharius -> Thiudimer -> Theoderic" },
+  { id:"pin_rheged", label:"Rheged / Gwynedd (Urien & Ambrosius)", lat:54.6, lon:-2.8, nodeId:"gap58_urien_rheged", trad:"europe_norse", desc:"mod58/59 (Nennius & Harleian): Coel Hen -> Urien Rheged & sub-Roman Vortigern / Ambrosius Aurelianus" },
+  { id:"pin_ghana", label:"Wagadu / Koumbi Saleh (Ghana Empire)", lat:15.8, lon:-8.0, nodeId:"gap58_tunka_manin_ghana", trad:"african", desc:"mod58/59 (al-Bakri, Ibn Khaldun & The Mali Empire): Kaya Magan Cisse -> Emperor Tunka Manin -> Mali Mansa Uli & Mansa Sulayman" },
+  { id:"pin_kano", label:"Kano (Hausa Chronicle / Muhammad Rumfa)", lat:12.0, lon:8.5, nodeId:"gap58_muhammad_rumfa_kano", trad:"african", desc:"mod58 (Kano Chronicle & al-Maghili): Bagauda -> Sarki Muhammad Rumfa (1463-1499)" },
+  { id:"pin_marrakesh", label:"Marrakesh (Almoravids & Almohad Caliphate)", lat:31.6, lon:-8.0, nodeId:"bib59_abd_al_mumin_almohad", trad:"african", desc:"mod59 (Ibn Khaldun Vol. 2): Sanhaja Yusuf ibn Tashfin -> Zenata/Kumiya Almohad Caliph Abd al-Mu'min" },
+  { id:"pin_pasai", label:"Samudera Pasai (North Sumatra / Aceh)", lat:5.1, lon:97.2, nodeId:"bib59_merah_silu_pasai", trad:"southeast_asia", desc:"mod59 (Hikayat Raja-Raja Pasai): Merah Silu / Sultan Malik al-Saleh (d. 1297) -> Sultan Malik al-Zahir" },
+  { id:"pin_singhasari", label:"Singhasari & Pagan (Ken Arok, Kertanegara & Kyanzittha)", lat:-7.9, lon:112.7, nodeId:"gap58_kertanegara_singhasari", trad:"southeast_asia", desc:"mod58/59 (Pararaton, Nagarakertagama & Harvey): Ken Arok -> Kertanegara -> Majapahit Raden Wijaya" }
 ];
 
 const MAP_ARCS = [
@@ -742,7 +757,26 @@ const MAP_ARCS = [
   { from:"pin_levant", to:"pin_sparta", type:"syncretic", label:"1 Macc 12:21 & Josephus Ant. XII.4.10: Spartan King Areus I claims descent from Abraham -> Leonidas I" },
   { from:"pin_russia", to:"pin_warsaw", type:"cognate", label:"Yaroslav the Wise Royal Marriages: Maria Dobroniega (Poland) & Anastasia of Kiev (Hungary) -> Jagiellonians" },
   { from:"pin_norse", to:"pin_warsaw", type:"cognate", label:"Sigrid/Gunhild & King Cnut the Great bridging Scandinavia, Poland & England -> Bernadotte & Glucksburg" },
-  { from:"pin_kongo", to:"pin_zimbabwe", type:"cognate", label:"Sub-Saharan Bantuphone kingdoms: Kongo, Ndongo & Great Zimbabwe / Mutapa" }
+  { from:"pin_kongo", to:"pin_zimbabwe", type:"cognate", label:"Sub-Saharan Bantuphone kingdoms: Kongo, Ndongo & Great Zimbabwe / Mutapa" },
+  // v35.0 & v35.1 Gap-Fill & Harvest-Mined Migration / Chronicle Arcs (+18)
+  { from:"pin_levant", to:"pin_byblos", type:"expansion", label:"Sidon -> Ahiram of Byblos (KAI 1) -> Ithobaal -> Yehawmilk (Cooke 1903 KAI 10) & Bodashtart" },
+  { from:"pin_levant", to:"pin_moab", type:"expansion", label:"Lot -> Mesha of Moab (KAI 181 Dhiban Mesha Stele naming House of David)" },
+  { from:"pin_levant", to:"pin_mahoza", type:"expansion", label:"Zerubbabel -> Hananiah -> Babylonian Exilarchs Mar Huna & Mar Zutra II of Mahoza" },
+  { from:"pin_levant", to:"pin_carchemish", type:"expansion", label:"Aram -> Sam'al (Panamuwa I-II & Bar-Rakib) & Neo-Hittite Carchemish (Kuzi-Teshub)" },
+  { from:"pin_armenia", to:"pin_phrygia", type:"syncretic", label:"Japhetic Meshech (Mushki) -> Mita of Mushki (King Midas) synchronized with Sargon II" },
+  { from:"pin_arabia", to:"pin_himyar", type:"expansion", label:"Karib'il Watar -> Yasir Yuhan'im & Shammar Yahri'sh -> Kindah (Hujr) & Ghassan (Al-Harith V)" },
+  { from:"pin_himyar", to:"pin_ethiopia", type:"cognate", label:"Red Sea Saba-Aksumite corridor: Zoskales -> Endubis -> Ezana -> Kaleb -> Gebre Mesqel -> Lalibela" },
+  { from:"pin_armenia", to:"pin_cilicia", type:"expansion", label:"Bagratuni Ani (Ashot I, Smbat I, Gagik I) -> Roupenid Cilician Armenia (Lewon I & Hethum I)" },
+  { from:"pin_istanbul", to:"pin_worms", type:"expansion", label:"Post-Ermanaric Amali Ostrogoths (Vinitharius -> Thiudimer -> Theoderic) & Rhine Burgundians (Gundahar)" },
+  { from:"pin_norse", to:"pin_london", type:"syncretic", label:"Ethelwerd Chronicle (Giles 1848): Noah -> Sceaf (Born in the Ark) -> Scyld -> Wessex Royal Pedigree" },
+  { from:"pin_scotland", to:"pin_rheged", type:"expansion", label:"Coel Hen -> Urien Rheged (Hen Ogledd) & Sub-Roman Britain (Vortigern & Ambrosius)" },
+  { from:"pin_maghreb", to:"pin_marrakesh", type:"expansion", label:"Ibn Khaldun Vol. 2: Sanhaja/Zenata Amazigh -> Yusuf ibn Tashfin -> Caliph Abd al-Mu'min (Almohads)" },
+  { from:"pin_marrakesh", to:"pin_ghana", type:"cognate", label:"Trans-Saharan Wagadu-Ghana corridor: Kaya Magan Cisse -> Emperor Tunka Manin (1068 CE)" },
+  { from:"pin_ghana", to:"pin_west_africa", type:"expansion", label:"Ghana -> Mali Keita Succession (Sundiata -> Mansa Uli, Abubakari II & Mansa Sulayman)" },
+  { from:"pin_west_africa", to:"pin_kano", type:"expansion", label:"Hausa Kano Chronicle: Bayajidda/Bagauda -> Sarki Muhammad Rumfa (1463-1499)" },
+  { from:"pin_burma", to:"pin_pasai", type:"cognate", label:"Harvey Burma (Anawrahta -> Kyanzittha -> Bayinnaung) & Samudera Pasai (Malik al-Saleh / al-Zahir)" },
+  { from:"pin_pasai", to:"pin_singhasari", type:"expansion", label:"Hikayat Pasai & Pararaton: Ken Arok -> Kertanegara of Singhasari -> Majapahit Raden Wijaya" },
+  { from:"pin_india", to:"pin_hawaii", type:"syncretic", label:"Fornander 1878 Vol. 1: Comparative Cushite-Indic-Polynesian Flood Memory -> Nu'u (Kai-a-Kahinalii) & Kumuhonua" }
 ];
 
 // Runtime State
@@ -2889,16 +2923,16 @@ function renderBiblicalResearchTab() {
   const pendingNodes = NODES.filter(n => !n.biblicalConnected && n.tradition !== "dna");
   const pendingAmericas = pendingNodes.filter(n => n.tradition === "americas_pacific").length;
   const pendingAfrica = pendingNodes.filter(n => n.tradition === "african").length;
-  const gapBridges = NODES.filter(n => String(n.id || "").startsWith("gap58_"));
+  const gapBridges = NODES.filter(n => String(n.id || "").startsWith("gap58_") || String(n.id || "").startsWith("bib59_"));
 
   const auditHtml = `
     <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h2 class="text-sm font-bold">🗺️ Live Atlas Gap Audit &amp; v35.0 Bridge Status</h2>
+          <h2 class="text-sm font-bold">🗺️ Live Atlas Gap Audit &amp; v35.1 Bridge Status</h2>
           <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Live topological scan across ${NODES.length.toLocaleString()} nodes &amp; ${EDGES.length.toLocaleString()} edges tracking Biblical/Noahic coverage and remaining Pending Bridge clusters.</p>
         </div>
-        <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">${gapBridges.length} New mod58 Bridges Installed</span>
+        <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">${gapBridges.length} New mod58+mod59 Bridges Installed</span>
       </div>
       <div class="grid grid-cols-2 md:grid-cols-4 gap-2 text-xs">
         <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
@@ -2910,7 +2944,7 @@ function renderBiblicalResearchTab() {
           <div class="text-base font-bold text-[var(--primary)] font-mono">${pendingNodes.length} (${pendingAmericas} Am/Pac • ${pendingAfrica} Afr)</div>
         </div>
         <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
-          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">mod58 Step-Fill Bridges</div>
+          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">mod58 + mod59 Bridges</div>
           <div class="text-base font-bold text-[var(--link)] font-mono">${gapBridges.length} Intermediate Hubs</div>
         </div>
         <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
@@ -2919,7 +2953,7 @@ function renderBiblicalResearchTab() {
         </div>
       </div>
       <div class="flex flex-wrap gap-1.5 pt-1 text-[11px]">
-        ${gapBridges.slice(0, 12).map(n =>
+        ${gapBridges.slice(0, 18).map(n =>
           `<button onclick="focusTreeOn('${n.id}')" class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] hover:text-[var(--primary)] truncate max-w-[210px]" title="${escapeHtml(n.role || n.name)}">🔗 ${escapeHtml(n.name)}</button>`
         ).join("")}
       </div>

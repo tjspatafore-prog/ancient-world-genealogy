@@ -95,6 +95,8 @@ def main():
         arc_refs = re.findall(r'from:"(pin_[^"]+)",\s*to:"(pin_[^"]+)"', js)
         bad_arcs = [(a, b) for a, b in arc_refs if a not in pin_ids or b not in pin_ids]
         assert not bad_arcs, f"Broken World Map arc pin IDs: {bad_arcs}"
+        assert len(pins) >= 78, f"Expected >= 78 World Map pins in v35.1, found {len(pins)}"
+        assert len(arc_refs) >= 94, f"Expected >= 94 World Map arcs in v35.1, found {len(arc_refs)}"
         for req_id in ("view-spatafore", "spataforeContainer", "view-research", "researchContainer", "view-bibresearch", "bibresearchContainer"):
             assert req_id in html, f"Missing v35 UI container/tab id in index.html: {req_id}"
         print(f"\nUI VERIFIED OK: JS syntax valid + all {len(pins)} World Map pins & {len(arc_refs)} arcs + Spatafore-Montenegro, Surname Research & Biblical Research tabs resolve cleanly")
@@ -265,13 +267,22 @@ def main():
         ("bib_noah", "gap58_gundahar_burgundy", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Japheth -> Mascou Confederations -> Gundahar of Burgundy (Worms)"),
         ("bib_noah", "gap58_tunka_manin_ghana", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Berbers -> Kaya Magan Cisse -> Tunka Manin (Ghana Empire)"),
         ("bib_noah", "gap58_kertanegara_singhasari", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Rishis -> Ken Arok -> Kertanegara (Singhasari -> Majapahit)"),
+        ("bib_noah", "bib59_simon_the_just", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> David -> Zadok -> Jeshua -> Onias I -> Simon the Just -> Leontopolis"),
+        ("bib_noah", "bib59_bar_rakib_samal", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Shem -> Aram -> Panamuwa -> Bar-Rakib of Sam'al (Zinjirli)"),
+        ("bib_noah", "bib59_gebre_mesqel_aksum", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Solomon/Sheba -> Zoskales -> Endubis -> Ezana -> Kaleb -> Gebre Mesqel"),
+        ("bib_noah", "bib59_hethum_i_cilicia", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Japheth -> Hayk -> Bagratuni Ani -> Ruben & Lewon I -> Hethum I of Cilicia"),
+        ("bib_noah", "bib59_thiudimer_ostrogoths", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Magog -> Goths -> Ostrogotha -> Vinitharius -> Thiudimer -> Theoderic"),
+        ("bib_noah", "bib59_abd_al_mumin_almohad", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Ham -> Canaan -> Berbers -> Ibn Tashfin -> Caliph Abd al-Mu'min (Almohads)"),
+        ("bib_noah", "bib59_mansa_sulayman_mali", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Berbers -> Ghana -> Sundiata -> Mansa Uli & Abubakari II -> Mansa Sulayman"),
+        ("bib_noah", "bib59_malik_al_zahir_pasai", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Malay Annals -> Merah Silu / Malik al-Saleh -> Malik al-Zahir of Samudera Pasai"),
+        ("bib_noah", "amp_poly_kumulipo", {"direct", "expansion", "cognate", "syncretic", "parallel"}, "Noah -> Nu'u (Fornander Polynesian Flood) -> Wakea & Papa (Kumulipo Parallel)"),
     ]
 
     print("\nSample Cross-Tradition Ancestry Paths:")
     for s, t, allowed, title in tests:
         path = find_path(nodes_by_id, edges, s, t, allowed)
-        if t.startswith("gap58_"):
-            assert path, f"Missing expected v35 gap-fill path {s} -> {t}"
+        if t.startswith("gap58_") or t.startswith("bib59_") or t == "amp_poly_kumulipo":
+            assert path, f"Missing expected v35 gap-fill/harvest-mined path {s} -> {t}"
         print(f"\n[{title}]")
         if not path:
             print("  No path found under selected link types.")
@@ -435,10 +446,15 @@ def main():
         assert "gap58_tunka_manin_ghana" not in {p["id"] for p in rec_by_id["af_sundiata"]["parents"]}, "Tunka Manin leaked into Sundiata parents!"
         assert "gap58_tunka_manin_ghana" in {p["id"] for p in rec_by_id["af_sundiata"]["predecessors"]}, "Tunka Manin missing from Sundiata predecessors!"
 
+        # v35.1 Harvest-Mined mod59 Isolation Assertions
+        assert "bib59_tabinshwehti_toungoo" not in {p["id"] for p in rec_by_id["bur8_bayinnaung"]["parents"]}, "Tabinshwehti leaked into Bayinnaung parents!"
+        assert "bib59_tabinshwehti_toungoo" in {p["id"] for p in rec_by_id["bur8_bayinnaung"]["predecessors"]}, "Tabinshwehti missing from Bayinnaung predecessors!"
+        assert "bib59_merah_silu_pasai" not in {p["id"] for p in rec_by_id["sea_java_raden_wijaya"]["parents"]}, "Merah Silu leaked into Raden Wijaya parents!"
+
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
             f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}), "
-            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.0 REGRESSION SUITE OK"
+            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.1 REGRESSION SUITE OK"
         )
 
 
