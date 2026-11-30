@@ -1,32 +1,32 @@
-# Ancient World Genealogy Atlas — Canonical Directed Graph & Five-Surname Research Compendium (v34.1) — Exhaustive Biblical Lineage Compendium (AI-Parsed Edition)
+# Ancient World Genealogy Atlas — Canonical Directed Graph & Biblical Gap-Bridge Compendium (v35.0) — Exhaustive Biblical Lineage Compendium (AI-Parsed Edition)
 
-- **Version:** 34.1.0
+- **Version:** 35.0.0
 - **Generated:** 2026-11-29
 - **Scope:** Every deduplicated individual, dynasty cluster, and source reference connected to `bib_adam` (Adam & Eve)
-- **Total Biblically Connected Records:** 4,386 (`person`: 3,818, `dynasty_cluster`: 531, `source_meta`: 37)
-- **Major Landmarks:** 844
-- **Total Verified Edges:** 5,543 (parent_of: 4,406, successor_of: 530, spouse_of: 257, contemporary_of: 216, foe_or_ally_of: 115, motif_parallel: 19)
+- **Total Biblically Connected Records:** 4,409 (`person`: 3,841, `dynasty_cluster`: 531, `source_meta`: 37)
+- **Major Landmarks:** 854
+- **Total Verified Edges:** 5,582 (parent_of: 4,419, successor_of: 551, spouse_of: 257, contemporary_of: 221, foe_or_ally_of: 115, motif_parallel: 19)
 - **Pending Bridge Appendix (Excluded from Main Chapters):** 110 non-DNA pre-Columbian Americas/Polynesia & unbridged global records (americas_pacific: 80, african: 30)
 
 ## Tradition Directory
 
-1. **Celtic, Norse, Slavic & European** (`europe_norse`, Northern, Eastern & Western Europe) — 704 records
-2. **African, Berber, Sudan & Ethiopian** (`african`, North Africa / Nubia / Ethiopia) — 170 records
-3. **Egyptian & Canaanite-Phoenician** (`levant_egypt`, Nile / Eastern Mediterranean) — 237 records
-4. **Greek & Mediterranean** (`greek`, Aegean / Anatolia / Italy) — 473 records
-5. **Biblical & Extra-Biblical** (`biblical`, Levant / Ancient Near East) — 1,136 records
-6. **Arabian (Adnanite & Qahtanite)** (`arabian`, Arabian Peninsula) — 207 records
-7. **Mesopotamian (Sumer / Akkad)** (`mesopotamian`, Mesopotamia) — 345 records
+1. **Celtic, Norse, Slavic & European** (`europe_norse`, Northern, Eastern & Western Europe) — 712 records
+2. **African, Berber, Sudan & Ethiopian** (`african`, North Africa / Nubia / Ethiopia) — 173 records
+3. **Egyptian & Canaanite-Phoenician** (`levant_egypt`, Nile / Eastern Mediterranean) — 240 records
+4. **Greek & Mediterranean** (`greek`, Aegean / Anatolia / Italy) — 474 records
+5. **Biblical & Extra-Biblical** (`biblical`, Levant / Ancient Near East) — 1,139 records
+6. **Arabian (Adnanite & Qahtanite)** (`arabian`, Arabian Peninsula) — 209 records
+7. **Mesopotamian (Sumer / Akkad)** (`mesopotamian`, Mesopotamia) — 346 records
 8. **Iranian, Armenian & Caucasian** (`iranian`, Iran / Caucasus / Central Asia) — 279 records
 9. **India, Kashmir, Ceylon, Burma & Tibet** (`vedic`, South Asia & Himalayas) — 366 records
 10. **Eurasian Steppe / Turkic** (`steppe`, Inner Asia / Eurasian Steppe) — 134 records
 11. **Ancient Chinese (Sinitic)** (`chinese`, East Asia / Yellow River) — 188 records
 12. **Ancient Japanese & Korean** (`japan_korea`, East Asia / Archipelago) — 85 records
-13. **Southeast Asia (Khmer, Siam, Java & Dai Viet)** (`southeast_asia`, Mainland & Maritime SE Asia) — 62 records
+13. **Southeast Asia (Khmer, Siam, Java & Dai Viet)** (`southeast_asia`, Mainland & Maritime SE Asia) — 64 records
 
 ---
 
-## 1. Celtic, Norse, Slavic & European (`europe_norse` | Northern, Eastern & Western Europe | 704 records)
+## 1. Celtic, Norse, Slavic & European (`europe_norse` | Northern, Eastern & Western Europe | 712 records)
 
 ### [eur_ymir_borr] Ymir & Auðumbla → Búri → Borr & Bestla
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -91,6 +91,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus')
 - **Parents (1):** Japheth (Yefet) & Adataneses [bib_japheth] (syncretic/parent_of: Russian Primary Chronicle (1113) explicitly traces Slavic peoples to Japheth)
 - **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** Piast the Wheelwright & Siemowit [gap58_piast_wheelwright] (expansion/successor_of: Lechitic Gniezno succession)
 - **Archetypal / Motif Parallels (1):** Slavs (Norici) & Rus' — Lot of Japheth [rus_japheth_slavs] (cognate/motif_parallel: Parallel Slavic ethnonym tradition linking Japheth's Slavic lot with Lech, Czech & Rus)
 - **Primary Sources:** Russian Primary Chronicle (1113); Chronicle of Greater Poland
 - **Notes:** The Slavic tripartite origin legend traces Poland (Lech), Bohemia/Czechia (Czech), and Rus' (Rus) to three brothers; the Russian Primary Chronicle explicitly assigns all Slavic peoples to Japheth's portion of Earth!
@@ -1082,6 +1083,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin)
 - **Parents (4):** Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones [eur_tuisto_mannus] (expansion/parent_of: Tacitus Germania & Mascou 1737: Ancient Germanic nations descending from Tuisto & Mannus) | Ashkenaz = Tuisco / Tuisto (1st King of Germany) [eur_ashkenaz_tuisco] (expansion/parent_of: Chronicle identification of Tuisto/Ashkenaz with the founding ancestors of the Germans (Mascou)) | Gomer / Samothes (Progenitor of Gauls / Celts / Cimbri) [eur_gomer_samothes_gaul] (syncretic/parent_of: Mascou notes Cimbri & Celtic-Germanic antiquity linked to Gomerites) | Goths / Scythians (Berig → Filimer) — Race of Magog [goth_magog_berig] (cognate/parent_of: East Germanic Gothic peoples documented alongside Vandals, Lombards & Franks in Mascou)
 - **Offspring (2):** Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) [eur_merovingian_carolingian] (expansion/parent_of: Salian & Ripuarian Franks establish Merovingian & Carolingian France/Germany) | Kingdom of Burgundy: King Gonderic → King Gundobad (Burgundian Law) → King Sigismund [bur_gonderic_gundobad] (expansion/parent_of: Mascou & Mod. Univ. Hist. Vol. 14: Germanic Burgundians -> Gonderic -> Gundobad -> Sigismund)
+- **Dynastic / Office Successors (1):** Gundahar of Burgundy (Gunther) [gap58_gundahar_burgundy] (expansion/successor_of: Rhine Burgundian kingship)
 - **Primary Sources:** John Jacob Mascou History of the Ancient Germans (1737); Tacitus Germania
 - **Notes:** Mascou traces the major Germanic confederations from Tacitus's Tuisto and Mannus (linked in universal chronologies to Ashkenaz/Gomer) through the Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric), and Lombards (Alboin).
 
@@ -1140,6 +1142,19 @@
 - **Primary Sources:** Venerable Bede, Ecclesiastical History of the English Nation (1723); Aylett Sammes, Antiquities of Ancient Britain
 - **Notes:** Installed Edwin on the Northumbrian throne at the River Idle; widely linked with Sutton Hoo Ship Burial.
 
+### [gap58_gundahar_burgundy] Gundahar of Burgundy (Gunther)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** d. 436 CE | **Generation Tier:** 18 | **Major Landmark:** Yes | **Steps From Adam:** 13
+- **Role / Title:** King of the Rhine Burgundians (Worms); Prototype of Nibelungen Gunther
+- **Alt / Cognate Names:** Gundicar; Gunther of Worms
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Gundahar of Burgundy (Gunther)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) [ger_mascou_confederations] (expansion/successor_of: Rhine Burgundian kingship)
+- **Dynastic / Office Successors (1):** King Gundobad of Burgundy (Lex Burgundionum, r. 473 - 516 CE) [ger14_gundobad_burgundy] (expansion/successor_of: Burgundian royal succession)
+- **Primary Sources:** Prosper of Aquitaine; Olympiodorus; Lex Burgundionum
+- **Notes:** Historical Rhine Burgundian ruler bridging late Roman foederati confederations to Gundobad of Lyon.
+
 ### [cel13_bridei_mac_maelchon] King Bridei I (Brude mac Maelchon) of the Picts
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** r. c. 554 - 584 CE | **Generation Tier:** 18 | **Major Landmark:** Yes | **Steps From Adam:** 13
@@ -1195,10 +1210,23 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Brutus of Troy → Locrinus (England), Camber (Wales) & Albanactus (Scotland) -> Cunedda Wledig (Founder of Gwynedd) → Maelgwn Gwynedd → Cadwallon ap Cadfan → King Cadwaladr -> King Coel Hen ('Old King Cole') of the Hen Ogledd
 - **Parents (2):** King Arthur of Britain (+ Queen Guinevere, Geoffrey of Monmouth IX–XI) [eur5_king_arthur] (expansion/parent_of: Northern Brythonic Hen Ogledd Stem) | Cunedda Wledig (Founder of Gwynedd) → Maelgwn Gwynedd → Cadwallon ap Cadfan → King Cadwaladr [eur_wal_cunedda] (direct/parent_of: Coel Hen Maternal Grandfather / Hen Ogledd Kinship)
-- **Offspring (2):** King Urien Rheged & Owain mab Urien [cel13_urien_rheged] (direct/parent_of: Coeling Royal Descent (Rheged)) | Aneirin & King Mynyddog Mwynfawr of Gododdin [cel13_aneirin_gododdin] (expansion/parent_of: Gododdin Hen Ogledd Chronicle)
+- **Offspring (3):** King Urien Rheged & Owain mab Urien [cel13_urien_rheged] (direct/parent_of: Coeling Royal Descent (Rheged)) | Aneirin & King Mynyddog Mwynfawr of Gododdin [cel13_aneirin_gododdin] (expansion/parent_of: Gododdin Hen Ogledd Chronicle) | Urien Rheged (King of Hen Ogledd) [gap58_urien_rheged] (expansion/parent_of: Coeling / Rheged royal descent)
 - **Allies, Rivals & Contemporaries (1):** Llywarch Hen (Cousin of Urien & Poet of Powys) [cel13_llywarch_hen_powys] (direct/contemporary_of: Cousin of Urien Rheged (Coeling))
 - **Primary Sources:** W.F. Skene, The Four Ancient Books of Wales Vol. 1; Brut y Tywysogion (Chronicle of the Princes)
 - **Notes:** Root patriarch of the Coeling dynasties of Rheged, Elmet, Ebrauc, and Gododdin across Skene's Four Ancient Books of Wales.
+
+### [gap58_athanaric_visigoths] Athanaric (Judge of the Thervingi Goths)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** d. 381 CE | **Generation Tier:** 18 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Gothic Iudex Who Signed the Danube Treaty with Valens & Died in Constantinople
+- **Alt / Cognate Names:** Athanaricus
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Magog -> Goths / Scythians (Berig → Filimer) — Race of Magog -> Gapt (Gaut) → Amal (Amali) → Hermanaric → Theoderic the Great (Ostrogoths) & Alaric I (Visigoths) -> King Ostrogotha → Kniva (Early Gothic Monarchs of Scythia & Moesia) -> King Ermanaric the Great (Oium Gothic Empire on Dnieper & Black Sea, d. 376 CE) -> Athanaric (Judge of the Thervingi Goths)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** King Ermanaric the Great (Oium Gothic Empire on Dnieper & Black Sea, d. 376 CE) [got8_ermanaric] (expansion/successor_of: Gothic leadership continuity)
+- **Allies, Rivals & Contemporaries (1):** Gothic Kings Cniva (250 CE) & Fritigern (Adrianople 378 CE) [ger14_kniva_fritigern_goths] (syncretic/contemporary_of: Thervingi Danube crossing synchronism)
+- **Primary Sources:** Ammianus Marcellinus; Jordanes (Getica); Zosimus
+- **Notes:** Direct Gothic chronological bridge between Ermanaric's Pontic realm and Fritigern's Balkan crossing.
 
 ### [eur_irl_keating_saorchlanna] Keating's 12 Noble Tribes of the Gaels (Saorchlanna, Foras Feasa ar Eirinn): Leath Cuinn (Dal gCuinn, Dal Riada, Ui Neill) & Leath Mogha (Eber Finn → Eoghan Mor, Cormac Cas, Ceallachan of Cashel)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1323,9 +1351,21 @@
 - **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Brutus of Troy → Locrinus (England), Camber (Wales) & Albanactus (Scotland) -> Cunedda Wledig (Founder of Gwynedd) → Maelgwn Gwynedd → Cadwallon ap Cadfan → King Cadwaladr -> King Coel Hen ('Old King Cole') of the Hen Ogledd -> Llywarch Hen (Cousin of Urien & Poet of Powys)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** King Coel Hen ('Old King Cole') of the Hen Ogledd [cel13_coel_hen] (direct/contemporary_of: Cousin of Urien Rheged (Coeling))
+- **Allies, Rivals & Contemporaries (2):** King Coel Hen ('Old King Cole') of the Hen Ogledd [cel13_coel_hen] (direct/contemporary_of: Cousin of Urien Rheged (Coeling)) | Urien Rheged (King of Hen Ogledd) [gap58_urien_rheged] (cognate/contemporary_of: Hen Ogledd cousin / Coeling houses)
 - **Primary Sources:** W.F. Skene, The Four Ancient Books of Wales Vol. 1; Brut y Tywysogion (Chronicle of the Princes)
 - **Notes:** Grandson of Meirchion Gul whose surviving englynion mourn his twenty-four sons on the Welsh border.
+
+### [gap58_urien_rheged] Urien Rheged (King of Hen Ogledd)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 550–590 CE | **Generation Tier:** 18 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Brythonic Northern British King Celebrated by Taliesin
+- **Alt / Cognate Names:** Urbgen of Rheged
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Brutus of Troy → Locrinus (England), Camber (Wales) & Albanactus (Scotland) -> Cunedda Wledig (Founder of Gwynedd) → Maelgwn Gwynedd → Cadwallon ap Cadfan → King Cadwaladr -> King Coel Hen ('Old King Cole') of the Hen Ogledd -> Urien Rheged (King of Hen Ogledd)
+- **Parents (1):** King Coel Hen ('Old King Cole') of the Hen Ogledd [cel13_coel_hen] (expansion/parent_of: Coeling / Rheged royal descent)
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (2):** Llywarch Hen (Cousin of Urien & Poet of Powys) [cel13_llywarch_hen_powys] (cognate/contemporary_of: Hen Ogledd cousin / Coeling houses) | King Rhydderch Hael of Alt Clut (Strathclyde) [cel13_riderch_hael_strathclyde] (syncretic/contemporary_of: Northern Brythonic alliance (Arfderydd))
+- **Primary Sources:** Historia Brittonum (Nennius); Book of Taliesin; Harleian Genealogies
+- **Notes:** North British Cumbric/Hen Ogledd sovereign bridging Coel Hen to Llywarch Hen and Strathclyde.
 
 ### [ger14_cassivellaunus_britain] King Cassivellaunus of the Catuvellauni (Britain 54 BCE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1360,7 +1400,7 @@
 - **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Assaracus → Capys → Anchises → Aeneas (+ Lavinia) -> Brutus of Troy → Locrinus (England), Camber (Wales) & Albanactus (Scotland) -> Cunedda Wledig (Founder of Gwynedd) → Maelgwn Gwynedd → Cadwallon ap Cadfan → King Cadwaladr -> King Coel Hen ('Old King Cole') of the Hen Ogledd -> King Urien Rheged & Owain mab Urien -> King Rhydderch Hael of Alt Clut (Strathclyde)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** King Urien Rheged & Owain mab Urien [cel13_urien_rheged] (expansion/foe_or_ally_of: Strathclyde-Rheged Coalition)
+- **Allies, Rivals & Contemporaries (2):** King Urien Rheged & Owain mab Urien [cel13_urien_rheged] (expansion/foe_or_ally_of: Strathclyde-Rheged Coalition) | Urien Rheged (King of Hen Ogledd) [gap58_urien_rheged] (syncretic/contemporary_of: Northern Brythonic alliance (Arfderydd))
 - **Primary Sources:** W.F. Skene, The Four Ancient Books of Wales Vol. 1; Brut y Tywysogion (Chronicle of the Princes); W.F. Skene, Chronicles of the Picts and Scots
 - **Notes:** Descendant of Dyfnwal Hen and contemporary of St. Kentigern (Mungo) and Urien Rheged.
 
@@ -1545,6 +1585,18 @@
 - **Primary Sources:** Bede HE I.15; Anglo-Saxon Chronicle
 - **Notes:** Jutish commander tracing pedigree to Woden.
 
+### [gap58_piast_wheelwright] Piast the Wheelwright & Siemowit
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 9th c. CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 12
+- **Role / Title:** Founding Patriarch of the Polish Piast Dynasty at Gniezno
+- **Alt / Cognate Names:** Piast Kołodziej; Siemowit
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (2):** Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid [eur_poland_mieszko] (direct/parent_of: Piast dynastic ancestor) | Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) [eur6_mieszko1] (direct/parent_of: Piast dynastic ancestor)
+- **Dynastic / Office Predecessors (1):** Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') [eur_slavic_brothers] (expansion/successor_of: Lechitic Gniezno succession)
+- **Primary Sources:** Gallus Anonymus (Gesta Principum Polonorum); Chronica Polonorum
+- **Notes:** Bridges Lech/Slavic foundational legend directly to Mieszko I's historical Christian Polish kingdom.
+
 ### [goth_amali_theoderic] Gapt (Gaut) → Amal (Amali) → Hermanaric → Theoderic the Great (Ostrogoths) & Alaric I (Visigoths)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1st–6th c. CE (Jordanes Getica XIII-LX) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 13
@@ -1570,6 +1622,18 @@
 - **Primary Sources:** Anderson 1732 Table 216; Betham 1795 Tab. CXVI
 - **Notes:** Clovis I unified the Franks (481-511). Carolingian Mayor of the Palace Charles Martel (Battle of Tours, 732) -> Pepin the Short -> Charlemagne (crowned Emperor 800 CE) -> Louis the Pious -> Treaty of Verdun (Lothair, Louis the German, Charles the Bald). Chroniclers (Fredegar/Anderson) linked early Franks back to Trojan exiles (Francus)!
 
+### [eur_poland_mieszko] Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 9th–11th c. CE (Gallus Anonymus; Mod. Univ. Hist. Vol. 12) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 13
+- **Role / Title:** Graduated Founders of Christian Poland (Kiev & Nordic Royal Marriages)
+- **Alt / Cognate Names:** Mieszko I; Boleslaw I the Brave
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid
+- **Parents (1):** Piast the Wheelwright & Siemowit [gap58_piast_wheelwright] (direct/parent_of: Piast dynastic ancestor)
+- **Offspring (3):** Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) [eur42_gorm_bluetooth_cnut] (direct/parent_of: Mieszko I's daughter Gunhild/Sigrid + Sweyn Forkbeard -> King Cnut the Great (+ Emma of Normandy)!) | Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman [eur42_casimir1_poland] (direct/parent_of: Mieszko I -> Boleslaw I -> Mieszko II -> Casimir I (+ Maria Dobroniega)) | Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) [eur6_mieszko1] (direct/parent_of: Polish Piast Succession)
+- **Spouses / Consorts (1):** Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary [rus_yaroslav_wise] (cognate/spouse_of: Yaroslav's sister Maria Dobroniega marries Casimir I (Piast) & Boleslaw I marries into Kiev)
+- **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
+- **Notes:** Mieszko I's daughter wed Eric the Victorious of Sweden & Sweyn Forkbeard of Denmark (birthing Cnut the Great!); his son Mieszko II fathered Casimir I (+ Maria Dobroniega of Kiev, sister of Yaroslav the Wise!) — graduating Poland cleanly into Biblically Connected!
+
 ### [esp_visigoths_reccared_roderick] Visigothic Kingdom of Spain (Mariana 1699): Ataulf → Leovigild → King Reccared I (589 CE) → King Roderick (711 CE)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 415–711 CE (Mariana 1699) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 13
@@ -1582,6 +1646,17 @@
 - **Allies, Rivals & Contemporaries (1):** Futuh Misr (Ibn 'Abd al-Hakam): 'Amr ibn al-'As (Egypt), Uqba ibn Nafi (Maghreb) & Tariq ibn Ziyad (Al-Andalus, 711 CE) [hak_futuh_misr_andalus] (cognate/foe_or_ally_of: 711 CE conquest of Visigothic Spain recorded by both Ibn 'Abd al-Hakam & Mariana)
 - **Primary Sources:** Juan de Mariana The General History of Spain (1699)
 - **Notes:** Traces Visigothic Hispania from Alaric's successor Ataulf and Toledo unifier Leovigild to King Reccared I (589 CE) and last Visigothic king Roderick (711 CE).
+
+### [eur6_mieszko1] Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 930–992 CE (Gallus Anonymus) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 13
+- **Role / Title:** Founder of Christian Polish State
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966)
+- **Parents (2):** Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid [eur_poland_mieszko] (direct/parent_of: Polish Piast Succession) | Piast the Wheelwright & Siemowit [gap58_piast_wheelwright] (direct/parent_of: Piast dynastic ancestor)
+- **Offspring (2):** King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King) [eur6_boleslaw1_brave] (direct/parent_of: Polish Piast Succession) | Princess Gunhild / Świętosława of Poland (Daughter of Mieszko I; Mother of Cnut the Great) [eur6_gunhild_sigrid] (direct/parent_of: Mieszko I -> daughter Gunhild/Świętosława)
+- **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
+- **Notes:** Father of Boleslaw I & Gunhild/Sigríðr.
 
 ### [eur6_st_wenceslas1] Duke St. Wenceslas I of Bohemia (Přemyslid Martyr, r. 921–935 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1649,6 +1724,17 @@
 - **Primary Sources:** Venerable Bede, Ecclesiastical History of the English Nation (1723); Aylett Sammes, Antiquities of Ancient Britain; W.F. Skene, The Four Ancient Books of Wales Vol. 1; Brut y Tywysogion (Chronicle of the Princes)
 - **Notes:** Allied with Edward the Elder to fortify Mercian burhs and conquer the Five Boroughs from the Danelaw.
 
+### [eur42_gorm_bluetooth_cnut] Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 936–1035 CE (Heimskringla; Anglo-Saxon Chronicle) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 14
+- **Role / Title:** Jelling North Sea Empire (Denmark, England, Norway & Poland Union)
+- **Alt / Cognate Names:** Harald Bluetooth; King Cnut the Great; Emma of Normandy
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!)
+- **Parents (2):** Yngvi-Freyr (Ynglings → Harald Fairhair) & Skjöldr (Scyld → Beowulf) [eur_ynglings_skjoldungs] (expansion/parent_of: Skjoldung / Jelling dynasty of Denmark) | Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid [eur_poland_mieszko] (direct/parent_of: Mieszko I's daughter Gunhild/Sigrid + Sweyn Forkbeard -> King Cnut the Great (+ Emma of Normandy)!)
+- **Offspring (2):** King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397) [eur42_valdemar_margaret] (direct/parent_of: Sweyn II Estridsen -> Valdemar I -> Queen Margaret I (Kalmar Union, 1397)) | King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) [eur6_gorm_old] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
+- **Primary Sources:** Anglo-Saxon Chronicle; Heimskringla; Adam of Bremen
+- **Notes:** Sweyn Forkbeard wed Gunhild/Sigrid (Piast Poland / Sweden), fathering King Cnut the Great of England, Denmark & Norway (+ Emma of Normandy -> Harthacnut & Gunhilda -> Emperor Henry III; sister Estrid -> Sweyn II Estridsen)!
+
 ### [got8_alaric1] King Alaric I of the Visigoths (Balti Dynasty; Sack of Rome 410 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** c. 370–410 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 14
@@ -1702,7 +1788,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Gomer -> Togarmah -> Ongal (Onogurs / Hungarians) -> Chieftain Álmos (Father of Árpád, c. 820–895 CE)
 - **Parents (2):** Almos → Grand Prince Arpad (895) → St. Stephen I (1000) & Andrew I (+ Anastasia of Kiev!) [eur42_almos_arpad_stephen] (direct/parent_of: Hungarian Árpád & Anjou Succession) | Ongal (Onogurs / Hungarians) [jas_tog_ongal] (syncretic/parent_of: Hungarian Chronicle (Kézai / Book of Jasher): Onogurs (Ongal) -> Grand Prince Álmos of Hungary)
-- **Offspring (1):** Grand Prince Árpád of Hungary (r. c. 895–907 CE; Conquest of Carpathian Basin) [eur6_arpad] (direct/parent_of: Hungarian Árpád & Anjou Succession)
+- **Offspring (2):** Grand Prince Árpád of Hungary (r. c. 895–907 CE; Conquest of Carpathian Basin) [eur6_arpad] (direct/parent_of: Hungarian Árpád & Anjou Succession) | Grand Prince Géza of Hungary [gap58_geza_of_hungary] (direct/parent_of: great-grandfather of Grand Prince Geza)
 - **Primary Sources:** Hungarian Illuminated Chronicle; Modern Universal History
 - **Notes:** Led Magyars westward.
 
@@ -1731,6 +1817,17 @@
 - **Primary Sources:** Paul the Deacon History of the Langobards Books I–IV
 - **Notes:** Alboin led the Lombards into Northern Italy (Lombardy, 568 CE); Bavarian princess Queen Theodelinda (correspondent of Pope Gregory I) bridged the Catholic orthodoxy under Authari & Agilulf.
 
+### [eur6_boleslaw1_brave] King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 967–1025 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** First Crowned King of Poland
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) -> King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King)
+- **Parents (1):** Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) [eur6_mieszko1] (direct/parent_of: Polish Piast Succession)
+- **Offspring (1):** King Mieszko II Lambert of Poland (r. 1025–1034) [eur6_mieszko2] (direct/parent_of: Polish Piast Succession)
+- **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
+- **Notes:** Father of Mieszko II.
+
 ### [mon_eng_edward_elder] King Edward the Elder (899–924 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 899–924 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 14
@@ -1741,6 +1838,19 @@
 - **Offspring (1):** King Athelstan (1st King of All England, 924–939) [mon_eng_athelstan] (direct/parent_of: William Howell 1685, Strutt 1779: succession)
 - **Primary Sources:** William Howell 1685; Strutt 1779
 - **Notes:** King Edward the Elder (899–924 CE) (William Howell 1685, Strutt 1779).
+
+### [ger14_gundobad_burgundy] King Gundobad of Burgundy (Lex Burgundionum, r. 473 - 516 CE)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 452 - 516 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** Burgundian Lawgiver King & Uncle of Queen Clotilde
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Gundahar of Burgundy (Gunther) -> King Gundobad of Burgundy (Lex Burgundionum, r. 473 - 516 CE)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Gundahar of Burgundy (Gunther) [gap58_gundahar_burgundy] (expansion/successor_of: Burgundian royal succession)
+- **Allies, Rivals & Contemporaries (1):** King Clovis I of the Franks (481–511 CE) [mon_fra_clovis1] (direct/contemporary_of: Uncle of Queen Clotilde)
+- **Primary Sources:** John Jacob Mascou, The History of the Ancient Germans (1737)
+- **Notes:** Codified the Lex Gundobada (Loi Gombette); niece Clotilde married Clovis I, founding Christian Francia.
 
 ### [cel13_oengus1_picts] King Oengus I mac Fergusa (Onuist) of the Picts
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1775,6 +1885,18 @@
 - **Offspring (1):** House of Vermandois (Pepin → Herbert I–IV → Adelaide & Hugh the Great) [sp57_vermand_herbertines] (direct/parent_of: Pepin of Italy -> Bernard -> Herbert I–IV -> Adelaide of Vermandois)
 - **Primary Sources:** Einhard; Annales Regni Francorum
 - **Notes:** Louis the Pious (Emperor -> Lothair I, Louis the German, Charles the Bald + Judith/Gisela -> Alfred the Great's stepmother Judith of Flanders!).
+
+### [eur6_gunhild_sigrid] Princess Gunhild / Świętosława of Poland (Daughter of Mieszko I; Mother of Cnut the Great)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 10th–11th c. CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** Queen of Sweden & Denmark
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) -> Princess Gunhild / Świętosława of Poland (Daughter of Mieszko I; Mother of Cnut the Great)
+- **Parents (1):** Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) [eur6_mieszko1] (direct/parent_of: Mieszko I -> daughter Gunhild/Świętosława)
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014) [eur6_sweyn_forkbeard] (direct/spouse_of: Marriage of Gunhild & Sweyn Forkbeard -> Cnut the Great)
+- **Primary Sources:** Adam of Bremen; Sagas
+- **Notes:** Daughter of Mieszko I who wed Eric the Victorious of Sweden and Sweyn Forkbeard of Denmark.
 
 ### [mer8_brunhilda_visigoth] Queen Brunhilda of Austrasia (Visigothic Princess; Rival of Fredegund, d. 613 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1823,6 +1945,18 @@
 - **Allies, Rivals & Contemporaries (2):** Duke Widukind of Saxony (Contender Against Charlemagne) [ger14_widukind_saxony] (expansion/foe_or_ally_of: Saxon Settlement & Baptism (785 CE)) | Duke Tassilo III of Bavaria (Agilolfing Dynasty) [ger14_tassilo3_bavaria] (expansion/contemporary_of: Cousin / Agilolfing Bavarian Integration)
 - **Primary Sources:** Mézeray 1683; Modern Universal History Vol. 9
 - **Notes:** Emperor Charlemagne (768–814 CE) (Mézeray 1683, Modern Universal History Vol. 9).
+
+### [gap58_geza_of_hungary] Grand Prince Géza of Hungary
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 940–997 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Grand Prince of the Magyars; Father of King St. Stephen I
+- **Alt / Cognate Names:** Géza Árpád; Deuso
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Gomer -> Togarmah -> Ongal (Onogurs / Hungarians) -> Chieftain Álmos (Father of Árpád, c. 820–895 CE) -> Grand Prince Géza of Hungary
+- **Parents (1):** Chieftain Álmos (Father of Árpád, c. 820–895 CE) [eur6_almos] (direct/parent_of: great-grandfather of Grand Prince Geza)
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Almos → Grand Prince Arpad (895) → St. Stephen I (1000) & Andrew I (+ Anastasia of Kiev!) [eur42_almos_arpad_stephen] (expansion/successor_of: Arpadian succession to Geza)
+- **Primary Sources:** Anonymus (Gesta Hungarorum); Simon of Kéza; Thietmar of Merseburg
+- **Notes:** Bridges Álmos & Árpád's conquest-era steppe federation directly to the Christian Kingdom of Hungary.
 
 ### [eur6_arpad] Grand Prince Árpád of Hungary (r. c. 895–907 CE; Conquest of Carpathian Basin)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1888,8 +2022,20 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Magog -> Goths / Scythians (Berig → Filimer) — Race of Magog -> Gapt (Gaut) → Amal (Amali) → Hermanaric → Theoderic the Great (Ostrogoths) & Alaric I (Visigoths) -> King Ostrogotha → Kniva (Early Gothic Monarchs of Scythia & Moesia) -> King Ermanaric the Great (Oium Gothic Empire on Dnieper & Black Sea, d. 376 CE)
 - **Parents (1):** King Ostrogotha → Kniva (Early Gothic Monarchs of Scythia & Moesia) [got8_ostrogotha] (direct/parent_of: Jordanes Getica, Modern Universal History Vol. 8: succession)
 - **Offspring (1):** King Valamir & King Theodemir (+ Ereleuva; Parents of Theoderic) [got8_valamir_theodemir] (direct/parent_of: Jordanes Getica, Modern Universal History Vol. 8: succession)
+- **Dynastic / Office Successors (1):** Athanaric (Judge of the Thervingi Goths) [gap58_athanaric_visigoths] (expansion/successor_of: Gothic leadership continuity)
 - **Primary Sources:** Jordanes Getica; Modern Universal History Vol. 8
 - **Notes:** Chronicle succession in Jordanes Getica, Modern Universal History Vol. 8.
+
+### [eur6_gorm_old] King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** d. c. 958 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Founder of Danish Jelling Dynasty
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones)
+- **Parents (1):** Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) [eur42_gorm_bluetooth_cnut] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
+- **Offspring (1):** King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer) [eur6_harald_bluetooth] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
+- **Primary Sources:** Heimskringla; European Royal Genealogies
+- **Notes:** Father of Harald Bluetooth.
 
 ### [mon_fra_pepin_short] King Pepin the Short (751–768 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -1934,7 +2080,7 @@
 - **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> Almos → Grand Prince Arpad (895) → St. Stephen I (1000) & Andrew I (+ Anastasia of Kiev!)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (2):** King Bela III (+ Margaret of France) → St. Elizabeth of Hungary → King Louis I the Great (Hungary & Poland) [eur42_bela3_louis_great] (direct/parent_of: Arpad -> Bela III (+ Margaret of France) -> Bela IV -> Anjou Louis the Great) | Chieftain Álmos (Father of Árpád, c. 820–895 CE) [eur6_almos] (direct/parent_of: Hungarian Árpád & Anjou Succession)
-- **Dynastic / Office Successors (1):** Voivodes Mircea the Elder & Vlad III Drăculea ('Vlad the Impaler', Wallachia, 1386–1476) [roy11_mircea_vlad3_dracula] (expansion/successor_of: Danubian Chronicles, Knolles Turkish History: succession)
+- **Dynastic / Office Successors (2):** Voivodes Mircea the Elder & Vlad III Drăculea ('Vlad the Impaler', Wallachia, 1386–1476) [roy11_mircea_vlad3_dracula] (expansion/successor_of: Danubian Chronicles, Knolles Turkish History: succession) | Grand Prince Géza of Hungary [gap58_geza_of_hungary] (expansion/successor_of: Arpadian succession to Geza)
 - **Spouses / Consorts (1):** Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary [rus_yaroslav_wise] (cognate/spouse_of: Yaroslav's daughter Anastasia of Kiev marries King Andrew I of Hungary!)
 - **Primary Sources:** Hungarian Illuminated Chronicle; Modern Universal History
 - **Notes:** Arpad dynasty converted under St. Stephen I (+ Gisela of Bavaria); cousin King Andrew I married Princess Anastasia of Kiev (eldest daughter of Yaroslav the Wise & Ingegerd of Sweden!), graduating Hungary directly into Biblically Connected!
@@ -1973,17 +2119,6 @@
 - **Primary Sources:** Skene Chronicles of the Picts & Scots pp. cx, 44; O'Hart Irish Pedigrees
 - **Notes:** Fergus Mor mac Erc crossed from Irish Dal Riada (Heremon's Milesian line) to Argyll in 498 CE; his descendant Cináed mac Ailpín (Kenneth MacAlpin) united the Scottish and Pictish kingdoms in 843 CE.
 
-### [eur42_gorm_bluetooth_cnut] Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 936–1035 CE (Heimskringla; Anglo-Saxon Chronicle) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 16
-- **Role / Title:** Jelling North Sea Empire (Denmark, England, Norway & Poland Union)
-- **Alt / Cognate Names:** Harald Bluetooth; King Cnut the Great; Emma of Normandy
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Ilus → Laomedon → King Priam → Hector, Paris & Cassandra -> Snorri's Euhemeristic Bridge: Priam → Tror (Thor) → Voden (Odin) -> Yngvi-Freyr (Ynglings → Harald Fairhair) & Skjöldr (Scyld → Beowulf) -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!)
-- **Parents (2):** Yngvi-Freyr (Ynglings → Harald Fairhair) & Skjöldr (Scyld → Beowulf) [eur_ynglings_skjoldungs] (expansion/parent_of: Skjoldung / Jelling dynasty of Denmark) | Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid [eur_poland_mieszko] (direct/parent_of: Mieszko I's daughter Gunhild/Sigrid + Sweyn Forkbeard -> King Cnut the Great (+ Emma of Normandy)!)
-- **Offspring (2):** King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397) [eur42_valdemar_margaret] (direct/parent_of: Sweyn II Estridsen -> Valdemar I -> Queen Margaret I (Kalmar Union, 1397)) | King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) [eur6_gorm_old] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
-- **Primary Sources:** Anglo-Saxon Chronicle; Heimskringla; Adam of Bremen
-- **Notes:** Sweyn Forkbeard wed Gunhild/Sigrid (Piast Poland / Sweden), fathering King Cnut the Great of England, Denmark & Norway (+ Emma of Normandy -> Harthacnut & Gunhilda -> Emperor Henry III; sister Estrid -> Sweyn II Estridsen)!
-
 ### [eur_ice_ingolfur] Ingolfur Arnarson (1st Permanent Settler of Iceland, Reykjavik 874 CE) & Foster-Brother Hjorleifur
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** c. 874–900 CE (Landnamabok / Book of Settlement) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 16
@@ -1995,18 +2130,6 @@
 - **Allies, Rivals & Contemporaries (1):** Ketil Flatnose → Aud / Unn the Deep-Minded (Matriarch of Iceland) & Helgi the Lean [eur_ice_aud_deepminded] (expansion/contemporary_of: Landnamabok: contemporary founding clans of Iceland (Aud the Deep-Minded))
 - **Primary Sources:** Ari Thorgilsson / Ellwood Book of the Settlement of Iceland (Landnamabok 1898)
 - **Notes:** Descended from Norwegian lendir menn / Skjoldung-Yngling aristocracy; threw his high-seat pillars into the Atlantic to settle Reykjavik ('Smoky Bay') in 874 CE.
-
-### [eur_poland_mieszko] Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid
-- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 9th–11th c. CE (Gallus Anonymus; Mod. Univ. Hist. Vol. 12) | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 16
-- **Role / Title:** Graduated Founders of Christian Poland (Kiev & Nordic Royal Marriages)
-- **Alt / Cognate Names:** Mieszko I; Boleslaw I the Brave
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (3):** Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) [eur42_gorm_bluetooth_cnut] (direct/parent_of: Mieszko I's daughter Gunhild/Sigrid + Sweyn Forkbeard -> King Cnut the Great (+ Emma of Normandy)!) | Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman [eur42_casimir1_poland] (direct/parent_of: Mieszko I -> Boleslaw I -> Mieszko II -> Casimir I (+ Maria Dobroniega)) | Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) [eur6_mieszko1] (direct/parent_of: Polish Piast Succession)
-- **Spouses / Consorts (1):** Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary [rus_yaroslav_wise] (cognate/spouse_of: Yaroslav's sister Maria Dobroniega marries Casimir I (Piast) & Boleslaw I marries into Kiev)
-- **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
-- **Notes:** Mieszko I's daughter wed Eric the Victorious of Sweden & Sweyn Forkbeard of Denmark (birthing Cnut the Great!); his son Mieszko II fathered Casimir I (+ Maria Dobroniega of Kiev, sister of Yaroslav the Wise!) — graduating Poland cleanly into Biblically Connected!
 
 ### [mon_fra_louis_pious] Emperor Louis the Pious (814–840 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -2053,6 +2176,17 @@
 - **Offspring (1):** King Ethelred II the Unready (978–1016 CE) [mon_eng_ethelred2] (direct/parent_of: William Howell 1685, Strutt 1779: succession)
 - **Primary Sources:** William Howell 1685; Strutt 1779
 - **Notes:** King Edgar the Peaceful (959–975 CE) (William Howell 1685, Strutt 1779).
+
+### [eur6_harald_bluetooth] King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** d. c. 986 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Baptized & Unified Denmark
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) -> King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer)
+- **Parents (1):** King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) [eur6_gorm_old] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
+- **Offspring (1):** King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014) [eur6_sweyn_forkbeard] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
+- **Primary Sources:** Heimskringla; European Royal Genealogies
+- **Notes:** Father of Sweyn Forkbeard.
 
 ### [chr6_maelgwn_gwynedd] King Maelgwn Gwynedd (Great-Grandson of Cunedda, d. 547 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -2178,17 +2312,6 @@
 - **Allies, Rivals & Contemporaries (2):** King Clovis I of the Franks (481–511 CE) [mon_fra_clovis1] (direct/contemporary_of: Daughters-in-Law of Chlothar I) | Charles Martel (Tours, 732 CE) [mon_fra_charles_martel] (direct/contemporary_of: Merovingian -> Carolingian Bridge)
 - **Primary Sources:** Gregory of Tours; Francois Eudes de Mezeray, General Chronological History of France (1683)
 - **Notes:** Arch-rival of Brunhilda; secured the Frankish throne for her son Chlothar II. | Governing Queen of Neustria and fierce rival of Brunhilda across Mezeray's First Race (561-597 CE); mother of Chlothar II.
-
-### [eur6_mieszko1] Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 930–992 CE (Gallus Anonymus) | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Founder of Christian Polish State
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966)
-- **Parents (1):** Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid [eur_poland_mieszko] (direct/parent_of: Polish Piast Succession)
-- **Offspring (2):** King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King) [eur6_boleslaw1_brave] (direct/parent_of: Polish Piast Succession) | Princess Gunhild / Świętosława of Poland (Daughter of Mieszko I; Mother of Cnut the Great) [eur6_gunhild_sigrid] (direct/parent_of: Mieszko I -> daughter Gunhild/Świętosława)
-- **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
-- **Notes:** Father of Boleslaw I & Gunhild/Sigríðr.
 
 ### [kea_maccarthy_cashel] Eoghanacht of Cashel & Desmond (Keating): Eoghan Mor → Fiacha Muilleathan → Corc → Ceallachan of Cashel → MacCarthy Mor & O'Sullivan
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -2358,28 +2481,17 @@
 - **Primary Sources:** Keating; Chronicles of Scotland
 - **Notes:** Crossed from Antrim into Argyll, founding the Scottish royal stem.
 
-### [eur6_gorm_old] King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones)
+### [eur6_sweyn_forkbeard] King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** d. c. 958 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Founder of Danish Jelling Dynasty
+- **Era / Years:** 963–1014 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Father of Cnut the Great & Estrid
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Ilus → Laomedon → King Priam → Hector, Paris & Cassandra -> Snorri's Euhemeristic Bridge: Priam → Tror (Thor) → Voden (Odin) -> Yngvi-Freyr (Ynglings → Harald Fairhair) & Skjöldr (Scyld → Beowulf) -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones)
-- **Parents (1):** Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) [eur42_gorm_bluetooth_cnut] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
-- **Offspring (1):** King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer) [eur6_harald_bluetooth] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) -> King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer) -> King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014)
+- **Parents (1):** King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer) [eur6_harald_bluetooth] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
+- **Offspring (1):** Queen Emma of Normandy (Daughter of Richard I; Wife of Ethelred II & Cnut; Mother of Edward the Confessor & Harthacnut) [eur6_emma_normandy] (cognate/parent_of: Emma wed Ethelred II and Sweyn's son Cnut the Great)
+- **Spouses / Consorts (1):** Princess Gunhild / Świętosława of Poland (Daughter of Mieszko I; Mother of Cnut the Great) [eur6_gunhild_sigrid] (direct/spouse_of: Marriage of Gunhild & Sweyn Forkbeard -> Cnut the Great)
 - **Primary Sources:** Heimskringla; European Royal Genealogies
-- **Notes:** Father of Harald Bluetooth.
-
-### [ger14_gundobad_burgundy] King Gundobad of Burgundy (Lex Burgundionum, r. 473 - 516 CE)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 452 - 516 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Burgundian Lawgiver King & Uncle of Queen Clotilde
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Vaivasvata Manu (Shraddhadeva — 7th Manu) -> Tuisto → Mannus (= Vedic Manu!) → Ingaevones, Herminones & Istaevones -> Ancient Germanic Nations (Mascou 1737 & Tacitus): Cimbri & Teutones, Suevi, Alemanni, Saxons, Franks, Vandals (Gaiseric) & Lombards (Alboin) -> Merovingians (Merovech → Clovis I) & Carolingians (Charles Martel → Pepin → Charlemagne) -> King Merovech / Merovaeus (Eponym of the Merovingian Franks, fl. 448–457 CE) -> King Childeric I (+ Queen Basina; Tomb at Tournai, d. 481 CE) -> King Clovis I of the Franks (481–511 CE) -> King Gundobad of Burgundy (Lex Burgundionum, r. 473 - 516 CE)
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** King Clovis I of the Franks (481–511 CE) [mon_fra_clovis1] (direct/contemporary_of: Uncle of Queen Clotilde)
-- **Primary Sources:** John Jacob Mascou, The History of the Ancient Germans (1737)
-- **Notes:** Codified the Lex Gundobada (Loi Gombette); niece Clotilde married Clovis I, founding Christian Francia.
+- **Notes:** Fathered Cnut the Great.
 
 ### [mer8_theuderic1] King Theuderic I of Austrasia / Reims (Eldest Son of Clovis I, 511–534 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -2482,7 +2594,7 @@
 - **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Magog -> Goths / Scythians (Berig → Filimer) — Race of Magog -> Gapt (Gaut) → Amal (Amali) → Hermanaric → Theoderic the Great (Ostrogoths) & Alaric I (Visigoths) -> King Ostrogotha → Kniva (Early Gothic Monarchs of Scythia & Moesia) -> King Ermanaric the Great (Oium Gothic Empire on Dnieper & Black Sea, d. 376 CE) -> King Valamir & King Theodemir (+ Ereleuva; Parents of Theoderic) -> King Theoderic the Great of Italy (+ Audofleda, Sister of Clovis I, 493–526 CE) -> Gothic Kings Cniva (250 CE) & Fritigern (Adrianople 378 CE)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** King Theoderic the Great of Italy (+ Audofleda, Sister of Clovis I, 493–526 CE) [got8_theodoric_great] (expansion/contemporary_of: Earlier Danubian Gothic Leadership)
+- **Allies, Rivals & Contemporaries (2):** King Theoderic the Great of Italy (+ Audofleda, Sister of Clovis I, 493–526 CE) [got8_theodoric_great] (expansion/contemporary_of: Earlier Danubian Gothic Leadership) | Athanaric (Judge of the Thervingi Goths) [gap58_athanaric_visigoths] (syncretic/contemporary_of: Thervingi Danube crossing synchronism)
 - **Primary Sources:** John Jacob Mascou, The History of the Ancient Germans (1737)
 - **Notes:** Cniva defeated Decius at Abritus (251 CE); Fritigern led Thervingi across the Danube in 376-378 CE.
 
@@ -2521,17 +2633,6 @@
 - **Primary Sources:** Paul the Deacon Historia Langobardorum
 - **Notes:** Married Bavarian princess Theodelinda.
 
-### [eur6_boleslaw1_brave] King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 967–1025 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** First Crowned King of Poland
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) -> King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King)
-- **Parents (1):** Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) [eur6_mieszko1] (direct/parent_of: Polish Piast Succession)
-- **Offspring (1):** King Mieszko II Lambert of Poland (r. 1025–1034) [eur6_mieszko2] (direct/parent_of: Polish Piast Succession)
-- **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
-- **Notes:** Father of Mieszko II.
-
 ### [mer8_chilperic1] King Chilperic I of Neustria (Son of Chlothar I, 561–584 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** c. 539–584 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
@@ -2565,17 +2666,6 @@
 - **Offspring (1):** King Childeric III (Final Merovingian King, Deposed 751 CE by Pepin the Short) [mer8_childeric3] (direct/parent_of: Late Merovingian royal descent to Childeric III)
 - **Primary Sources:** Mézeray History of France 1683
 - **Notes:** King Dagobert I (629–639 CE) (Mézeray History of France 1683).
-
-### [eur6_harald_bluetooth] King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** d. c. 986 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Baptized & Unified Denmark
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Ilus → Laomedon → King Priam → Hector, Paris & Cassandra -> Snorri's Euhemeristic Bridge: Priam → Tror (Thor) → Voden (Odin) -> Yngvi-Freyr (Ynglings → Harald Fairhair) & Skjöldr (Scyld → Beowulf) -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) -> King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer)
-- **Parents (1):** King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) [eur6_gorm_old] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
-- **Offspring (1):** King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014) [eur6_sweyn_forkbeard] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
-- **Primary Sources:** Heimskringla; European Royal Genealogies
-- **Notes:** Father of Sweyn Forkbeard.
 
 ### [ger14_maroboduus_marcomanni] King Maroboduus of the Marcomanni (Bohemia Confederation)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -2656,18 +2746,6 @@
 - **Offspring (2):** Snorri Godi (Thorgrimsson of Helgafell) [ice13_snorri_godi] (direct/parent_of: Breidafjord Chieftain Network) | Ari Thorgilsson ('Ari the Learned', Author of Islendingabok) [ice13_ari_thorgilsson_frodi] (direct/parent_of: Breidafjord Direct Descent)
 - **Primary Sources:** Thomas Ellwood, The Book of the Settlement of Iceland (Landnamabok, 1898)
 - **Notes:** Established Iceland's Quarter Courts (Fjordungathing) in Laxdaela & Landnamabok Part II.
-
-### [eur6_gunhild_sigrid] Princess Gunhild / Świętosława of Poland (Daughter of Mieszko I; Mother of Cnut the Great)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 10th–11th c. CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Queen of Sweden & Denmark
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) -> Princess Gunhild / Świętosława of Poland (Daughter of Mieszko I; Mother of Cnut the Great)
-- **Parents (1):** Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) [eur6_mieszko1] (direct/parent_of: Mieszko I -> daughter Gunhild/Świętosława)
-- **Offspring (0):** None / Terminal Leaf
-- **Spouses / Consorts (1):** King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014) [eur6_sweyn_forkbeard] (direct/spouse_of: Marriage of Gunhild & Sweyn Forkbeard -> Cnut the Great)
-- **Primary Sources:** Adam of Bremen; Sagas
-- **Notes:** Daughter of Mieszko I who wed Eric the Victorious of Sweden and Sweyn Forkbeard of Denmark.
 
 ### [got8_amalasuntha] Queen Amalasuntha of the Ostrogoths (+ Eutharic; Daughter of Theoderic, d. 535 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -2780,18 +2858,6 @@
 - **Offspring (1):** King Liutprand of the Lombards (r. 712–744 CE) [chr6_liutprand] (direct/parent_of: Lombard Royal Succession)
 - **Primary Sources:** Paul the Deacon Historia Langobardorum
 - **Notes:** Codified Lombard customary law.
-
-### [eur6_sweyn_forkbeard] King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 963–1014 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 19
-- **Role / Title:** Father of Cnut the Great & Estrid
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Ilus → Laomedon → King Priam → Hector, Paris & Cassandra -> Snorri's Euhemeristic Bridge: Priam → Tror (Thor) → Voden (Odin) -> Yngvi-Freyr (Ynglings → Harald Fairhair) & Skjöldr (Scyld → Beowulf) -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) -> King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer) -> King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014)
-- **Parents (1):** King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer) [eur6_harald_bluetooth] (direct/parent_of: Danish Jelling-Oldenburg-Glücksburg Line)
-- **Offspring (1):** Queen Emma of Normandy (Daughter of Richard I; Wife of Ethelred II & Cnut; Mother of Edward the Confessor & Harthacnut) [eur6_emma_normandy] (cognate/parent_of: Emma wed Ethelred II and Sweyn's son Cnut the Great)
-- **Spouses / Consorts (1):** Princess Gunhild / Świętosława of Poland (Daughter of Mieszko I; Mother of Cnut the Great) [eur6_gunhild_sigrid] (direct/spouse_of: Marriage of Gunhild & Sweyn Forkbeard -> Cnut the Great)
-- **Primary Sources:** Heimskringla; European Royal Genealogies
-- **Notes:** Fathered Cnut the Great.
 
 ### [got8_totila] King Totila / Baduila (Gothic Resistance vs Justinian & Belisarius, 541–552 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -2984,6 +3050,18 @@
 - **Allies, Rivals & Contemporaries (1):** King Áedán mac Gabráin of Dál Riata (Ordained by St. Columba, r. 574–608 CE) [gael9_aedan_mac_gabrain] (expansion/contemporary_of: 574 CE Royal Ordination of King Áedán by St. Columba on Iona)
 - **Primary Sources:** Adomnán Life of Columba; O'Hart Vol. 1
 - **Notes:** Great-great-grandson of Niall of the Nine Hostages; founded Iona and ordained King Áedán mac Gabráin of Dál Riata.
+
+### [gap58_manuel_erotikos_komnenos] Manuel Erotikos Komnenos
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 955–1020 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 28
+- **Role / Title:** Byzantine Strategos under Basil II; Progenitor of the Komnenos Dynasty
+- **Alt / Cognate Names:** Manuel Komnenos
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Manuel Erotikos Komnenos
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Emperor Isaac I Komnenos [gap58_isaac_i_komnenos] (direct/parent_of: father of Isaac I Komnenos)
+- **Dynastic / Office Predecessors (1):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Paphlagonian military lineage under Basil II)
+- **Primary Sources:** Michael Psellus; Nicephorus Bryennius; Anna Komnene (Alexiad)
+- **Notes:** Patriarch of the Komnenid house rising under Basil II in Paphlagonia and Thrace.
 
 ### [roy11_tsar_simeon1_bulgaria] Tsar Simeon I the Great of Bulgaria (Preslav Golden Age, r. 893–927 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -3202,6 +3280,17 @@
 - **Primary Sources:** Cosmas of Prague
 - **Notes:** Married Kunigunda (granddaughter of Béla IV & Rostislav of Kiev).
 
+### [eur42_casimir1_poland] Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1016–1102 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** Piast–Rurikid Royal Union of Poland & Kiev
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman
+- **Parents (2):** Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid [eur_poland_mieszko] (direct/parent_of: Mieszko I -> Boleslaw I -> Mieszko II -> Casimir I (+ Maria Dobroniega)) | Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058) [eur6_casimir1_poland] (direct/parent_of: Casimir I -> Casimir anchor)
+- **Offspring (1):** Wladyslaw I Lokietek → King Casimir III the Great of Poland (1333–1370) [eur42_casimir3_poland] (direct/parent_of: Wladyslaw Herman -> Wladyslaw Lokietek -> Casimir III the Great)
+- **Primary Sources:** Gallus Anonymus
+- **Notes:** Grandson of Mieszko I & Boleslaw I; married Yaroslav the Wise's sister Maria Dobroniega of Kiev, fusing Piast Poland directly with Rurikid Rus' and the Byzantine/Wessex networks!
+
 ### [pc_william_conqueror_kids] Offspring of William I (+ Matilda of Flanders): Robert Curthose, William II, Henry I (+ Matilda of Scotland!), Adela (→ Stephen)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1051–1135 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 14
@@ -3330,6 +3419,17 @@
 - **Primary Sources:** Modern Universal History Vol. 9
 - **Notes:** King Hugh Capet (987–996 CE) (Modern Universal History Vol. 9).
 
+### [eur6_mieszko2] King Mieszko II Lambert of Poland (r. 1025–1034)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 990–1034 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Son of Boleslaw I
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) -> King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King) -> King Mieszko II Lambert of Poland (r. 1025–1034)
+- **Parents (1):** King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King) [eur6_boleslaw1_brave] (direct/parent_of: Polish Piast Succession)
+- **Offspring (1):** Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058) [eur6_casimir1_poland] (direct/parent_of: Polish Piast Succession)
+- **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
+- **Notes:** Father of Casimir I.
+
 ### [mon_por_sancho1] King Sancho I the Populator (1185–1211)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1185–1211 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
@@ -3340,6 +3440,17 @@
 - **Offspring (1):** King Dinis the Farmer-Poet (1279–1325) [mon_por_dinis] (direct/parent_of: Sandford 1662, History of Portugal 1661: succession)
 - **Primary Sources:** Sandford 1662; History of Portugal 1661
 - **Notes:** King Sancho I the Populator (1185–1211) (Sandford 1662, History of Portugal 1661).
+
+### [eur42_valdemar_margaret] King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1131–1412 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Architect of the Nordic Kalmar Union
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397)
+- **Parents (1):** Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) [eur42_gorm_bluetooth_cnut] (direct/parent_of: Sweyn II Estridsen -> Valdemar I -> Queen Margaret I (Kalmar Union, 1397))
+- **Offspring (1):** King Christian IV of Denmark & Norway (1588–1648) → House of Glucksburg (King Frederik X 2026) [eur42_christian4_denmark] (direct/parent_of: Oldenburg -> Christian IV -> Living Glucksburg Dynasty (Denmark 2026))
+- **Primary Sources:** Modern Universal History Vol. 12
+- **Notes:** Margaret I united Denmark, Norway, and Sweden (1397) and adopted Eric of Pomerania.
 
 ### [eur14_sancho1_afonso2_portugal] Kings Sancho I ('The Populator') & Afonso II of Portugal
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -3409,6 +3520,18 @@
 - **Primary Sources:** French Royal Chronicles
 - **Notes:** Daughter of Alfonso VIII & Eleanor of England; mother of St. Louis IX.
 
+### [eur42_casimir3_poland] Wladyslaw I Lokietek → King Casimir III the Great of Poland (1333–1370)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1310–1370 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Last Piast King of Poland & Founder of Krakow University
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman -> Wladyslaw I Lokietek → King Casimir III the Great of Poland (1333–1370)
+- **Parents (1):** Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman [eur42_casimir1_poland] (direct/parent_of: Wladyslaw Herman -> Wladyslaw Lokietek -> Casimir III the Great)
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Queen Jadwiga (Anjou-Capet) & King Wladyslaw II Jagiello (Polish-Lithuanian Union, 1386) [eur42_jadwiga_jagiello] (direct/contemporary_of: Sister Elizabeth -> Louis I of Hungary & Poland -> Queen Jadwiga (+ Wladyslaw II Jagiello))
+- **Primary Sources:** Modern Universal History Vol. 12
+- **Notes:** Doubled Poland's territory; sister Elizabeth married Charles I of Hungary, birthing King Louis I the Great of Hungary & Poland.
+
 ### [ger14_widukind_saxony] Duke Widukind of Saxony (Contender Against Charlemagne)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** fl. 777 - 785 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 16
@@ -3449,7 +3572,7 @@
 - **Era / Years:** 1016–1058 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 16
 - **Role / Title:** Piast-Rurikid Unifier
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Princess Maria Dobroniega of Kiev (Daughter of St. Vladimir; Wife of Casimir I) -> Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) -> King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King) -> King Mieszko II Lambert of Poland (r. 1025–1034) -> Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058)
 - **Parents (1):** King Mieszko II Lambert of Poland (r. 1025–1034) [eur6_mieszko2] (direct/parent_of: Polish Piast Succession)
 - **Offspring (2):** King Casimir III the Great of Poland (r. 1333–1370; Codifier & University Founder) [eur6_casimir3_great] (direct/parent_of: Polish Piast Succession) | Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman [eur42_casimir1_poland] (direct/parent_of: Casimir I -> Casimir anchor)
 - **Spouses / Consorts (1):** Princess Maria Dobroniega of Kiev (Daughter of St. Vladimir; Wife of Casimir I) [eur6_maria_dobroniega] (direct/spouse_of: Marriage of Maria Dobroniega & Casimir I of Poland)
@@ -3772,7 +3895,7 @@
 - **Era / Years:** 1310–1370 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
 - **Role / Title:** Last Piast King of Poland
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Princess Maria Dobroniega of Kiev (Daughter of St. Vladimir; Wife of Casimir I) -> Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058) -> King Casimir III the Great of Poland (r. 1333–1370; Codifier & University Founder)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) -> King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King) -> King Mieszko II Lambert of Poland (r. 1025–1034) -> Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058) -> King Casimir III the Great of Poland (r. 1333–1370; Codifier & University Founder)
 - **Parents (1):** Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058) [eur6_casimir1_poland] (direct/parent_of: Polish Piast Succession)
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
@@ -3857,17 +3980,6 @@
 - **Primary Sources:** Ragnars Saga Loðbrókar
 - **Notes:** Fathered Björn Ironside, Ivar the Boneless & Sigurd Snake-in-the-Eye.
 
-### [eur42_valdemar_margaret] King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1131–1412 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Architect of the Nordic Kalmar Union
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Ilus → Laomedon → King Priam → Hector, Paris & Cassandra -> Snorri's Euhemeristic Bridge: Priam → Tror (Thor) → Voden (Odin) -> Yngvi-Freyr (Ynglings → Harald Fairhair) & Skjöldr (Scyld → Beowulf) -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397)
-- **Parents (1):** Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) [eur42_gorm_bluetooth_cnut] (direct/parent_of: Sweyn II Estridsen -> Valdemar I -> Queen Margaret I (Kalmar Union, 1397))
-- **Offspring (1):** King Christian IV of Denmark & Norway (1588–1648) → House of Glucksburg (King Frederik X 2026) [eur42_christian4_denmark] (direct/parent_of: Oldenburg -> Christian IV -> Living Glucksburg Dynasty (Denmark 2026))
-- **Primary Sources:** Modern Universal History Vol. 12
-- **Notes:** Margaret I united Denmark, Norway, and Sweden (1397) and adopted Eric of Pomerania.
-
 ### [fam6_marco_polo] Marco Polo (1254–1324 CE; Venetian Traveler at Kublai Khan's Court)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 1254–1324 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -3878,17 +3990,6 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Primary Biographical & Chronicle Archives
 - **Notes:** Marco Polo (1254–1324 CE; Venetian Traveler at Kublai Khan's Court).
-
-### [eur42_casimir1_poland] Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman
-- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1016–1102 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Piast–Rurikid Royal Union of Poland & Kiev
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Princess Maria Dobroniega of Kiev (Daughter of St. Vladimir; Wife of Casimir I) -> Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058) -> Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman
-- **Parents (2):** Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid [eur_poland_mieszko] (direct/parent_of: Mieszko I -> Boleslaw I -> Mieszko II -> Casimir I (+ Maria Dobroniega)) | Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058) [eur6_casimir1_poland] (direct/parent_of: Casimir I -> Casimir anchor)
-- **Offspring (1):** Wladyslaw I Lokietek → King Casimir III the Great of Poland (1333–1370) [eur42_casimir3_poland] (direct/parent_of: Wladyslaw Herman -> Wladyslaw Lokietek -> Casimir III the Great)
-- **Primary Sources:** Gallus Anonymus
-- **Notes:** Grandson of Mieszko I & Boleslaw I; married Yaroslav the Wise's sister Maria Dobroniega of Kiev, fusing Piast Poland directly with Rurikid Rus' and the Byzantine/Wessex networks!
 
 ### [cel13_cynan_ap_iago_gruffydd] Prince Cynan ap Iago & Gruffydd ap Cynan
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -4165,6 +4266,18 @@
 - **Primary Sources:** Thomas Ellwood, The Book of the Settlement of Iceland (Landnamabok, 1898)
 - **Notes:** Central families of southern Rangavellir documented in Landnamabok Part V and Brennu-Njals Saga.
 
+### [eur6_emma_normandy] Queen Emma of Normandy (Daughter of Richard I; Wife of Ethelred II & Cnut; Mother of Edward the Confessor & Harthacnut)
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 984–1052 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Twice Queen of England & Normandy Bridge
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) -> King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer) -> King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014) -> Queen Emma of Normandy (Daughter of Richard I; Wife of Ethelred II & Cnut; Mother of Edward the Confessor & Harthacnut)
+- **Parents (1):** King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014) [eur6_sweyn_forkbeard] (cognate/parent_of: Emma wed Ethelred II and Sweyn's son Cnut the Great)
+- **Offspring (0):** None / Terminal Leaf
+- **Spouses / Consorts (1):** King Canute / Cnut the Great (1016–1035 CE) [mon_eng_canute] (direct/spouse_of: Marriage of King Cnut & Emma of Normandy)
+- **Primary Sources:** Anglo-Saxon Chronicle
+- **Notes:** Bridged Norman Dukes with Anglo-Saxon and Danish crowns.
+
 ### [mon_esp_el_cid] Rodrigo Díaz de Vivar ('El Cid Campeador', d. 1099)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** c. 1043–1099 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 18
@@ -4175,18 +4288,6 @@
 - **Offspring (1):** King Alfonso VIII of Castile (Las Navas de Tolosa) [mon_esp_alfonso8] (direct/parent_of: Mariana 1699: succession)
 - **Primary Sources:** Mariana 1699
 - **Notes:** Rodrigo Díaz de Vivar ('El Cid Campeador', d. 1099) (Mariana 1699).
-
-### [eur42_casimir3_poland] Wladyslaw I Lokietek → King Casimir III the Great of Poland (1333–1370)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1310–1370 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Last Piast King of Poland & Founder of Krakow University
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Princess Maria Dobroniega of Kiev (Daughter of St. Vladimir; Wife of Casimir I) -> Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058) -> Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman -> Wladyslaw I Lokietek → King Casimir III the Great of Poland (1333–1370)
-- **Parents (1):** Mieszko II → Casimir I the Restorer (+ Maria Dobroniega of Kiev) → Boleslaw II & Wladyslaw Herman [eur42_casimir1_poland] (direct/parent_of: Wladyslaw Herman -> Wladyslaw Lokietek -> Casimir III the Great)
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** Queen Jadwiga (Anjou-Capet) & King Wladyslaw II Jagiello (Polish-Lithuanian Union, 1386) [eur42_jadwiga_jagiello] (direct/contemporary_of: Sister Elizabeth -> Louis I of Hungary & Poland -> Queen Jadwiga (+ Wladyslaw II Jagiello))
-- **Primary Sources:** Modern Universal History Vol. 12
-- **Notes:** Doubled Poland's territory; sister Elizabeth married Charles I of Hungary, birthing King Louis I the Great of Hungary & Poland.
 
 ### [ice13_ari_thorgilsson_frodi] Ari Thorgilsson ('Ari the Learned', Author of Islendingabok)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -4332,17 +4433,6 @@
 - **Offspring (3):** King Robert I the Bruce of Scotland (r. 1306–1329 CE; Bannockburn 1314) [eur5_robert_bruce] (direct/parent_of: Malcolm III -> David I -> Earl David -> Isobel -> Robert the Bruce) | President Thomas Jefferson (1743–1826 CE; 3rd U.S. President; Gateway Descent via King David I & Edward III) [fam6_thomas_jefferson] (direct/parent_of: Jane Randolph -> King David I (son of Malcolm III) -> Thomas Jefferson) | Queen St. Margaret of Scotland (Wessex Princess; Mother of Scottish & English Lines, d. 1093 CE) [gael9_st_margaret_scotland] (direct/parent_of: Howell 1685, Anderson Royal Genealogies 1732: succession)
 - **Primary Sources:** Scottish Chronicles
 - **Notes:** Married St. Margaret of Wessex (linking Scotland & England's House of Wessex!).
-
-### [eur6_mieszko2] King Mieszko II Lambert of Poland (r. 1025–1034)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 990–1034 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 19
-- **Role / Title:** Son of Boleslaw I
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Slavs (Norici) & Rus' — Lot of Japheth -> Rurik (+ Sineus & Truvor, 862 CE) → Oleg & Igor' (+ St. Olga of Kiev) -> Svyatoslav I of Kiev (Son of Igor' & Olga) -> St. Vladimir the Great of Kiev (Baptized Kievan Rus', 988 CE) -> Yaroslav the Wise (1019–1054 CE) → Royal Houses of Rus', France, Norway & Hungary -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Duke Mieszko I of Poland (r. c. 960–992 CE; Baptism of Poland 966) -> King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King) -> King Mieszko II Lambert of Poland (r. 1025–1034)
-- **Parents (1):** King Boleslaw I the Brave of Poland (r. 992–1025; 1st Crowned King) [eur6_boleslaw1_brave] (direct/parent_of: Polish Piast Succession)
-- **Offspring (1):** Duke Casimir I the Restorer (+ Maria Dobroniega of Kiev, r. 1039–1058) [eur6_casimir1_poland] (direct/parent_of: Polish Piast Succession)
-- **Primary Sources:** Gallus Anonymus; Modern Universal History Vol. 12
-- **Notes:** Father of Casimir I.
 
 ### [eur6_mindaugas] King Mindaugas of Lithuania (r. c. 1236–1263)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -4624,18 +4714,6 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** Hungarian Chronicles
 - **Notes:** Daughter of King Andrew II & Gertrude of Merania.
-
-### [eur6_emma_normandy] Queen Emma of Normandy (Daughter of Richard I; Wife of Ethelred II & Cnut; Mother of Edward the Confessor & Harthacnut)
-- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** c. 984–1052 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 20
-- **Role / Title:** Twice Queen of England & Normandy Bridge
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Ilus → Laomedon → King Priam → Hector, Paris & Cassandra -> Snorri's Euhemeristic Bridge: Priam → Tror (Thor) → Voden (Odin) -> Yngvi-Freyr (Ynglings → Harald Fairhair) & Skjöldr (Scyld → Beowulf) -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Gorm the Old of Denmark (r. c. 936–958 CE; Jelling Stones) -> King Harald I Bluetooth of Denmark & Norway (r. c. 958–986 CE; Christianizer) -> King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014) -> Queen Emma of Normandy (Daughter of Richard I; Wife of Ethelred II & Cnut; Mother of Edward the Confessor & Harthacnut)
-- **Parents (1):** King Sweyn Forkbeard (+ Gunhild/Sigrid of Poland; King of Denmark & England, d. 1014) [eur6_sweyn_forkbeard] (cognate/parent_of: Emma wed Ethelred II and Sweyn's son Cnut the Great)
-- **Offspring (0):** None / Terminal Leaf
-- **Spouses / Consorts (1):** King Canute / Cnut the Great (1016–1035 CE) [mon_eng_canute] (direct/spouse_of: Marriage of King Cnut & Emma of Normandy)
-- **Primary Sources:** Anglo-Saxon Chronicle
-- **Notes:** Bridged Norman Dukes with Anglo-Saxon and Danish crowns.
 
 ### [eur6_queen_margaret1] Queen Margaret I of Denmark, Norway & Sweden (Architect of Kalmar Union, 1397)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -5050,6 +5128,19 @@
 - **Primary Sources:** Serbian Royal Chronicles; Echard Roman History
 - **Notes:** Chronicle succession in Serbian Royal Chronicles, Echard Roman History.
 
+### [gap58_isaac_i_komnenos] Emperor Isaac I Komnenos
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1007–1060 CE (r. 1057–1059) | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 29
+- **Role / Title:** Byzantine Emperor; First Komnenid Ruler
+- **Alt / Cognate Names:** Isaakios I Komnenos
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Manuel Erotikos Komnenos -> Emperor Isaac I Komnenos
+- **Parents (1):** Manuel Erotikos Komnenos [gap58_manuel_erotikos_komnenos] (direct/parent_of: father of Isaac I Komnenos)
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** Emperor Romanos IV Diogenes [gap58_romanos_iv_diogenes] (expansion/successor_of: imperial predecessor bridge)
+- **Allies, Rivals & Contemporaries (1):** Emperor Alexios I Komnenos (1081–1118 CE) [mon_rom_alexios1] (direct/contemporary_of: uncle of Emperor Alexios I Komnenos)
+- **Primary Sources:** Michael Psellus (Chronographia); John Skylitzes; Bryennius
+- **Notes:** Bridges the post-Macedonian succession after Basil II directly into the Komnenian restoration under Alexios I.
+
 ### [roy11_stefan_dusan] Emperor Stefan Uroš IV Dušan ('Dušan the Mighty', Serbian Empire, 1331–1355 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** c. 1308–1355 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 29
@@ -5062,6 +5153,19 @@
 - **Dynastic / Office Successors (2):** Prince St. Lazar Hrebeljanović (Kosovo 1389) & Despot Stefan Lazarević (d. 1427 CE) [roy11_prince_lazar_kosovo] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession) | House of Balšić of Zeta (Balša I → Đurađ II + Jelena Lazarević → Balša III) [mn57_balsic_zeta] (expansion/successor_of: Post-Nemanjić Imperial Fragmentation -> Balšić Lords of Zeta (1356–1421))
 - **Primary Sources:** Serbian Royal Chronicles; Echard Roman History
 - **Notes:** Promulgated Dušan's Code and raised the Serbian Archbishopric to a Patriarchate.
+
+### [gap58_romanos_iv_diogenes] Emperor Romanos IV Diogenes
+- **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** c. 1030–1072 CE (r. 1068–1071) | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 30
+- **Role / Title:** Byzantine Emperor at Manzikert; Military Predecessor to Alexios I
+- **Alt / Cognate Names:** Romanus IV Diogenes
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Manuel Erotikos Komnenos -> Emperor Isaac I Komnenos -> Emperor Romanos IV Diogenes
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Emperor Isaac I Komnenos [gap58_isaac_i_komnenos] (expansion/successor_of: imperial predecessor bridge)
+- **Dynastic / Office Successors (1):** Emperor Alexios I Komnenos (1081–1118 CE) [mon_rom_alexios1] (expansion/successor_of: military succession to Alexios I)
+- **Primary Sources:** Michael Attaleiates; Anna Komnene (Alexiad); Zonaras
+- **Notes:** Critical Cappadocian imperial bridge prior to Alexios I Komnenos and the Byzantine Calabrian exodus (Spadafora/Maniakes era).
 
 ### [roy11_prince_lazar_kosovo] Prince St. Lazar Hrebeljanović (Kosovo 1389) & Despot Stefan Lazarević (d. 1427 CE)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -7340,6 +7444,17 @@
 - **Primary Sources:** German Imperial Registers
 - **Notes:** Descendant of Frederick William & Hohenzollern electors.
 
+### [eur42_christian4_denmark] King Christian IV of Denmark & Norway (1588–1648) → House of Glucksburg (King Frederik X 2026)
+- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
+- **Era / Years:** 1577–2026 CE | **Generation Tier:** 22 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Oldenburg & Living Glucksburg Royal House of Denmark
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Perun & Veles / Lech (Poland), Czech (Bohemia) & Rus (Rus') -> Piast the Wheelwright & Siemowit -> Piast Dynasty of Poland: Piast → Mieszko I (966 CE) → Boleslaw I the Brave & Daughter Gunhild/Sigrid -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397) -> King Christian IV of Denmark & Norway (1588–1648) → House of Glucksburg (King Frederik X 2026)
+- **Parents (1):** King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397) [eur42_valdemar_margaret] (direct/parent_of: Oldenburg -> Christian IV -> Living Glucksburg Dynasty (Denmark 2026))
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** European Royal Genealogies
+- **Notes:** Longest-reigning Scandinavian monarch (ancestor via Princess Anne of Scotland/England to Britain's Stuarts & Windsors!).
+
 ### [rm57_mediterranean_romero_romano] Mediterranean Colonna Romano & Sicilian-Aragonese Allied Houses
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
 - **Era / Years:** 14th–18th c. CE | **Generation Tier:** 22 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -7409,17 +7524,6 @@
 - **Offspring (1):** Federico Lancia (Count of Squillace) & Bianca Lancia (+ Emperor Frederick II) [sp57_bianca_federico_lancia] (direct/parent_of: Son/Grandson Federico Lancia (Count of Squillace) & kinswoman Bianca Lancia)
 - **Primary Sources:** Treccani Dizionario Biografico (Lancia); Aleramici Genealogies
 - **Notes:** Through Guglielmo of Busca (son of Boniface del Vasto & Agnes), Manfredo I Lancia served Emperor Barbarossa and founded the Lancia / Lanza house that rose to high office in Swabian Sicily.
-
-### [eur42_christian4_denmark] King Christian IV of Denmark & Norway (1588–1648) → House of Glucksburg (King Frederik X 2026)
-- **Record Type:** `dynasty_cluster` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
-- **Era / Years:** 1577–2026 CE | **Generation Tier:** 22 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Oldenburg & Living Glucksburg Royal House of Denmark
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Javan (Ionians / Greeks) -> Dardanus (son of Zeus & Electra) → Erichthonius → Tros -> Ilus → Laomedon → King Priam → Hector, Paris & Cassandra -> Snorri's Euhemeristic Bridge: Priam → Tror (Thor) → Voden (Odin) -> Yngvi-Freyr (Ynglings → Harald Fairhair) & Skjöldr (Scyld → Beowulf) -> Gorm the Old → Harald Bluetooth → Sweyn Forkbeard (+ Sigrid/Gunhild of Poland!) → King Cnut the Great (+ Emma of Normandy!) -> King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397) -> King Christian IV of Denmark & Norway (1588–1648) → House of Glucksburg (King Frederik X 2026)
-- **Parents (1):** King Valdemar I the Great → Queen Margaret I of Denmark (Unifier of Kalmar Union, 1397) [eur42_valdemar_margaret] (direct/parent_of: Oldenburg -> Christian IV -> Living Glucksburg Dynasty (Denmark 2026))
-- **Offspring (0):** None / Terminal Leaf
-- **Primary Sources:** European Royal Genealogies
-- **Notes:** Longest-reigning Scandinavian monarch (ancestor via Princess Anne of Scotland/England to Britain's Stuarts & Windsors!).
 
 ### [fam6_thomas_jefferson] President Thomas Jefferson (1743–1826 CE; 3rd U.S. President; Gateway Descent via King David I & Edward III)
 - **Record Type:** `person` | **Tradition:** Celtic, Norse, Slavic & European (`europe_norse`, Northern, Eastern & Western Europe)
@@ -8093,7 +8197,7 @@
 
 ---
 
-## 2. African, Berber, Sudan & Ethiopian (`african` | North Africa / Nubia / Ethiopia | 170 records)
+## 2. African, Berber, Sudan & Ethiopian (`african` | North Africa / Nubia / Ethiopia | 173 records)
 
 ### [af_oduduwa] Olodumare → Obatala & Oduduwa (Progenitor of the Yoruba)
 - **Record Type:** `dynasty_cluster` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
@@ -8214,6 +8318,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara)
 - **Parents (2):** Canaan [bib_canaan] (expansion/parent_of: Ibn Khaldun Histoire des Berbères Vol. 3 pp. 189-191 (citing Ibn Hazm): Berbers descend from Canaan (Kenan) b. Ham b. Noah via Mazigh/Madghis) | Mazigh → Baranis & Botr → Queen Dihya (Imazighen / Berbers) [af_mazigh] (direct/parent_of: Mazigh -> Berr -> Bernes (Branes) & Madghis al-Abtar (Botr))
 - **Offspring (3):** Koceila (Auréba) & Queen al-Kahina / Dihya (Jerawa Zenata, 7th c. CE) [ber_koceila_kahina] (direct/parent_of: Ibn Khaldun Vol. 3 p. 193: Amazigh resistance leaders descended from Branes & Botr) | Futuh Misr (Ibn 'Abd al-Hakam): 'Amr ibn al-'As (Egypt), Uqba ibn Nafi (Maghreb) & Tariq ibn Ziyad (Al-Andalus, 711 CE) [hak_futuh_misr_andalus] (cognate/parent_of: Futuh Misr documents Uqba ibn Nafi & Tariq ibn Ziyad alongside North African Berber tribes) | Berr / Mazigh (Patriarch of the Imazighen in Ibn Khaldun) [ber4_berr] (direct/parent_of: Berber Noahic anchor -> Berr / Mazigh)
+- **Dynastic / Office Successors (1):** Kaya Magan Cissé (Founder of Wagadu / Ghana) [gap58_kaya_magan_cisse] (cognate/successor_of: trans-Saharan Amazigh-Wagadu tradition)
 - **Primary Sources:** Ibn Khaldun Histoire des Berbères Vol. 1, 3 & 4
 - **Notes:** Ibn Khaldun transmits the Berber genealogies dividing the Imazighen into the Branes (Sanhaja, Masmuda, Kutama, Auréba) and Botr / Madghis al-Abtar (Zenata, Luwata, Hawwara, Nefzaoua), explicitly preserving Ibn Hazm's chain tracing Madghis through Ber -> Herik -> Bedian -> Canaan -> Ham -> Noah.
 
@@ -8410,6 +8515,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Amorite (Emori) -> Sumu-abum → Sumu-la-El → Sin-Muballit (Early Babylon) -> Hammurabi of Babylon (→ Samsu-iluna) -> Bayajidda (Abuyazidu of Baghdad) + Queen Daurama → Bawo -> Bagauda (Kano) & Daura
 - **Parents (1):** Bayajidda (Abuyazidu of Baghdad) + Queen Daurama → Bawo [af_bayajidda] (direct/parent_of: Child (Kano Chronicle, Daura Tradition))
 - **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** Muhammad Rumfa (Sarki of Kano) [gap58_muhammad_rumfa_kano] (expansion/successor_of: Kano Chronicle royal succession)
 - **Primary Sources:** Kano Chronicle; Daura Tradition
 - **Notes:** Founding Hausa Bakwai kingdoms descended from Bawo.
 
@@ -8503,6 +8609,19 @@
 - **Primary Sources:** 1 Kings 10:1-13; Kebra Nagast; Qur'an 27 (Bilqis)
 - **Notes:** Journeys from Aksum/Sheba to Jerusalem to test King Solomon's wisdom; bears Menelik I, uniting the lineages of Judah/Israel, Saba/Arabia, and Cush/Ethiopia!
 
+### [af_sundiata] Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa
+- **Record Type:** `dynasty_cluster` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** Mali Empire (13th-14th c. CE) | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 15
+- **Role / Title:** Founder of the Mali Empire (Lion King of Manden)
+- **Alt / Cognate Names:** Keita Dynasty; Mansa Musa
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) -> Kaya Magan Cissé (Founder of Wagadu / Ghana) -> Tunka Manin (Emperor of Ghana / Koumbi Saleh) -> Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (2):** Songhai Empire & Timbuktu: Sonni Ali-Kolon → Sonni Ali (1464) → Askia El-Hadj Mohammed (Askia the Great, 1493) [sng_sonni_askia_timbuktu] (cognate/parent_of: Tarikh es-Soudan pp. 36, 42-44: Kankan-Mousa (Mansa Musa of Mali) -> liberation of Songhai under Sonni Ali-Kolon) | Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE) [afr10_kaya_maghan_tunka] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
+- **Dynastic / Office Predecessors (1):** Tunka Manin (Emperor of Ghana / Koumbi Saleh) [gap58_tunka_manin_ghana] (expansion/successor_of: Sahelian imperial succession (Ghana -> Mali))
+- **Allies, Rivals & Contemporaries (1):** Adnan → Ma'add → Nizar → Quraysh → Muhammad [ar_adnan_quraysh] (syncretic/contemporary_of: Mande griot chronicles link Keita ancestor Bilali Bounama to Ethiopian Bilal (companion of Muhammad))
+- **Primary Sources:** Epic of Sundiata (Griot Tradition); Ibn Battuta
+- **Notes:** Mande royal griots trace the Keita dynasty from Bilali Bounama (traditionally linked to Bilal ibn Rabah, Ethiopian companion of Muhammad!) to Sundiata Keita (founder of Mali, 1235 CE) and Mansa Musa!
+
 ### [af_taharqa] Shebitku & Taharqa (Biblical Tirhakah, King of Cush!)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
 - **Era / Years:** Dynasty 25 (c. 706-664 BCE) | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 15
@@ -8526,18 +8645,6 @@
 - **Dynastic / Office Successors (1):** King Arawi (First Pre-Makeda King in Budge Oxford MS) [kebr_21_01_arawi_angabo_gedur_sebado_ka] (expansion/successor_of: Oxford MS pre-Makeda king list)
 - **Primary Sources:** Kebra Nagast (Budge 1922 Intro p. xxxv, Ch. 22-48, p. 62)
 - **Notes:** 5 pre-Makeda kings, Merchant Tamrin, and High Priest 'Azaryas (son of Zadok) + 21 Israelite firstborn nobles.
-
-### [af_sundiata] Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa
-- **Record Type:** `dynasty_cluster` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
-- **Era / Years:** Mali Empire (13th-14th c. CE) | **Generation Tier:** 16 | **Major Landmark:** Yes | **Steps From Adam:** 16
-- **Role / Title:** Founder of the Mali Empire (Lion King of Manden)
-- **Alt / Cognate Names:** Keita Dynasty; Mansa Musa
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa
-- **Parents (0):** None / Root or Preceding Anchor
-- **Offspring (2):** Songhai Empire & Timbuktu: Sonni Ali-Kolon → Sonni Ali (1464) → Askia El-Hadj Mohammed (Askia the Great, 1493) [sng_sonni_askia_timbuktu] (cognate/parent_of: Tarikh es-Soudan pp. 36, 42-44: Kankan-Mousa (Mansa Musa of Mali) -> liberation of Songhai under Sonni Ali-Kolon) | Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE) [afr10_kaya_maghan_tunka] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
-- **Allies, Rivals & Contemporaries (1):** Adnan → Ma'add → Nizar → Quraysh → Muhammad [ar_adnan_quraysh] (syncretic/contemporary_of: Mande griot chronicles link Keita ancestor Bilali Bounama to Ethiopian Bilal (companion of Muhammad))
-- **Primary Sources:** Epic of Sundiata (Griot Tradition); Ibn Battuta
-- **Notes:** Mande royal griots trace the Keita dynasty from Bilali Bounama (traditionally linked to Bilal ibn Rabah, Ethiopian companion of Muhammad!) to Sundiata Keita (founder of Mali, 1235 CE) and Mansa Musa!
 
 ### [kebr_21_02_tamrin_chief_merchant_of_que] Tamrin (Chief Merchant of Queen Makeda)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
@@ -8903,6 +9010,19 @@
 - **Primary Sources:** Ibn 'Abd al-Hakam Futuh Misr (ed. C.C. Torrey, Yale Oriental Series III)
 - **Notes:** Earliest extant Arabic historical narrative covering 'Amr ibn al-'As's Coptic treaty in Egypt (Misr), Uqba ibn Nafi's campaigns across the Amazigh/Berber Maghreb, and Tariq ibn Ziyad & Musa ibn Nusayr's 711 CE crossing into Visigothic Spain.
 
+### [gap58_kaya_magan_cisse] Kaya Magan Cissé (Founder of Wagadu / Ghana)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** c. 770–790 CE | **Generation Tier:** 19 | **Major Landmark:** Yes | **Steps From Adam:** 13
+- **Role / Title:** Soninke Founder of the Cissé Dynasty of the Ghana Empire (Wagadu)
+- **Alt / Cognate Names:** Kaya Maga Cisse; Dinga Cisse
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) -> Kaya Magan Cissé (Founder of Wagadu / Ghana)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) [ber_branes_botr] (cognate/successor_of: trans-Saharan Amazigh-Wagadu tradition)
+- **Dynastic / Office Successors (1):** Tunka Manin (Emperor of Ghana / Koumbi Saleh) [gap58_tunka_manin_ghana] (expansion/successor_of: Soninke Wagadu royal succession)
+- **Primary Sources:** Tarikh al-Sudan; Tarikh al-Fattash; Soninke Oral Wagadu Traditions
+- **Notes:** Trans-Saharan Sahelian bridge connecting Maghrebi/Berber trade traditions to West African imperial statehood.
+
 ### [nub9_silko_nobatia] King Silko of Nobatia (Kalabsha Inscription, c. 450 CE; Defeated Blemmyes)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
 - **Era / Years:** c. 450 CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 13
@@ -8980,6 +9100,17 @@
 - **Primary Sources:** Hiob Ludolf A New History of Ethiopia (1684) pp. 166-167
 - **Notes:** Ludolf chronicles King Kaleb (Caleb / Elesbaan) of Aksum avenging the Christian martyrs of Najran against Himyarite king Dhu Nuwas, placing Abreha in Yemen until Himyarite prince Saif ibn Dhi Yazan regained Yemen with Sasanian Emperor Khosrow I Anushirvan's aid.
 
+### [afr10_kaya_maghan_tunka] Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** 8th–11th c. CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Kings of Ghana Empire
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) -> Kaya Magan Cissé (Founder of Wagadu / Ghana) -> Tunka Manin (Emperor of Ghana / Koumbi Saleh) -> Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa -> Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE)
+- **Parents (1):** Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa [af_sundiata] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
+- **Offspring (1):** Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE) [afr10_sundiata_keita] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
+- **Primary Sources:** Oral Epic of Sundiata; Ibn Khaldun; Al-Umari
+- **Notes:** Chronicle succession in Oral Epic of Sundiata, Ibn Khaldun, Al-Umari.
+
 ### [nub9_cyriacus_makuria] King Cyriacus of Makuria (Marched on Fustat c. 745 CE)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
 - **Era / Years:** 8th c. CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 16
@@ -9003,17 +9134,6 @@
 - **Allies, Rivals & Contemporaries (1):** Pre-Islamic Arab Kingdoms Anchor (Himyarite Tubbas, Lakhmids & Ghassanids) [bir_himyar_lakhmid_ghassan] (cognate/foe_or_ally_of: King Kaleb of Aksum defeats Himyarite King Dhu-Nuwas in Yemen (525 CE))
 - **Primary Sources:** Kebra Nagast (Budge 1922 Ch. 117, pp. 225-229)
 - **Notes:** King Kaleb defeated Himyarite Dhu-Nuwas in Yemen (525 CE); restored under Yekuno 'Amlak in 1270 CE.
-
-### [afr10_kaya_maghan_tunka] Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE)
-- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
-- **Era / Years:** 8th–11th c. CE | **Generation Tier:** 19 | **Major Landmark:** No | **Steps From Adam:** 17
-- **Role / Title:** Kings of Ghana Empire
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa -> Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE)
-- **Parents (1):** Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa [af_sundiata] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
-- **Offspring (1):** Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE) [afr10_sundiata_keita] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
-- **Primary Sources:** Oral Epic of Sundiata; Ibn Khaldun; Al-Umari
-- **Notes:** Chronicle succession in Oral Epic of Sundiata, Ibn Khaldun, Al-Umari.
 
 ### [nub9_georgios1_makuria] King Georgios I of Makuria (836 CE Royal Embassy to Caliph Al-Mu'tasim / Al-Ma'mun)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
@@ -9239,6 +9359,19 @@
 - **Primary Sources:** Ibn Khaldun
 - **Notes:** Jerawa Zenata queen who led Amazigh resistance in the Aures Mountains.
 
+### [gap58_tunka_manin_ghana] Tunka Manin (Emperor of Ghana / Koumbi Saleh)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** c. 1062–1076 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 14
+- **Role / Title:** Soninke Sovereign Described in al-Bakri's Book of Highways and Kingdoms
+- **Alt / Cognate Names:** Tenkamenin
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) -> Kaya Magan Cissé (Founder of Wagadu / Ghana) -> Tunka Manin (Emperor of Ghana / Koumbi Saleh)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Kaya Magan Cissé (Founder of Wagadu / Ghana) [gap58_kaya_magan_cisse] (expansion/successor_of: Soninke Wagadu royal succession)
+- **Dynastic / Office Successors (1):** Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa [af_sundiata] (expansion/successor_of: Sahelian imperial succession (Ghana -> Mali))
+- **Primary Sources:** Abu Ubayd al-Bakri (1068 CE); Ibn Khaldun (Kitab al-Ibar)
+- **Notes:** Historical 11th-century bridge between the Soninke Ghana Empire and Sundiata Keita's Empire of Mali.
+
 ### [chr6_empress_eleni] Empress Eleni of Ethiopia (d. 1522; Regent Who Initiated Portuguese Alliance)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
 - **Era / Years:** c. 1431–1522 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 14
@@ -9341,6 +9474,17 @@
 - **Primary Sources:** Tarikh es-Soudan
 - **Notes:** Mansa Musa I of Mali (Pilgrimage 1324 CE) (Tarikh es-Soudan).
 
+### [afr10_sundiata_keita] Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** c. 1217–1255 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** Founder of Mali Empire
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) -> Kaya Magan Cissé (Founder of Wagadu / Ghana) -> Tunka Manin (Emperor of Ghana / Koumbi Saleh) -> Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa -> Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE) -> Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE)
+- **Parents (1):** Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE) [afr10_kaya_maghan_tunka] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
+- **Offspring (1):** Mansa Abu Bakr II (Atlantic Navigator Emperor of Mali, c. 1311 CE) [afr10_mansa_abu_bakr2] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
+- **Primary Sources:** Oral Epic of Sundiata; Ibn Khaldun; Al-Umari
+- **Notes:** Chronicle succession in Oral Epic of Sundiata, Ibn Khaldun, Al-Umari.
+
 ### [sam13_macmichael_kababish_nurab] Shaykhs of the Kababish Nurab (Fadl Allah & Ali al-Tom)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
 - **Era / Years:** 18th - 20th Century CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -9396,14 +9540,15 @@
 - **Primary Sources:** Arkell History of the Sudan; MacMichael Arabs in the Sudan Vol. 1
 - **Notes:** Chronicle succession in Arkell History of the Sudan, MacMichael Arabs in the Sudan Vol. 1.
 
-### [afr10_sundiata_keita] Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE)
+### [afr10_mansa_abu_bakr2] Mansa Abu Bakr II (Atlantic Navigator Emperor of Mali, c. 1311 CE)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
-- **Era / Years:** c. 1217–1255 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 18
-- **Role / Title:** Founder of Mali Empire
+- **Era / Years:** r. c. 1311 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 18
+- **Role / Title:** Mansa of Mali
 - **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa -> Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE) -> Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE)
-- **Parents (1):** Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE) [afr10_kaya_maghan_tunka] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
-- **Offspring (1):** Mansa Abu Bakr II (Atlantic Navigator Emperor of Mali, c. 1311 CE) [afr10_mansa_abu_bakr2] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Berr → Bernes (Branes: Sanhaja, Masmuda, Kutama, Auréba) & Madghis al-Abtar (Botr: Zenata, Luwata, Hawwara) -> Kaya Magan Cissé (Founder of Wagadu / Ghana) -> Tunka Manin (Emperor of Ghana / Koumbi Saleh) -> Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa -> Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE) -> Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE) -> Mansa Abu Bakr II (Atlantic Navigator Emperor of Mali, c. 1311 CE)
+- **Parents (1):** Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE) [afr10_sundiata_keita] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** Mansa Musa I of Mali (Pilgrimage 1324 CE) [mon_afr_mansa_musa] (direct/contemporary_of: Predecessor/brother transition to Mansa Musa I (1312 CE))
 - **Primary Sources:** Oral Epic of Sundiata; Ibn Khaldun; Al-Umari
 - **Notes:** Chronicle succession in Oral Epic of Sundiata, Ibn Khaldun, Al-Umari.
 
@@ -9441,18 +9586,6 @@
 - **Dynastic / Office Successors (1):** Mai Idris Alooma of Bornu (1571–1603) [unb_afr_idris_alooma] (expansion/successor_of: Diwan / Girgam of Bornu: succession)
 - **Primary Sources:** Diwan / Girgam of Bornu
 - **Notes:** Chronicle succession in Diwan / Girgam of Bornu.
-
-### [afr10_mansa_abu_bakr2] Mansa Abu Bakr II (Atlantic Navigator Emperor of Mali, c. 1311 CE)
-- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
-- **Era / Years:** r. c. 1311 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 19
-- **Role / Title:** Mansa of Mali
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Ishmael (Isma'il) -> Nebaioth (Nabit) -> Adnan → Ma'add → Nizar → Quraysh → Muhammad -> Bilali Bounama → Naré Maghann → Sundiata Keita → Mansa Musa -> Kaya Maghan Cissé & Tunka Menin of Wagadu / Ghana Empire (8th–11th c. CE) -> Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE) -> Mansa Abu Bakr II (Atlantic Navigator Emperor of Mali, c. 1311 CE)
-- **Parents (1):** Mansa Sundiata Keita ('Lion King' Founder of Mali Empire; Kouroukan Fouga 1235 CE) [afr10_sundiata_keita] (direct/parent_of: Oral Epic of Sundiata, Ibn Khaldun, Al-Umari: succession)
-- **Offspring (0):** None / Terminal Leaf
-- **Allies, Rivals & Contemporaries (1):** Mansa Musa I of Mali (Pilgrimage 1324 CE) [mon_afr_mansa_musa] (direct/contemporary_of: Predecessor/brother transition to Mansa Musa I (1312 CE))
-- **Primary Sources:** Oral Epic of Sundiata; Ibn Khaldun; Al-Umari
-- **Notes:** Chronicle succession in Oral Epic of Sundiata, Ibn Khaldun, Al-Umari.
 
 ### [modr_eth_02_amda_seyon_i_1314_1344] Emperor Amda Seyon I (Son of Wedem Arad, r. 1314–1344)
 - **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
@@ -9706,6 +9839,18 @@
 - **Offspring (1):** Sultan Said bin Taimur → Sultan Qaboos bin Said of Oman (Al Bu Said, 1932–2020 CE) [ara11_sultan_qaboos_oman] (direct/parent_of: Omani Al Bu Said Chronicles: succession)
 - **Primary Sources:** East African Chronicles
 - **Notes:** Moved the Al Bu Said imperial capital to Stone Town, Zanzibar (1840).
+
+### [gap58_muhammad_rumfa_kano] Muhammad Rumfa (Sarki of Kano)
+- **Record Type:** `person` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
+- **Era / Years:** r. 1463–1499 CE | **Generation Tier:** 21 | **Major Landmark:** No | **Steps From Adam:** 17
+- **Role / Title:** 20th King of Kano; Reformer Advised by al-Maghili
+- **Alt / Cognate Names:** Sarki Muhammadu Rumfa
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Amorite (Emori) -> Sumu-abum → Sumu-la-El → Sin-Muballit (Early Babylon) -> Hammurabi of Babylon (→ Samsu-iluna) -> Bayajidda (Abuyazidu of Baghdad) + Queen Daurama → Bawo -> Bagauda (Kano) & Daura -> Muhammad Rumfa (Sarki of Kano)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Bagauda (Kano) & Daura [af_hausa_kano] (expansion/successor_of: Kano Chronicle royal succession)
+- **Primary Sources:** Kano Chronicle; al-Maghili (Obligations of Princes)
+- **Notes:** Extends the Bayajidda / Bagauda Kano chronicle into Songhai-era West African Islamic scholarship and governance.
 
 ### [unb_afr_esigie_ovonramwen] Oba Ozolua → Oba Esigie → Oba Ovonramwen of Benin
 - **Record Type:** `dynasty_cluster` | **Tradition:** African, Berber, Sudan & Ethiopian (`african`, North Africa / Nubia / Ethiopia)
@@ -10049,7 +10194,7 @@
 
 ---
 
-## 3. Egyptian & Canaanite-Phoenician (`levant_egypt` | Nile / Eastern Mediterranean | 237 records)
+## 3. Egyptian & Canaanite-Phoenician (`levant_egypt` | Nile / Eastern Mediterranean | 240 records)
 
 ### [eg_ptah] Ptah (Creator of Memphis — Hikuptah)
 - **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
@@ -10965,6 +11110,18 @@
 - **Primary Sources:** Lahun Papyri; Turin King List
 - **Notes:** Senusret III expands into Nubia (Kush); Amenemhat III builds the Faiyum irrigation system (later called Bahr Yussef, 'Canal of Joseph' in Egyptian tradition!); Sobekneferu is the first verified female Pharaoh.
 
+### [gap58_ahiram_byblos] Ahiram of Byblos (Phoenician King)
+- **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
+- **Era / Years:** c. 1000 BCE | **Generation Tier:** 11 | **Major Landmark:** Yes | **Steps From Adam:** 13
+- **Role / Title:** King of Byblos (Gebal); Earliest Monumental Phoenician Alphabetic Royal Inscription
+- **Alt / Cognate Names:** Ahirom; Ahiram of Gebal
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Ithobaal (son of Ahiram of Byblos) [gap58_itthobaal_ahiram_son] (direct/parent_of: father of (KAI 1 inscription))
+- **Dynastic / Office Predecessors (1):** Sidon (Zidon) [bib_sidon] (expansion/successor_of: Byblos / Phoenician succession from Sidon)
+- **Primary Sources:** KAI 1 (Ahiram Sarcophagus Inscription); Biblical Sidon/Gebal Tradition
+- **Notes:** Royal Phoenician inscription at Byblos linking Bronze-to-Iron Age Sidonian/Canaanite kingship toward Tyrian dynasties.
+
 ### [egr_mk_10_amenemhat_iv_dyn_xii] Amenemhat IV (Dyn. XII)
 - **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
 - **Era / Years:** c. 1807–1798 BCE (Manetho Fr. 35) | **Generation Tier:** 11 | **Major Landmark:** No | **Steps From Adam:** 13
@@ -11080,6 +11237,18 @@
 - **Primary Sources:** Manetho (via Josephus Against Apion); Turin King List
 - **Notes:** Canaanite/West-Semitic kings ruling Lower Egypt from Avaris (Goshen/Delta!). Both Manetho and Josephus linked the Hyksos era to the arrival/expulsion of the Israelites under Joseph and Moses.
 
+### [gap58_itthobaal_ahiram_son] Ithobaal (son of Ahiram of Byblos)
+- **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
+- **Era / Years:** c. 980 BCE | **Generation Tier:** 12 | **Major Landmark:** No | **Steps From Adam:** 14
+- **Role / Title:** King of Byblos; Dedicator of the Ahiram Sarcophagus
+- **Alt / Cognate Names:** Ittobaal of Byblos; Pillesbaal
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos)
+- **Parents (1):** Ahiram of Byblos (Phoenician King) [gap58_ahiram_byblos] (direct/parent_of: father of (KAI 1 inscription))
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** King Abibaal of Tyre (Father of Hiram I, Josephus Ag. Ap. I.18) [cls3_abibaal] (expansion/successor_of: successor in Phoenician coastal kingship)
+- **Primary Sources:** KAI 1 (Byblos Inscription); Phoenician Royal Epigraphy
+- **Notes:** Explicitly named 'Ittobaal son of Ahiram, King of Gebal' in the earliest dated alphabetic royal epitaph.
+
 ### [egr_mk_12_sobekhotep_iv_chenephres_dyn] Sobekhotep IV / Chenephres (Dyn. XIII; Artapanus's Moses Era)
 - **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
 - **Era / Years:** c. 1725 BCE (Manetho Fr. 38; Artapanus) | **Generation Tier:** 12 | **Major Landmark:** No | **Steps From Adam:** 15
@@ -11092,6 +11261,17 @@
 - **Dynastic / Office Successors (1):** Dedumose / Tutimaeus (Late Dyn. XIII; Manetho Hyksos Entry) [egr_mk_13_dedumose_tutimaeus_dyn_xiii] (expansion/successor_of: Middle Kingdom & Hyksos Succession (Dyn. XI–XVII))
 - **Primary Sources:** Manetho Aegyptiaca (Loeb); Willockx King List 1-6; Budge Book of Kings Vol. II
 - **Notes:** Identified in Waddell's Manetho notes with Artapanus's Pharaoh Chenephres.
+
+### [gap58_mesha_moab] Mesha of Moab (Mesha Stele / 2 Kings 3)
+- **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
+- **Era / Years:** c. 840 BCE | **Generation Tier:** 12 | **Major Landmark:** Yes | **Steps From Adam:** 16
+- **Role / Title:** King of Moab; Author of the Dhiban Mesha Stele Naming 'House of David'
+- **Alt / Cognate Names:** Mesha King of Moab
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Arphaxad (Arpachshad) -> Book of Jubilees Post-Flood Matriarchs (Rasu'eja, Melka dau. of Madai, Mu'ak, Azura dau. of Nimrod, Lomna, Ora, Milkah, Iyaska & Edna) -> Terah & Amthelo / Edna -> Haran (brother of Abraham) -> Lot -> Mesha of Moab (Mesha Stele / 2 Kings 3)
+- **Parents (1):** Lot [bib_lot] (expansion/parent_of: Moabite royal line of Lot)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** 2 Kings 3:4-27; KAI 181 (Mesha Stele / Moabite Stone)
+- **Notes:** Primary epigraphic bridge synchronizing Lot's Moabite line with the Omride Dynasty and the House of David.
 
 ### [egr_mk_13_dedumose_tutimaeus_dyn_xiii] Dedumose / Tutimaeus (Late Dyn. XIII; Manetho Hyksos Entry)
 - **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
@@ -11419,6 +11599,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Heth (Hittites) -> Labarna I (Founder of Old Hittite Kingdom, c. 1680–1650 BCE) -> Hattusili I / Labarna II (Founder of Hattusa Capital) -> Mursili I (Sacked Babylon 1595 BCE, Ending Hammurabi's Dynasty) -> King Telipinu (Edict of Telipinu Royal Succession Law) -> Tudhaliya I/II (Founder of Hittite New Kingdom) -> Suppiluliuma I (Hittite Empire Peak; Amarna Letters EA 41) -> Mursili II (Annals of Mursili & Plague Prayers) -> Great King Hattusili III & Queen Puduhepa (Kadesh Peace Treaty 1259 BCE) -> Tudhaliya IV (Yazılıkaya Sanctuary & Aegean Campaigns) -> Suppiluliuma II (Final Great King of Hattusa, Bronze Age Collapse)
 - **Parents (1):** Tudhaliya IV (Yazılıkaya Sanctuary & Aegean Campaigns) [hit7_tudhalya4] (direct/parent_of: Hittite State Archives, Carchemish Inscriptions: succession)
 - **Offspring (1):** King Kuzi-Teshub of Carchemish (Neo-Hittite Survival Line) [hit7_kuzi_teshub] (direct/parent_of: Hittite State Archives, Carchemish Inscriptions: succession)
+- **Dynastic / Office Successors (1):** Kuzi-Teshub (Great King of Carchemish) [gap58_kuzi_teshub_carchemish] (expansion/successor_of: Neo-Hittite successor at Carchemish)
 - **Primary Sources:** Hittite State Archives; Carchemish Inscriptions
 - **Notes:** Chronicle succession in Hittite State Archives, Carchemish Inscriptions.
 
@@ -11458,6 +11639,18 @@
 - **Archetypal / Motif Parallels (1):** Akhenaten (Amenhotep IV) & Nefertiti [eg_akhenaten] (parallel/motif_parallel: Comparative historians link Manetho's Osarseph memory to Amarna/Akhenaten monotheism)
 - **Primary Sources:** Manetho (via Josephus Against Apion 1.26); Artapanus (via Eusebius); Book of Jasher 68, 72-76
 - **Notes:** Manetho preserves an Egyptian tradition of a Heliopolitan priest named Osarseph who took the name Moses; Artapanus calls Moses 'Musaeus' (teacher of Orpheus) and Egyptian 'Hermes', leading an expedition into Cush/Ethiopia — echoing Book of Jasher 72-76 where Moses rules Cush with Queen Adoniah!
+
+### [cls3_abibaal] King Abibaal of Tyre (Father of Hiram I, Josephus Ag. Ap. I.18)
+- **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
+- **Era / Years:** c. 1000–990 BCE (Josephus Ag. Ap. I.18) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** 15
+- **Role / Title:** Founder of Tyrian Royal Line
+- **Alt / Cognate Names:** None
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon) -> Ahiram of Byblos (Phoenician King) -> Ithobaal (son of Ahiram of Byblos) -> King Abibaal of Tyre (Father of Hiram I, Josephus Ag. Ap. I.18)
+- **Parents (1):** Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido [cls_tyre_royal_line] (direct/parent_of: Tyrian Royal Line (Josephus Ag. Ap. I.18))
+- **Offspring (1):** King Hiram I of Tyre (980–947 BCE; Ally of David & Solomon, 1 Kgs 5) [cls3_hiram1] (direct/parent_of: Tyrian Royal Line (Josephus Ag. Ap. I.18))
+- **Dynastic / Office Predecessors (1):** Ithobaal (son of Ahiram of Byblos) [gap58_itthobaal_ahiram_son] (expansion/successor_of: successor in Phoenician coastal kingship)
+- **Primary Sources:** Josephus Against Apion I.18 (Menander); Betham Tab. XCII
+- **Notes:** Father of Solomon's ally King Hiram I.
 
 ### [chr2_bithiah] Princess Bithiah (Daughter of Pharaoh; Wife of Mered, 1 Chr 4:18; Ginzberg II, 270)
 - **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
@@ -11693,17 +11886,6 @@
 - **Allies, Rivals & Contemporaries (1):** Ilus → Laomedon → King Priam → Hector, Paris & Cassandra [grk_priam_hector] (cognate/contemporary_of: Manetho Fr. 56: Fall of Troy synchronized with Twosret/Thuoris)
 - **Primary Sources:** Manetho Aegyptiaca (Loeb); Willockx King List 1-6; Budge Book of Kings Vol. II
 - **Notes:** Manetho states Troy was taken during the reign of Thuoris (identified with Homer's Polybus/Alcandra).
-
-### [cls3_abibaal] King Abibaal of Tyre (Father of Hiram I, Josephus Ag. Ap. I.18)
-- **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
-- **Era / Years:** c. 1000–990 BCE (Josephus Ag. Ap. I.18) | **Generation Tier:** 15 | **Major Landmark:** No | **Steps From Adam:** collateral_predecessor
-- **Role / Title:** Founder of Tyrian Royal Line
-- **Alt / Cognate Names:** None
-- **Directed Lineage From Adam (collateral_predecessor):** Predecessor / Collateral Root -> King Hiram I of Tyre (980–947 BCE; Ally of David & Solomon, 1 Kgs 5) [Bridged at King Hiram I of Tyre (980–947 BCE; Ally of David & Solomon, 1 Kgs 5) via Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Aram -> King Hiram of Tyre, King Mesha of Moab (Mesha Stele) & Hazael of Aram -> King Hiram I of Tyre (980–947 BCE; Ally of David & Solomon, 1 Kgs 5)]
-- **Parents (1):** Kings of Tyre: Abibaal → Hiram I → Baal-ezer → Ethbaal I (Ithobaal) → Mattan I → Pygmalion & Dido [cls_tyre_royal_line] (direct/parent_of: Tyrian Royal Line (Josephus Ag. Ap. I.18))
-- **Offspring (1):** King Hiram I of Tyre (980–947 BCE; Ally of David & Solomon, 1 Kgs 5) [cls3_hiram1] (direct/parent_of: Tyrian Royal Line (Josephus Ag. Ap. I.18))
-- **Primary Sources:** Josephus Against Apion I.18 (Menander); Betham Tab. XCII
-- **Notes:** Father of Solomon's ally King Hiram I.
 
 ### [for_hiram_syria_moab] King Hiram of Tyre, King Mesha of Moab (Mesha Stele) & Hazael of Aram
 - **Record Type:** `person` | **Tradition:** Egyptian & Canaanite-Phoenician (`levant_egypt`, Nile / Eastern Mediterranean)
@@ -12831,7 +13013,7 @@
 
 ---
 
-## 4. Greek & Mediterranean (`greek` | Aegean / Anatolia / Italy | 473 records)
+## 4. Greek & Mediterranean (`greek` | Aegean / Anatolia / Italy | 474 records)
 
 ### [grk_chaos_gaia] Chaos → Gaia (Earth) & Uranus (Sky)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -14546,6 +14728,18 @@
 - **Offspring (1):** Aegisthus (Son of Thyestes; Slain by Orestes) [grkr_b3_aegisthus] (direct/parent_of: Thyestes -> Aegisthus)
 - **Primary Sources:** Apollodorus Epitome II.10–14
 - **Notes:** Father of Aegisthus.
+
+### [gap58_mita_mushki_midas] Mita of Mushki (King Midas of Phrygia)
+- **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
+- **Era / Years:** c. 738–696 BCE | **Generation Tier:** 12 | **Major Landmark:** Yes | **Steps From Adam:** 12
+- **Role / Title:** King of Mushki/Phrygia Synchronizing Biblical Meshech with Sargon II
+- **Alt / Cognate Names:** Midas of Phrygia; Mita of the Mushki
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Meshech -> Mita of Mushki (King Midas of Phrygia)
+- **Parents (1):** Meshech [bib_meshech] (cognate/parent_of: Mushki / Phrygian identification)
+- **Offspring (0):** None / Terminal Leaf
+- **Allies, Rivals & Contemporaries (1):** 110. Sargon II (722–705 BCE, Annexed Samaria) [aklr_neo_11_sargon_ii_722_705_bce] (syncretic/contemporary_of: Sargon II annals synchronism (Mita of Mushki))
+- **Primary Sources:** Assyrian Annals of Sargon II (Dur-Sharrukin); Eusebius; Herodotus
+- **Notes:** Synchronizes Japhetic Meshech (Mushki) with classical Greek Midas and Neo-Assyrian imperial chronology.
 
 ### [grk_pausanias_clinton] Pausanias (Description of Greece) & H.F. Clinton (Fasti Hellenici Vols. 1 & 3): Pelasgus, Arcas, Aegialeus, Codrus of Athens & Olympiad Chronology
 - **Record Type:** `person` | **Tradition:** Greek & Mediterranean (`greek`, Aegean / Anatolia / Italy)
@@ -17937,7 +18131,7 @@
 - **Parents (1):** Emperor Romanos II (+ Theophano; Father of Basil II, Anna & Theophanu, 959–963 CE) [byz8_romanos2] (direct/parent_of: Father-to-son Macedonian succession)
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Predecessors (1):** Emperor Basil I the Macedonian (867–886 CE) [mon_rom_basil1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Dynastic / Office Successors (3):** Emperor Alexios I Komnenos (1081–1118 CE) [mon_rom_alexios1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession) | Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE) [roy11_khan_asparukh_boris1] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession) | Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE) [roy11_stefan_nemanja] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession)
+- **Dynastic / Office Successors (4):** Emperor Alexios I Komnenos (1081–1118 CE) [mon_rom_alexios1] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession) | Khan Asparukh (681 CE) → Krum → Tsar St. Boris I of Bulgaria (Baptized 864 CE) [roy11_khan_asparukh_boris1] (expansion/successor_of: Bulgarian Chronicles, De Administrando Imperio: succession) | Grand Župan Stefan Nemanja → King Stefan the First-Crowned (Serbia, 1166–1228 CE) [roy11_stefan_nemanja] (expansion/successor_of: Serbian Royal Chronicles, Echard Roman History: succession) | Manuel Erotikos Komnenos [gap58_manuel_erotikos_komnenos] (expansion/successor_of: Paphlagonian military lineage under Basil II)
 - **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
 - **Notes:** Emperor Basil II Bulgaroktonos (976–1025 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
 
@@ -17949,9 +18143,9 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Isaac (Yitzhak) & Rebekah -> Esau (Edom) -> Antipater I the Idumean (Procurator of Judea, d. 43 BCE) -> Salome I (Sister of Herod the Great; Mother of Berenice I) -> Berenice I (Daughter of Salome I; Wife of Aristobulus IV) -> Flavian (Vespasian, Titus, Domitian), Five Good Emperors (Trajan, Hadrian, Marcus Aurelius) & Severan Dynasties -> Constantine the Great → Theodosius I → Justinian I → Heraclius → Basil I → Alexios Komnenos → Constantine XI -> Emperor Constantine I the Great (306–337 CE) -> Emperor Julian (361–363 CE) -> Emperor Theodosius I the Great (379–395 CE) -> Emperor Justinian I & Empress Theodora (527–565 CE) -> Emperor Heraclius (610–641 CE) -> Emperor Leo III the Isaurian (717–741 CE) -> Emperor Basil I the Macedonian (867–886 CE) -> Emperor Basil II Bulgaroktonos (976–1025 CE) -> Emperor Alexios I Komnenos (1081–1118 CE)
 - **Parents (0):** None / Root or Preceding Anchor
 - **Offspring (2):** Princess Anna Komnene (1083–1153; Historian Author of The Alexiad) [roy6_anna_komnene] (direct/parent_of: Alexios I Komnenos -> daughter Anna Komnene) | Emperor John II Komnenos (Son of Alexios I, 1118–1143 CE) [byz8_john2_komnenos] (direct/parent_of: Echard Roman History Vol. 5, Choniates: succession)
-- **Dynastic / Office Predecessors (1):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
+- **Dynastic / Office Predecessors (2):** Emperor Basil II Bulgaroktonos (976–1025 CE) [mon_rom_basil2] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession) | Emperor Romanos IV Diogenes [gap58_romanos_iv_diogenes] (expansion/successor_of: military succession to Alexios I)
 - **Dynastic / Office Successors (1):** Emperor Michael VIII Palaiologos (1259–1282 CE) [mon_rom_michael8] (expansion/successor_of: Echard Roman History Vol. 4-5, Ammianus Marcellinus: succession)
-- **Allies, Rivals & Contemporaries (1):** Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) [sp57_basilio_spadafora_byz] (syncretic/contemporary_of: Traditional Komnenian Imperial Guard Chronicle (Isaac I / Alexios I Komnenos Circle))
+- **Allies, Rivals & Contemporaries (2):** Basilio Spadafora (Byzantine Spathēphoros / Imperial Sword-Bearer Chronicle, c. 1058) [sp57_basilio_spadafora_byz] (syncretic/contemporary_of: Traditional Komnenian Imperial Guard Chronicle (Isaac I / Alexios I Komnenos Circle)) | Emperor Isaac I Komnenos [gap58_isaac_i_komnenos] (direct/contemporary_of: uncle of Emperor Alexios I Komnenos)
 - **Primary Sources:** Echard Roman History Vol. 4-5; Ammianus Marcellinus
 - **Notes:** Emperor Alexios I Komnenos (1081–1118 CE) (Echard Roman History Vol. 4-5, Ammianus Marcellinus).
 
@@ -18298,7 +18492,7 @@
 
 ---
 
-## 5. Biblical & Extra-Biblical (`biblical` | Levant / Ancient Near East | 1,136 records)
+## 5. Biblical & Extra-Biblical (`biblical` | Levant / Ancient Near East | 1,139 records)
 
 ### [bib_adam] Adam & Eve (Hawwah)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -19378,7 +19572,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Japheth (Yefet) & Adataneses -> Meshech
 - **Parents (1):** Japheth (Yefet) & Adataneses [bib_japheth] (direct/parent_of: Child (Genesis 10:2, Book of Jasher 7:8))
-- **Offspring (4):** Dedon [jas_mes_dedon] (expansion/parent_of: Child (Book of Jasher 7:8)) | Zaron [jas_mes_zaron] (expansion/parent_of: Child (Book of Jasher 7:8)) | Shebashni [jas_mes_shebashni] (expansion/parent_of: Child (Book of Jasher 7:8)) | Hayk Nahapet (Patriarch of Armenia, Slayer of Bel/Nimrod) [arm_hayk_pat] (syncretic/parent_of: Raleigh 1736 Book I Ch. VIII & Map: Meshech b. Japheth planted Armenia / Ciracene regions)
+- **Offspring (5):** Dedon [jas_mes_dedon] (expansion/parent_of: Child (Book of Jasher 7:8)) | Zaron [jas_mes_zaron] (expansion/parent_of: Child (Book of Jasher 7:8)) | Shebashni [jas_mes_shebashni] (expansion/parent_of: Child (Book of Jasher 7:8)) | Hayk Nahapet (Patriarch of Armenia, Slayer of Bel/Nimrod) [arm_hayk_pat] (syncretic/parent_of: Raleigh 1736 Book I Ch. VIII & Map: Meshech b. Japheth planted Armenia / Ciracene regions) | Mita of Mushki (King Midas of Phrygia) [gap58_mita_mushki_midas] (cognate/parent_of: Mushki / Phrygian identification)
 - **Primary Sources:** Genesis 10:2; Book of Jasher 7:8
 - **Notes:** Jasher 7:8 names his 3 sons: Dedon, Zaron, Shebashni.
 
@@ -20135,6 +20329,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Sidon (Zidon)
 - **Parents (2):** Canaan [bib_canaan] (direct/parent_of: Child (Genesis 10:15, Book of Jasher 7:13)) | Agenor (King of Tyre / Phoenicia) & Telephassa [grk_agenor] (cognate/parent_of: Agenor & Cadmus of Tyre/Sidon = Phoenician Canaan (Gen 10:15))
 - **Offspring (4):** Ethbaal of Tyre → Mattan I → Queen Dido (Elissa of Carthage) [grk_dido_carthage] (cognate/parent_of: Tyrian royal house of Sidon/Tyre (Ethbaal -> Mattan -> Dido/Elissa)) | Aylett Sammes's Phoenician Britain (1676): Tyre & Sidon Tin Trade ('Bratanac') + Cimmerian / Gomerite Britons [bri_sammes_phoenicians_britain] (syncretic/parent_of: Sammes 1676 p. 2: Phoenician merchants from Sidon & Tyre colonized tin-rich Britain ('Bratanac')) | King Ethbaal / Ithobaal I of Sidon & Tyre (Father of Queen Jezebel, 1 Kgs 16:31) [isr_ethbaal_sidon] (expansion/parent_of: Josephus Ag. Ap. I.18: Phoenician King of Tyre) | Phoenician Utica, Hippo & Leptis Magna (Libyan Coast) [bch14_bochart_utica_leptis] (expansion/parent_of: North African Punic Coastline)
+- **Dynastic / Office Successors (1):** Ahiram of Byblos (Phoenician King) [gap58_ahiram_byblos] (expansion/successor_of: Byblos / Phoenician succession from Sidon)
 - **Allies, Rivals & Contemporaries (2):** King Hiram of Tyre, King Mesha of Moab (Mesha Stele) & Hazael of Aram [for_hiram_syria_moab] (cognate/foe_or_ally_of: Phoenician King Hiram of Tyre (ally of David & Solomon)) | Records of the Past Vols. 9 & 11 (Cuneiform & Phoenician): Rimmon-Nirari I, Khorsabad Palace, Sennacherib Nebbi Yunus (46 Cities of Hezekiah), Ashurbanipal & King Eshmunazar of Sidon [asm_records_past_inscriptions] (cognate/contemporary_of: Records of the Past Vol. 9 p. 109 (Eshmunazar of Sidon) & Vol. 11 p. 51 (Luli/Tubali of Sidon))
 - **Primary Sources:** Genesis 10:15; Book of Jasher 7:13
 - **Notes:** Firstborn of Canaan; eponym of Phoenician Sidon.
@@ -20848,7 +21043,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Arphaxad (Arpachshad) -> Book of Jubilees Post-Flood Matriarchs (Rasu'eja, Melka dau. of Madai, Mu'ak, Azura dau. of Nimrod, Lomna, Ora, Milkah, Iyaska & Edna) -> Terah & Amthelo / Edna -> Haran (brother of Abraham) -> Lot
 - **Parents (1):** Haran (brother of Abraham) [bib_haran] (direct/parent_of: Child (Genesis 11:27, 19:30-38, Book of Jasher 19))
-- **Offspring (6):** Moab (Moabites) [bib_moab] (direct/parent_of: Child (Genesis 19:37, Book of Jasher 19:60)) | Ben-Ammi (Ammonites) [bib_ammon] (direct/parent_of: Child (Genesis 19:38, Book of Jasher 19:61)) | Paltith (Martyred Daughter of Lot in Sodom, Jasher 19:24) [cb_lot_paltith] (expansion/parent_of: Jasher 19:24: martyred daughter of Lot) | Elder & Younger Daughters of Lot (Mothers of Moab & Ben-Ammi, Gen 19:30–38) [cb_lot_daughters] (direct/parent_of: Gen 19:30–38: Elder & Younger daughters of Lot) | King Mesha of Moab (Mesha Stele / Moabite Stone, 2 Kgs 3:4, c. 840 BCE) [ane10_mesha_moab] (expansion/parent_of: Gen 19:37: Moab son of Lot -> King Mesha of Moab) | Kings Nahash & Hanun of Ammon (1 Sam 11, 2 Sam 10) [ane10_nahash_hanun_ammon] (expansion/parent_of: Gen 19:38: Ben-Ammi son of Lot -> Kings of Ammon)
+- **Offspring (7):** Moab (Moabites) [bib_moab] (direct/parent_of: Child (Genesis 19:37, Book of Jasher 19:60)) | Ben-Ammi (Ammonites) [bib_ammon] (direct/parent_of: Child (Genesis 19:38, Book of Jasher 19:61)) | Paltith (Martyred Daughter of Lot in Sodom, Jasher 19:24) [cb_lot_paltith] (expansion/parent_of: Jasher 19:24: martyred daughter of Lot) | Elder & Younger Daughters of Lot (Mothers of Moab & Ben-Ammi, Gen 19:30–38) [cb_lot_daughters] (direct/parent_of: Gen 19:30–38: Elder & Younger daughters of Lot) | King Mesha of Moab (Mesha Stele / Moabite Stone, 2 Kgs 3:4, c. 840 BCE) [ane10_mesha_moab] (expansion/parent_of: Gen 19:37: Moab son of Lot -> King Mesha of Moab) | Kings Nahash & Hanun of Ammon (1 Sam 11, 2 Sam 10) [ane10_nahash_hanun_ammon] (expansion/parent_of: Gen 19:38: Ben-Ammi son of Lot -> Kings of Ammon) | Mesha of Moab (Mesha Stele / 2 Kings 3) [gap58_mesha_moab] (expansion/parent_of: Moabite royal line of Lot)
 - **Spouses / Consorts (1):** Ado / Edith (Wife of Lot, Gen 19:26; Jasher 19:52) [cb_lot_wife_ado] (direct/spouse_of: Gen 19:26; Jasher 19:52: wife of Lot)
 - **Primary Sources:** Genesis 11:27, 19:30-38; Book of Jasher 19
 - **Notes:** Nephew of Abraham; rescued from Sodom. Father of Moab and Ben-Ammi (Ammon).
@@ -22782,6 +22977,18 @@
 - **Spouses / Consorts (1):** Levi [tri_levi] (expansion/spouse_of: T. Levi 11:1: Marriage of Levi & Melcha)
 - **Primary Sources:** Testament of Levi 11:1 (charles2.pdf p.324)
 - **Notes:** Testament of Levi 11:1 records: 'When I took a wife I was twenty-eight years old, and her name was Melcha' — bearing Gersam (Gershon), Kohath, Merari & Jochebed.
+
+### [gap58_hananiah_ben_zerubbabel] Hananiah ben Zerubbabel
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 500 BCE | **Generation Tier:** 13 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** Davidic Heir of Zerubbabel; Ancestor Line of Late Second Temple Exilarchs
+- **Alt / Cognate Names:** Hananiah son of Zerubbabel
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Amorite (Emori) -> Sumu-abum → Sumu-la-El → Sin-Muballit (Early Babylon) -> Hammurabi of Babylon (→ Samsu-iluna) -> Merodach-baladan → Nebuchadnezzar II → Evil-merodach (Neo-Babylon) -> Jehoiachin / Jeconiah (19th King of Judah, 598–597 BCE) -> Pedaiah ben Jehoiachin (Son 3 of Jehoiachin; Biological Father of Zerubbabel, 1 Chr 3:18–19) -> Governor Zerubbabel of Yehud (Rebuilder of Second Temple, 538–515 BCE; Ezra 3; Hag 1) -> Hananiah ben Zerubbabel
+- **Parents (1):** Governor Zerubbabel of Yehud (Rebuilder of Second Temple, 538–515 BCE; Ezra 3; Hag 1) [dav_zerubbabel] (direct/parent_of: father of (1 Chronicles 3:19))
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Successors (1):** Mar Huna (Early Babylonian Exilarch Line) [gap58_huna_ii_exilarch] (expansion/successor_of: Davidic Resh Galuta continuity)
+- **Primary Sources:** 1 Chronicles 3:19-21; Seder Olam Zutta
+- **Notes:** Direct biblical generational step connecting Zerubbabel to the post-exilic Davidic houses.
 
 ### [prp14_sambethe_sibylline_oracle] Sambethe (The Jewish Sibyl, Daughter-in-Law of Noah)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -27134,6 +27341,19 @@
 - **Primary Sources:** 2 Kings 15:32–38; 2 Chronicles 27
 - **Notes:** Son of King Uzziah & Jerusha bat Zadok; rebuilt Upper Gate of the Temple.
 
+### [gap58_huna_ii_exilarch] Mar Huna (Early Babylonian Exilarch Line)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 170–210 CE | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 20
+- **Role / Title:** Resh Galuta (Exilarch) of Babylon; Contemporary of Judah ha-Nasi
+- **Alt / Cognate Names:** Huna Resh Galuta
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Amorite (Emori) -> Sumu-abum → Sumu-la-El → Sin-Muballit (Early Babylon) -> Hammurabi of Babylon (→ Samsu-iluna) -> Merodach-baladan → Nebuchadnezzar II → Evil-merodach (Neo-Babylon) -> Jehoiachin / Jeconiah (19th King of Judah, 598–597 BCE) -> Pedaiah ben Jehoiachin (Son 3 of Jehoiachin; Biological Father of Zerubbabel, 1 Chr 3:18–19) -> Governor Zerubbabel of Yehud (Rebuilder of Second Temple, 538–515 BCE; Ezra 3; Hag 1) -> Hananiah ben Zerubbabel -> Mar Huna (Early Babylonian Exilarch Line)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Hananiah ben Zerubbabel [gap58_hananiah_ben_zerubbabel] (expansion/successor_of: Davidic Resh Galuta continuity)
+- **Dynastic / Office Successors (1):** Mar Zutra II (Exilarch of Mahoza) [gap58_mar_zutra_ii] (expansion/successor_of: Exilarch succession)
+- **Primary Sources:** Seder Olam Zutta; Iggeret Rav Sherira Gaon; Talmudic Bavli
+- **Notes:** Bridges post-Zerubbabel Davidic descent into the formal Sasanian-era Resh Galuta succession in Babylonia.
+
 ### [saul_mica_line] Mica → Pithon, Melech, Tarea & Ahaz (1 Chr 8:35–40 Post-Jonathan Line)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
 - **Era / Years:** 10th–6th c. BCE (1 Chr 8:35–40) | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 20
@@ -28245,7 +28465,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Amorite (Emori) -> Sumu-abum → Sumu-la-El → Sin-Muballit (Early Babylon) -> Hammurabi of Babylon (→ Samsu-iluna) -> Merodach-baladan → Nebuchadnezzar II → Evil-merodach (Neo-Babylon) -> Jehoiachin / Jeconiah (19th King of Judah, 598–597 BCE) -> Pedaiah ben Jehoiachin (Son 3 of Jehoiachin; Biological Father of Zerubbabel, 1 Chr 3:18–19) -> Governor Zerubbabel of Yehud (Rebuilder of Second Temple, 538–515 BCE; Ezra 3; Hag 1)
 - **Parents (2):** Prince Shealtiel ben Jehoiachin (Father/Uncle of Zerubbabel, 1 Chr 3:17; Matt 1:12) [dav_shealtiel] (direct/parent_of: Matt 1:12 & Ezra 3:2: Legal Father Shealtiel -> Zerubbabel) | Pedaiah ben Jehoiachin (Son 3 of Jehoiachin; Biological Father of Zerubbabel, 1 Chr 3:18–19) [dav_pedaiah] (direct/parent_of: 1 Chr 3:19: Biological Father Pedaiah -> Zerubbabel)
-- **Offspring (14):** Meshullam (Son 1 of Zerubbabel, 1 Chr 3:19) [dav_zer_meshullam] (direct/parent_of: 1 Chr 3:19: Son 1 Meshullam) | Hananiah (Son 2 of Zerubbabel, 1 Chr 3:19, 21) [dav_zer_hananiah] (direct/parent_of: 1 Chr 3:19: Son 2 Hananiah) | Princess Shelomith (Daughter of Zerubbabel, 1 Chr 3:19; Stamp Seal!) [dav_zer_shelomith] (direct/parent_of: 1 Chr 3:19: Daughter Shelomith) | Hashubah (Son 3 of Zerubbabel, 1 Chr 3:20) [dav_zer_hashubah] (direct/parent_of: 1 Chr 3:20: Son 3 Hashubah) | Ohel (Son 4 of Zerubbabel, 1 Chr 3:20) [dav_zer_ohel] (direct/parent_of: 1 Chr 3:20: Son 4 Ohel) | Berechiah (Son 5 of Zerubbabel, 1 Chr 3:20) [dav_zer_berechiah] (direct/parent_of: 1 Chr 3:20: Son 5 Berechiah) | Hasadiah (Son 6 of Zerubbabel, 1 Chr 3:20) [dav_zer_hasadiah] (direct/parent_of: 1 Chr 3:20: Son 6 Hasadiah) | Jushab-hesed (Son 7 of Zerubbabel, 1 Chr 3:20) [dav_zer_jushabhesed] (direct/parent_of: 1 Chr 3:20: Son 7 Jushab-hesed) | Joseph of Nazareth (Husband of Mary; Son of Jacob, Matt 1:16) [nt_matthew_joseph] (direct/parent_of: Matt 1:13: Zerubbabel -> Abiud -> ... -> Joseph) | Cyrus the Great (Koresh) [ir_cyrus] (cognate/parent_of: Ezra 1–3: Zerubbabel leads return under Cyrus the Great) | Prophet Zechariah ben Berechiah ben Iddo (Zech 1:1; Ezra 5:1) [pro2_zechariah_iddo] (expansion/parent_of: Zech 1 & Ezra 5:1: Zechariah ben Iddo) | Prophet Haggai (Hag 1:1; Ezra 5:1) [pro2_haggai] (expansion/parent_of: Hag 1 & Ezra 5:1: Prophet Haggai) | Abiud (Son of Zerubbabel, Matt 1:13) [m1_abiud] (direct/parent_of: Matt 1:13–16: legal Davidic lineage) | Rhesa (Luke 3:27) (Luke 3:26) [l3_20_rhesa] (direct/parent_of: Luke 3:23–31: biological Davidic descent)
+- **Offspring (15):** Meshullam (Son 1 of Zerubbabel, 1 Chr 3:19) [dav_zer_meshullam] (direct/parent_of: 1 Chr 3:19: Son 1 Meshullam) | Hananiah (Son 2 of Zerubbabel, 1 Chr 3:19, 21) [dav_zer_hananiah] (direct/parent_of: 1 Chr 3:19: Son 2 Hananiah) | Princess Shelomith (Daughter of Zerubbabel, 1 Chr 3:19; Stamp Seal!) [dav_zer_shelomith] (direct/parent_of: 1 Chr 3:19: Daughter Shelomith) | Hashubah (Son 3 of Zerubbabel, 1 Chr 3:20) [dav_zer_hashubah] (direct/parent_of: 1 Chr 3:20: Son 3 Hashubah) | Ohel (Son 4 of Zerubbabel, 1 Chr 3:20) [dav_zer_ohel] (direct/parent_of: 1 Chr 3:20: Son 4 Ohel) | Berechiah (Son 5 of Zerubbabel, 1 Chr 3:20) [dav_zer_berechiah] (direct/parent_of: 1 Chr 3:20: Son 5 Berechiah) | Hasadiah (Son 6 of Zerubbabel, 1 Chr 3:20) [dav_zer_hasadiah] (direct/parent_of: 1 Chr 3:20: Son 6 Hasadiah) | Jushab-hesed (Son 7 of Zerubbabel, 1 Chr 3:20) [dav_zer_jushabhesed] (direct/parent_of: 1 Chr 3:20: Son 7 Jushab-hesed) | Joseph of Nazareth (Husband of Mary; Son of Jacob, Matt 1:16) [nt_matthew_joseph] (direct/parent_of: Matt 1:13: Zerubbabel -> Abiud -> ... -> Joseph) | Cyrus the Great (Koresh) [ir_cyrus] (cognate/parent_of: Ezra 1–3: Zerubbabel leads return under Cyrus the Great) | Prophet Zechariah ben Berechiah ben Iddo (Zech 1:1; Ezra 5:1) [pro2_zechariah_iddo] (expansion/parent_of: Zech 1 & Ezra 5:1: Zechariah ben Iddo) | Prophet Haggai (Hag 1:1; Ezra 5:1) [pro2_haggai] (expansion/parent_of: Hag 1 & Ezra 5:1: Prophet Haggai) | Abiud (Son of Zerubbabel, Matt 1:13) [m1_abiud] (direct/parent_of: Matt 1:13–16: legal Davidic lineage) | Rhesa (Luke 3:27) (Luke 3:26) [l3_20_rhesa] (direct/parent_of: Luke 3:23–31: biological Davidic descent) | Hananiah ben Zerubbabel [gap58_hananiah_ben_zerubbabel] (direct/parent_of: father of (1 Chronicles 3:19))
 - **Primary Sources:** Ezra 3:2; Haggai 1:1; 1 Chronicles 3:19; Matthew 1:12
 - **Notes:** Davidic governor who led the return from Babylon under Cyrus and rebuilt the Second Temple alongside High Priest Jeshua.
 
@@ -28799,6 +29019,18 @@
 - **Offspring (0):** None / Terminal Leaf
 - **Primary Sources:** 1 Maccabees 3-9; Josephus Antiquities XII; Gervais UsefulChart NT
 - **Notes:** Third son of Mattathias who defeated Seleucid armies and rededicated the Second Temple in 164 BCE (origin of Hanukkah).
+
+### [gap58_mar_zutra_ii] Mar Zutra II (Exilarch of Mahoza)
+- **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
+- **Era / Years:** c. 495–520 CE | **Generation Tier:** 18 | **Major Landmark:** Yes | **Steps From Adam:** 21
+- **Role / Title:** 30th Babylonian Exilarch & Leader of Autonomous Jewish Mahoza
+- **Alt / Cognate Names:** Mar Zutra ben Huna
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Amorite (Emori) -> Sumu-abum → Sumu-la-El → Sin-Muballit (Early Babylon) -> Hammurabi of Babylon (→ Samsu-iluna) -> Merodach-baladan → Nebuchadnezzar II → Evil-merodach (Neo-Babylon) -> Jehoiachin / Jeconiah (19th King of Judah, 598–597 BCE) -> Pedaiah ben Jehoiachin (Son 3 of Jehoiachin; Biological Father of Zerubbabel, 1 Chr 3:18–19) -> Governor Zerubbabel of Yehud (Rebuilder of Second Temple, 538–515 BCE; Ezra 3; Hag 1) -> Hananiah ben Zerubbabel -> Mar Huna (Early Babylonian Exilarch Line) -> Mar Zutra II (Exilarch of Mahoza)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Babylonian Exilarchs (Resh Galuta): Huna I → Mar Ukba → Bostanai ben Haninai (+ Izdundad!) → David ben Zakkai → Hezekiah Gaon [mod_exilarchs_bostanai] (expansion/parent_of: direct Davidic Exilarch line to Bostanai)
+- **Dynastic / Office Predecessors (1):** Mar Huna (Early Babylonian Exilarch Line) [gap58_huna_ii_exilarch] (expansion/successor_of: Exilarch succession)
+- **Primary Sources:** Seder Olam Zutta; Sherira Gaon; Byzantine & Persian Chronicles
+- **Notes:** Critical Davidic bridge between Sasanian Exilarchs and Bostanai (earliest Islamic-era Exilarch).
 
 ### [bib16_has_04_simon_thassi_ethnarch_high_p] Simon Thassi (2nd Son of Mattathias; Ethnarch & High Priest 142–135 BCE)
 - **Record Type:** `person` | **Tradition:** Biblical & Extra-Biblical (`biblical`, Levant / Ancient Near East)
@@ -30903,7 +31135,7 @@
 - **Role / Title:** Recognized Patrilineal Davidic Heads of Babylonian Jewry (Intermarried with Sasanians!)
 - **Alt / Cognate Names:** Exilarch Bostanai; Princess Izdundad; David ben Zakkai; Hezekiah Gaon (Last Exilarch)
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Prince Siyamak & Shah Hushang -> Shah Tahmuras & Shah Jamshid -> Shah Zahhak of the Serpents & Kaveh the Blacksmith -> Fereydun (Thraetaona) -> Princes Salm, Tur & Iraj -> King Afrasiyab of Turan -> Prince Siyavash & Princess Farangis -> Kay Khosrow (Kavi Husravah) -> Kay Lohrasp (Aurvat-aspa) -> Kay Goshtasp (Kavi Vishtaspa) -> Esfandiyar (Spento-data) -> Kay Bahman → Queen Homai → Darab → Dara -> Sasanian Empire Anchor (Al-Biruni Pedigree from Kay Bahman & Esfandiyar) -> Babylonian Exilarchs (Resh Galuta): Huna I → Mar Ukba → Bostanai ben Haninai (+ Izdundad!) → David ben Zakkai → Hezekiah Gaon
-- **Parents (3):** Shahanshah Khosrow II Parviz (Son of Hormizd IV, 590–628 CE) [birr_sas_08_khosrow_ii_parviz] (direct/parent_of: Princess Izdundad (daughter of Khosrow II) marries Exilarch Bostanai) | Jehoiachin / Jeconiah (19th King of Judah, 598–597 BCE) [kg_j13_jehoiachin] (expansion/parent_of: Seder Olam Zuta / Talmudic Tradition: Zerubbabel -> Babylonian Exilarchs (Resh Galuta)) | Sasanian Empire Anchor (Al-Biruni Pedigree from Kay Bahman & Esfandiyar) [bir_sasanians_complete] (direct/parent_of: Sasanian Princess Izdundad (daughter of Shah Khosrow II) marries Exilarch Bostanai!)
+- **Parents (4):** Shahanshah Khosrow II Parviz (Son of Hormizd IV, 590–628 CE) [birr_sas_08_khosrow_ii_parviz] (direct/parent_of: Princess Izdundad (daughter of Khosrow II) marries Exilarch Bostanai) | Jehoiachin / Jeconiah (19th King of Judah, 598–597 BCE) [kg_j13_jehoiachin] (expansion/parent_of: Seder Olam Zuta / Talmudic Tradition: Zerubbabel -> Babylonian Exilarchs (Resh Galuta)) | Sasanian Empire Anchor (Al-Biruni Pedigree from Kay Bahman & Esfandiyar) [bir_sasanians_complete] (direct/parent_of: Sasanian Princess Izdundad (daughter of Shah Khosrow II) marries Exilarch Bostanai!) | Mar Zutra II (Exilarch of Mahoza) [gap58_mar_zutra_ii] (expansion/parent_of: direct Davidic Exilarch line to Bostanai)
 - **Offspring (0):** None / Terminal Leaf
 - **Dynastic / Office Successors (1):** Sephardic Exilarchic Line: Don Judah Abravanel → Don Isaac Abravanel (1437–1508) → Leone Ebreo → Living Abravanel & Ibn Daud Families (2026) [mod_abravanel_sephardic] (expansion/successor_of: Dynastic / Genealogical Succession)
 - **Primary Sources:** Seder Olam Zuta; Letter of Sherira Gaon; Rabbinic Genealogical Archives
@@ -31208,7 +31440,7 @@
 
 ---
 
-## 6. Arabian (Adnanite & Qahtanite) (`arabian` | Arabian Peninsula | 207 records)
+## 6. Arabian (Adnanite & Qahtanite) (`arabian` | Arabian Peninsula | 209 records)
 
 ### [tab_ad_thamud_hud_salih] 'Ad (Prophet Hud) & Thamud (Prophet Salih) — Ancient Arabian Tribes
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -31693,7 +31925,7 @@
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Arphaxad (Arpachshad) -> Shelah (Salah) -> Eber (Hud) -> Joktan (Qahtan) -> King Ya'rub ibn Qahtan (1st Arabic-Speaking King of Yemen) -> Yashjub ibn Ya'rub -> Saba ibn Yashjub ('Abd Shams — Builder of Marib Dam) -> Kahlan ibn Saba (Brother of Himyar; Ancestor of Lakhmids, Ghassanids & Ansar of Medina)
 - **Parents (1):** Saba ibn Yashjub ('Abd Shams — Builder of Marib Dam) [ar4_saba] (direct/parent_of: Saba -> son Kahlan)
-- **Offspring (2):** Jafnah ibn 'Amr (1st Ghassanid King of Syria, c. 220 CE) [ar4_jafnah_ghassan] (expansion/parent_of: Kahlan -> Azd -> Jafnah of Ghassan) | King Imru' al-Qays I ibn 'Amr of Al-Hirah (d. 328 CE; Namara Inscription) [ar4_imru_al_qays_lakhmid] (expansion/parent_of: Kahlan -> Lakhm -> Imru' al-Qays I of Al-Hirah)
+- **Offspring (3):** Jafnah ibn 'Amr (1st Ghassanid King of Syria, c. 220 CE) [ar4_jafnah_ghassan] (expansion/parent_of: Kahlan -> Azd -> Jafnah of Ghassan) | King Imru' al-Qays I ibn 'Amr of Al-Hirah (d. 328 CE; Namara Inscription) [ar4_imru_al_qays_lakhmid] (expansion/parent_of: Kahlan -> Lakhm -> Imru' al-Qays I of Al-Hirah) | Malik ibn Fahm al-Azdi [gap58_malik_ibn_fahm_azdi] (expansion/parent_of: Kahlan -> Azd migration line)
 - **Primary Sources:** Al-Tabari Vol. 5; Caussin de Perceval
 - **Notes:** Son of Saba; ancestral trunk of the Lakhmid kings of Al-Hirah and Ghassanid kings of Syria.
 
@@ -31739,7 +31971,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Cush (Kush) -> Ityopis (Ethiopic, son of Cush) → Aksumawi -> Arwe (Serpent King) → Angabo → Gedur → Tawasya -> Queen Makeda (Queen of Sheba / Saba / Bilqis) -> Menelik I (Solomonic Dynasty of Ethiopia) -> Mukarrib Karib'il Watar of Saba (Contemporary of Sennacherib, c. 685 BCE)
 - **Parents (1):** Menelik I (Solomonic Dynasty of Ethiopia) [eth_menelik] (expansion/parent_of: South Arabian Saba–Aksumite Sabaean royal horizon)
 - **Offspring (0):** None / Terminal Leaf
-- **Dynastic / Office Successors (1):** Sayf ibn Dhi Yazan (Restorer of Himyar against Aksum, c. 575 CE) [ar4_sayf_ibn_dhi_yazan] (expansion/successor_of: Ancient Sabaic -> Himyarite South Arabian royal continuity)
+- **Dynastic / Office Successors (2):** Sayf ibn Dhi Yazan (Restorer of Himyar against Aksum, c. 575 CE) [ar4_sayf_ibn_dhi_yazan] (expansion/successor_of: Ancient Sabaic -> Himyarite South Arabian royal continuity) | Yasir Yuhan'im & Shammar Yahri'sh [gap58_yasir_yuhanim_himyar] (expansion/successor_of: Saba-Himyarite royal succession)
 - **Primary Sources:** Sabaic Sirwah Inscription RES 3945; Assyrian Annals
 - **Notes:** Sovereign of South Arabian Saba who exchanged diplomatic gifts with Sennacherib of Assyria.
 
@@ -31813,6 +32045,19 @@
 - **Primary Sources:** Josephus Ant. I.12.4, XIV, XVIII; 2 Corinthians 11:32; Nabataean Petra Inscriptions
 - **Notes:** Chronicle succession in Josephus Ant. I.12.4, XIV, XVIII, 2 Corinthians 11:32, Nabataean Petra Inscriptions.
 
+### [gap58_yasir_yuhanim_himyar] Yasir Yuhan'im & Shammar Yahri'sh
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** c. 275–312 CE | **Generation Tier:** 17 | **Major Landmark:** Yes | **Steps From Adam:** 17
+- **Role / Title:** Unifier Kings of Saba, Dhu-Raydan, Hadramaut & Yamanat
+- **Alt / Cognate Names:** Shammar Yuhar'ish; Yasirum Yuhan'im
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Cush (Kush) -> Ityopis (Ethiopic, son of Cush) → Aksumawi -> Arwe (Serpent King) → Angabo → Gedur → Tawasya -> Queen Makeda (Queen of Sheba / Saba / Bilqis) -> Menelik I (Solomonic Dynasty of Ethiopia) -> Mukarrib Karib'il Watar of Saba (Contemporary of Sennacherib, c. 685 BCE) -> Yasir Yuhan'im & Shammar Yahri'sh
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Mukarrib Karib'il Watar of Saba (Contemporary of Sennacherib, c. 685 BCE) [anc11_karibil_watar_saba] (expansion/successor_of: Saba-Himyarite royal succession)
+- **Dynastic / Office Successors (1):** Tubba As'ad Abu Karib of Himyar (c. 390–440 CE; Embraced Judaism in Yathrib) [ar4_tubba_abu_karib] (expansion/successor_of: unified Himyar-Saba succession to Tubba)
+- **Primary Sources:** Musnad Sabaic Epigraphy (CIH / Ja 656); Himyarite King Lists
+- **Notes:** Primary epigraphic bridge between ancient Sabaean mukarribs (Karib'il Watar) and the later Tubba kings of Himyar.
+
 ### [nab7_obodas1] King Obodas I (Conquered Moab & Gilead; Entombed at Avdat)
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
 - **Era / Years:** r. c. 96–85 BCE | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 17
@@ -31825,6 +32070,17 @@
 - **Dynastic / Office Successors (1):** King Aretas III Philhellenos (Coined Damascus; Ally of Hyrcanus II) [nab7_aretas3] (expansion/successor_of: Josephus Ant. I.12.4, XIV, XVIII, 2 Corinthians 11:32, Nabataean Petra Inscriptions: succession)
 - **Primary Sources:** Josephus Ant. I.12.4, XIV, XVIII; 2 Corinthians 11:32; Nabataean Petra Inscriptions
 - **Notes:** Chronicle succession in Josephus Ant. I.12.4, XIV, XVIII, 2 Corinthians 11:32, Nabataean Petra Inscriptions.
+
+### [gap58_malik_ibn_fahm_azdi] Malik ibn Fahm al-Azdi
+- **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
+- **Era / Years:** c. 2nd–3rd c. CE | **Generation Tier:** 17 | **Major Landmark:** No | **Steps From Adam:** 19
+- **Role / Title:** Kahlanite Azd Migration Chief of Yemen, Oman & Hira
+- **Alt / Cognate Names:** Malik b. Fahm
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Arphaxad (Arpachshad) -> Shelah (Salah) -> Eber (Hud) -> Joktan (Qahtan) -> King Ya'rub ibn Qahtan (1st Arabic-Speaking King of Yemen) -> Yashjub ibn Ya'rub -> Saba ibn Yashjub ('Abd Shams — Builder of Marib Dam) -> Kahlan ibn Saba (Brother of Himyar; Ancestor of Lakhmids, Ghassanids & Ansar of Medina) -> Malik ibn Fahm al-Azdi
+- **Parents (1):** Kahlan ibn Saba (Brother of Himyar; Ancestor of Lakhmids, Ghassanids & Ansar of Medina) [ar4_kahlan] (expansion/parent_of: Kahlan -> Azd migration line)
+- **Offspring (0):** None / Terminal Leaf
+- **Primary Sources:** al-Tabari; Ibn al-Kalbi (Jamharat al-Nasab); Kashf al-Ghumma
+- **Notes:** Links Kahlanite Qahtani tribes northward into Oman and the Lakhmids of al-Hirah.
 
 ### [ar4_khuzaymah] Khuzaymah ibn Mudrikah
 - **Record Type:** `person` | **Tradition:** Arabian (Adnanite & Qahtanite) (`arabian`, Arabian Peninsula)
@@ -32136,6 +32392,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Arphaxad (Arpachshad) -> Shelah (Salah) -> Eber (Hud) -> Joktan (Qahtan) -> Pre-Islamic Arab Kingdoms Anchor (Himyarite Tubbas, Lakhmids & Ghassanids) -> Himyar ibn Saba (Eponym of Himyarite Kingdom of Yemen) -> Tubba As'ad Abu Karib of Himyar (c. 390–440 CE; Embraced Judaism in Yathrib)
 - **Parents (1):** Himyar ibn Saba (Eponym of Himyarite Kingdom of Yemen) [ar4_himyar] (direct/parent_of: Qahtanite / Himyarite Succession)
 - **Offspring (1):** King Yusuf As'ar Dhu-Nuwas of Himyar (r. 517–525 CE; Clashed with King Kaleb of Aksum) [ar4_dhu_nuwas] (direct/parent_of: Qahtanite / Himyarite Succession)
+- **Dynastic / Office Predecessors (1):** Yasir Yuhan'im & Shammar Yahri'sh [gap58_yasir_yuhanim_himyar] (expansion/successor_of: unified Himyar-Saba succession to Tubba)
 - **Primary Sources:** Al-Tabari Vol. 5; Al-Biruni Chronology; Caussin de Perceval
 - **Notes:** Adopted Judaism in Yathrib and clothed the Ka'bah.
 
@@ -33592,7 +33849,7 @@
 
 ---
 
-## 7. Mesopotamian (Sumer / Akkad) (`mesopotamian` | Mesopotamia | 345 records)
+## 7. Mesopotamian (Sumer / Akkad) (`mesopotamian` | Mesopotamia | 346 records)
 
 ### [mes_anu] Anu (An) & Antu / Ki
 - **Record Type:** `person` | **Tradition:** Mesopotamian (Sumer / Akkad) (`mesopotamian`, Mesopotamia)
@@ -35220,6 +35477,19 @@
 - **Allies, Rivals & Contemporaries (2):** 5. Shulme' (Gutian King #5, 6 yrs) [sklr_gut_05_shulme_gutian_5_6_yrs] (expansion/foe_or_ally_of: Gutian dynastic sequence & defeat by Utu-hegal) | 7. Inimabakesh (Gutian King #7, 5 yrs) [sklr_gut_07_inimabakesh_gutian_7_5_yrs] (expansion/foe_or_ally_of: Gutian dynastic sequence & defeat by Utu-hegal)
 - **Primary Sources:** Sumerian King List (Jacobsen AS 11 pp. 117-121)
 - **Notes:** Gutian ruler in Sumer: 6. Elulumesh (Gutian King #6, 6 yrs).
+
+### [gap58_kuzi_teshub_carchemish] Kuzi-Teshub (Great King of Carchemish)
+- **Record Type:** `person` | **Tradition:** Mesopotamian (Sumer / Akkad) (`mesopotamian`, Mesopotamia)
+- **Era / Years:** c. 1180–1150 BCE | **Generation Tier:** 10 | **Major Landmark:** No | **Steps From Adam:** 23
+- **Role / Title:** Surviving Hittite Viceroy Who Preserved Royal Lineage After Hattusa Fell
+- **Alt / Cognate Names:** Kuzi-Tešub
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Ham (Cham) & Na'eltama'uk -> Canaan -> Heth (Hittites) -> Labarna I (Founder of Old Hittite Kingdom, c. 1680–1650 BCE) -> Hattusili I / Labarna II (Founder of Hattusa Capital) -> Mursili I (Sacked Babylon 1595 BCE, Ending Hammurabi's Dynasty) -> King Telipinu (Edict of Telipinu Royal Succession Law) -> Tudhaliya I/II (Founder of Hittite New Kingdom) -> Suppiluliuma I (Hittite Empire Peak; Amarna Letters EA 41) -> Mursili II (Annals of Mursili & Plague Prayers) -> Great King Hattusili III & Queen Puduhepa (Kadesh Peace Treaty 1259 BCE) -> Tudhaliya IV (Yazılıkaya Sanctuary & Aegean Campaigns) -> Suppiluliuma II (Final Great King of Hattusa, Bronze Age Collapse) -> Kuzi-Teshub (Great King of Carchemish)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (0):** None / Terminal Leaf
+- **Dynastic / Office Predecessors (1):** Suppiluliuma II (Final Great King of Hattusa, Bronze Age Collapse) [hit7_suppiluliuma2] (expansion/successor_of: Neo-Hittite successor at Carchemish)
+- **Dynastic / Office Successors (1):** 110. Sargon II (722–705 BCE, Annexed Samaria) [aklr_neo_11_sargon_ii_722_705_bce] (cognate/successor_of: Assyrian absorption of Carchemish (717 BCE))
+- **Primary Sources:** Luwian Hieroglyphic Seals (Lidice / Malatya / Gürün Inscriptions)
+- **Notes:** Demonstrates continuous Hittite-Luwian royal dynasty from Suppiluliuma II across the Bronze Age Collapse to Syro-Hittite states.
 
 ### [aklr_old_09_sargon_i_of_assyria_akl_35_4] 35. Sargon I of Assyria (Son of Ikunum; 40 yrs, AKL #35)
 - **Record Type:** `person` | **Tradition:** Mesopotamian (Sumer / Akkad) (`mesopotamian`, Mesopotamia)
@@ -37061,7 +37331,8 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Lud -> Atys of Lydia → Lydus (Lydians) & Tyrrhenus (Etruscans) -> Mermnad Dynasty of Lydia: Gyges → Ardys → Sadyattes → Alyattes → King Croesus -> Kings Gordias & Midas of Phrygia ('Mita of Mushki', d. c. 696 BCE) -> 110. Sargon II (722–705 BCE, Annexed Samaria)
 - **Parents (2):** 109. Shalmaneser V (Son of Tiglath-Pileser III; Besieged Samaria, AKL #109) [aklr_neo_shalm5] (direct/parent_of: Neo-Assyrian royal succession (AKL 98-116)) | Kings Gordias & Midas of Phrygia ('Mita of Mushki', d. c. 696 BCE) [ane10_gordias_midas] (expansion/parent_of: 717–709 BCE Diplomatic Correspondence of Mita of Mushki (Midas) & Sargon II)
 - **Offspring (1):** 111. Sennacherib (Son of Sargon II; 701 BCE Jerusalem Campaign) [aklr_neo_12_sennacherib_705_681_bce] (direct/parent_of: Neo-Assyrian royal succession (AKL 98-116))
-- **Allies, Rivals & Contemporaries (1):** Kings Rusa I & Rusa II (Musasir & Teishebaini vs Sargon II, 735–645 BCE) [ane10_rusa1_rusa2] (expansion/foe_or_ally_of: 714 BCE 8th Campaign of Sargon II against Rusa I of Urartu)
+- **Dynastic / Office Predecessors (1):** Kuzi-Teshub (Great King of Carchemish) [gap58_kuzi_teshub_carchemish] (cognate/successor_of: Assyrian absorption of Carchemish (717 BCE))
+- **Allies, Rivals & Contemporaries (2):** Kings Rusa I & Rusa II (Musasir & Teishebaini vs Sargon II, 735–645 BCE) [ane10_rusa1_rusa2] (expansion/foe_or_ally_of: 714 BCE 8th Campaign of Sargon II against Rusa I of Urartu) | Mita of Mushki (King Midas of Phrygia) [gap58_mita_mushki_midas] (syncretic/contemporary_of: Sargon II annals synchronism (Mita of Mushki))
 - **Primary Sources:** Assyrian King List (Pruzsinszky); Neo-Assyrian Chronicles
 - **Notes:** Neo-Assyrian monarch: 110. Sargon II (722–705 BCE, Annexed Samaria).
 
@@ -42453,6 +42724,7 @@
 - **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Brahma → Svayambhuva Manu & Shatarupa -> Vashishta (→ Parashara), Pulastya (→ Ravana) & Bhrigu (→ Shukracharya) -> Great Rishi Clans Anchor: Vasishthas (Vyasa), Atreyas, Kashyapas & Agastyas
 - **Parents (1):** Vashishta (→ Parashara), Pulastya (→ Ravana) & Bhrigu (→ Shukracharya) [ved_saptarishis_bhrigu] (direct/parent_of: Complete Vasishtha (Vyasa), Atreya, Kashyapa & Agastya Rishi tables)
 - **Offspring (5):** Rishi Vasishtha -> Shakti -> Rishi Parashara [indr_rsh_11_vasishtha_shakti_parashara] (direct/parent_of: Vasishtha -> Shakti -> Parashara) | Dattatreya & Rishi Durvasas (Sons of Atri & Anasuya) [indr_rsh_13_dattatreya_durvasas_atreyas] (direct/parent_of: Atri -> Dattatreya & Durvasas) | Maharshi Kanva Kashyapa (Foster-Father of Shakuntala) [indr_rsh_14_kanva_kashyapa_foster_father] (direct/parent_of: Kashyapa -> Kanva (foster-father of Shakuntala)) | Rishyashringa Kashyapa (Son of Vibhandaka; Officiated at Dasharatha's Ashvamedha) [indr_rsh_15_rishyashringa_kashyapa] (direct/parent_of: Kashyapa -> Vibhandaka -> Rishyashringa) | Maharshi Agastya (+ Princess Lopamudra of Vidarbha) [indr_rsh_16_sage_agastya_lopamudra] (direct/parent_of: Agastya + Lopamudra of Vidarbha)
+- **Dynastic / Office Successors (1):** Ken Arok (Sri Rajasa of Singhasari) [gap58_ken_aurok_singhasari] (cognate/successor_of: Agastya / Shaivite royal legitimation in Java)
 - **Spouses / Consorts (1):** Funan & Angkor Founders: Kaundinya I (+ Queen Soma) → Jayavarman II (802 CE, Chakravartin) [sea_khmer_jayavarman2] (expansion/spouse_of: Angkorian steles & Liangshu: Funan founder Kaundinya I (Vasishtha/Kaundinya Brahmin gotra) wed Queen Soma of Cambodia)
 - **Primary Sources:** Pargiter Ancient Indian Historical Tradition pp. 203-242
 - **Notes:** Synchronizes Vasishtha -> Shakti -> Parashara -> Vyasa -> Shuka alongside Datta/Durvasas, Kanva, Rishyashringa & Agastya.
@@ -49538,7 +49810,7 @@
 
 ---
 
-## 13. Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia` | Mainland & Maritime SE Asia | 62 records)
+## 13. Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia` | Mainland & Maritime SE Asia | 64 records)
 
 ### [unb_sea_lac_long_quan] Vietnam Ancient Origins: Lac Long Quan & Au Co → Hung Vuong Kings (Van Lang)
 - **Record Type:** `dynasty_cluster` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
@@ -49785,13 +50057,25 @@
 - **Role / Title:** Maritime Indonesian Founders
 - **Alt / Cognate Names:** None
 - **Directed Lineage From Adam (directed_historical):** Adam & Eve (Hawwah) -> Gayomart (Gaya Maretan / Keyumars) -> Mashya & Mashyana -> Siamak & Nashak -> Hushang (Haoshyangha) & Guzak -> Tahmuras (Takhma Urupi) -> Vivanghant (Vivanhao) -> Vivasvan (Surya — Solar Progenitor) -> Hasti (Hastinapura) → Ajamidha (→ Panchala/Drupada) → King Kuru -> Cedi & Magadha Barhadratha Anchor (Vasu Uparichara → Brihadratha → Jarasandha) -> Historical Magadha Anchor (22 Barhadrathas → Pradyotas → Shishunaga/Bimbisara → 9 Nandas) -> Magadha (Jarasandha → Bimbisara) → Chandragupta Maurya → Emperor Ashoka -> Gupta Empire Anchor (Sri Gupta → Chandragupta I → Samudragupta → Vikramaditya → Skandagupta) -> Emperor Harshavardhana of Kannauj (606–647 CE) -> Rajaraja Chola I (Thanjavur Brihadisvara, 985–1014) -> Rajendra Chola I (1014–1044) -> Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293)
-- **Parents (0):** None / Root or Preceding Anchor
+- **Parents (1):** Kertanegara (Last King of Singhasari) [gap58_kertanegara_singhasari] (direct/parent_of: father-in-law & predecessor of Raden Wijaya)
 - **Offspring (3):** Balaputradewa of Srivijaya (Shailendra Dynasty) [unb_sea_balaputradewa] (expansion/parent_of: Archipelagic Indonesian lineage) | Ken Arok & King Kertanegara of Singhasari [unb_sea_ken_arok] (expansion/parent_of: Archipelagic Indonesian lineage) | King Samaratungga & Princess Pramodhawardhani (Sailendra) [stk13_sailendra_samaratungga] (direct/parent_of: Sailendra Central Java Inheritance)
 - **Dynastic / Office Predecessors (1):** Sang Sapurba / Sri Tri Buana (Bukit Seguntang, Palembang / Srivijaya) [mal_sang_sapurba] (expansion/successor_of: Srivijaya-Palembang & Javanese royal continuity (Pararaton / Sejarah Melayu))
 - **Dynastic / Office Successors (1):** Queen Tribhuwana Wijayatunggadewi of Majapahit (1328–1350) [unb_sea_tribhuwana] (expansion/successor_of: Nagarakretagama, Pararaton, Sejarah Melayu: succession)
 - **Allies, Rivals & Contemporaries (1):** Rajendra Chola I (1014–1044) [mon_ind_rajendra1] (expansion/foe_or_ally_of: 1025 CE Chola Naval Expedition across Srivijaya & Malay Peninsula)
 - **Primary Sources:** Nagarakretagama; Pararaton; Sejarah Melayu
 - **Notes:** Srivijaya, Mataram, Singhasari & Majapahit founders.
+
+### [gap58_ken_aurok_singhasari] Ken Arok (Sri Rajasa of Singhasari)
+- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** r. 1222–1227 CE | **Generation Tier:** 20 | **Major Landmark:** No | **Steps From Adam:** 16
+- **Role / Title:** Founder of the Rajasa Dynasty of Tumapel-Singhasari (East Java)
+- **Alt / Cognate Names:** Sri Ranggah Rajasa
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Brahma → Svayambhuva Manu & Shatarupa -> Vashishta (→ Parashara), Pulastya (→ Ravana) & Bhrigu (→ Shukracharya) -> Great Rishi Clans Anchor: Vasishthas (Vyasa), Atreyas, Kashyapas & Agastyas -> Ken Arok (Sri Rajasa of Singhasari)
+- **Parents (0):** None / Root or Preceding Anchor
+- **Offspring (1):** Kertanegara (Last King of Singhasari) [gap58_kertanegara_singhasari] (direct/parent_of: Rajasa dynastic ancestor of Kertanegara)
+- **Dynastic / Office Predecessors (1):** Great Rishi Clans Anchor: Vasishthas (Vyasa), Atreyas, Kashyapas & Agastyas [ind_rishis_vasishtha_agastya] (cognate/successor_of: Agastya / Shaivite royal legitimation in Java)
+- **Primary Sources:** Pararaton (Book of Kings); Nagarakertagama (Desawarnana)
+- **Notes:** Javanese imperial bridge linking older Indic-Mataram traditions into the Rajasa dynasty of Singhasari.
 
 ### [bur8_alaungsithu] King Alaungsithu / Sithu I (Grandson of Kyansittha, 1112–1167 CE)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
@@ -49803,6 +50087,17 @@
 - **Offspring (1):** King Narathihapate (Pagan Monarch During 1287 Mongol Campaigns) [bur8_narathihapate] (direct/parent_of: Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin): succession)
 - **Primary Sources:** Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin)
 - **Notes:** Chronicle succession in Glass Palace Chronicle of the Kings of Burma (Hmannan Yazawin).
+
+### [gap58_kertanegara_singhasari] Kertanegara (Last King of Singhasari)
+- **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)
+- **Era / Years:** r. 1268–1292 CE | **Generation Tier:** 20 | **Major Landmark:** Yes | **Steps From Adam:** 17
+- **Role / Title:** Great Javanese Sovereign Whose Heir & Son-in-Law Founded Majapahit
+- **Alt / Cognate Names:** Sri Maharajadiraja Kertanagara
+- **Directed Lineage From Adam (directed_lineage):** Adam & Eve (Hawwah) -> Seth (Shet) & Azura -> Enosh & Noam -> Kenan (Cainan) & Mualeleth -> Mahalalel & Dinah -> Jared (Yered) & Baraka -> Enoch (Khanokh) & Edni -> Methuselah & Edna -> Lamech (Sethite) & Betenos / Ashmua -> Noah (Noach) & Emzara / Naamah -> Shem (Sem) & Sedeqetelebab -> Melchizedek (King & Priest of Salem) -> Abraham (Abram) -> Brahma → Svayambhuva Manu & Shatarupa -> Vashishta (→ Parashara), Pulastya (→ Ravana) & Bhrigu (→ Shukracharya) -> Great Rishi Clans Anchor: Vasishthas (Vyasa), Atreyas, Kashyapas & Agastyas -> Ken Arok (Sri Rajasa of Singhasari) -> Kertanegara (Last King of Singhasari)
+- **Parents (1):** Ken Arok (Sri Rajasa of Singhasari) [gap58_ken_aurok_singhasari] (direct/parent_of: Rajasa dynastic ancestor of Kertanegara)
+- **Offspring (1):** Srivijaya, Medang & Majapahit: Dapunta Hyang → Sanjaya → Airlangga → Raden Wijaya (1293) [sea_java_raden_wijaya] (direct/parent_of: father-in-law & predecessor of Raden Wijaya)
+- **Primary Sources:** Nagarakertagama; Pararaton; Yuan Shi (Mongol-Javanese Annals)
+- **Notes:** Direct royal bridge to Raden Wijaya, founder of the Majapahit Empire.
 
 ### [bur8_narathihapate] King Narathihapate (Pagan Monarch During 1287 Mongol Campaigns)
 - **Record Type:** `person` | **Tradition:** Southeast Asia (Khmer, Siam, Java & Dai Viet) (`southeast_asia`, Mainland & Maritime SE Asia)

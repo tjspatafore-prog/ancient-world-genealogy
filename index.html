@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ancient World Genealogy Atlas — Universal Biblical &amp; Noahic Lineages</title>
-  <meta name="description" content="Universal World Genealogy Atlas (v34.1 Canonical Directed Graph &amp; Five-Surname Research Compendium): Automated 125-Doc Research Harvester, Spatafore-Montenegro Five-Surname Lineages &amp; Downloadable PDF/Markdown/CSV/JSONL Reports." />
+  <meta name="description" content="Universal World Genealogy Atlas (v35.0 Canonical Directed Graph &amp; Biblical Gap-Bridge Compendium): Automated 125-Doc Surname + 250-Doc Biblical Research Harvesters, Spatafore-Montenegro Lineages &amp; Downloadable Reports." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -69,7 +69,7 @@
           <h1 class="text-xs sm:text-sm font-semibold leading-tight truncate">Ancient World Genealogy Atlas</h1>
           <span id="versionBadge" class="text-[10px] sm:text-[11px] px-1.5 py-0.5 rounded bg-[var(--accent)] text-[var(--muted-foreground)] font-mono shrink-0">Loading…</span>
         </div>
-        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Five-Surname Research &amp; Directed Compendium (v34.1) &bull; Automated 125-Doc Harvester &amp; Reports</p>
+        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Biblical Gap-Bridge &amp; Surname Research Compendium (v35.0) &bull; 125-Doc Surname + 250-Doc Biblical Harvesters</p>
       </div>
     </div>
 
@@ -84,13 +84,14 @@
         <button onclick="setScope('all')" id="scope-all" class="text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap" title="Show ALL world kings &amp; dynasties (connected + pending bridge)">All</button>
       </div>
 
-      <!-- 7-Way Primary View Switcher -->
+      <!-- 8-Way Primary View Switcher -->
       <div class="flex items-center gap-0.5 border border-[var(--border)] rounded-md p-0.5 bg-[var(--background)] overflow-x-auto">
         <button onclick="setMainView('tree')" id="view-tree" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)] whitespace-nowrap">Tree</button>
         <button onclick="setMainView('map')" id="view-map" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">Map</button>
         <button onclick="setMainView('royalty')" id="view-royalty" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">👑 Royalty &amp; Monarchs</button>
         <button onclick="setMainView('spatafore')" id="view-spatafore" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">🛡️ Spatafore-Montenegro</button>
-        <button onclick="setMainView('research')" id="view-research" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">🔎 Research</button>
+        <button onclick="setMainView('research')" id="view-research" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">🔎 Surname Research</button>
+        <button onclick="setMainView('bibresearch')" id="view-bibresearch" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">📜 Biblical Research</button>
         <button onclick="setMainView('timeline')" id="view-timeline" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">Timeline</button>
         <button onclick="setMainView('directory')" id="view-directory" class="view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)] hover:bg-[var(--accent)] whitespace-nowrap">List</button>
       </div>
@@ -406,6 +407,31 @@
           </div>
         </div>
         <div id="researchBody" class="flex-1 overflow-y-auto thin-scroll p-4 space-y-4"></div>
+      </div>
+
+      <!-- 2E. AUTOMATED BIBLICAL & GAP-BRIDGING RESEARCH HARVESTER TAB (MAX 250 DOCS IN SOURCES/) -->
+      <div id="bibresearchContainer" class="hidden w-full h-full flex flex-col overflow-hidden">
+        <div class="shrink-0 px-4 py-2.5 border-b border-[var(--border)] bg-[var(--card)] space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-sm">📜 Automated Biblical &amp; Gap-Bridging Research Harvester</span>
+              <span id="bibResearchCapBadge" class="text-[11px] font-mono px-2 py-0.5 rounded bg-[var(--primary)]/15 text-[var(--primary)] border border-[var(--primary)]/40 font-semibold">0 / 250 Max Docs</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <input id="bibresearchSearch" type="text" placeholder="Search biblical chronicles, bridges, authors &amp; excerpts..."
+                class="text-xs px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] w-64" />
+              <button onclick="showPendingBridge()" class="text-xs px-2.5 py-1 rounded border border-[var(--border)] hover:bg-[var(--accent)] text-[var(--primary)] font-medium">🧩 Inspect Pending Bridges</button>
+            </div>
+          </div>
+          <div class="w-full h-2 rounded-full bg-[var(--background)] border border-[var(--border)] overflow-hidden">
+            <div id="bibResearchCapBar" class="h-full bg-[var(--primary)] transition-all duration-300" style="width:0%"></div>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+            <div class="flex flex-wrap items-center gap-1" id="bibResearchDomainPills"></div>
+            <span id="bibResearchServerBadge" class="font-mono text-[10px] text-[var(--muted-foreground)]">Checking local harvester server…</span>
+          </div>
+        </div>
+        <div id="bibresearchBody" class="flex-1 overflow-y-auto thin-scroll p-4 space-y-4"></div>
       </div>
 
       <!-- 3. DEEP-TIME CHRONOLOGICAL TIMELINE VIEW -->
@@ -751,6 +777,11 @@ let researchFilter = "all";
 let spataforeFilter = "all";
 let liveIaResults = [];
 let researchActionMsg = "";
+let BIBLICAL_CATALOG = { max_docs: 250, total_docs: 0, by_domain: {}, documents: [] };
+let bibResearchServerOnline = false;
+let bibResearchFilter = "all";
+let bibLiveIaResults = [];
+let bibResearchActionMsg = "";
 
 let layoutPos = {};
 let panX = 40, panY = 30, scale = 0.65;
@@ -849,6 +880,7 @@ async function boot() {
     updateScopeUI();
     loadReportManifest();
     loadResearchCatalog();
+    loadBiblicalResearchCatalog();
   } catch (err) {
     document.getElementById("inspector").innerHTML = `<div class="text-xs text-red-400">Failed to load data/world_genealogy.json: ${err.message}</div>`;
   }
@@ -946,6 +978,11 @@ function initUI() {
     clearTimeout(rsSearchTimer);
     rsSearchTimer = setTimeout(() => renderResearchTab(), 100);
   });
+  let brSearchTimer = null;
+  document.getElementById("bibresearchSearch")?.addEventListener("input", () => {
+    clearTimeout(brSearchTimer);
+    brSearchTimer = setTimeout(() => renderBiblicalResearchTab(), 100);
+  });
 
   let searchTimer = null;
   document.getElementById("searchInput").addEventListener("input", (e) => {
@@ -958,6 +995,7 @@ function initUI() {
       if (mainView === "royalty") renderRoyalty();
       if (mainView === "spatafore") renderSpataforeMontenegro();
       if (mainView === "research") renderResearchTab();
+      if (mainView === "bibresearch") renderBiblicalResearchTab();
       if (mainView === "timeline") renderTimeline();
     }, 120);
   });
@@ -1220,6 +1258,7 @@ function setScope(scope) {
   else if (mainView === "royalty") renderRoyalty();
   else if (mainView === "spatafore") renderSpataforeMontenegro();
   else if (mainView === "research") renderResearchTab();
+  else if (mainView === "bibresearch") renderBiblicalResearchTab();
   else if (mainView === "map") renderWorldMap();
   else if (mainView === "timeline") renderTimeline();
   else { render(); fitView(); }
@@ -1279,7 +1318,7 @@ function showBridgesSpotlight() {
 
 function setMainView(v) {
   mainView = v;
-  ["tree", "map", "royalty", "spatafore", "research", "timeline", "directory"].forEach(k => {
+  ["tree", "map", "royalty", "spatafore", "research", "bibresearch", "timeline", "directory"].forEach(k => {
     document.getElementById(`${k}Container`).classList.toggle("hidden", v !== k);
     const btn = document.getElementById(`view-${k}`);
     if (btn) btn.className = `view-tab text-xs px-2 sm:px-2.5 py-1 rounded font-medium whitespace-nowrap ${v === k ? "bg-[var(--primary)] text-[var(--primary-foreground)]" : "text-[var(--muted-foreground)] hover:bg-[var(--accent)]"}`;
@@ -1288,6 +1327,7 @@ function setMainView(v) {
   else if (v === "royalty") renderRoyalty();
   else if (v === "spatafore") renderSpataforeMontenegro();
   else if (v === "research") { checkResearchServer(); renderResearchTab(); }
+  else if (v === "bibresearch") { checkBibResearchServer(); renderBiblicalResearchTab(); }
   else if (v === "map") renderWorldMap();
   else if (v === "timeline") renderTimeline();
   else { resizeTreeCanvas(); render(); setTimeout(fitView, 30); }
@@ -1577,6 +1617,7 @@ function toggleAllTraditions() {
   if (mainView === "royalty") renderRoyalty();
   if (mainView === "spatafore") renderSpataforeMontenegro();
   if (mainView === "research") renderResearchTab();
+  if (mainView === "bibresearch") renderBiblicalResearchTab();
   if (mainView === "map") renderWorldMap();
 }
 
@@ -2678,6 +2719,287 @@ function renderResearchTab() {
     : `<div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-4 text-xs text-[var(--muted-foreground)]">No harvested documents match the active filter yet. Run the harvester or adjust your search filter.</div>`;
 
   body.innerHTML = controlsHtml + docsHtml;
+}
+
+// ---------------- AUTOMATED BIBLICAL & GAP-BRIDGING RESEARCH HARVESTER ----------------
+const BIB_DOMAINS = [
+  { key: "biblical_ane", label: "Biblical & ANE" },
+  { key: "second_temple_exilarchs", label: "Second Temple & Exilarchs" },
+  { key: "classical_levant_phoenicia", label: "Phoenician & Levant" },
+  { key: "preislamic_arabia_ethiopia", label: "Arabia & Ethiopia" },
+  { key: "byzantine_caucasus", label: "Byzantine & Caucasus" },
+  { key: "european_steppe_bridges", label: "Europe, Goths & Steppe" },
+  { key: "sahel_west_north_africa", label: "Sahel & West Africa" },
+  { key: "india_south_asia", label: "India & South Asia" },
+  { key: "east_southeast_asia", label: "East & SE Asia" },
+  { key: "americas_pacific_origins", label: "Americas & Pacific" },
+];
+
+async function loadBiblicalResearchCatalog() {
+  try {
+    const res = await fetch("./data/biblical_research_catalog.json?t=" + Date.now());
+    if (!res.ok) return;
+    BIBLICAL_CATALOG = await res.json();
+    updateBibResearchCountsUI();
+    if (mainView === "bibresearch") renderBiblicalResearchTab();
+  } catch (_) {}
+}
+
+function updateBibResearchCountsUI() {
+  const docs = BIBLICAL_CATALOG?.documents || [];
+  const total = BIBLICAL_CATALOG?.total_docs ?? docs.length ?? 0;
+  const maxD = BIBLICAL_CATALOG?.max_docs || 250;
+  const badge = document.getElementById("bibResearchCapBadge");
+  const bar = document.getElementById("bibResearchCapBar");
+  if (badge) badge.textContent = `${total} / ${maxD} Max Docs`;
+  if (bar) bar.style.width = `${Math.min(100, Math.round((total / maxD) * 100))}%`;
+
+  const byDom = BIBLICAL_CATALOG?.by_domain || {};
+  const pillsWrap = document.getElementById("bibResearchDomainPills");
+  if (pillsWrap) {
+    const pillClass = (on) => on
+      ? "brf-btn px-2 py-0.5 rounded border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold"
+      : "brf-btn px-2 py-0.5 rounded border border-[var(--border)] hover:bg-[var(--accent)]";
+    pillsWrap.innerHTML = [
+      `<button onclick="setBibResearchFilter('all')" data-brf="all" class="${pillClass(bibResearchFilter === "all")}">All Harvested (${total})</button>`,
+      ...BIB_DOMAINS.map(dom =>
+        `<button onclick="setBibResearchFilter('${dom.key}')" data-brf="${dom.key}" class="${pillClass(bibResearchFilter === dom.key)}">${escapeHtml(dom.label)} (${byDom[dom.key] ?? 0})</button>`
+      ),
+    ].join("");
+  }
+}
+
+async function checkBibResearchServer() {
+  const statusUrls = ["/api/biblical-research/status", "http://127.0.0.1:8765/api/biblical-research/status"];
+  const badge = document.getElementById("bibResearchServerBadge");
+  bibResearchServerOnline = false;
+  for (const url of statusUrls) {
+    try {
+      const res = await fetch(url, { method: "GET" });
+      if (res.ok) {
+        const j = await res.json();
+        if (j && j.ok) {
+          bibResearchServerOnline = url.replace("/api/biblical-research/status", "");
+          if (badge) badge.innerHTML = `<span class="text-emerald-400">● Local Harvester Server Active (${j.total_docs}/${j.max_docs} docs in sources/biblical_research_harvest/)</span>`;
+          renderBiblicalResearchTab();
+          return;
+        }
+      }
+    } catch (_) {}
+  }
+  if (badge) badge.innerHTML = `<span class="text-[var(--muted-foreground)]">Static Archive Catalog Mode • Start local server to pull new gap-fill sources into sources/</span>`;
+  renderBiblicalResearchTab();
+}
+
+function setBibResearchFilter(key) {
+  bibResearchFilter = key;
+  renderBiblicalResearchTab();
+}
+
+async function triggerLocalBibHarvest() {
+  const domain = document.getElementById("bibHarvestDomainSel")?.value || "all";
+  const maxNew = Number(document.getElementById("bibHarvestBatchCount")?.value || 20);
+  const customQuery = document.getElementById("bibHarvestCustomQuery")?.value || "";
+  if (bibResearchServerOnline === false) {
+    bibResearchActionMsg = "Local harvester server is not running in this browser session. Run python scripts/research_server.py locally to download directly into sources/biblical_research_harvest/.";
+    renderBiblicalResearchTab();
+    return;
+  }
+  bibResearchActionMsg = "Harvesting Internet Archive biblical & gap-bridging documents (capped at 250 total)…";
+  renderBiblicalResearchTab();
+  try {
+    const res = await fetch(`${bibResearchServerOnline}/api/biblical-research/harvest`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ domain, max_new: maxNew, custom_query: customQuery }),
+    });
+    const j = await res.json();
+    bibResearchActionMsg = j.ok
+      ? `Biblical harvest complete: added ${j.added_count} document(s). Total in sources/biblical_research_harvest/: ${j.total_docs} / ${j.max_docs}.`
+      : (j.error || "Biblical harvest stopped at 250 cap.");
+    await loadBiblicalResearchCatalog();
+  } catch (err) {
+    bibResearchActionMsg = `Harvest request error: ${err.message}`;
+  }
+  renderBiblicalResearchTab();
+}
+
+async function runLiveBibArchiveSearch() {
+  const domain = document.getElementById("bibHarvestDomainSel")?.value || "all";
+  const qCustom = (document.getElementById("bibHarvestCustomQuery")?.value || "").trim();
+  const baseMap = {
+    all: '("Exilarch" OR "Ahiram" OR "Sanchuniathon" OR "Tarikh al-Sudan" OR "Pararaton") AND mediatype:texts',
+    biblical_ane: '("Josephus" OR "Eusebius" OR "Bochart" OR "Assyrian king list") AND mediatype:texts',
+    second_temple_exilarchs: '("Exilarch" OR "Seder Olam" OR "Bostanai" OR "Zerubbabel") AND mediatype:texts',
+    classical_levant_phoenicia: '("Phoenician" OR "Sanchoniathon" OR "Byblos" OR "Moabite") AND mediatype:texts',
+    preislamic_arabia_ethiopia: '("Kebra Nagast" OR "Himyarite" OR "Sabaean" OR "Qahtan") AND mediatype:texts',
+    byzantine_caucasus: '("Khorenatsi" OR "Comnenus" OR "Bagratid" OR "Georgian Chronicle") AND mediatype:texts',
+    european_steppe_bridges: '("Jordanes" OR "Burgundians" OR "Arpad" OR "Primary Chronicle") AND mediatype:texts',
+    sahel_west_north_africa: '("Ibn Khaldun Berbers" OR "Kano Chronicle" OR "Tarikh al-Sudan") AND mediatype:texts',
+    india_south_asia: '("Pargiter" OR "Vishnu Purana" OR "Rajatarangini" OR "Mahavamsa") AND mediatype:texts',
+    east_southeast_asia: '("Shiji" OR "Kojiki" OR "Pararaton" OR "Majapahit") AND mediatype:texts',
+    americas_pacific_origins: '("Fornander Polynesian" OR "Popol Vuh" OR "Garcilaso de la Vega") AND mediatype:texts',
+  };
+  const q = qCustom ? `(${qCustom}) AND mediatype:texts` : (baseMap[domain] || baseMap.all);
+  bibResearchActionMsg = "Querying live Internet Archive biblical & historical chronicles…";
+  renderBiblicalResearchTab();
+  try {
+    const url = `https://archive.org/advancedsearch.php?q=${encodeURIComponent(q)}&fl[]=identifier,title,creator,year,downloads&sort[]=downloads+desc&rows=12&output=json`;
+    const res = await fetch(url);
+    const data = await res.json();
+    bibLiveIaResults = data?.response?.docs || [];
+    bibResearchActionMsg = `Live Internet Archive preview returned ${bibLiveIaResults.length} candidate texts.`;
+  } catch (err) {
+    bibResearchActionMsg = `Live browser query failed (${err.message}).`;
+  }
+  renderBiblicalResearchTab();
+}
+
+function copyBibHarvesterCmd() {
+  const domain = document.getElementById("bibHarvestDomainSel")?.value || "all";
+  const maxNew = Number(document.getElementById("bibHarvestBatchCount")?.value || 20);
+  const total = BIBLICAL_CATALOG?.total_docs || 0;
+  const cmd = `python scripts/biblical_gap_harvester.py --domain ${domain} --max-total ${Math.min(250, total + maxNew)}`;
+  navigator.clipboard?.writeText(cmd);
+  bibResearchActionMsg = `Copied CLI command: ${cmd}`;
+  renderBiblicalResearchTab();
+}
+
+function renderBiblicalResearchTab() {
+  const body = document.getElementById("bibresearchBody");
+  if (!body) return;
+  updateBibResearchCountsUI();
+
+  const docs = BIBLICAL_CATALOG?.documents || [];
+  const total = docs.length;
+  const maxD = BIBLICAL_CATALOG?.max_docs || 250;
+  const remaining = Math.max(0, maxD - total);
+  const localQ = (document.getElementById("bibresearchSearch")?.value || "").trim().toLowerCase();
+  const q = localQ || searchQuery;
+
+  const filtered = docs.filter(d => {
+    if (bibResearchFilter !== "all" && d.domain !== bibResearchFilter) return false;
+    if (!q) return true;
+    const blob = `${d.title} ${d.creator} ${d.domain} ${d.domain_label || ""} ${(d.excerpts || []).join(" ")} ${d.local_path || d.local_file || ""}`.toLowerCase();
+    return blob.includes(q);
+  });
+
+  // Live Atlas Gap Audit computed from loaded NODES & EDGES
+  const connectedCount = NODES.filter(n => n.biblicalConnected).length;
+  const pendingNodes = NODES.filter(n => !n.biblicalConnected && n.tradition !== "dna");
+  const pendingAmericas = pendingNodes.filter(n => n.tradition === "americas_pacific").length;
+  const pendingAfrica = pendingNodes.filter(n => n.tradition === "african").length;
+  const gapBridges = NODES.filter(n => String(n.id || "").startsWith("gap58_"));
+
+  const auditHtml = `
+    <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-bold">🗺️ Live Atlas Gap Audit &amp; v35.0 Bridge Status</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Live topological scan across ${NODES.length.toLocaleString()} nodes &amp; ${EDGES.length.toLocaleString()} edges tracking Biblical/Noahic coverage and remaining Pending Bridge clusters.</p>
+        </div>
+        <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">${gapBridges.length} New mod58 Bridges Installed</span>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 text-xs">
+        <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
+          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">Biblically Connected</div>
+          <div class="text-base font-bold text-emerald-400 font-mono">${connectedCount.toLocaleString()} / ${NODES.length.toLocaleString()}</div>
+        </div>
+        <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
+          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">Pending Bridge Horizon</div>
+          <div class="text-base font-bold text-[var(--primary)] font-mono">${pendingNodes.length} (${pendingAmericas} Am/Pac • ${pendingAfrica} Afr)</div>
+        </div>
+        <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
+          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">mod58 Step-Fill Bridges</div>
+          <div class="text-base font-bold text-[var(--link)] font-mono">${gapBridges.length} Intermediate Hubs</div>
+        </div>
+        <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
+          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">Harvester Pool</div>
+          <div class="text-base font-bold font-mono">${total} / ${maxD} Biblical + ${RESEARCH_CATALOG?.total_docs || 0}/125 Surname</div>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-1.5 pt-1 text-[11px]">
+        ${gapBridges.slice(0, 12).map(n =>
+          `<button onclick="focusTreeOn('${n.id}')" class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] hover:text-[var(--primary)] truncate max-w-[210px]" title="${escapeHtml(n.role || n.name)}">🔗 ${escapeHtml(n.name)}</button>`
+        ).join("")}
+      </div>
+    </div>`;
+
+  const controlsHtml = `
+    <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-bold">Automated 250-Doc Biblical &amp; Historical Gap Harvester (Cap: ${total} / ${maxD} Docs in <code class="text-[var(--primary)]">sources/biblical_research_harvest/</code>)</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Pulls primary chronicles across 10 historical domains (Ancient Near East, Second Temple Exilarchs, Phoenicia, Pre-Islamic Arabia, Byzantium, European/Steppe, Sahel/West Africa, South/East/SE Asia &amp; Americas/Pacific), deduplicated against the 125-doc surname harvest.</p>
+        </div>
+        <span class="text-[11px] font-mono px-2 py-1 rounded border border-[var(--border)] bg-[var(--background)]">${remaining} slots remaining</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-2 text-xs">
+        <select id="bibHarvestDomainSel" class="px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]">
+          <option value="all">All 10 Domains (Balanced 25 each)</option>
+          ${BIB_DOMAINS.map(dom => `<option value="${dom.key}">${escapeHtml(dom.label)}</option>`).join("")}
+        </select>
+        <input id="bibHarvestBatchCount" type="number" min="1" max="${Math.max(1, remaining)}" value="${Math.min(20, Math.max(1, remaining))}"
+          class="px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]" title="Max new documents to fetch (strict 250 ceiling)" />
+        <input id="bibHarvestCustomQuery" type="text" placeholder="Optional custom query (e.g. 'Ahiram' OR 'Kano Chronicle')..."
+          class="md:col-span-2 px-2.5 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder:text-[var(--placeholder)]" />
+      </div>
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <button onclick="triggerLocalBibHarvest()" ${remaining === 0 ? "disabled" : ""}
+          class="px-3 py-1.5 rounded font-semibold ${remaining === 0 ? "bg-[var(--accent)] text-[var(--muted-foreground)] cursor-not-allowed" : "bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90"}">
+          ${remaining === 0 ? "250 / 250 Harvest Cap Reached" : "⬇ Run Biblical Harvester (Save to sources/)"}
+        </button>
+        <button onclick="runLiveBibArchiveSearch()" class="px-3 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--accent)] font-medium">
+          🌐 Preview Live Internet Archive Search
+        </button>
+        <button onclick="copyBibHarvesterCmd()" class="px-3 py-1.5 rounded border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--accent)] text-[var(--muted-foreground)]">
+          📋 Copy CLI Harvester Command
+        </button>
+      </div>
+      ${bibResearchActionMsg ? `<div class="text-xs px-3 py-2 rounded bg-[var(--background)] border border-[var(--border)] text-[var(--link)]">${escapeHtml(bibResearchActionMsg)}</div>` : ""}
+      ${bibLiveIaResults.length ? `
+        <div class="pt-2 border-t border-[var(--card-border)] space-y-1.5">
+          <div class="text-[11px] font-semibold uppercase tracking-wide text-[var(--primary)]">Live Internet Archive Biblical/Bridge Candidates (${bibLiveIaResults.length})</div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+            ${bibLiveIaResults.map(r => `
+              <a href="https://archive.org/details/${encodeURIComponent(r.identifier)}" target="_blank" rel="noopener"
+                class="p-2 rounded border border-[var(--card-border)] bg-[var(--background)] hover:border-[var(--primary)] text-xs block">
+                <div class="font-semibold text-[var(--link)] truncate">${escapeHtml(r.title || r.identifier)}</div>
+                <div class="text-[11px] text-[var(--muted-foreground)] truncate">${escapeHtml((Array.isArray(r.creator) ? r.creator.join(", ") : r.creator) || "Unknown Author")} • ${escapeHtml(r.year || "n.d.")}</div>
+              </a>`).join("")}
+          </div>
+        </div>` : ""}
+    </div>`;
+
+  const docsHtml = filtered.length
+    ? `<div class="grid grid-cols-1 lg:grid-cols-2 gap-3">` + filtered.map(d => {
+        const sizeKb = Math.max(1, Math.round(((d.size_bytes ?? d.bytes) || 0) / 1024));
+        const excerpts = (d.excerpts || []).slice(0, 2).map(ex =>
+          `<blockquote class="text-[11px] leading-relaxed text-[var(--muted-foreground)] pl-2.5 border-l-2 border-[var(--primary)]/50 italic">"…${escapeHtml(ex)}…"</blockquote>`
+        ).join("");
+        const crossKeys = Object.entries(d.cross_domain_hits || {}).slice(0, 4).map(([k, v]) => `${k}: ${v}`).join(" • ");
+        const localFile = d.local_path || d.local_file || "";
+        const srcUrl = d.archive_url || d.source_url || "#";
+        return `
+          <div class="p-3.5 rounded-xl border border-[var(--border)] bg-[var(--card)] space-y-2 flex flex-col justify-between">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                <span class="px-2 py-0.5 rounded-full bg-[var(--primary)]/15 text-[var(--primary)] border border-[var(--primary)]/40 font-semibold">${escapeHtml(d.domain_label || d.domain || "Chronicle")}</span>
+                <span class="font-mono text-[var(--muted-foreground)]">${escapeHtml((d.file_type || "txt").toUpperCase())} • ${sizeKb.toLocaleString()} KB • ${d.mention_count || 0} hits</span>
+              </div>
+              <div class="text-xs font-bold leading-snug">${escapeHtml(d.title)}</div>
+              <div class="text-[11px] text-[var(--muted-foreground)]">${escapeHtml(d.creator || "Archive Author")} ${d.year ? `(${escapeHtml(d.year)})` : ""} ${crossKeys ? `• Cross-refs: <span class="text-[var(--foreground)]">${escapeHtml(crossKeys)}</span>` : ""}</div>
+              ${excerpts}
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[var(--card-border)] text-[11px]">
+              <span class="font-mono text-[10px] text-[var(--muted-foreground)] truncate max-w-[270px]" title="${escapeHtml(localFile)}">📁 ${escapeHtml(localFile)}</span>
+              <a href="${escapeHtml(srcUrl)}" target="_blank" rel="noopener" class="text-[var(--link)] hover:underline font-medium shrink-0">View Source Text →</a>
+            </div>
+          </div>`;
+      }).join("") + `</div>`
+    : `<div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-4 text-xs text-[var(--muted-foreground)]">No harvested biblical or gap-bridge documents match the active filter yet.</div>`;
+
+  body.innerHTML = auditHtml + controlsHtml + docsHtml;
 }
 
 // ---------------- 60FPS CANVAS TREE RENDERER ----------------

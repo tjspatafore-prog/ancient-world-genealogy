@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import research_harvester as rh
+import biblical_gap_harvester as bgh
 
 
 class AtlasResearchHandler(SimpleHTTPRequestHandler):
@@ -35,7 +36,8 @@ class AtlasResearchHandler(SimpleHTTPRequestHandler):
         self._send_json(200, {"ok": True})
 
     def do_GET(self):
-        if self.path.split("?")[0] == "/api/research/status":
+        route = self.path.split("?")[0]
+        if route == "/api/research/status":
             cat = rh.load_catalog()
             total = len(cat.get("documents", []))
             self._send_json(
@@ -47,6 +49,22 @@ class AtlasResearchHandler(SimpleHTTPRequestHandler):
                     "max_docs": rh.MAX_TOTAL_DOCS,
                     "remaining": max(0, rh.MAX_TOTAL_DOCS - total),
                     "by_surname": cat.get("by_surname", {}),
+                    "updated_at": cat.get("updated_at"),
+                },
+            )
+            return
+        if route == "/api/biblical-research/status":
+            cat = bgh.load_catalog()
+            total = len(cat.get("documents", []))
+            self._send_json(
+                200,
+                {
+                    "ok": True,
+                    "mode": "local-api",
+                    "total_docs": total,
+                    "max_docs": bgh.MAX_TOTAL_DOCS,
+                    "remaining": max(0, bgh.MAX_TOTAL_DOCS - total),
+                    "by_domain": cat.get("by_domain", {}),
                     "updated_at": cat.get("updated_at"),
                 },
             )
@@ -84,6 +102,33 @@ class AtlasResearchHandler(SimpleHTTPRequestHandler):
                 surname=surname,
                 max_total=min(current_n + max_new, rh.MAX_TOTAL_DOCS),
                 per_surname=per_surname,
+                custom_query=custom_query,
+            )
+            self._send_json(200, res)
+            return
+
+        if route == "/api/biblical-research/harvest":
+            domain = str(body.get("domain") or "all").strip().lower()
+            max_new = max(1, min(int(body.get("max_new") or 20), bgh.MAX_TOTAL_DOCS))
+            custom_query = str(body.get("custom_query") or "")
+            cat = bgh.load_catalog()
+            current_n = len(cat.get("documents", []))
+            if current_n >= bgh.MAX_TOTAL_DOCS:
+                self._send_json(
+                    400,
+                    {
+                        "ok": False,
+                        "error": f"Biblical harvest cap reached ({current_n}/{bgh.MAX_TOTAL_DOCS} max documents in sources/biblical_research_harvest/).",
+                        "total_docs": current_n,
+                        "max_docs": bgh.MAX_TOTAL_DOCS,
+                    },
+                )
+                return
+            per_domain = max(1, max_new // len(bgh.DOMAIN_CONFIG)) if domain == "all" else max_new
+            res = bgh.run_harvest(
+                domain=domain,
+                max_total=min(current_n + max_new, bgh.MAX_TOTAL_DOCS),
+                per_domain=per_domain,
                 custom_query=custom_query,
             )
             self._send_json(200, res)

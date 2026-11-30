@@ -54,6 +54,7 @@ from modules import (
     mod55_wave13_wales_china_seasia_iceland_samaritan_chronicles,
     mod56_wave14_prophets_bochart_thucydides_polybius_caesar_mascou_francke,
     mod57_spatafore_montenegro_five_surnames,
+    mod58_biblical_bridges_and_gap_fill,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -243,6 +244,26 @@ EXPLICIT_EDGE_RELATIONS = {
     ("rm57_medieval_spanish_romero", "rm57_spain_nicaragua_romero"): "successor_of",
     ("vg57_americas_vargas_branches", "vg57_germany_nicaragua_vargas"): "successor_of",
     ("pc_hohenzollern_prussia", "vg57_germany_nicaragua_vargas"): "successor_of",
+    ("bib_sidon", "gap58_ahiram_byblos"): "successor_of",
+    ("gap58_itthobaal_ahiram_son", "cls3_abibaal"): "successor_of",
+    ("hit7_suppiluliuma2", "gap58_kuzi_teshub_carchemish"): "successor_of",
+    ("gap58_kuzi_teshub_carchemish", "aklr_neo_11_sargon_ii_722_705_bce"): "successor_of",
+    ("gap58_mita_mushki_midas", "aklr_neo_11_sargon_ii_722_705_bce"): "contemporary_of",
+    ("anc11_karibil_watar_saba", "gap58_yasir_yuhanim_himyar"): "successor_of",
+    ("gap58_yasir_yuhanim_himyar", "ar4_tubba_abu_karib"): "successor_of",
+    ("mon_rom_basil2", "gap58_manuel_erotikos_komnenos"): "successor_of",
+    ("gap58_isaac_i_komnenos", "gap58_romanos_iv_diogenes"): "successor_of",
+    ("gap58_romanos_iv_diogenes", "mon_rom_alexios1"): "successor_of",
+    ("ger_mascou_confederations", "gap58_gundahar_burgundy"): "successor_of",
+    ("gap58_gundahar_burgundy", "ger14_gundobad_burgundy"): "successor_of",
+    ("got8_ermanaric", "gap58_athanaric_visigoths"): "successor_of",
+    ("gap58_athanaric_visigoths", "ger14_kniva_fritigern_goths"): "contemporary_of",
+    ("gap58_urien_rheged", "cel13_riderch_hael_strathclyde"): "contemporary_of",
+    ("ber_branes_botr", "gap58_kaya_magan_cisse"): "successor_of",
+    ("gap58_kaya_magan_cisse", "gap58_tunka_manin_ghana"): "successor_of",
+    ("gap58_tunka_manin_ghana", "af_sundiata"): "successor_of",
+    ("af_hausa_kano", "gap58_muhammad_rumfa_kano"): "successor_of",
+    ("ind_rishis_vasishtha_agastya", "gap58_ken_aurok_singhasari"): "successor_of",
 }
 
 
@@ -1547,6 +1568,7 @@ def main():
         mod55_wave13_wales_china_seasia_iceland_samaritan_chronicles.build_module(),
         mod56_wave14_prophets_bochart_thucydides_polybius_caesar_mascou_francke.build_module(),
         mod57_spatafore_montenegro_five_surnames.build_module(),
+        mod58_biblical_bridges_and_gap_fill.build_module(),
     ]
 
     for mod in modules:
@@ -1674,8 +1696,8 @@ def main():
 
     compiled = {
         "metadata": {
-            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Five-Surname Research Compendium (v34.1)",
-            "version": "34.1.0",
+            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Biblical Gap-Bridge Compendium (v35.0)",
+            "version": "35.0.0",
             "counts": {
                 "total": len(all_nodes),
                 "biblicalConnected": bib_count,

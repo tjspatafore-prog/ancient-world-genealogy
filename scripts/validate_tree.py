@@ -95,9 +95,9 @@ def main():
         arc_refs = re.findall(r'from:"(pin_[^"]+)",\s*to:"(pin_[^"]+)"', js)
         bad_arcs = [(a, b) for a, b in arc_refs if a not in pin_ids or b not in pin_ids]
         assert not bad_arcs, f"Broken World Map arc pin IDs: {bad_arcs}"
-        for req_id in ("view-spatafore", "spataforeContainer", "view-research", "researchContainer"):
-            assert req_id in html, f"Missing v34 UI container/tab id in index.html: {req_id}"
-        print(f"\nUI VERIFIED OK: JS syntax valid + all {len(pins)} World Map pins & {len(arc_refs)} arcs + Spatafore-Montenegro & Research tabs resolve cleanly")
+        for req_id in ("view-spatafore", "spataforeContainer", "view-research", "researchContainer", "view-bibresearch", "bibresearchContainer"):
+            assert req_id in html, f"Missing v35 UI container/tab id in index.html: {req_id}"
+        print(f"\nUI VERIFIED OK: JS syntax valid + all {len(pins)} World Map pins & {len(arc_refs)} arcs + Spatafore-Montenegro, Surname Research & Biblical Research tabs resolve cleanly")
 
     # Enforce Adam & Noahic connectivity across all core/Noahic modules while tracking Pending Bridge items
     non_dna_ids = {n["id"] for n in nodes if n["tradition"] != "dna"}
@@ -258,11 +258,20 @@ def main():
         ("bib_noah", "rm57_spain_nicaragua_romero", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Spain -> Late-1800s Spanish Romero -> Nicaragua"),
         ("bib_noah", "vg57_germany_nicaragua_vargas", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Germany/Spain -> Late-1800s German-Nicaraguan & Vargas Highland Settlers"),
         ("bib_noah", "hw57_va_ky_in_hardwick", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> England -> VA -> Pulaski KY -> Morgan Co. IN -> Mattoon IL Hardwicks"),
+        ("bib_noah", "gap58_itthobaal_ahiram_son", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Canaan -> Sidon -> Ahiram of Byblos -> Ithobaal (KAI 1)"),
+        ("bib_noah", "gap58_mar_zutra_ii", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> David -> Zerubbabel -> Hananiah -> Mar Huna -> Mar Zutra II"),
+        ("bib_noah", "gap58_yasir_yuhanim_himyar", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Shem -> Yoktan -> Saba -> Yasir Yuhan'im & Shammar Yahri'sh"),
+        ("bib_noah", "gap58_romanos_iv_diogenes", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Basil II -> Manuel Erotikos -> Isaac I Komnenos -> Romanos IV Diogenes"),
+        ("bib_noah", "gap58_gundahar_burgundy", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Japheth -> Mascou Confederations -> Gundahar of Burgundy (Worms)"),
+        ("bib_noah", "gap58_tunka_manin_ghana", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Berbers -> Kaya Magan Cisse -> Tunka Manin (Ghana Empire)"),
+        ("bib_noah", "gap58_kertanegara_singhasari", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Rishis -> Ken Arok -> Kertanegara (Singhasari -> Majapahit)"),
     ]
 
     print("\nSample Cross-Tradition Ancestry Paths:")
     for s, t, allowed, title in tests:
         path = find_path(nodes_by_id, edges, s, t, allowed)
+        if t.startswith("gap58_"):
+            assert path, f"Missing expected v35 gap-fill path {s} -> {t}"
         print(f"\n[{title}]")
         if not path:
             print("  No path found under selected link types.")
@@ -398,10 +407,38 @@ def main():
         assert "fam6_george_washington" not in {k["id"] for k in rec_by_id["hw57_william_hardwick_virginia"]["offspring"]}, "George Washington leaked into William Hardwick offspring!"
         assert "rm57_romero_de_pedraza" not in {k["id"] for k in rec_by_id["vg57_diego_de_vargas_nm"]["offspring"]}, "Romero de Pedraza leaked into Diego de Vargas offspring!"
 
+        # v35.0 250-Doc Biblical Research Harvester & mod58 Gap-Fill Bridge Assertions
+        bib_cat_path = Path(__file__).resolve().parent.parent / "data" / "biblical_research_catalog.json"
+        assert bib_cat_path.exists(), "Missing data/biblical_research_catalog.json"
+        bib_cat = json.loads(bib_cat_path.read_text(encoding="utf-8"))
+        assert bib_cat.get("max_docs") == 250, f"Expected max_docs == 250, got {bib_cat.get('max_docs')}"
+        bib_docs = bib_cat.get("documents", [])
+        assert 1 <= len(bib_docs) <= 250, f"Biblical harvested doc count out of bounds: {len(bib_docs)}"
+        for dk in (
+            "biblical_ane",
+            "second_temple_exilarchs",
+            "classical_levant_phoenicia",
+            "preislamic_arabia_ethiopia",
+            "byzantine_caucasus",
+            "european_steppe_bridges",
+            "sahel_west_north_africa",
+            "india_south_asia",
+            "east_southeast_asia",
+            "americas_pacific_origins",
+        ):
+            assert bib_cat.get("by_domain", {}).get(dk, 0) > 0, f"Missing harvested docs for biblical domain {dk}"
+        overlap = {d.get("identifier") for d in bib_docs} & {d.get("identifier") for d in cat_docs}
+        assert not overlap, f"Duplicate IA identifiers across surname and biblical catalogs: {overlap}"
+
+        assert "gap58_mita_mushki_midas" not in {p["id"] for p in rec_by_id["aklr_neo_11_sargon_ii_722_705_bce"]["parents"]}, "Mita leaked into Sargon II parents!"
+        assert "gap58_romanos_iv_diogenes" not in {p["id"] for p in rec_by_id["mon_rom_alexios1"]["parents"]}, "Romanos IV leaked into Alexios I parents!"
+        assert "gap58_tunka_manin_ghana" not in {p["id"] for p in rec_by_id["af_sundiata"]["parents"]}, "Tunka Manin leaked into Sundiata parents!"
+        assert "gap58_tunka_manin_ghana" in {p["id"] for p in rec_by_id["af_sundiata"]["predecessors"]}, "Tunka Manin missing from Sundiata predecessors!"
+
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
             f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}), "
-            f"Research Catalog ({len(cat_docs)}/125 docs) + V34.1 REGRESSION SUITE OK"
+            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.0 REGRESSION SUITE OK"
         )
 
 

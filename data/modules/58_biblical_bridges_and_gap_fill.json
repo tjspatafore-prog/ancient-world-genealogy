@@ -1,0 +1,653 @@
+{
+  "module": "58_biblical_bridges_and_gap_fill",
+  "title": "Biblical Bridges & Chronological Gap-Fill (v35.0)",
+  "nodes": [
+    {
+      "id": "gap58_ahiram_byblos",
+      "name": "Ahiram of Byblos (Phoenician King)",
+      "altNames": [
+        "Ahirom",
+        "Ahiram of Gebal"
+      ],
+      "tradition": "levant_egypt",
+      "tier": 11,
+      "era": "c. 1000 BCE",
+      "role": "King of Byblos (Gebal); Earliest Monumental Phoenician Alphabetic Royal Inscription",
+      "sources": [
+        "KAI 1 (Ahiram Sarcophagus Inscription)",
+        "Biblical Sidon/Gebal Tradition"
+      ],
+      "notes": "Royal Phoenician inscription at Byblos linking Bronze-to-Iron Age Sidonian/Canaanite kingship toward Tyrian dynasties.",
+      "major": true
+    },
+    {
+      "id": "gap58_itthobaal_ahiram_son",
+      "name": "Ithobaal (son of Ahiram of Byblos)",
+      "altNames": [
+        "Ittobaal of Byblos",
+        "Pillesbaal"
+      ],
+      "tradition": "levant_egypt",
+      "tier": 12,
+      "era": "c. 980 BCE",
+      "role": "King of Byblos; Dedicator of the Ahiram Sarcophagus",
+      "sources": [
+        "KAI 1 (Byblos Inscription)",
+        "Phoenician Royal Epigraphy"
+      ],
+      "notes": "Explicitly named 'Ittobaal son of Ahiram, King of Gebal' in the earliest dated alphabetic royal epitaph.",
+      "major": false
+    },
+    {
+      "id": "gap58_mesha_moab",
+      "name": "Mesha of Moab (Mesha Stele / 2 Kings 3)",
+      "altNames": [
+        "Mesha King of Moab"
+      ],
+      "tradition": "levant_egypt",
+      "tier": 12,
+      "era": "c. 840 BCE",
+      "role": "King of Moab; Author of the Dhiban Mesha Stele Naming 'House of David'",
+      "sources": [
+        "2 Kings 3:4-27",
+        "KAI 181 (Mesha Stele / Moabite Stone)"
+      ],
+      "notes": "Primary epigraphic bridge synchronizing Lot's Moabite line with the Omride Dynasty and the House of David.",
+      "major": true
+    },
+    {
+      "id": "gap58_hananiah_ben_zerubbabel",
+      "name": "Hananiah ben Zerubbabel",
+      "altNames": [
+        "Hananiah son of Zerubbabel"
+      ],
+      "tradition": "biblical",
+      "tier": 13,
+      "era": "c. 500 BCE",
+      "role": "Davidic Heir of Zerubbabel; Ancestor Line of Late Second Temple Exilarchs",
+      "sources": [
+        "1 Chronicles 3:19-21",
+        "Seder Olam Zutta"
+      ],
+      "notes": "Direct biblical generational step connecting Zerubbabel to the post-exilic Davidic houses.",
+      "major": false
+    },
+    {
+      "id": "gap58_huna_ii_exilarch",
+      "name": "Mar Huna (Early Babylonian Exilarch Line)",
+      "altNames": [
+        "Huna Resh Galuta"
+      ],
+      "tradition": "biblical",
+      "tier": 17,
+      "era": "c. 170–210 CE",
+      "role": "Resh Galuta (Exilarch) of Babylon; Contemporary of Judah ha-Nasi",
+      "sources": [
+        "Seder Olam Zutta",
+        "Iggeret Rav Sherira Gaon",
+        "Talmudic Bavli"
+      ],
+      "notes": "Bridges post-Zerubbabel Davidic descent into the formal Sasanian-era Resh Galuta succession in Babylonia.",
+      "major": false
+    },
+    {
+      "id": "gap58_mar_zutra_ii",
+      "name": "Mar Zutra II (Exilarch of Mahoza)",
+      "altNames": [
+        "Mar Zutra ben Huna"
+      ],
+      "tradition": "biblical",
+      "tier": 18,
+      "era": "c. 495–520 CE",
+      "role": "30th Babylonian Exilarch & Leader of Autonomous Jewish Mahoza",
+      "sources": [
+        "Seder Olam Zutta",
+        "Sherira Gaon",
+        "Byzantine & Persian Chronicles"
+      ],
+      "notes": "Critical Davidic bridge between Sasanian Exilarchs and Bostanai (earliest Islamic-era Exilarch).",
+      "major": true
+    },
+    {
+      "id": "gap58_kuzi_teshub_carchemish",
+      "name": "Kuzi-Teshub (Great King of Carchemish)",
+      "altNames": [
+        "Kuzi-Tešub"
+      ],
+      "tradition": "mesopotamian",
+      "tier": 10,
+      "era": "c. 1180–1150 BCE",
+      "role": "Surviving Hittite Viceroy Who Preserved Royal Lineage After Hattusa Fell",
+      "sources": [
+        "Luwian Hieroglyphic Seals (Lidice / Malatya / Gürün Inscriptions)"
+      ],
+      "notes": "Demonstrates continuous Hittite-Luwian royal dynasty from Suppiluliuma II across the Bronze Age Collapse to Syro-Hittite states.",
+      "major": false
+    },
+    {
+      "id": "gap58_mita_mushki_midas",
+      "name": "Mita of Mushki (King Midas of Phrygia)",
+      "altNames": [
+        "Midas of Phrygia",
+        "Mita of the Mushki"
+      ],
+      "tradition": "greek",
+      "tier": 12,
+      "era": "c. 738–696 BCE",
+      "role": "King of Mushki/Phrygia Synchronizing Biblical Meshech with Sargon II",
+      "sources": [
+        "Assyrian Annals of Sargon II (Dur-Sharrukin)",
+        "Eusebius",
+        "Herodotus"
+      ],
+      "notes": "Synchronizes Japhetic Meshech (Mushki) with classical Greek Midas and Neo-Assyrian imperial chronology.",
+      "major": true
+    },
+    {
+      "id": "gap58_malik_ibn_fahm_azdi",
+      "name": "Malik ibn Fahm al-Azdi",
+      "altNames": [
+        "Malik b. Fahm"
+      ],
+      "tradition": "arabian",
+      "tier": 17,
+      "era": "c. 2nd–3rd c. CE",
+      "role": "Kahlanite Azd Migration Chief of Yemen, Oman & Hira",
+      "sources": [
+        "al-Tabari",
+        "Ibn al-Kalbi (Jamharat al-Nasab)",
+        "Kashf al-Ghumma"
+      ],
+      "notes": "Links Kahlanite Qahtani tribes northward into Oman and the Lakhmids of al-Hirah.",
+      "major": false
+    },
+    {
+      "id": "gap58_yasir_yuhanim_himyar",
+      "name": "Yasir Yuhan'im & Shammar Yahri'sh",
+      "altNames": [
+        "Shammar Yuhar'ish",
+        "Yasirum Yuhan'im"
+      ],
+      "tradition": "arabian",
+      "tier": 17,
+      "era": "c. 275–312 CE",
+      "role": "Unifier Kings of Saba, Dhu-Raydan, Hadramaut & Yamanat",
+      "sources": [
+        "Musnad Sabaic Epigraphy (CIH / Ja 656)",
+        "Himyarite King Lists"
+      ],
+      "notes": "Primary epigraphic bridge between ancient Sabaean mukarribs (Karib'il Watar) and the later Tubba kings of Himyar.",
+      "major": true
+    },
+    {
+      "id": "gap58_manuel_erotikos_komnenos",
+      "name": "Manuel Erotikos Komnenos",
+      "altNames": [
+        "Manuel Komnenos"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "c. 955–1020 CE",
+      "role": "Byzantine Strategos under Basil II; Progenitor of the Komnenos Dynasty",
+      "sources": [
+        "Michael Psellus",
+        "Nicephorus Bryennius",
+        "Anna Komnene (Alexiad)"
+      ],
+      "notes": "Patriarch of the Komnenid house rising under Basil II in Paphlagonia and Thrace.",
+      "major": false
+    },
+    {
+      "id": "gap58_isaac_i_komnenos",
+      "name": "Emperor Isaac I Komnenos",
+      "altNames": [
+        "Isaakios I Komnenos"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "c. 1007–1060 CE (r. 1057–1059)",
+      "role": "Byzantine Emperor; First Komnenid Ruler",
+      "sources": [
+        "Michael Psellus (Chronographia)",
+        "John Skylitzes",
+        "Bryennius"
+      ],
+      "notes": "Bridges the post-Macedonian succession after Basil II directly into the Komnenian restoration under Alexios I.",
+      "major": true
+    },
+    {
+      "id": "gap58_romanos_iv_diogenes",
+      "name": "Emperor Romanos IV Diogenes",
+      "altNames": [
+        "Romanus IV Diogenes"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "c. 1030–1072 CE (r. 1068–1071)",
+      "role": "Byzantine Emperor at Manzikert; Military Predecessor to Alexios I",
+      "sources": [
+        "Michael Attaleiates",
+        "Anna Komnene (Alexiad)",
+        "Zonaras"
+      ],
+      "notes": "Critical Cappadocian imperial bridge prior to Alexios I Komnenos and the Byzantine Calabrian exodus (Spadafora/Maniakes era).",
+      "major": false
+    },
+    {
+      "id": "gap58_gundahar_burgundy",
+      "name": "Gundahar of Burgundy (Gunther)",
+      "altNames": [
+        "Gundicar",
+        "Gunther of Worms"
+      ],
+      "tradition": "europe_norse",
+      "tier": 18,
+      "era": "d. 436 CE",
+      "role": "King of the Rhine Burgundians (Worms); Prototype of Nibelungen Gunther",
+      "sources": [
+        "Prosper of Aquitaine",
+        "Olympiodorus",
+        "Lex Burgundionum"
+      ],
+      "notes": "Historical Rhine Burgundian ruler bridging late Roman foederati confederations to Gundobad of Lyon.",
+      "major": true
+    },
+    {
+      "id": "gap58_athanaric_visigoths",
+      "name": "Athanaric (Judge of the Thervingi Goths)",
+      "altNames": [
+        "Athanaricus"
+      ],
+      "tradition": "europe_norse",
+      "tier": 18,
+      "era": "d. 381 CE",
+      "role": "Gothic Iudex Who Signed the Danube Treaty with Valens & Died in Constantinople",
+      "sources": [
+        "Ammianus Marcellinus",
+        "Jordanes (Getica)",
+        "Zosimus"
+      ],
+      "notes": "Direct Gothic chronological bridge between Ermanaric's Pontic realm and Fritigern's Balkan crossing.",
+      "major": false
+    },
+    {
+      "id": "gap58_urien_rheged",
+      "name": "Urien Rheged (King of Hen Ogledd)",
+      "altNames": [
+        "Urbgen of Rheged"
+      ],
+      "tradition": "europe_norse",
+      "tier": 18,
+      "era": "c. 550–590 CE",
+      "role": "Brythonic Northern British King Celebrated by Taliesin",
+      "sources": [
+        "Historia Brittonum (Nennius)",
+        "Book of Taliesin",
+        "Harleian Genealogies"
+      ],
+      "notes": "North British Cumbric/Hen Ogledd sovereign bridging Coel Hen to Llywarch Hen and Strathclyde.",
+      "major": false
+    },
+    {
+      "id": "gap58_piast_wheelwright",
+      "name": "Piast the Wheelwright & Siemowit",
+      "altNames": [
+        "Piast Kołodziej",
+        "Siemowit"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "c. 9th c. CE",
+      "role": "Founding Patriarch of the Polish Piast Dynasty at Gniezno",
+      "sources": [
+        "Gallus Anonymus (Gesta Principum Polonorum)",
+        "Chronica Polonorum"
+      ],
+      "notes": "Bridges Lech/Slavic foundational legend directly to Mieszko I's historical Christian Polish kingdom.",
+      "major": false
+    },
+    {
+      "id": "gap58_geza_of_hungary",
+      "name": "Grand Prince Géza of Hungary",
+      "altNames": [
+        "Géza Árpád",
+        "Deuso"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "c. 940–997 CE",
+      "role": "Grand Prince of the Magyars; Father of King St. Stephen I",
+      "sources": [
+        "Anonymus (Gesta Hungarorum)",
+        "Simon of Kéza",
+        "Thietmar of Merseburg"
+      ],
+      "notes": "Bridges Álmos & Árpád's conquest-era steppe federation directly to the Christian Kingdom of Hungary.",
+      "major": false
+    },
+    {
+      "id": "gap58_kaya_magan_cisse",
+      "name": "Kaya Magan Cissé (Founder of Wagadu / Ghana)",
+      "altNames": [
+        "Kaya Maga Cisse",
+        "Dinga Cisse"
+      ],
+      "tradition": "african",
+      "tier": 19,
+      "era": "c. 770–790 CE",
+      "role": "Soninke Founder of the Cissé Dynasty of the Ghana Empire (Wagadu)",
+      "sources": [
+        "Tarikh al-Sudan",
+        "Tarikh al-Fattash",
+        "Soninke Oral Wagadu Traditions"
+      ],
+      "notes": "Trans-Saharan Sahelian bridge connecting Maghrebi/Berber trade traditions to West African imperial statehood.",
+      "major": true
+    },
+    {
+      "id": "gap58_tunka_manin_ghana",
+      "name": "Tunka Manin (Emperor of Ghana / Koumbi Saleh)",
+      "altNames": [
+        "Tenkamenin"
+      ],
+      "tradition": "african",
+      "tier": 20,
+      "era": "c. 1062–1076 CE",
+      "role": "Soninke Sovereign Described in al-Bakri's Book of Highways and Kingdoms",
+      "sources": [
+        "Abu Ubayd al-Bakri (1068 CE)",
+        "Ibn Khaldun (Kitab al-Ibar)"
+      ],
+      "notes": "Historical 11th-century bridge between the Soninke Ghana Empire and Sundiata Keita's Empire of Mali.",
+      "major": true
+    },
+    {
+      "id": "gap58_muhammad_rumfa_kano",
+      "name": "Muhammad Rumfa (Sarki of Kano)",
+      "altNames": [
+        "Sarki Muhammadu Rumfa"
+      ],
+      "tradition": "african",
+      "tier": 21,
+      "era": "r. 1463–1499 CE",
+      "role": "20th King of Kano; Reformer Advised by al-Maghili",
+      "sources": [
+        "Kano Chronicle",
+        "al-Maghili (Obligations of Princes)"
+      ],
+      "notes": "Extends the Bayajidda / Bagauda Kano chronicle into Songhai-era West African Islamic scholarship and governance.",
+      "major": false
+    },
+    {
+      "id": "gap58_ken_aurok_singhasari",
+      "name": "Ken Arok (Sri Rajasa of Singhasari)",
+      "altNames": [
+        "Sri Ranggah Rajasa"
+      ],
+      "tradition": "southeast_asia",
+      "tier": 20,
+      "era": "r. 1222–1227 CE",
+      "role": "Founder of the Rajasa Dynasty of Tumapel-Singhasari (East Java)",
+      "sources": [
+        "Pararaton (Book of Kings)",
+        "Nagarakertagama (Desawarnana)"
+      ],
+      "notes": "Javanese imperial bridge linking older Indic-Mataram traditions into the Rajasa dynasty of Singhasari.",
+      "major": false
+    },
+    {
+      "id": "gap58_kertanegara_singhasari",
+      "name": "Kertanegara (Last King of Singhasari)",
+      "altNames": [
+        "Sri Maharajadiraja Kertanagara"
+      ],
+      "tradition": "southeast_asia",
+      "tier": 20,
+      "era": "r. 1268–1292 CE",
+      "role": "Great Javanese Sovereign Whose Heir & Son-in-Law Founded Majapahit",
+      "sources": [
+        "Nagarakertagama",
+        "Pararaton",
+        "Yuan Shi (Mongol-Javanese Annals)"
+      ],
+      "notes": "Direct royal bridge to Raden Wijaya, founder of the Majapahit Empire.",
+      "major": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "bib_sidon",
+      "to": "gap58_ahiram_byblos",
+      "type": "expansion",
+      "label": "Byblos / Phoenician succession from Sidon"
+    },
+    {
+      "from": "gap58_ahiram_byblos",
+      "to": "gap58_itthobaal_ahiram_son",
+      "type": "direct",
+      "label": "father of (KAI 1 inscription)"
+    },
+    {
+      "from": "gap58_itthobaal_ahiram_son",
+      "to": "cls3_abibaal",
+      "type": "expansion",
+      "label": "successor in Phoenician coastal kingship"
+    },
+    {
+      "from": "bib_lot",
+      "to": "gap58_mesha_moab",
+      "type": "expansion",
+      "label": "Moabite royal line of Lot"
+    },
+    {
+      "from": "dav_zerubbabel",
+      "to": "gap58_hananiah_ben_zerubbabel",
+      "type": "direct",
+      "label": "father of (1 Chronicles 3:19)"
+    },
+    {
+      "from": "gap58_hananiah_ben_zerubbabel",
+      "to": "gap58_huna_ii_exilarch",
+      "type": "expansion",
+      "label": "Davidic Resh Galuta continuity"
+    },
+    {
+      "from": "gap58_huna_ii_exilarch",
+      "to": "gap58_mar_zutra_ii",
+      "type": "expansion",
+      "label": "Exilarch succession"
+    },
+    {
+      "from": "gap58_mar_zutra_ii",
+      "to": "mod_exilarchs_bostanai",
+      "type": "expansion",
+      "label": "direct Davidic Exilarch line to Bostanai"
+    },
+    {
+      "from": "hit7_suppiluliuma2",
+      "to": "gap58_kuzi_teshub_carchemish",
+      "type": "expansion",
+      "label": "Neo-Hittite successor at Carchemish"
+    },
+    {
+      "from": "gap58_kuzi_teshub_carchemish",
+      "to": "aklr_neo_11_sargon_ii_722_705_bce",
+      "type": "cognate",
+      "label": "Assyrian absorption of Carchemish (717 BCE)"
+    },
+    {
+      "from": "bib_meshech",
+      "to": "gap58_mita_mushki_midas",
+      "type": "cognate",
+      "label": "Mushki / Phrygian identification"
+    },
+    {
+      "from": "gap58_mita_mushki_midas",
+      "to": "aklr_neo_11_sargon_ii_722_705_bce",
+      "type": "syncretic",
+      "label": "Sargon II annals synchronism (Mita of Mushki)"
+    },
+    {
+      "from": "ar4_kahlan",
+      "to": "gap58_malik_ibn_fahm_azdi",
+      "type": "expansion",
+      "label": "Kahlan -> Azd migration line"
+    },
+    {
+      "from": "anc11_karibil_watar_saba",
+      "to": "gap58_yasir_yuhanim_himyar",
+      "type": "expansion",
+      "label": "Saba-Himyarite royal succession"
+    },
+    {
+      "from": "gap58_yasir_yuhanim_himyar",
+      "to": "ar4_tubba_abu_karib",
+      "type": "expansion",
+      "label": "unified Himyar-Saba succession to Tubba"
+    },
+    {
+      "from": "mon_rom_basil2",
+      "to": "gap58_manuel_erotikos_komnenos",
+      "type": "expansion",
+      "label": "Paphlagonian military lineage under Basil II"
+    },
+    {
+      "from": "gap58_manuel_erotikos_komnenos",
+      "to": "gap58_isaac_i_komnenos",
+      "type": "direct",
+      "label": "father of Isaac I Komnenos"
+    },
+    {
+      "from": "gap58_isaac_i_komnenos",
+      "to": "gap58_romanos_iv_diogenes",
+      "type": "expansion",
+      "label": "imperial predecessor bridge"
+    },
+    {
+      "from": "gap58_isaac_i_komnenos",
+      "to": "mon_rom_alexios1",
+      "type": "direct",
+      "label": "uncle of Emperor Alexios I Komnenos"
+    },
+    {
+      "from": "gap58_romanos_iv_diogenes",
+      "to": "mon_rom_alexios1",
+      "type": "expansion",
+      "label": "military succession to Alexios I"
+    },
+    {
+      "from": "ger_mascou_confederations",
+      "to": "gap58_gundahar_burgundy",
+      "type": "expansion",
+      "label": "Rhine Burgundian kingship"
+    },
+    {
+      "from": "gap58_gundahar_burgundy",
+      "to": "ger14_gundobad_burgundy",
+      "type": "expansion",
+      "label": "Burgundian royal succession"
+    },
+    {
+      "from": "got8_ermanaric",
+      "to": "gap58_athanaric_visigoths",
+      "type": "expansion",
+      "label": "Gothic leadership continuity"
+    },
+    {
+      "from": "gap58_athanaric_visigoths",
+      "to": "ger14_kniva_fritigern_goths",
+      "type": "syncretic",
+      "label": "Thervingi Danube crossing synchronism"
+    },
+    {
+      "from": "cel13_coel_hen",
+      "to": "gap58_urien_rheged",
+      "type": "expansion",
+      "label": "Coeling / Rheged royal descent"
+    },
+    {
+      "from": "gap58_urien_rheged",
+      "to": "cel13_llywarch_hen_powys",
+      "type": "cognate",
+      "label": "Hen Ogledd cousin / Coeling houses"
+    },
+    {
+      "from": "gap58_urien_rheged",
+      "to": "cel13_riderch_hael_strathclyde",
+      "type": "syncretic",
+      "label": "Northern Brythonic alliance (Arfderydd)"
+    },
+    {
+      "from": "eur_slavic_brothers",
+      "to": "gap58_piast_wheelwright",
+      "type": "expansion",
+      "label": "Lechitic Gniezno succession"
+    },
+    {
+      "from": "gap58_piast_wheelwright",
+      "to": "eur_poland_mieszko",
+      "type": "direct",
+      "label": "Piast dynastic ancestor"
+    },
+    {
+      "from": "gap58_piast_wheelwright",
+      "to": "eur6_mieszko1",
+      "type": "direct",
+      "label": "Piast dynastic ancestor"
+    },
+    {
+      "from": "eur6_almos",
+      "to": "gap58_geza_of_hungary",
+      "type": "direct",
+      "label": "great-grandfather of Grand Prince Geza"
+    },
+    {
+      "from": "eur42_almos_arpad_stephen",
+      "to": "gap58_geza_of_hungary",
+      "type": "expansion",
+      "label": "Arpadian succession to Geza"
+    },
+    {
+      "from": "ber_branes_botr",
+      "to": "gap58_kaya_magan_cisse",
+      "type": "cognate",
+      "label": "trans-Saharan Amazigh-Wagadu tradition"
+    },
+    {
+      "from": "gap58_kaya_magan_cisse",
+      "to": "gap58_tunka_manin_ghana",
+      "type": "expansion",
+      "label": "Soninke Wagadu royal succession"
+    },
+    {
+      "from": "gap58_tunka_manin_ghana",
+      "to": "af_sundiata",
+      "type": "expansion",
+      "label": "Sahelian imperial succession (Ghana -> Mali)"
+    },
+    {
+      "from": "af_hausa_kano",
+      "to": "gap58_muhammad_rumfa_kano",
+      "type": "expansion",
+      "label": "Kano Chronicle royal succession"
+    },
+    {
+      "from": "ind_rishis_vasishtha_agastya",
+      "to": "gap58_ken_aurok_singhasari",
+      "type": "cognate",
+      "label": "Agastya / Shaivite royal legitimation in Java"
+    },
+    {
+      "from": "gap58_ken_aurok_singhasari",
+      "to": "gap58_kertanegara_singhasari",
+      "type": "direct",
+      "label": "Rajasa dynastic ancestor of Kertanegara"
+    },
+    {
+      "from": "gap58_kertanegara_singhasari",
+      "to": "sea_java_raden_wijaya",
+      "type": "direct",
+      "label": "father-in-law & predecessor of Raden Wijaya"
+    }
+  ]
+}
