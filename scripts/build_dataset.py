@@ -58,6 +58,7 @@ from modules import (
     mod59_harvest_mined_bridges,
     mod60_unmined_books_wave2,
     mod61_unmined_books_wave3,
+    mod62_unmined_books_wave4,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -349,6 +350,24 @@ EXPLICIT_EDGE_RELATIONS = {
     ("w3m61_cappadocian_fathers_basil", "w3m61_st_chrysostom_jerome"): "successor_of",
     ("eas5_qin_shi_huang", "w3m61_meng_tian_qin"): "contemporary_of",
     ("isl_umayyad_abbasid_fatimid", "w3m61_al_mansur_andalus"): "successor_of",
+    ("rom3_augustus", "w4m62_syagrius_soissons"): "successor_of",
+    ("w4m62_syagrius_soissons", "mon_fra_clovis1"): "contemporary_of",
+    ("w3m61_cappadocian_fathers_basil", "w4m62_st_martin_gregory_tours"): "successor_of",
+    ("w4m62_king_guntram_burgundy", "w4m62_st_martin_gregory_tours"): "contemporary_of",
+    ("w4m62_king_leo2_oshin_cilicia", "w4m62_king_leo5_lusignan_armenia"): "successor_of",
+    ("w4m62_king_leo5_lusignan_armenia", "w4m62_armenian_amira_houses"): "successor_of",
+    ("bib59_nuu_polynesian_flood", "w4m62_paao_pili_hawaii_comparative"): "successor_of",
+    ("w4m62_paao_pili_hawaii_comparative", "w4m62_umi_a_liloa_comparative"): "successor_of",
+    ("bib59_mansa_uli_abubakari2", "w4m62_wiener_afro_atlantic_chronicle"): "successor_of",
+    ("bur8_narathihapate", "w4m62_king_wareru_hanthawaddy"): "successor_of",
+    ("w3m61_st_chrysostom_jerome", "w4m62_joseph_justus_scaliger"): "successor_of",
+    ("w4m62_raja_man_singh1_amber", "w4m62_sawai_jai_singh2_jaipur"): "successor_of",
+    ("eas5_han_guangwu", "w4m62_ban_gu_ban_zhao_han"): "successor_of",
+    ("chn11_ming_wanli", "w4m62_xu_guangqi_matteo_ricci"): "successor_of",
+    ("eur_wessex_alfred_norman", "w4m62_hereward_the_wake"): "successor_of",
+    ("pc_william_conqueror_kids", "w4m62_de_carteret_jersey"): "successor_of",
+    ("eng_stuart_great_britain", "w4m62_regent_moray_john_knox"): "successor_of",
+    ("w4m62_de_carteret_jersey", "w4m62_daniel_gookin_kent_virginia"): "successor_of",
 }
 
 
@@ -1657,6 +1676,7 @@ def main():
         mod59_harvest_mined_bridges.build_module(),
         mod60_unmined_books_wave2.build_module(),
         mod61_unmined_books_wave3.build_module(),
+        mod62_unmined_books_wave4.build_module(),
     ]
 
     for mod in modules:
@@ -1784,8 +1804,8 @@ def main():
 
     compiled = {
         "metadata": {
-            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Wave 3 Harvest-Mined Compendium (v35.3)",
-            "version": "35.3.0",
+            "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Wave 4 100%-Directed Compendium (v35.4)",
+            "version": "35.4.0",
             "counts": {
                 "total": len(all_nodes),
                 "biblicalConnected": bib_count,

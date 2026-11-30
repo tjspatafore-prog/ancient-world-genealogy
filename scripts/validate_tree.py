@@ -95,8 +95,8 @@ def main():
         arc_refs = re.findall(r'from:"(pin_[^"]+)",\s*to:"(pin_[^"]+)"', js)
         bad_arcs = [(a, b) for a, b in arc_refs if a not in pin_ids or b not in pin_ids]
         assert not bad_arcs, f"Broken World Map arc pin IDs: {bad_arcs}"
-        assert len(pins) >= 90, f"Expected >= 90 World Map pins in v35.3, found {len(pins)}"
-        assert len(arc_refs) >= 114, f"Expected >= 114 World Map arcs in v35.3, found {len(arc_refs)}"
+        assert len(pins) >= 96, f"Expected >= 96 World Map pins in v35.4, found {len(pins)}"
+        assert len(arc_refs) >= 124, f"Expected >= 124 World Map arcs in v35.4, found {len(arc_refs)}"
         for req_id in ("view-spatafore", "spataforeContainer", "view-research", "researchContainer", "view-bibresearch", "bibresearchContainer"):
             assert req_id in html, f"Missing v35 UI container/tab id in index.html: {req_id}"
         print(f"\nUI VERIFIED OK: JS syntax valid + all {len(pins)} World Map pins & {len(arc_refs)} arcs + Spatafore-Montenegro, Surname Research & Biblical Research tabs resolve cleanly")
@@ -290,12 +290,19 @@ def main():
         ("bib_noah", "w3m61_king_samo_slavs", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Japheth -> Slavs -> King Samo of Bohemia/Moravia (Fredegar)"),
         ("bib_noah", "w3m61_cappadocian_fathers_basil", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> St. John -> Ignatius/Polycarp -> Cappadocian Fathers St. Basil"),
         ("bib_noah", "w3m61_al_mansur_andalus", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Umayyads -> Al-Mansur / Almanzor of Cordoba (Hitti)"),
+        ("bib_noah", "w4m62_king_guntram_burgundy", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Clovis I -> Chlothar I -> St. King Guntram of Burgundy (Gregory of Tours)"),
+        ("bib_noah", "w4m62_king_leo5_lusignan_armenia", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Bagratuni -> Cilicia Hethum I -> Leo II -> Leo V Lusignan (Vahram)"),
+        ("bib_noah", "w4m62_king_thibaw_mandalay", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Sakya -> Pagan -> Mindon Min -> King Thibaw Min of Mandalay (Harvey)"),
+        ("bib_noah", "w4m62_sawai_jai_singh2_jaipur", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Manu -> Kusha -> Amber Raja Man Singh I -> Sawai Jai Singh II (Tod)"),
+        ("bib_noah", "w4m62_xu_guangqi_matteo_ricci", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Ming Wanli -> Paul Xu Guangqi & Matteo Ricci (Broomhall 1907)"),
+        ("bib_noah", "w4m62_hereward_the_wake", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Sceaf -> Wessex -> Hereward the Wake of Ely (Hereward Papers)"),
+        ("bib_noah", "w4m62_de_carteret_jersey", {"direct", "expansion", "cognate", "syncretic"}, "Noah -> Rollo -> William I -> House of de Carteret of Jersey (Payne)"),
     ]
 
     print("\nSample Cross-Tradition Ancestry Paths:")
     for s, t, allowed, title in tests:
         path = find_path(nodes_by_id, edges, s, t, allowed)
-        if t.startswith("gap58_") or t.startswith("bib59_") or t.startswith("w2m60_") or t.startswith("w3m61_") or t == "amp_poly_kumulipo":
+        if t.startswith("gap58_") or t.startswith("bib59_") or t.startswith("w2m60_") or t.startswith("w3m61_") or t.startswith("w4m62_") or t == "amp_poly_kumulipo":
             assert path, f"Missing expected v35 gap-fill/harvest-mined path {s} -> {t}"
         print(f"\n[{title}]")
         if not path:
@@ -482,14 +489,19 @@ def main():
             "anc11_evagoras_cyprus",
             "unb_grk_thales",
             "cls9_gelon_hiero1",
+            "cb_luke3_complete_chain",
         ):
             mode = rec_by_id[upg_id].get("adam_path_mode")
             assert mode in {"directed_lineage", "directed_historical"}, f"Expected directed upgrade on {upg_id}, got {mode}: {rec_by_id[upg_id].get('lineage_path_from_adam')}"
 
+        # v35.4 100.00% Non-source_meta Directed Forward Adamic Coverage Assertion
+        remaining_collateral = [r["id"] for r in jsonl_rows if r.get("adam_path_mode") in ("collateral_predecessor", "collateral_other")]
+        assert not remaining_collateral, f"Expected 0 remaining collateral nodes in v35.4, found {len(remaining_collateral)}: {remaining_collateral[:10]}"
+
         print(
             f"\nREPORTS VERIFIED OK: PDF ({manifest['pdf_pages']}p, {manifest['files']['pdf']['human_size']}), "
             f"Markdown ({md_entries:,}), CSV ({csv_rows:,}), JSONL ({len(jsonl_rows):,}), "
-            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.3 REGRESSION SUITE OK"
+            f"Research Catalog ({len(cat_docs)}/125 docs), Biblical Catalog ({len(bib_docs)}/250 docs) + V35.4 100%-DIRECTED REGRESSION SUITE OK"
         )
 
 

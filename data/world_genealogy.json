@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Wave 3 Harvest-Mined Compendium (v35.3)",
-    "version": "35.3.0",
+    "title": "Ancient World Genealogy Atlas — Canonical Directed Graph & Wave 4 100%-Directed Compendium (v35.4)",
+    "version": "35.4.0",
     "counts": {
-      "total": 4616,
-      "biblicalConnected": 4489,
+      "total": 4636,
+      "biblicalConnected": 4509,
       "pendingBridge": 110,
       "dna": 17
     },
@@ -374,6 +374,12 @@
         "title": "Wave 3 Deep Mine of Unmined Harvested Chronicles & Final Collateral Root Upgrades (v35.3)",
         "nodes": 20,
         "edges": 43
+      },
+      {
+        "file": "62_unmined_books_wave4",
+        "title": "Wave 4 Deep Mine of Remaining Harvested Chronicles & 100% Directed Coverage Upgrade (v35.4)",
+        "nodes": 20,
+        "edges": 25
       }
     ],
     "linkTypes": {
@@ -80389,6 +80395,398 @@
       "major": false,
       "node_type": "person",
       "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_syagrius_soissons",
+      "name": "Syagrius ('King of the Romans' at Soissons)",
+      "altNames": [
+        "Afranius Syagrius"
+      ],
+      "tradition": "europe_norse",
+      "tier": 18,
+      "era": "r. 464–486 CE",
+      "role": "Last Western Roman Magistrate of Northern Gaul; Defeated at Soissons (486)",
+      "sources": [
+        "Gregory of Tours (History of the Franks II.27)",
+        "Chronicle of Fredegar"
+      ],
+      "notes": "Son of Magister Militum Aegidius ruling the Gallo-Roman Kingdom of Soissons before Clovis I's Frankish unification.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_king_guntram_burgundy",
+      "name": "St. King Guntram of Burgundy & Orléans",
+      "altNames": [
+        "St. Guntram",
+        "Gontran of Burgundy"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "r. 561–592 CE",
+      "role": "Merovingian King of Burgundy & Patron Preserved in Gregory of Tours",
+      "sources": [
+        "Gregory of Tours (History of the Franks IV–IX)",
+        "Chronicle of Fredegar IV"
+      ],
+      "notes": "Son of Chlothar I who preserved the Merovingian realm of Burgundy alongside Brunhilda and young Chlothar II.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_st_martin_gregory_tours",
+      "name": "St. Martin of Tours & St. Gregory of Tours",
+      "altNames": [
+        "Gregorius Turonensis",
+        "Martin of Tours"
+      ],
+      "tradition": "europe_norse",
+      "tier": 19,
+      "era": "c. 316–594 CE",
+      "role": "Patron Bishop of Gaul & Gallo-Roman Senatorial Chronicler of the Franks",
+      "sources": [
+        "Gregory of Tours (History of the Franks I–X)",
+        "Sulpicius Severus (Vita Martini)"
+      ],
+      "notes": "Gallo-Roman bishop-historian whose Ten Books of Histories preserve universal biblical-to-Merovingian genealogy.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_king_leo2_oshin_cilicia",
+      "name": "Kings Leo II (III) & Oshin of Cilician Armenia",
+      "altNames": [
+        "Lewon II",
+        "Oshin of Armenia"
+      ],
+      "tradition": "iranian",
+      "tier": 21,
+      "era": "r. 1269–1320 CE",
+      "role": "Hethumid Monarchs of Cilician Armenia & Patrons of Royal Illumination",
+      "sources": [
+        "Vahram's Chronicle of the Armenian Kingdom in Cilicia",
+        "Smbat Sparapet"
+      ],
+      "notes": "Sons and heirs of King Hethum I and Queen Zabel maintaining Armenian sovereignty in Sis against Mamluk Egypt.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_king_leo5_lusignan_armenia",
+      "name": "King Leo V Lusignan (Last King of Cilician Armenia)",
+      "altNames": [
+        "Lewon V Lusignan"
+      ],
+      "tradition": "iranian",
+      "tier": 22,
+      "era": "1342–1393 CE",
+      "role": "Final Crowned Monarch of Cilician Armenia; Buried at Saint-Denis, Paris",
+      "sources": [
+        "Vahram's Chronicle Continuation",
+        "Jean Dardel",
+        "Robert Hewsen (Armenian Ottoman Nobility)"
+      ],
+      "notes": "Cypriot-Hethumid prince uniting Cilician Armenian crown heritage directly into Western European royal courts.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_armenian_amira_houses",
+      "name": "Armenian Amira Houses of Constantinople (Dadian, Balian & Bezjian)",
+      "altNames": [
+        "Balian Architects",
+        "Dadian Amiras"
+      ],
+      "tradition": "iranian",
+      "tier": 24,
+      "era": "18th–19th c. CE",
+      "role": "Hereditary Imperial Architects, Mint Directors & Community Patrons of Ottoman Istanbul",
+      "sources": [
+        "Robert H. Hewsen (In Search of Armenian Nobility, 1987)"
+      ],
+      "notes": "Post-medieval Armenian noble-patrician lineages bridging historical Anatolian/Cilician families into modern history.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_paao_pili_hawaii_comparative",
+      "name": "High Priest Pa'ao & King Pili-Kaaiea (Malo / Fornander Voyaging)",
+      "altNames": [
+        "Paao",
+        "Pilikaaiea"
+      ],
+      "tradition": "biblical",
+      "tier": 19,
+      "era": "c. 11th–12th c. CE Trad.",
+      "role": "Tahitian-Hawaiian Navigator & Royal Dynasty Founder in David Malo & Fornander",
+      "sources": [
+        "David Malo (Hawaiian Antiquities / Moolelo Hawaii)",
+        "Fornander Vol. 2 (1880)"
+      ],
+      "notes": "19th-century Hawaiian historian David Malo & Fornander chronicle Pa'ao's southern voyage installing Pili-Kaaiea.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_umi_a_liloa_comparative",
+      "name": "King Umi-a-Liloa of Hawai'i Island (Malo / Fornander Vol. 2)",
+      "altNames": [
+        "Umi son of Liloa"
+      ],
+      "tradition": "biblical",
+      "tier": 21,
+      "era": "c. 16th c. CE",
+      "role": "Unifier Sovereign of the Six Districts of Hawai'i; Ancestor of Kamehameha I",
+      "sources": [
+        "David Malo (Hawaiian Antiquities)",
+        "Abraham Fornander (Polynesian Race Vol. 2, 1880)"
+      ],
+      "notes": "Central classical Hawaiian sovereign whose lineal chant links Pili-Kaaiea toward Alapainui and Kamehameha I.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_wiener_afro_atlantic_chronicle",
+      "name": "Leo Wiener Comparative Afro-Atlantic Historiography (1920)",
+      "altNames": [
+        "Leo Wiener Afro-Atlantic"
+      ],
+      "tradition": "african",
+      "tier": 22,
+      "era": "1920–1922 CE Hist.",
+      "role": "Comparative Study of Mali-Manding Maritime Voyages & Trans-Atlantic Lexicons",
+      "sources": [
+        "Leo Wiener (Africa and the Discovery of America Vol. 2, 1922)"
+      ],
+      "notes": "Scholarly comparative monograph analyzing Mandinka/Mali royal-commercial contacts following Mansa Abubakari II.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_king_wareru_hanthawaddy",
+      "name": "King Wareru of Hanthawaddy Pegu (Dhammasattha Lawgiver)",
+      "altNames": [
+        "Magadu",
+        "Chao Fa Rua"
+      ],
+      "tradition": "vedic",
+      "tier": 21,
+      "era": "r. 1287–1307 CE",
+      "role": "Founder of the Hanthawaddy Kingdom in Lower Burma After the 1287 Pagan Fall",
+      "sources": [
+        "G.E. Harvey (History of Burma, 1925)",
+        "Razadarit Ayedawbon"
+      ],
+      "notes": "Promulgated the Wareru Dhammathat legal code across Mon-Burmese Lower Burma.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_king_thibaw_mandalay",
+      "name": "King Thibaw Min & Queen Supayalat (Last Konbaung Monarchs)",
+      "altNames": [
+        "Thibaw Min",
+        "Supayalat"
+      ],
+      "tradition": "vedic",
+      "tier": 25,
+      "era": "r. 1878–1885 CE",
+      "role": "11th & Final Konbaung Sovereign of Burma at Mandalay Palace",
+      "sources": [
+        "G.E. Harvey (History of Burma, 1925)",
+        "Glass Palace Chronicle Continuation"
+      ],
+      "notes": "Son of King Mindon Min and final heir of Alaungpaya's Konbaung dynasty at Mandalay.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_joseph_justus_scaliger",
+      "name": "Joseph Justus Scaliger (Thesaurus Temporum, 1606)",
+      "altNames": [
+        "Joseph Scaliger"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "1540–1609 CE",
+      "role": "Founder of Scientific Comparative Chronology & Reconstructor of Eusebius's Greek Chronicon",
+      "sources": [
+        "Eusebius / J.J. Scaliger (Thesaurus Temporum, 1606)",
+        "De Emendatione Temporum"
+      ],
+      "notes": "Unified Biblical, Babylonian, Egyptian (Manetho), and Olympiad eras via Jerome's and Syncellus's Eusebius.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_raja_man_singh1_amber",
+      "name": "Raja Man Singh I of Amber (Kachwaha Rajput General)",
+      "altNames": [
+        "Mirza Raja Man Singh"
+      ],
+      "tradition": "vedic",
+      "tier": 22,
+      "era": "1550–1614 CE",
+      "role": "Sovereign of Amber-Jaipur (Solar Kuswaha via Kusha) & Navaratna of Akbar",
+      "sources": [
+        "James Tod (Annals and Antiquities of Rajasthan Vol. 1, 1829)",
+        "Ain-i-Akbari"
+      ],
+      "notes": "Head of the Solar Kushwaha house descended from Kusha son of Rama, governing Bengal, Bihar & Kabul.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_sawai_jai_singh2_jaipur",
+      "name": "Maharaja Sawai Jai Singh II of Jaipur (Founder of Jaipur & Jantar Mantar)",
+      "altNames": [
+        "Sawai Jai Singh"
+      ],
+      "tradition": "vedic",
+      "tier": 24,
+      "era": "r. 1699–1743 CE",
+      "role": "Astronomer-King Who Founded Pink City Jaipur & Built Five Observatory Centers",
+      "sources": [
+        "James Tod (Annals and Antiquities of Rajasthan)",
+        "Zij-i Muhammad Shahi"
+      ],
+      "notes": "Descendant of Man Singh I who fused Sanskrit jyotisha, Ptolemaic-Ulugh Beg tables, and European astronomy.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_ban_gu_ban_zhao_han",
+      "name": "Ban Biao, Ban Gu & Ban Zhao (Book of Han / Hanshu Historians)",
+      "altNames": [
+        "Ban Gu",
+        "Ban Zhao (Cao Dagu)"
+      ],
+      "tradition": "chinese",
+      "tier": 16,
+      "era": "3–116 CE",
+      "role": "Imperial Historians of Eastern Han Who Authored the Standard Hanshu Annals",
+      "sources": [
+        "Han Shu",
+        "Marshall Broomhall (The Chinese Empire, 1907)",
+        "Sima Qian Shiji"
+      ],
+      "notes": "Father, son, and China's foremost female scholar-historian compiling the Former Han imperial & noble genealogies.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_xu_guangqi_matteo_ricci",
+      "name": "Paul Xu Guangqi & Matteo Ricci (Sino-Biblical Chronological Bridge)",
+      "altNames": [
+        "Xu Guangqi",
+        "Li Madou (Matteo Ricci)"
+      ],
+      "tradition": "chinese",
+      "tier": 23,
+      "era": "1562–1633 CE",
+      "role": "Ming Grand Secretary Who Translated Euclid & Anchored Chinese-Biblical Scholarship",
+      "sources": [
+        "Marshall Broomhall (The Chinese Empire, 1907)",
+        "Ming Shi"
+      ],
+      "notes": "United Late Ming astronomical calendar reform under Emperor Wanli/Chongzhen with Western Biblical historiography.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_hereward_the_wake",
+      "name": "Hereward the Wake of Bourne & Ely (1070–1071 CE)",
+      "altNames": [
+        "Hereward of Bourne"
+      ],
+      "tradition": "europe_norse",
+      "tier": 20,
+      "era": "c. 1035–c. 1085 CE",
+      "role": "Lincolnshire Anglo-Saxon Resistance Leader Chronicled in Gesta Herewardi",
+      "sources": [
+        "Hereward Records and Papers (1620–1940)",
+        "Gesta Herewardi",
+        "Domesday Book"
+      ],
+      "notes": "Bridged pre-Conquest Mercian-Lincolnshire thegnly families into Anglo-Norman Fenland charters.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_de_carteret_jersey",
+      "name": "House of de Carteret (Seigneurs of St. Ouen, Jersey & New Jersey)",
+      "altNames": [
+        "Carteret of St. Ouen",
+        "Sir George Carteret"
+      ],
+      "tradition": "europe_norse",
+      "tier": 21,
+      "era": "1002–1776 CE",
+      "role": "Norman-Channel Islands Barons & Royalist Proprietors of Carolina & New Jersey",
+      "sources": [
+        "J. Bertrand Payne (Armorial of Jersey)",
+        "Royal Jersey Charters"
+      ],
+      "notes": "Norman-descended island dynasty linked to Sir George Carteret, Vice-Chamberlain to Charles II.",
+      "major": true,
+      "node_type": "dynasty_cluster",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_regent_moray_john_knox",
+      "name": "Regent James Stewart (Earl of Moray) & John Knox",
+      "altNames": [
+        "Earl of Moray",
+        "John Knox"
+      ],
+      "tradition": "europe_norse",
+      "tier": 22,
+      "era": "1514–1572 CE",
+      "role": "Regent of Scotland for James VI & Scottish Reformation Leader at St Giles",
+      "sources": [
+        "Thomas M'Crie (Life of John Knox)",
+        "Scots Peerage"
+      ],
+      "notes": "Half-brother of Mary, Queen of Scots who shaped early Stewart governance prior to James VI/I's union of crowns.",
+      "major": true,
+      "node_type": "person",
+      "biblicalConnected": true
+    },
+    {
+      "id": "w4m62_daniel_gookin_kent_virginia",
+      "name": "Maj.-Gen. Daniel Gookin of Kent, Cork, Virginia & Massachusetts",
+      "altNames": [
+        "Daniel Gookin"
+      ],
+      "tradition": "europe_norse",
+      "tier": 23,
+      "era": "1612–1687 CE",
+      "role": "Anglo-Irish Planter, Virginia Burgess & Superintendent of Praying Indians in New England",
+      "sources": [
+        "F.W. Gookin (History & Genealogy of the Gookin Family, 1912)",
+        "New England Charters"
+      ],
+      "notes": "Illustrates early 17th-century Kent -> Munster -> Jamestown -> Cambridge family migration across English atlases.",
+      "major": false,
+      "node_type": "person",
+      "biblicalConnected": true
     }
   ],
   "edges": [
@@ -121403,6 +121801,181 @@
       "to": "w3m61_al_mansur_andalus",
       "type": "expansion",
       "label": "Umayyad Cordoba Amirid regency (Almanzor)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib16_dav_10_nathan_ben_david_son_by_bath",
+      "to": "cb_luke3_complete_chain",
+      "type": "direct",
+      "label": "Luke 3:31: Nathan ben David -> Complete 41-Link Luke 3:23-31 Lineage",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "rom3_augustus",
+      "to": "w4m62_syagrius_soissons",
+      "type": "expansion",
+      "label": "late Western Roman provincial magistrate command in Gaul",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "w4m62_syagrius_soissons",
+      "to": "mon_fra_clovis1",
+      "type": "cognate",
+      "label": "defeated by Clovis I at Battle of Soissons (486 CE)",
+      "relation_type": "contemporary_of"
+    },
+    {
+      "from": "mon_fra_chlothar1",
+      "to": "w4m62_king_guntram_burgundy",
+      "type": "direct",
+      "label": "father of St. King Guntram of Burgundy (Gregory of Tours)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "w3m61_cappadocian_fathers_basil",
+      "to": "w4m62_st_martin_gregory_tours",
+      "type": "expansion",
+      "label": "4th-6th c. Nicene Patristic -> Gallo-Roman historiography",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "w4m62_king_guntram_burgundy",
+      "to": "w4m62_st_martin_gregory_tours",
+      "type": "cognate",
+      "label": "Merovingian Burgundy royal patronage of Gregory of Tours",
+      "relation_type": "contemporary_of"
+    },
+    {
+      "from": "bib59_hethum_i_cilicia",
+      "to": "w4m62_king_leo2_oshin_cilicia",
+      "type": "direct",
+      "label": "Hethumid royal heirs of Sis (Vahram's Chronicle)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "w4m62_king_leo2_oshin_cilicia",
+      "to": "w4m62_king_leo5_lusignan_armenia",
+      "type": "expansion",
+      "label": "Hethumid -> Lusignan crown of Cilician Armenia",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "w4m62_king_leo5_lusignan_armenia",
+      "to": "w4m62_armenian_amira_houses",
+      "type": "expansion",
+      "label": "post-Cilician Armenian patrician continuity (Hewsen 1987)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bib59_nuu_polynesian_flood",
+      "to": "w4m62_paao_pili_hawaii_comparative",
+      "type": "expansion",
+      "label": "Fornander Vol. 2 / Malo comparative southern voyaging tradition",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "w4m62_paao_pili_hawaii_comparative",
+      "to": "w4m62_umi_a_liloa_comparative",
+      "type": "expansion",
+      "label": "Malo Moolelo Hawaii: Pili-Kaaiea -> Liloa -> Umi-a-Liloa",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "w4m62_paao_pili_hawaii_comparative",
+      "to": "amp_poly_kumulipo",
+      "type": "parallel",
+      "label": "Malo / Kumulipo parallel Pili-Wakea genealogical chant",
+      "relation_type": "motif_parallel"
+    },
+    {
+      "from": "w4m62_umi_a_liloa_comparative",
+      "to": "amp_poly_kumulipo",
+      "type": "parallel",
+      "label": "Malo / Kumulipo parallel ancestral line toward Kamehameha I",
+      "relation_type": "motif_parallel"
+    },
+    {
+      "from": "bib59_mansa_uli_abubakari2",
+      "to": "w4m62_wiener_afro_atlantic_chronicle",
+      "type": "expansion",
+      "label": "Wiener 1922 comparative Afro-Atlantic Mandinka scholarship",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bur8_narathihapate",
+      "to": "w4m62_king_wareru_hanthawaddy",
+      "type": "expansion",
+      "label": "1287 CE Lower Burma Pegu-Hanthawaddy succession",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "bur8_mindon_min",
+      "to": "w4m62_king_thibaw_mandalay",
+      "type": "direct",
+      "label": "father of King Thibaw Min of Mandalay (Harvey 1925)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "w3m61_st_chrysostom_jerome",
+      "to": "w4m62_joseph_justus_scaliger",
+      "type": "expansion",
+      "label": "Jerome Latin Chronicon -> Scaliger Thesaurus Temporum (1606)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "ind_raj_marwar_amber",
+      "to": "w4m62_raja_man_singh1_amber",
+      "type": "direct",
+      "label": "Solar Kachwaha lineage to Raja Man Singh I (Tod)",
+      "relation_type": "parent_of"
+    },
+    {
+      "from": "w4m62_raja_man_singh1_amber",
+      "to": "w4m62_sawai_jai_singh2_jaipur",
+      "type": "expansion",
+      "label": "Kachwaha succession Amber -> Jaipur",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "eas5_han_guangwu",
+      "to": "w4m62_ban_gu_ban_zhao_han",
+      "type": "cognate",
+      "label": "Eastern Han imperial historians (Hanshu)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "chn11_ming_wanli",
+      "to": "w4m62_xu_guangqi_matteo_ricci",
+      "type": "cognate",
+      "label": "Wanli court Sino-European astronomy & translation",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "eur_wessex_alfred_norman",
+      "to": "w4m62_hereward_the_wake",
+      "type": "expansion",
+      "label": "Anglo-Saxon Fenland resistance at Ely (1070-1071 CE)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "pc_william_conqueror_kids",
+      "to": "w4m62_de_carteret_jersey",
+      "type": "expansion",
+      "label": "Anglo-Norman Channel Islands seigneurial continuity (Payne)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "eng_stuart_great_britain",
+      "to": "w4m62_regent_moray_john_knox",
+      "type": "expansion",
+      "label": "Stewart Regency & Scottish Reformation court (M'Crie)",
+      "relation_type": "successor_of"
+    },
+    {
+      "from": "w4m62_de_carteret_jersey",
+      "to": "w4m62_daniel_gookin_kent_virginia",
+      "type": "expansion",
+      "label": "17th-c. Anglo-Irish-Colonial Virginia & New England gentry horizon",
       "relation_type": "successor_of"
     },
     {

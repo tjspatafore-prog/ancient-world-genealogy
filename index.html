@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ancient World Genealogy Atlas — Universal Biblical &amp; Noahic Lineages</title>
-  <meta name="description" content="Universal World Genealogy Atlas (v35.3 Canonical Directed Graph &amp; Wave 3 Harvest-Mined Compendium): 125-Doc Surname + 250-Doc Biblical Research Harvesters, 90 World Map Pins, 114 Migration Arcs &amp; Downloadable Reports." />
+  <meta name="description" content="Universal World Genealogy Atlas (v35.4 Canonical Directed Graph &amp; Wave 4 100%-Directed Compendium): 125-Doc Surname + 250-Doc Biblical Research Harvesters, 96 World Map Pins, 124 Migration Arcs &amp; Downloadable Reports." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -69,7 +69,7 @@
           <h1 class="text-xs sm:text-sm font-semibold leading-tight truncate">Ancient World Genealogy Atlas</h1>
           <span id="versionBadge" class="text-[10px] sm:text-[11px] px-1.5 py-0.5 rounded bg-[var(--accent)] text-[var(--muted-foreground)] font-mono shrink-0">Loading…</span>
         </div>
-        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Wave 3 Harvest-Mined &amp; Directed Atlas (v35.3) &bull; 90 Map Pins &amp; 250+125 Research Docs</p>
+        <p class="hidden md:block text-[11px] text-[var(--muted-foreground)]">Wave 4 100%-Directed Compendium (v35.4) &bull; 96 Map Pins &amp; 250+125 Research Docs</p>
       </div>
     </div>
 
@@ -687,7 +687,14 @@ const MAP_PINS = [
   { id:"pin_samos", label:"Samos & Cappadocia (Polycrates & Basil)", lat:37.7, lon:26.9, nodeId:"w3m61_polycrates_samos", trad:"greek", desc:"mod61 (Smith Dict. & Fathers of the Church): Polycrates of Samos -> Ignatius/Polycarp -> Cappadocian Fathers & Chrysostom" },
   { id:"pin_edessa", label:"Edessa / Urfa (Abgar V, Thoros & Joscelin)", lat:37.2, lon:38.8, nodeId:"w3m61_joscelin1_edessa", trad:"europe_norse", desc:"mod61 (Matthew of Edessa): King Abgar V -> Thoros Curopalates -> Counts Joscelin I & II of Courtenay" },
   { id:"pin_moravia", label:"Bohemia & Moravia (King Samo's Empire)", lat:49.2, lon:16.6, nodeId:"w3m61_king_samo_slavs", trad:"europe_norse", desc:"mod61 (Chronicle of Fredegar IV): King Samo (r. 623-658 CE) first recorded West Slavic realm & Moravian/Czech origins" },
-  { id:"pin_mataram", label:"Demak & Mataram (Raden Patah & Senapati)", lat:-7.8, lon:110.4, nodeId:"w3m61_panembahan_senapati_mataram", trad:"southeast_asia", desc:"mod61 (Purwalelana & Babad Tanah Jawi): Raden Patah of Demak -> Senapati -> Sultan Agung -> Amangkurat I of Mataram" }
+  { id:"pin_mataram", label:"Demak & Mataram (Raden Patah & Senapati)", lat:-7.8, lon:110.4, nodeId:"w3m61_panembahan_senapati_mataram", trad:"southeast_asia", desc:"mod61 (Purwalelana & Babad Tanah Jawi): Raden Patah of Demak -> Senapati -> Sultan Agung -> Amangkurat I of Mataram" },
+  // v35.4 Wave 4 Harvest-Mined & 100%-Directed Pins (+6)
+  { id:"pin_tours", label:"Tours & Soissons (Gregory of Tours, Martin & Guntram)", lat:47.4, lon:0.7, nodeId:"w4m62_st_martin_gregory_tours", trad:"europe_norse", desc:"mod62 (Gregory of Tours): Syagrius of Soissons, St. King Guntram of Burgundy & St. Martin / Gregory of Tours" },
+  { id:"pin_jersey", label:"Jersey & Fenland (de Carteret, Hereward & Gookin)", lat:49.2, lon:-2.1, nodeId:"w4m62_de_carteret_jersey", trad:"europe_norse", desc:"mod62 (Armorial of Jersey, Hereward & Gookin): Hereward the Wake, House of de Carteret & Daniel Gookin" },
+  { id:"pin_edinburgh", label:"Edinburgh / St Giles (Regent Moray & John Knox)", lat:55.9, lon:-3.2, nodeId:"w4m62_regent_moray_john_knox", trad:"europe_norse", desc:"mod62 (Life of John Knox): Regent James Stewart Earl of Moray & Scottish Reformation Court" },
+  { id:"pin_jaipur", label:"Amber & Jaipur (Man Singh I & Sawai Jai Singh II)", lat:26.9, lon:75.8, nodeId:"w4m62_sawai_jai_singh2_jaipur", trad:"vedic", desc:"mod62 (Tod Annals of Rajasthan): Kushwaha Solar line -> Raja Man Singh I -> Astronomer-King Sawai Jai Singh II" },
+  { id:"pin_mandalay", label:"Pegu & Mandalay (King Wareru & King Thibaw Min)", lat:22.0, lon:96.1, nodeId:"w4m62_king_thibaw_mandalay", trad:"vedic", desc:"mod62 (Harvey History of Burma 1925): King Wareru of Hanthawaddy & King Mindon -> King Thibaw Min of Mandalay" },
+  { id:"pin_nanjing", label:"Nanjing & Luoyang (Ban Gu, Xu Guangqi & Matteo Ricci)", lat:32.1, lon:118.8, nodeId:"w4m62_xu_guangqi_matteo_ricci", trad:"chinese", desc:"mod62 (Hanshu & Broomhall 1907): Historians Ban Biao, Ban Gu & Ban Zhao + Ming Paul Xu Guangqi & Matteo Ricci" }
 ];
 
 const MAP_ARCS = [
@@ -812,7 +819,18 @@ const MAP_ARCS = [
   { from:"pin_antioch", to:"pin_edessa", type:"cognate", label:"Matthew of Edessa: Antioch & Jerusalem -> Thoros Curopalates & Courtenay Counts Joscelin I-II" },
   { from:"pin_edessa", to:"pin_armenia", type:"expansion", label:"Bagratuni & Roupenid Cilician Armenia marital-military ties with Edessa" },
   { from:"pin_warsaw", to:"pin_moravia", type:"expansion", label:"Fredegar Chronicle: Slavic dispersion -> King Samo's 7th-c. Bohemian/Moravian confederation" },
-  { from:"pin_singhasari", to:"pin_mataram", type:"expansion", label:"Purwalelana & Babad: Majapahit -> Raden Patah (Demak) -> Senapati -> Sultan Agung (Mataram)" }
+  { from:"pin_singhasari", to:"pin_mataram", type:"expansion", label:"Purwalelana & Babad: Majapahit -> Raden Patah (Demak) -> Senapati -> Sultan Agung (Mataram)" },
+  // v35.4 Wave 4 Harvest-Mined Arcs (+10)
+  { from:"pin_paris", to:"pin_tours", type:"expansion", label:"Gregory of Tours: Syagrius of Soissons, St. King Guntram & St. Martin / Gregory of Tours" },
+  { from:"pin_tours", to:"pin_worms", type:"expansion", label:"Merovingian Burgundy & Austrasia chronicle bridges linking Tours, Orléans & Worms" },
+  { from:"pin_paris", to:"pin_jersey", type:"expansion", label:"Armorial of Jersey: Anglo-Norman House of de Carteret (St. Ouen -> New Jersey)" },
+  { from:"pin_jersey", to:"pin_london", type:"expansion", label:"Hereward the Wake (Ely), Channel Islands de Carteret & Daniel Gookin (Kent -> VA/MA)" },
+  { from:"pin_scotland", to:"pin_edinburgh", type:"expansion", label:"Life of John Knox: Scottish Royal House -> Regent Earl of Moray & Edinburgh" },
+  { from:"pin_edinburgh", to:"pin_london", type:"expansion", label:"Stewart Regency & Scottish Reformation bridge into Great Britain (1603)" },
+  { from:"pin_rajasthan", to:"pin_jaipur", type:"expansion", label:"Tod Annals: Solar Kushwaha Rajputs -> Raja Man Singh I -> Sawai Jai Singh II (Jaipur)" },
+  { from:"pin_jaipur", to:"pin_delhi", type:"cognate", label:"Jaipur Jantar Mantar astronomer-kings & Mughal imperial court alliance (Delhi/Agra)" },
+  { from:"pin_burma", to:"pin_mandalay", type:"expansion", label:"Harvey Burma 1925: Tagaung & Pagan -> Wareru of Pegu -> Konbaung King Thibaw Min at Mandalay" },
+  { from:"pin_beijing", to:"pin_nanjing", type:"cognate", label:"Hanshu (Ban Gu/Ban Zhao) & Late Ming Astronomy (Paul Xu Guangqi & Matteo Ricci)" }
 ];
 
 // Runtime State
@@ -2959,16 +2977,16 @@ function renderBiblicalResearchTab() {
   const pendingNodes = NODES.filter(n => !n.biblicalConnected && n.tradition !== "dna");
   const pendingAmericas = pendingNodes.filter(n => n.tradition === "americas_pacific").length;
   const pendingAfrica = pendingNodes.filter(n => n.tradition === "african").length;
-  const gapBridges = NODES.filter(n => String(n.id || "").startsWith("gap58_") || String(n.id || "").startsWith("bib59_") || String(n.id || "").startsWith("w2m60_") || String(n.id || "").startsWith("w3m61_"));
+  const gapBridges = NODES.filter(n => String(n.id || "").startsWith("gap58_") || String(n.id || "").startsWith("bib59_") || String(n.id || "").startsWith("w2m60_") || String(n.id || "").startsWith("w3m61_") || String(n.id || "").startsWith("w4m62_"));
 
   const auditHtml = `
     <div class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h2 class="text-sm font-bold">🗺️ Live Atlas Gap Audit &amp; v35.3 Bridge Status</h2>
+          <h2 class="text-sm font-bold">🗺️ Live Atlas Gap Audit &amp; v35.4 Bridge Status</h2>
           <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Live topological scan across ${NODES.length.toLocaleString()} nodes &amp; ${EDGES.length.toLocaleString()} edges tracking Biblical/Noahic coverage and remaining Pending Bridge clusters.</p>
         </div>
-        <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">${gapBridges.length} New mod58–61 Bridges Installed</span>
+        <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">${gapBridges.length} New mod58–62 Bridges Installed</span>
       </div>
       <div class="grid grid-cols-2 md:grid-cols-4 gap-2 text-xs">
         <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
@@ -2980,7 +2998,7 @@ function renderBiblicalResearchTab() {
           <div class="text-base font-bold text-[var(--primary)] font-mono">${pendingNodes.length} (${pendingAmericas} Am/Pac • ${pendingAfrica} Afr)</div>
         </div>
         <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
-          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">mod58–61 Bridges</div>
+          <div class="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">mod58–62 Bridges</div>
           <div class="text-base font-bold text-[var(--link)] font-mono">${gapBridges.length} Intermediate Hubs</div>
         </div>
         <div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)]">
